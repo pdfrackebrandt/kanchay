@@ -1,0 +1,727 @@
+{
+ "sandbox": "bwrap: no network, no /work or /home, rlimits",
+ "languages": {
+  "Python": 3
+ },
+ "entry": "notebooks",
+ "readme_mentions_restricted_data": false,
+ "runs": [
+  {
+   "cmd": "nbconvert code/analyses_appendix.ipynb",
+   "rc": 0,
+   "error_cells": 0,
+   "tail": "[NbConvertApp] Converting notebook /work/repro/formal_eval_work_v4i4_b4/work_20079600/code/analyses_appendix.ipynb to notebook\n[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.\n[NbConvertApp] Writing 986186 bytes to /work/repro/formal_eval_work_v4i4_b4/work_20079600_executed/code/analyses_appendix.ipynb\n"
+  },
+  {
+   "cmd": "nbconvert code/analyses_main_paper.ipynb",
+   "rc": 0,
+   "error_cells": 1,
+   "tail": "[NbConvertApp] Converting notebook /work/repro/formal_eval_work_v4i4_b4/work_20079600/code/analyses_main_paper.ipynb to notebook\n[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.\n[NbConvertApp] Writing 181184 bytes to /work/repro/formal_eval_work_v4i4_b4/work_20079600_executed/code/analyses_main_paper.ipynb\n",
+   "errors": [
+    "ValueError: r_matrix performs f_test for using dimensions that are asymptotically non-normal"
+   ]
+  },
+  {
+   "cmd": "nbconvert code/data_cleaning.ipynb",
+   "rc": 0,
+   "error_cells": 0,
+   "tail": "[NbConvertApp] Converting notebook /work/repro/formal_eval_work_v4i4_b4/work_20079600/code/data_cleaning.ipynb to notebook\n[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.\n[NbConvertApp] Writing 17668 bytes to /work/repro/formal_eval_work_v4i4_b4/work_20079600_executed/code/data_cleaning.ipynb\n"
+  }
+ ],
+ "files": [
+  {
+   "n_orig": 84,
+   "n_rerun": 84,
+   "n_compared": 84,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "tables/app_treatment_balance_pooled.tex",
+   "decimals_in_output": 77,
+   "decimals_found_in_paper": 70,
+   "paper_match": {
+    "found": 2,
+    "of": 9,
+    "chance_rate": 0.0,
+    "p_value": 3.6e-23
+   }
+  },
+  {
+   "n_orig": 57,
+   "n_rerun": 57,
+   "n_compared": 57,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "tables/prereg_interaction_all_spec.tex",
+   "decimals_in_output": 40,
+   "decimals_found_in_paper": 8,
+   "paper_match": {
+    "found": 0,
+    "of": 1,
+    "chance_rate": 0.05,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 17,
+   "n_rerun": 17,
+   "n_compared": 17,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "tables/prereg_peer_effects_discrimination.tex",
+   "decimals_in_output": 10,
+   "decimals_found_in_paper": 4,
+   "paper_match": {
+    "found": 0,
+    "of": 4,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 16,
+   "n_rerun": 16,
+   "n_compared": 16,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "tables/prereg_peer_effects_justifications_extreme.tex",
+   "decimals_in_output": 10,
+   "decimals_found_in_paper": 3,
+   "paper_match": {
+    "found": 0,
+    "of": 2,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 29,
+   "n_rerun": 32,
+   "n_compared": 29,
+   "n_mismatch": 9,
+   "count_equal": false,
+   "first_mismatches": [
+    [
+     10,
+     0.028,
+     0.022
+    ],
+    [
+     11,
+     0.039,
+     0.041
+    ],
+    [
+     12,
+     null,
+     0.029
+    ],
+    [
+     15,
+     0.028,
+     0.022
+    ],
+    [
+     16,
+     0.039,
+     0.04
+    ],
+    [
+     18,
+     null,
+     0.031
+    ],
+    [
+     23,
+     0.043,
+     0.042
+    ],
+    [
+     26,
+     null,
+     0.0
+    ],
+    [
+     25,
+     0.229,
+     0.091
+    ]
+   ],
+   "all_mismatches": [
+    [
+     10,
+     0.028,
+     0.022
+    ],
+    [
+     11,
+     0.039,
+     0.041
+    ],
+    [
+     12,
+     null,
+     0.029
+    ],
+    [
+     15,
+     0.028,
+     0.022
+    ],
+    [
+     16,
+     0.039,
+     0.04
+    ],
+    [
+     18,
+     null,
+     0.031
+    ],
+    [
+     23,
+     0.043,
+     0.042
+    ],
+    [
+     26,
+     null,
+     0.0
+    ],
+    [
+     25,
+     0.229,
+     0.091
+    ]
+   ],
+   "file": "tables/regression_interaction_demo_reps.tex",
+   "decimals_in_output": 21,
+   "decimals_found_in_paper": 11,
+   "paper_match": {
+    "found": 2,
+    "of": 4,
+    "chance_rate": 0.05,
+    "p_value": 0.014
+   }
+  },
+  {
+   "n_orig": 104,
+   "n_rerun": 104,
+   "n_compared": 104,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "tables/summary_stats_by_wave.tex",
+   "decimals_in_output": 92,
+   "decimals_found_in_paper": 86,
+   "paper_match": {
+    "found": 3,
+    "of": 6,
+    "chance_rate": 0.0167,
+    "p_value": 8.92e-05
+   }
+  },
+  {
+   "n_orig": 34,
+   "n_rerun": 34,
+   "n_compared": 34,
+   "n_mismatch": 3,
+   "count_equal": true,
+   "first_mismatches": [
+    [
+     12,
+     0.028,
+     0.022
+    ],
+    [
+     18,
+     0.028,
+     0.022
+    ],
+    [
+     28,
+     0.001,
+     0.0
+    ]
+   ],
+   "all_mismatches": [
+    [
+     12,
+     0.028,
+     0.022
+    ],
+    [
+     18,
+     0.028,
+     0.022
+    ],
+    [
+     28,
+     0.001,
+     0.0
+    ]
+   ],
+   "file": "tables/table1.tex",
+   "decimals_in_output": 21,
+   "decimals_found_in_paper": 12,
+   "paper_match": {
+    "found": 2,
+    "of": 5,
+    "chance_rate": 0.05,
+    "p_value": 0.0226
+   }
+  },
+  {
+   "n_orig": 45,
+   "n_rerun": 45,
+   "n_compared": 45,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "tables/table2.tex",
+   "decimals_in_output": 28,
+   "decimals_found_in_paper": 19,
+   "paper_match": {
+    "found": 0,
+    "of": 4,
+    "chance_rate": 0.0125,
+    "p_value": 1.0
+   }
+  },
+  {
+   "file": "code/analyses_appendix.ipynb (cell outputs)",
+   "n_orig": 0,
+   "n_rerun": 0,
+   "n_compared": 0,
+   "n_mismatch": 653,
+   "not_checked": 0,
+   "not_checked_why": {},
+   "cells": [
+    {
+     "cell": 2,
+     "compared": 0,
+     "mismatch": 36,
+     "first": [
+      [
+       0,
+       null,
+       1.7007086756530574e-05
+      ],
+      [
+       1,
+       null,
+       3.3183446113008565e-08
+      ],
+      [
+       2,
+       null,
+       0.07044328537991588
+      ]
+     ]
+    },
+    {
+     "cell": 4,
+     "compared": 0,
+     "mismatch": 104,
+     "first": [
+      [
+       0,
+       null,
+       1.0
+      ],
+      [
+       1,
+       null,
+       2.0
+      ],
+      [
+       2,
+       null,
+       2.0
+      ]
+     ]
+    },
+    {
+     "cell": 5,
+     "compared": 0,
+     "mismatch": 84,
+     "first": [
+      [
+       0,
+       null,
+       1.0
+      ],
+      [
+       1,
+       null,
+       1.0
+      ],
+      [
+       2,
+       null,
+       40.17
+      ]
+     ]
+    },
+    {
+     "cell": 6,
+     "compared": 0,
+     "mismatch": 279,
+     "first": [
+      [
+       0,
+       null,
+       0.026
+      ],
+      [
+       1,
+       null,
+       0.012
+      ],
+      [
+       2,
+       null,
+       131.0
+      ]
+     ]
+    },
+    {
+     "cell": 11,
+     "compared": 0,
+     "mismatch": 57,
+     "first": [
+      [
+       0,
+       null,
+       1.0
+      ],
+      [
+       1,
+       null,
+       2.0
+      ],
+      [
+       2,
+       null,
+       3.0
+      ]
+     ]
+    },
+    {
+     "cell": 16,
+     "compared": 0,
+     "mismatch": 17,
+     "first": [
+      [
+       0,
+       null,
+       1.0
+      ],
+      [
+       1,
+       null,
+       2.0
+      ],
+      [
+       2,
+       null,
+       1.0
+      ]
+     ]
+    },
+    {
+     "cell": 19,
+     "compared": 0,
+     "mismatch": 16,
+     "first": [
+      [
+       0,
+       null,
+       1.0
+      ],
+      [
+       1,
+       null,
+       1.0
+      ],
+      [
+       2,
+       null,
+       2.0
+      ]
+     ]
+    },
+    {
+     "cell": 20,
+     "compared": 0,
+     "mismatch": 60,
+     "first": [
+      [
+       0,
+       null,
+       1.0
+      ],
+      [
+       1,
+       null,
+       0.42857142857142855
+      ],
+      [
+       2,
+       null,
+       2.0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "file": "code/analyses_main_paper.ipynb (cell outputs)",
+   "n_orig": 0,
+   "n_rerun": 0,
+   "n_compared": 0,
+   "n_mismatch": 95,
+   "not_checked": 0,
+   "not_checked_why": {},
+   "cells": [
+    {
+     "cell": 1,
+     "compared": 0,
+     "mismatch": 4,
+     "first": [
+      [
+       0,
+       null,
+       2587.0
+      ],
+      [
+       1,
+       null,
+       96.0
+      ],
+      [
+       2,
+       null,
+       19.0
+      ]
+     ]
+    },
+    {
+     "cell": 2,
+     "compared": 0,
+     "mismatch": 4,
+     "first": [
+      [
+       0,
+       null,
+       0.5674255691768827
+      ],
+      [
+       1,
+       null,
+       0.6068601583113457
+      ],
+      [
+       2,
+       null,
+       0.5322793148880105
+      ]
+     ]
+    },
+    {
+     "cell": 3,
+     "compared": 0,
+     "mismatch": 8,
+     "first": [
+      [
+       0,
+       null,
+       1.0
+      ],
+      [
+       1,
+       null,
+       0.5884353741496599
+      ],
+      [
+       2,
+       null,
+       1.0
+      ]
+     ]
+    },
+    {
+     "cell": 7,
+     "compared": 0,
+     "mismatch": 34,
+     "first": [
+      [
+       0,
+       null,
+       1.0
+      ],
+      [
+       1,
+       null,
+       1.0
+      ],
+      [
+       2,
+       null,
+       1.0
+      ]
+     ]
+    },
+    {
+     "cell": 9,
+     "compared": 0,
+     "mismatch": 45,
+     "first": [
+      [
+       0,
+       null,
+       1.0
+      ],
+      [
+       1,
+       null,
+       2.0
+      ],
+      [
+       2,
+       null,
+       2.0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "file": "code/data_cleaning.ipynb (cell outputs)",
+   "n_orig": 0,
+   "n_rerun": 0,
+   "n_compared": 0,
+   "n_mismatch": 0,
+   "not_checked": 0,
+   "not_checked_why": {},
+   "cells": []
+  }
+ ],
+ "entry_rule": "notebooks",
+ "entry_cwd": "/work/repro/formal_eval_work_v4i4_b4/work_20079600",
+ "stata_only": false,
+ "pkg_install": {
+  "r_pkgs": [],
+  "py_pkgs": [],
+  "failed": []
+ },
+ "compat_shims": [
+  "random.sample(set) restored as in Python <= 3.10 (tuple(set)); set-order-dependent results may still differ",
+  "setwd/chdir to a missing path is ignored"
+ ],
+ "hashseed": [
+  "0"
+ ],
+ "not_regenerated": [],
+ "numbers_not_regenerated": 0,
+ "numbers_not_checked": 0,
+ "not_checked_why": {},
+ "numbers_unstable": 0,
+ "unstable_indices": [],
+ "deterministic": true,
+ "numbers_compared": 386,
+ "mismatches": 760,
+ "match_share": -0.9689,
+ "verdict": "failed",
+ "wall_seconds": 114,
+ "hygiene": {
+  "issues": [
+   {
+    "kind": "absolute_path",
+    "where": "code/analyses_appendix.ipynb",
+    "detail": "y:\\\", test_cancer_racism.pvalue)\\n\","
+   },
+   {
+    "kind": "backslash_path",
+    "where": "code/analyses_appendix.ipynb",
+    "detail": "y:\\\", test_cancer_racism.pvalue)\\n\","
+   },
+   {
+    "kind": "absolute_path",
+    "where": "code/analyses_main_paper.ipynb",
+    "detail": "s:\\\", len(df))\\n\","
+   },
+   {
+    "kind": "backslash_path",
+    "where": "code/analyses_main_paper.ipynb",
+    "detail": "s:\\\", len(df))\\n\","
+   },
+   {
+    "kind": "absolute_path",
+    "where": "code/data_cleaning.ipynb",
+    "detail": "s:\\n\","
+   },
+   {
+    "kind": "backslash_path",
+    "where": "code/data_cleaning.ipynb",
+    "detail": "s:\\n\","
+   },
+   {
+    "kind": "no_lock_file",
+    "where": null,
+    "detail": "dependencies not declared (no renv.lock, requirements.txt, environment.yml, or Project.toml)"
+   },
+   {
+    "kind": "no_readme_versions",
+    "where": null,
+    "detail": "no README that names runtime or software versions"
+   }
+  ]
+ },
+ "env_repair": {
+  "rounds": 0,
+  "missing": {
+   "r": [],
+   "python": []
+  }
+ },
+ "infra_v4i": {
+  "mem_gb": "12",
+  "timeout": 7200,
+  "nproc_extra": 4000
+ },
+ "paper_target": {
+  "paper_source": "manifest",
+  "targets": 27,
+  "found": 11,
+  "coverage": 0.4074,
+  "chance_rate": 0.2556,
+  "p_value": 0.0608
+ },
+ "infra_v4i2": {},
+ "infra_v4i3": {
+  "x5_cwd": {},
+  "x4_args": {},
+  "x1_substitutions": [],
+  "x1_tool_versions": {},
+  "x2": {
+   "trigger": "failed scripts: 1",
+   "pinned": "",
+   "date": "2026-05-08",
+   "applied": false
+  }
+ },
+ "infra_v4i4": {
+  "y1_y4_events": [],
+  "y3_rdata_files_compared": []
+ }
+}

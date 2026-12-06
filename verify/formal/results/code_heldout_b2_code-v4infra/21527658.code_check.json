@@ -1,0 +1,223 @@
+{
+ "sandbox": "bwrap: no network, no /work or /home, rlimits",
+ "languages": {
+  "R": 25
+ },
+ "entry": "R",
+ "readme_mentions_restricted_data": false,
+ "runs": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i/work_21527658/replication_package && /work/repro/renv/bin/Rscript code/00_check_environment.R",
+   "rc": 0,
+   "tail": "R version: R version 4.4.3 (2025-02-28) \nPlatform: x86_64-conda-linux-gnu \nDetected cores: 8 \nAll required packages are installed.\n"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i/work_21527658/replication_package && /work/repro/renv/bin/Rscript code/01_run_application_figures.R",
+   "rc": 1,
+   "tail": " enable C++14 mode in your compiler, or use an earlier version of Armadillo\"\n      |    ^~~~~\nIn file included from /run/verify-ro/7218f777199a/RcppArmadillo/include/armadillo:504:\n/run/verify-ro/7218f777199a/RcppArmadillo/include/armadillo_bits/fn_accu.hpp:27:1: error: 'accu' function uses 'auto' type specifier without trailing return type\n   27 | auto\n      | ^~~~\n/run/verify-ro/7218f777199a/RcppArmadillo/include/armadillo_bits/fn_accu.hpp:27:1: note: deduced return type only available with '-std=c++14' or '-std=gnu++14'\n/run/verify-ro/7218f777199a/RcppArmadillo/include/armadillo_bits/fn_accu.hpp:42:1: error: 'accu' function uses 'auto' type specifier without trailing return type\n   42 | auto\n      | ^~~~\n/run/verify-ro/7218f777199a/RcppArmadillo/include/armadillo_bits/fn_accu.hpp:42:1: note: deduced return type only available with '-std=c++14' or '-std=gnu++14'\n/run/verify-ro/7218f777199a/RcppArmadillo/include/armadillo_bits/fn_accu.hpp:57:1: error: 'accu' function uses 'auto' type specifier without trailing return type\n   57 | auto\n      | ^~~~\n/run/verify-ro/7218f777199a/RcppArmadillo/include/armadillo_bits/fn_accu.hpp:57:1: note: deduced return type only available with '-std=c++14' or '-std=gnu++14'\nmake: *** [/work/repro/renv/lib/R/etc/Makeconf:204: utils.o] Error 1\nError in Rcpp::sourceCpp(\"../functions/utils.cpp\") : \n  Error 1 occurred building shared library.\nCalls: suppressMessages ... <Anonymous> -> withVisible -> eval -> eval -> <Anonymous>\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in Rcpp::sourceCpp(\"../functions/utils.cpp\") : "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i/work_21527658/replication_package && /work/repro/renv/bin/Rscript code/simulation/03_evaluate_mc_results.R",
+   "rc": 0,
+   "tail": "Simulation summary outputs completed.\n"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i/work_21527658/replication_package && /work/repro/renv/bin/Rscript tests/run_all_tests.R",
+   "rc": 0,
+   "tail": "\nRunning test_package_manifest.R\nOK: required package skeleton files are present.\n\nRunning test_empirical_outputs.R\nOK: empirical figure and table outputs are present and readable.\n\nRunning test_simulation_results.R\nOK: Monte Carlo result files and generated simulation outputs are present and readable.\n\nAll lightweight replication-package tests completed.\n"
+  }
+ ],
+ "files": [
+  {
+   "n_orig": 294,
+   "n_rerun": 294,
+   "n_compared": 294,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "output/tables/table3_1_monte_carlo_rmse.csv",
+   "decimals_in_output": 270,
+   "decimals_found_in_paper": 249,
+   "paper_match": {
+    "found": 0,
+    "of": 0,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  }
+ ],
+ "entry_rule": "readme",
+ "entry_cwd": "/work/repro/formal_eval_work_v4i/work_21527658/replication_package",
+ "stata_only": false,
+ "pkg_install": {
+  "r_pkgs": [
+   "Rcpp",
+   "combinat",
+   "dplyr",
+   "ggfortify",
+   "ggh4x",
+   "ggplot2",
+   "ggsci",
+   "gridExtra",
+   "lubridate",
+   "magrittr",
+   "moments",
+   "patchwork",
+   "pbapply",
+   "readxl",
+   "reshape2",
+   "scales",
+   "test_empirical_outputs.R",
+   "test_package_manifest.R",
+   "test_simulation_results.R",
+   "tibble",
+   "tidyr",
+   "tsbox",
+   "vars",
+   "xts",
+   "zoo"
+  ],
+  "py_pkgs": [],
+  "failed": [
+   {
+    "package": "test_empirical_outputs.R",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018test_empirical_outputs.R\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "test_package_manifest.R",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018test_package_manifest.R\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "test_simulation_results.R",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018test_simulation_results.R\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   }
+  ]
+ },
+ "compat_shims": [
+  "setwd/chdir to a missing path is ignored"
+ ],
+ "hashseed": [
+  "0"
+ ],
+ "run_errors": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i/work_21527658/replication_package && /work/repro/renv/bin/Rscript code/01_run_application_figures.R",
+   "pattern": "Error in",
+   "snippet": "Error in Rcpp::sourceCpp(\"../functions/utils.cpp\") : "
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i/work_21527658/replication_package && /work/repro/renv/bin/Rscript code/01_run_application_figures.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  }
+ ],
+ "not_regenerated": [
+  "output/tables/table4_1_impact_irfs.csv",
+  "output/tables/tableD_2_lm_identification_tests.csv",
+  "provenance/DATA.md",
+  "provenance/OUTPUTS.md",
+  "provenance/bootstrap_slimming_notes.md",
+  "provenance/covid_stringency_notes.md",
+  "provenance/data_sources.csv",
+  "provenance/file_manifest_sha256.txt",
+  "provenance/output_manifest.csv",
+  "provenance/r_package_versions_current.txt",
+  "provenance/runtime_benchmark_log.csv",
+  "provenance/runtime_benchmark_summary.csv",
+  "provenance/server_info_linux.txt"
+ ],
+ "numbers_not_regenerated": 3824,
+ "numbers_unstable": 0,
+ "unstable_indices": [],
+ "deterministic": true,
+ "numbers_compared": 294,
+ "mismatches": 0,
+ "match_share": 1.0,
+ "verdict": "partial",
+ "wall_seconds": 174,
+ "hygiene": {
+  "issues": [
+   {
+    "kind": "no_master_script",
+    "where": null,
+    "detail": "no recognised master or entry script"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "tests/test_package_manifest.R",
+    "detail": "s:\\n\", paste(missing, collapse = \"\\n\"))"
+   },
+   {
+    "kind": "backslash_path",
+    "where": "tests/test_package_manifest.R",
+    "detail": "s:\\n\", paste(missing, collapse = \"\\n\"))"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "tests/test_empirical_outputs.R",
+    "detail": "s:\\n\", paste(missing, collapse = \"\\n\"))"
+   },
+   {
+    "kind": "backslash_path",
+    "where": "tests/test_empirical_outputs.R",
+    "detail": "s:\\n\", paste(missing, collapse = \"\\n\"))"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "tests/test_simulation_results.R",
+    "detail": "s:\\n\", paste(missing_summary_outputs, collapse = \"\\n\"))"
+   },
+   {
+    "kind": "backslash_path",
+    "where": "tests/test_simulation_results.R",
+    "detail": "s:\\n\", paste(missing_summary_outputs, collapse = \"\\n\"))"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "code/00_check_environment.R",
+    "detail": "s:\\n\")"
+   },
+   {
+    "kind": "backslash_path",
+    "where": "code/00_check_environment.R",
+    "detail": "s:\\n\")"
+   },
+   {
+    "kind": "no_lock_file",
+    "where": null,
+    "detail": "dependencies not declared (no renv.lock, requirements.txt, environment.yml, or Project.toml)"
+   },
+   {
+    "kind": "no_readme_versions",
+    "where": "README.md",
+    "detail": "README does not name a runtime or software version"
+   }
+  ]
+ },
+ "env_repair": {
+  "rounds": 0,
+  "missing": {
+   "r": [],
+   "python": []
+  }
+ },
+ "infra_v4i": {
+  "mem_gb": "12",
+  "timeout": 7200,
+  "nproc_extra": 4000
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "version": "code-v4infra3",
+ "id": 12637091,
+ "title": "Design-Robust Two-Way-Fixed-Effects Regression For Panel Data",
+ "paper_text": true,
+ "outcome": "could-not-run",
+ "reason": "runs failed and produced nothing comparable",
+ "evidence": {
+  "code_check_verdict": "not-runnable",
+  "numbers_compared_to_shipped": 0,
+  "mismatches": 0,
+  "runs": 7,
+  "failed_runs": 5,
+  "paper_decimals_found": 0,
+  "paper_decimals_of": 0,
+  "paper_match_min_p": null,
+  "could_not_run_cause": "missing data",
+  "paper_target": {
+   "paper_source": "manifest",
+   "targets": 17,
+   "found": 1,
+   "coverage": 0.0588,
+   "chance_rate": 0.0294,
+   "p_value": 0.398
+  },
+  "paper_target_pass": false
+ },
+ "seconds": 1308
+}

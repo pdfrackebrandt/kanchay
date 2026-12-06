@@ -1,0 +1,502 @@
+{
+ "sandbox": "bwrap: no network, no /work or /home, rlimits",
+ "languages": {
+  "R": 34
+ },
+ "entry": "R",
+ "readme_mentions_restricted_data": false,
+ "runs": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i4_b5/work_20821606/3-replication-package/Code/ExploratoaryDataAnalysis && /work/repro/renv/bin/Rscript Run_Exploratory.R",
+   "rc": 0,
+   "tail": "\nAttaching package: \u2018dplyr\u2019\n\nThe following objects are masked from \u2018package:stats\u2019:\n\n    filter, lag\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    intersect, setdiff, setequal, union\n\nScale for fill is already present.\nAdding another scale for fill, which will replace the existing scale.\nScale for fill is already present.\nAdding another scale for fill, which will replace the existing scale.\nWarning message:\nUsing `size` aesthetic for lines was deprecated in ggplot2 3.4.0.\n\u2139 Please use `linewidth` instead. \n"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i4_b5/work_20821606/3-replication-package/Code/ExploratoaryDataAnalysis && /work/repro/renv/bin/Rscript SummaryStats.R",
+   "rc": 0,
+   "tail": " [1] \"PolicyNum\"   \"Year\"        \"TypeCity\"    \"TypeCounty\"  \"TypeMisc\"   \n [6] \"TypeSchool\"  \"TypeTown\"    \"TypeVillage\" \"AC00\"        \"Coverage\"   \n[11] \"dedRatio\"    \"totLoss\"     \"totFreq\"    \n[1] 1957.474\n[1] 9157.709\n       10%        25%        50%        75%        90% \n  58.32116  132.36843  392.61379 1234.87817 3892.47832 \n\n         0          1          2          3 \n0.69834983 0.17986799 0.06006601 0.02574257 \n[1] 0.02128713\n[1] 0.01188119\n[1] 0.002805281\n[1] 15113.22\n[1] 201285.2\n       50%        75%        90%        95%        99% \n     0.000   2465.245  19717.681  45208.260 199359.662 \nnull device \n          1 \nnull device \n          1 \nnull device \n          1 \nnull device \n          1 \n\nAttaching package: \u2018dplyr\u2019\n\nThe following objects are masked from \u2018package:stats\u2019:\n\n    filter, lag\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    intersect, setdiff, setequal, union\n\nWarning message:\nUsing `size` aesthetic for lines was deprecated in ggplot2 3.4.0.\n\u2139 Please use `linewidth` instead. \nScale for fill is already present.\nAdding another scale for fill, which will replace the existing scale.\nScale for fill is already present.\nAdding another scale for fill, which will replace the existing scale.\n"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i4_b5/work_20821606/3-replication-package/Code/Joint_ClaimCount && /work/repro/renv/bin/Rscript Run_ClaimCount.R",
+   "rc": 137,
+   "tail": "Best fam: 1 with objective value: -116.7747 \nverify: not installed in the sandbox (no network): glmmTMB\n\nAttaching package: \u2018ordinal\u2019\n\nThe following object is masked from \u2018package:dplyr\u2019:\n\n    slice\n\nLoading required package: survival\n\nAttaching package: \u2018MASS\u2019\n\nThe following object is masked from \u2018package:dplyr\u2019:\n\n    select\n\nClasses and Methods for R originally developed in the\nPolitical Science Computational Laboratory\nDepartment of Political Science\nStanford University (2002-2015),\nby and under the direction of Simon Jackman.\nhurdle and zeroinfl functions by Achim Zeileis.\n"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i4_b5/work_20821606/3-replication-package/Code/Joint_LossCost && /work/repro/renv/bin/Rscript Marginal_Deductible.R",
+   "rc": 0,
+   "tail": "5  < 2e-16 ***\nTypeCity    -2.15159    0.06075 -35.418  < 2e-16 ***\nTypeCounty  -2.62374    0.07700 -34.073  < 2e-16 ***\nTypeSchool  -1.88868    0.05478 -34.475  < 2e-16 ***\nTypeTown     0.36786    0.05860   6.278 3.68e-10 ***\nTypeVillage -1.10640    0.05462 -20.256  < 2e-16 ***\nAC00         0.55784    0.03461  16.118  < 2e-16 ***\n---\nSignif. codes:  0 \u2018***\u2019 0.001 \u2018**\u2019 0.01 \u2018*\u2019 0.05 \u2018.\u2019 0.1 \u2018 \u2019 1\n\nResidual standard error: 1.154 on 6053 degrees of freedom\nMultiple R-squared:  0.489,\tAdjusted R-squared:  0.4885 \nF-statistic: 965.4 on 6 and 6053 DF,  p-value: < 2.2e-16\n\n[1] 39154.55\n$par\n(Intercept)    TypeCity  TypeCounty  TypeSchool    TypeTown TypeVillage \n  6.4662116  -2.1051554  -2.6620869  -1.8464115   0.4555425  -1.0437030 \n       AC00                                     \n  0.5206962   1.1247345   2.9159872   1.9756391 \n\n$objective\n[1] 38562.29\n\n$convergence\n[1] 0\n\n$iterations\n[1] 62\n\n$evaluations\nfunction gradient \n      85      831 \n\n$message\n[1] \"relative convergence (4)\"\n\n                               se\n(Intercept)  6.4662116 0.16094899\nTypeCity    -2.1051554 0.06746515\nTypeCounty  -2.6620869 0.08553274\nTypeSchool  -1.8464115 0.06122667\nTypeTown     0.4555425 0.06550947\nTypeVillage -1.0437030 0.06135363\nAC00         0.5206962 0.03720576\n             1.1247345 0.15106464\n             2.9159872 0.72484008\n             1.9756391 0.42044128\n\nAttaching package: \u2018ordinal\u2019\n\nThe following object is masked from \u2018package:dplyr\u2019:\n\n    slice\n\nLoading required package: survival\n"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i4_b5/work_20821606/3-replication-package/Code/Joint_ClaimCount && /work/repro/renv/bin/Rscript Marginal_Freq.R",
+   "rc": 0,
+   "tail": " \"totLoss\"     \"totFreq\"    \n\nCall:\nglm.nb(formula = totFreq ~ TypeCity + TypeCounty + TypeSchool + \n    TypeTown + TypeVillage + AC00 + log(Coverage), data = train, \n    link = \"log\", init.theta = 1.056711223)\n\nCoefficients:\n              Estimate Std. Error z value Pr(>|z|)    \n(Intercept)   -2.50816    0.13980 -17.941  < 2e-16 ***\nTypeCity       0.95561    0.12802   7.465 8.36e-14 ***\nTypeCounty     1.16827    0.13979   8.357  < 2e-16 ***\nTypeSchool    -0.03642    0.12757  -0.286   0.7752    \nTypeTown       0.23540    0.17588   1.338   0.1808    \nTypeVillage    0.68834    0.12929   5.324 1.02e-07 ***\nAC00          -0.15677    0.06514  -2.407   0.0161 *  \nlog(Coverage)  0.49677    0.02523  19.686  < 2e-16 ***\n---\nSignif. codes:  0 \u2018***\u2019 0.001 \u2018**\u2019 0.01 \u2018*\u2019 0.05 \u2018.\u2019 0.1 \u2018 \u2019 1\n\n(Dispersion parameter for Negative Binomial(1.0567) family taken to be 1)\n\n    Null deviance: 5441.0  on 5049  degrees of freedom\nResidual deviance: 3630.8  on 5042  degrees of freedom\nAIC: 8873.4\n\nNumber of Fisher Scoring iterations: 1\n\n\n              Theta:  1.0567 \n          Std. Err.:  0.0727 \n\n 2 x log-likelihood:  -8855.4020 \n'log Lik.' -4427.701 (df=9)\n\nAttaching package: \u2018MASS\u2019\n\nThe following object is masked from \u2018package:dplyr\u2019:\n\n    select\n\nClasses and Methods for R originally developed in the\nPolitical Science Computational Laboratory\nDepartment of Political Science\nStanford University (2002-2015),\nby and under the direction of Simon Jackman.\nhurdle and zeroinfl functions by Achim Zeileis.\n"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i4_b5/work_20821606/3-replication-package/Code/Joint_ClaimCount && /work/repro/renv/bin/Rscript JointModel_S0_ClaimCount.R",
+   "rc": 137,
+   "tail": " [1] \"PolicyNum\"   \"Year\"        \"TypeCity\"    \"TypeCounty\"  \"TypeMisc\"   \n [6] \"TypeSchool\"  \"TypeTown\"    \"TypeVillage\" \"AC00\"        \"Coverage\"   \n[11] \"dedRatio\"    \"totLoss\"     \"totFreq\"    \n[1] -1.298979e-10\nBest fam: 1 with objective value: -116.7747 \n$par\n[1] 0.3771009\n\n$objective\n[1] -116.7747\n\n$convergence\n[1] 0\n\n$iterations\n[1] 8\n\n$evaluations\nfunction gradient \n      10       10 \n\n$message\n[1] \"relative convergence (4)\"\n\n[1] -6.509571e-12\nClasses and Methods for R originally developed in the\nPolitical Science Computational Laboratory\nDepartment of Political Science\nStanford University (2002-2015),\nby and under the direction of Simon Jackman.\nhurdle and zeroinfl functions by Achim Zeileis.\n"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i4_b5/work_20821606/3-replication-package/Code/Joint_ClaimCount && /work/repro/renv/bin/Rscript JointModel_S1a_ClaimCount.R",
+   "rc": 137,
+   "tail": " [1] \"PolicyNum\"   \"Year\"        \"TypeCity\"    \"TypeCounty\"  \"TypeMisc\"   \n [6] \"TypeSchool\"  \"TypeTown\"    \"TypeVillage\" \"AC00\"        \"Coverage\"   \n[11] \"dedRatio\"    \"totLoss\"     \"totFreq\"    \n[1] 4427.701\n$par\n[1] -0.2853932\n\n$objective\n[1] 4303.95\n\n$convergence\n[1] 0\n\n$iterations\n[1] 7\n\n$evaluations\nfunction gradient \n       9       10 \n\n$message\n[1] \"relative convergence (4)\"\n\nClasses and Methods for R originally developed in the\nPolitical Science Computational Laboratory\nDepartment of Political Science\nStanford University (2002-2015),\nby and under the direction of Simon Jackman.\nhurdle and zeroinfl functions by Achim Zeileis.\n"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i4_b5/work_20821606/3-replication-package/Code/Joint_ClaimCount && /work/repro/renv/bin/Rscript JointModel_S1b_ClaimCount.R",
+   "rc": "timeout",
+   "tail": ""
+  }
+ ],
+ "files": [
+  {
+   "n_orig": 42,
+   "n_rerun": 42,
+   "n_compared": 42,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "Code/ExploratoaryDataAnalysis/results/Table1.txt",
+   "decimals_in_output": 21,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 20,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 10,
+   "n_rerun": 10,
+   "n_compared": 10,
+   "n_mismatch": 9,
+   "count_equal": true,
+   "first_mismatches": [
+    [
+     0,
+     6.46623,
+     6.466212
+    ],
+    [
+     1,
+     -2.105158,
+     -2.105155
+    ],
+    [
+     3,
+     -1.846417,
+     -1.846411
+    ],
+    [
+     4,
+     0.455538,
+     0.4555425
+    ],
+    [
+     5,
+     -1.043708,
+     -1.043703
+    ],
+    [
+     6,
+     0.5206955,
+     0.5206962
+    ],
+    [
+     7,
+     1.124744,
+     1.124734
+    ],
+    [
+     8,
+     2.91601,
+     2.915987
+    ],
+    [
+     9,
+     1.97568,
+     1.975639
+    ]
+   ],
+   "all_mismatches": [
+    [
+     0,
+     6.46623,
+     6.466212
+    ],
+    [
+     1,
+     -2.105158,
+     -2.105155
+    ],
+    [
+     3,
+     -1.846417,
+     -1.846411
+    ],
+    [
+     4,
+     0.455538,
+     0.4555425
+    ],
+    [
+     5,
+     -1.043708,
+     -1.043703
+    ],
+    [
+     6,
+     0.5206955,
+     0.5206962
+    ],
+    [
+     7,
+     1.124744,
+     1.124734
+    ],
+    [
+     8,
+     2.91601,
+     2.915987
+    ],
+    [
+     9,
+     1.97568,
+     1.975639
+    ]
+   ],
+   "file": "Code/Joint_ClaimCount/coef.dedRatio.RDS",
+   "decimals_in_output": 10,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 10,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 9,
+   "n_rerun": 9,
+   "n_compared": 9,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "Code/Joint_ClaimCount/coef.totFreq.RDS",
+   "decimals_in_output": 9,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 9,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 10,
+   "n_rerun": 10,
+   "n_compared": 10,
+   "n_mismatch": 9,
+   "count_equal": true,
+   "first_mismatches": [
+    [
+     0,
+     6.46623,
+     6.466212
+    ],
+    [
+     1,
+     -2.105158,
+     -2.105155
+    ],
+    [
+     3,
+     -1.846417,
+     -1.846411
+    ],
+    [
+     4,
+     0.455538,
+     0.4555425
+    ],
+    [
+     5,
+     -1.043708,
+     -1.043703
+    ],
+    [
+     6,
+     0.5206955,
+     0.5206962
+    ],
+    [
+     7,
+     1.124744,
+     1.124734
+    ],
+    [
+     8,
+     2.91601,
+     2.915987
+    ],
+    [
+     9,
+     1.97568,
+     1.975639
+    ]
+   ],
+   "all_mismatches": [
+    [
+     0,
+     6.46623,
+     6.466212
+    ],
+    [
+     1,
+     -2.105158,
+     -2.105155
+    ],
+    [
+     3,
+     -1.846417,
+     -1.846411
+    ],
+    [
+     4,
+     0.455538,
+     0.4555425
+    ],
+    [
+     5,
+     -1.043708,
+     -1.043703
+    ],
+    [
+     6,
+     0.5206955,
+     0.5206962
+    ],
+    [
+     7,
+     1.124744,
+     1.124734
+    ],
+    [
+     8,
+     2.91601,
+     2.915987
+    ],
+    [
+     9,
+     1.97568,
+     1.975639
+    ]
+   ],
+   "file": "Code/Joint_LossCost/coef.dedRatio.RDS",
+   "decimals_in_output": 10,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 10,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  }
+ ],
+ "entry_rule": "readme",
+ "entry_cwd": "/work/repro/formal_eval_work_v4i4_b5/work_20821606/3-replication-package",
+ "stata_only": false,
+ "pkg_install": {
+  "r_pkgs": [
+   "GGally",
+   "MASS",
+   "RColorBrewer",
+   "VineCopula",
+   "cplm",
+   "dplyr",
+   "flexsurv",
+   "ggcorrplot",
+   "ggplot2",
+   "glmmTMB",
+   "lme4",
+   "numDeriv",
+   "ordinal",
+   "pscl",
+   "scales",
+   "tweedie"
+  ],
+  "py_pkgs": [],
+  "failed": [
+   {
+    "package": "glmmTMB",
+    "lang": "R",
+    "tail": "th=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -fno-merge-constants -isystem /work/repro/renv/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1781504815701/work=/usr/local/src/conda/r-base-4.4.3 -fdebug-prefix-map=/work/repro/renv=/usr/local/src/conda-prefix   -c TMB.cpp -o TMB.o\n"
+   }
+  ]
+ },
+ "compat_shims": [
+  "setwd/chdir to a missing path is ignored"
+ ],
+ "hashseed": [
+  "0"
+ ],
+ "not_regenerated": [
+  "Code/Appendix/crps.gauss_ClaimCount.RDS",
+  "Code/Appendix/crps.gauss_LossCost.RDS",
+  "Code/Appendix/crps.vine_ClaimCount.RDS",
+  "Code/Appendix/crps.vine_LossCost.RDS",
+  "Code/Appendix/dat.RData",
+  "Code/Appendix/lpd.gauss_ClaimCount.RDS",
+  "Code/Appendix/lpd.gauss_LossCost.RDS",
+  "Code/Appendix/lpd.vine_ClaimCount.RDS",
+  "Code/Appendix/lpd.vine_LossCost.RDS",
+  "Code/Appendix/results/TableS1_ClaimCount.txt",
+  "Code/Appendix/results/TableS1_Deductible.txt",
+  "Code/Appendix/results/TableS1_LossCost.txt",
+  "Code/Appendix/results/TableS2.txt",
+  "Code/Appendix/results/TableS3.txt",
+  "Code/Appendix/results/TableS4_ClaimCount.txt",
+  "Code/Appendix/results/TableS4_LossCost.txt",
+  "Code/Appendix/results/TableS5_ClaimCount.txt",
+  "Code/Appendix/results/TableS5_LossCost.txt",
+  "Code/ExploratoaryDataAnalysis/dat.RData",
+  "Code/ExploratoaryDataAnalysis/results/SummaryStats.txt",
+  "Code/Joint_ClaimCount/dat.RData",
+  "Code/Joint_ClaimCount/dep0.vine.RDS",
+  "Code/Joint_ClaimCount/par.cdep.RDS",
+  "Code/Joint_ClaimCount/par.sdep.gauss.RDS",
+  "Code/Joint_ClaimCount/par.sdep.vine.RDS",
+  "Code/Joint_ClaimCount/pred.m0.vine_S0.RDS",
+  "Code/Joint_ClaimCount/pred.m0.vine_S1.RDS",
+  "Code/Joint_ClaimCount/pred.m1.vine_S0.RDS",
+  "Code/Joint_ClaimCount/pred.m1.vine_S1.RDS",
+  "Code/Joint_ClaimCount/pred.m2.vine_S0.RDS",
+  "Code/Joint_ClaimCount/pred.m2.vine_S1.RDS",
+  "Code/Joint_ClaimCount/pred.m3.gauss_S1.RDS",
+  "Code/Joint_ClaimCount/pred.m3.vine_S0.RDS",
+  "Code/Joint_ClaimCount/pred.m3.vine_S1.RDS",
+  "Code/Joint_ClaimCount/results/Table2_ClaimCount.txt",
+  "Code/Joint_ClaimCount/results/Table3_ClaimCount.txt",
+  "Code/Joint_LossCost/coef.lossFreq.RDS",
+  "Code/Joint_LossCost/coef.lossSev.RDS",
+  "Code/Joint_LossCost/dat.RData",
+  "Code/Joint_LossCost/dep0.vine.RDS",
+  "Code/Joint_LossCost/par.cdep.RDS",
+  "Code/Joint_LossCost/par.sdep.gauss.RDS",
+  "Code/Joint_LossCost/par.sdep.vine.RDS",
+  "Code/Joint_LossCost/pred.m0.vine_S0.RDS",
+  "Code/Joint_LossCost/pred.m0.vine_S1.RDS",
+  "Code/Joint_LossCost/pred.m1.vine_S0.RDS",
+  "Code/Joint_LossCost/pred.m1.vine_S1.RDS",
+  "Code/Joint_LossCost/pred.m2.vine_S0.RDS",
+  "Code/Joint_LossCost/pred.m2.vine_S1.RDS",
+  "Code/Joint_LossCost/pred.m3.gauss_S1.RDS",
+  "Code/Joint_LossCost/pred.m3.vine_S0.RDS",
+  "Code/Joint_LossCost/pred.m3.vine_S1.RDS",
+  "Code/Joint_LossCost/results/Table2_LossCost.txt",
+  "Code/Joint_LossCost/results/Table3_LossCost.txt"
+ ],
+ "numbers_not_regenerated": 26618,
+ "numbers_unstable": 0,
+ "unstable_indices": [],
+ "deterministic": true,
+ "numbers_compared": 71,
+ "mismatches": 18,
+ "match_share": 0.7465,
+ "verdict": "failed",
+ "wall_seconds": 32079,
+ "hygiene": {
+  "issues": [
+   {
+    "kind": "no_master_script",
+    "where": null,
+    "detail": "no recognised master or entry script"
+   },
+   {
+    "kind": "no_lock_file",
+    "where": null,
+    "detail": "dependencies not declared (no renv.lock, requirements.txt, environment.yml, or Project.toml)"
+   },
+   {
+    "kind": "no_readme_versions",
+    "where": null,
+    "detail": "no README that names runtime or software versions"
+   }
+  ]
+ },
+ "env_repair": {
+  "rounds": 1,
+  "missing": {
+   "r": [
+    "flexsurv",
+    "glmmTMB"
+   ],
+   "python": []
+  },
+  "installed": [
+   "flexsurv"
+  ],
+  "install_failed": [
+   "glmmTMB"
+  ],
+  "first_run": {
+   "verdict": "partial",
+   "numbers_compared": 42,
+   "mismatches": 0,
+   "match_share": 1.0
+  },
+  "diff_audit": {
+   "script_edits": 0,
+   "scripts_hashed": 34
+  }
+ },
+ "infra_v4i": {
+  "mem_gb": "12",
+  "timeout": 7200,
+  "nproc_extra": 4000
+ },
+ "paper_target": {
+  "paper_source": null,
+  "targets": 0
+ },
+ "infra_v4i2": {},
+ "infra_v4i3": {
+  "x5_cwd": {
+   "Code/ExploratoaryDataAnalysis/Run_Exploratory.R": "Code/ExploratoaryDataAnalysis",
+   "Code/ExploratoaryDataAnalysis/SummaryStats.R": "Code/ExploratoaryDataAnalysis",
+   "Code/Joint_ClaimCount/Run_ClaimCount.R": "Code/Joint_ClaimCount",
+   "Code/Joint_LossCost/Marginal_Deductible.R": "Code/Joint_LossCost",
+   "Code/Joint_ClaimCount/Marginal_Freq.R": "Code/Joint_ClaimCount",
+   "Code/Joint_ClaimCount/JointModel_S0_ClaimCount.R": "Code/Joint_ClaimCount",
+   "Code/Joint_ClaimCount/JointModel_S1a_ClaimCount.R": "Code/Joint_ClaimCount",
+   "Code/Joint_ClaimCount/JointModel_S1b_ClaimCount.R": "Code/Joint_ClaimCount",
+   "Code/Joint_ClaimCount/Prediction_M_ClaimCount.R": "Code/Joint_ClaimCount",
+   "Code/Joint_ClaimCount/Prediction_S0_ClaimCount.R": "Code/Joint_ClaimCount",
+   "Code/Joint_ClaimCount/Prediction_S1_ClaimCount.R": "Code/Joint_ClaimCount",
+   "Code/Joint_ClaimCount/Prediction_S1G_ClaimCount.R": "Code/Joint_ClaimCount",
+   "Code/Joint_ClaimCount/Comparison_ClaimCount.R": "Code/Joint_ClaimCount",
+   "Code/Joint_LossCost/Run_LossCost.R": "Code/Joint_LossCost",
+   "Code/Joint_LossCost/Marginal_LossCost.R": "Code/Joint_LossCost",
+   "Code/Joint_LossCost/JointModel_S0_LossCost.R": "Code/Joint_LossCost",
+   "Code/Joint_LossCost/JointModel_S1a_LossCost.R": "Code/Joint_LossCost",
+   "Code/Joint_LossCost/JointModel_S1b_LossCost.R": "Code/Joint_LossCost",
+   "Code/Joint_LossCost/Prediction_M_LossCost.R": "Code/Joint_LossCost",
+   "Code/Joint_LossCost/Prediction_S0_LossCost.R": "Code/Joint_LossCost",
+   "Code/Joint_LossCost/Prediction_S1_LossCost.R": "Code/Joint_LossCost",
+   "Code/Joint_LossCost/Prediction_S1G_LossCost.R": "Code/Joint_LossCost",
+   "Code/Joint_LossCost/Comparison_LossCost.R": "Code/Joint_LossCost",
+   "Code/Appendix/Run_Appendix.R": "Code/Appendix",
+   "Code/Appendix/Cop_ClaimCount.R": "Code/Appendix",
+   "Code/Appendix/Cop_LossCost.R": "Code/Appendix",
+   "Code/Appendix/PredScore_ClaimCount.R": "Code/Appendix",
+   "Code/Appendix/PredScore_LossCost.R": "Code/Appendix",
+   "Code/Appendix/ProbForecast_ClaimCount.R": "Code/Appendix",
+   "Code/Appendix/ProbForecast_LossCost.R": "Code/Appendix"
+  },
+  "x4_args": {},
+  "x1_substitutions": [],
+  "x1_tool_versions": {}
+ }
+}

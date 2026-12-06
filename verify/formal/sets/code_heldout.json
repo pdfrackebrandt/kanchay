@@ -1,0 +1,234 @@
+{
+ "version": "code-v1",
+ "selection": "heldout",
+ "data_dir": "/work/lean_eval/code/data",
+ "records": [
+  {
+   "id": 23195869,
+   "doi": "10.5281/zenodo.23195869",
+   "title": "Fine Stratification of Survey Experiments",
+   "files": [
+    {
+     "name": "README.html",
+     "sha256": "659a516e98ec68bb28c1ff1a3b62495a92cc3800375042f53067458fdbaf9cdc",
+     "bytes": 50634
+    },
+    {
+     "name": "README.md",
+     "sha256": "3efe3436f0503a56c97ac4eb89455049dbe8e92e60ca1e4eb11a47037db0d37e",
+     "bytes": 31391
+    },
+    {
+     "name": "replication.zip",
+     "sha256": "4fe319977376b1afc7eee0c70d884b47c85e90f416106f44183499a3ad733b2f",
+     "bytes": 35732046
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W4286858013",
+    "pdf_url": "https://arxiv.org/pdf/2111.08157",
+    "sha256": "1e5e0fcf78e6f022bbfca4b5a5a8fe0f037016cfff2204955cf54568323d25b4"
+   }
+  },
+  {
+   "id": 21983902,
+   "doi": "10.5281/zenodo.21983902",
+   "title": "Optimal Bailouts in Diversified Financial Networks",
+   "files": [
+    {
+     "name": "OptimalBailouts_ReplicationPackage.zip",
+     "sha256": "ce7d4a44a8c336c292420404a9576962313aeab3e90bb4a9fab43e39147f4261",
+     "bytes": 41461
+    },
+    {
+     "name": "README.txt",
+     "sha256": "30bb900c4ceb41752cb7ea07200877abda070e075cce31a686e29fbe5f71da4b",
+     "bytes": 11693
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W4399838043",
+    "pdf_url": "https://arxiv.org/pdf/2406.12818",
+    "sha256": "ed62d71b8d75c2854b9f2cd1a2c08c2d34af8f6400bba3583f0a577163c594f5"
+   }
+  },
+  {
+   "id": 22819480,
+   "doi": "10.5281/zenodo.22819480",
+   "title": "Juking the Stats: Policing, Misreporting, and Policy Evaluation (34731)",
+   "files": [
+    {
+     "name": "gh_restud_34731_clean.zip",
+     "sha256": "7b1a90159ec8fa80215ebe8f0163cffae205a99d5f44c2ee1dd52764555b13c7",
+     "bytes": 11649
+    },
+    {
+     "name": "README.md",
+     "sha256": "ac3f17f138a5193f6403e5f2d2c0109163144321fcf217b1fe07edd9e8eb1754",
+     "bytes": 4804
+    }
+   ],
+   "paper": {
+    "why": "no OpenAlex work with a matching title"
+   }
+  },
+  {
+   "id": 22144388,
+   "doi": "10.5281/zenodo.22144388",
+   "title": "A Model of Enclosures: Coordination, Conflict, and Efficiency in the Transformation of Land Property Rights",
+   "files": [
+    {
+     "name": "README.md",
+     "sha256": "a58eee7cdb3ca074b02d15fd17b45b95c15eeca98282a6aaa0b90643afe5b780",
+     "bytes": 3232
+    },
+    {
+     "name": "MS36173_Replication_REStud.zip",
+     "sha256": "0330aed2e16c49dc649048f4a4435617b6384bb5e56b4b4e5e91f6c7277af301",
+     "bytes": 152087
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W4388444342",
+    "pdf_url": "https://arxiv.org/pdf/2311.01592",
+    "sha256": "e8d6df37d4b70094bf56848aad74089f97d0a586e5752b188aeff6a32d3f905a"
+   }
+  },
+  {
+   "id": 20442708,
+   "doi": "10.5281/zenodo.20442708",
+   "title": "Machine Learning for Dynamic Incentive Problems",
+   "files": [
+    {
+     "name": "MS28227-code.zip",
+     "sha256": "ed08b030353549024a67b963f5a7f6661d2bd56aa85bfbd374eb5a81b1caeedf",
+     "bytes": 31064959
+    },
+    {
+     "name": "README.md",
+     "sha256": "f494f199b857592699d9bf37a4750fa63b96d4c31b3a6d984e4083a2a47fcac1",
+     "bytes": 20507
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W7213259249",
+    "pdf_url": "https://eprints.lancs.ac.uk/id/eprint/88599/1/LancasterWP2017_027.pdf",
+    "sha256": "d1d8cc910db91ee14ed2c81ddcce8cb625be4d729f5a40cf644d2fe186476365"
+   }
+  },
+  {
+   "id": 18763475,
+   "doi": "10.5281/zenodo.18763475",
+   "title": "Open Rule Legislative Bargaining",
+   "files": [
+    {
+     "name": "Replication_Package_v2.zip",
+     "sha256": "92d6340c684bf951f9c23d8776079a267479551113ad50d5f9aa6333dcc29f1a",
+     "bytes": 5361
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W7160934652",
+    "why": "no downloadable open-access PDF (1 candidate urls)"
+   }
+  },
+  {
+   "id": 18946845,
+   "doi": "10.5281/zenodo.18946845",
+   "title": "Testing Mechanisms",
+   "files": [
+    {
+     "name": "TestingMechanisms_replication.zip",
+     "sha256": "0868241c124026282a11036a612ee26fedddf84f5357aa58e0c7e9ab38b96c5d",
+     "bytes": 2394825
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W7155042944",
+    "pdf_url": "https://arxiv.org/pdf/2404.11739",
+    "sha256": "e0f9adf3794b0ebf319b01b0a2e7915f2307092e5451d76a684d809e0598a920"
+   }
+  },
+  {
+   "id": 18825708,
+   "doi": "10.5281/zenodo.18825708",
+   "title": "A model of Multiple Hypothesis Testing",
+   "files": [
+    {
+     "name": "replication_package_submission.zip",
+     "sha256": "78537ff38d376729dfb6a1ba0569b8e64757f3a3e08f1d3915b24d1381fc62a6",
+     "bytes": 734087
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W7161118186",
+    "pdf_url": "https://arxiv.org/pdf/2104.13367",
+    "sha256": "7bef98b96834bb9dad5026cff3c7dd076c08d5ad12b5fab850d4fb0a37c67937"
+   }
+  },
+  {
+   "id": 18939177,
+   "doi": "10.5281/zenodo.18939177",
+   "title": "REStud Manuscript  31755",
+   "files": [
+    {
+     "name": "Codes_final.zip",
+     "sha256": "d8fe442d65e6b2b596eaaa1de162c7ecd25957b6f4c3c57566d2c5387556a53f",
+     "bytes": 34681967
+    }
+   ],
+   "paper": {
+    "why": "no OpenAlex work with a matching title"
+   }
+  },
+  {
+   "id": 18760575,
+   "doi": "10.5281/zenodo.18760575",
+   "title": "Catastrophes, delays, and learning\" -- figure generation",
+   "files": [
+    {
+     "name": "replication_Liski_Salanie.zip",
+     "sha256": "1a9b4ace0ca19c0de1a6501377f312bca16f63f7a6df7a80268824f68bd7ef84",
+     "bytes": 530161
+    }
+   ],
+   "paper": {
+    "why": "no OpenAlex work with a matching title"
+   }
+  },
+  {
+   "id": 17711688,
+   "doi": "10.5281/zenodo.17711688",
+   "title": "Decision Theory for Treatment Choice Problems with Partial Identification",
+   "files": [
+    {
+     "name": "MQS.zip",
+     "sha256": "73632ea6bb8596cc03251c328b47cf66b57291016bd935fe4f4d06400dddd3fd",
+     "bytes": 703044
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W7129726978",
+    "pdf_url": "https://arxiv.org/pdf/2312.17623",
+    "sha256": "57ec901f78fdb24acb96a21e2c6bbf2f5ab0ccdb6cb7e65aeda9cc2bfe1b2fec"
+   }
+  },
+  {
+   "id": 17834787,
+   "doi": "10.5281/zenodo.17834787",
+   "title": "What Do Policies Value?",
+   "files": [
+    {
+     "name": "targeting_replication_package.zip",
+     "sha256": "e761aca68f51cae82c41015d0e638b6d641f85d11bb60baec7d673d1ff19b72b",
+     "bytes": 133317
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W4414923747",
+    "pdf_url": "https://arxiv.org/pdf/2206.00727",
+    "sha256": "6c62b308334248f07a12b98cd9fc3b62bea9b7e275ab6a212964abe7a660fee4"
+   }
+  }
+ ]
+}

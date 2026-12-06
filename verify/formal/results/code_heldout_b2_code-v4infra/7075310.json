@@ -1,0 +1,20 @@
+{
+ "version": "code-v4infra",
+ "id": 7075310,
+ "title": "More than a Penny's Worth: Left-Digit Bias and Firm Pricing",
+ "paper_text": false,
+ "outcome": "could-not-run",
+ "reason": "runs failed and produced nothing comparable",
+ "evidence": {
+  "code_check_verdict": "not-runnable",
+  "numbers_compared_to_shipped": 0,
+  "mismatches": 0,
+  "runs": 11,
+  "failed_runs": 10,
+  "paper_decimals_found": 0,
+  "paper_decimals_of": 0,
+  "paper_match_min_p": null,
+  "could_not_run_cause": "missing data"
+ },
+ "seconds": 377
+}

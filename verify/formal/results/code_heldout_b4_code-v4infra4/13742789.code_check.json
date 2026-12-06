@@ -1,0 +1,349 @@
+{
+ "sandbox": "bwrap: no network, no /work or /home, rlimits",
+ "languages": {
+  "R": 6
+ },
+ "entry": "R",
+ "readme_mentions_restricted_data": false,
+ "runs": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i4_b4/work_13742789/3-replication-package && /work/repro/renv/bin/Rscript Data.R",
+   "rc": 1,
+   "tail": "Loading required package: Hmisc\n\nAttaching package: \u2018Hmisc\u2019\n\nThe following objects are masked from \u2018package:plyr\u2019:\n\n    is.discrete, summarize\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    format.pval, units\n\nLoading required package: pracma\n\nAttaching package: \u2018pracma\u2019\n\nThe following object is masked from \u2018package:Hmisc\u2019:\n\n    ceil\n\nLoading required package: sp\nError in sys.frame(1) : not that many frames on the stack\nCalls: setwd ... tryCatchList -> tryCatchOne -> <Anonymous> -> dirname -> sys.frame\nIn addition: Warning message:\nIn value[[3L]](cond) : restarting interrupted promise evaluation\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in sys.frame(1) : not that many frames on the stack"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i4_b4/work_13742789/3-replication-package && /work/repro/renv/bin/Rscript Main.R",
+   "rc": 1,
+   "tail": "\nAttaching package: \u2018Hmisc\u2019\n\nThe following objects are masked from \u2018package:plyr\u2019:\n\n    is.discrete, summarize\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    format.pval, units\n\n\nAttaching package: \u2018pracma\u2019\n\nThe following object is masked from \u2018package:Hmisc\u2019:\n\n    ceil\n\nError in sys.frame(1) : not that many frames on the stack\nCalls: setwd ... tryCatchList -> tryCatchOne -> <Anonymous> -> dirname -> sys.frame\nIn addition: Warning message:\nIn value[[3L]](cond) : restarting interrupted promise evaluation\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in sys.frame(1) : not that many frames on the stack"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i4_b4/work_13742789/3-replication-package && /work/repro/renv/bin/Rscript Theory.R",
+   "rc": 1,
+   "tail": "\nAttaching package: \u2018Hmisc\u2019\n\nThe following objects are masked from \u2018package:plyr\u2019:\n\n    is.discrete, summarize\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    format.pval, units\n\n\nAttaching package: \u2018pracma\u2019\n\nThe following object is masked from \u2018package:Hmisc\u2019:\n\n    ceil\n\n\nAttaching package: \u2018reshape\u2019\n\nThe following objects are masked from \u2018package:plyr\u2019:\n\n    rename, round_any\n\nError in sys.frame(1) : not that many frames on the stack\nCalls: setwd ... tryCatchList -> tryCatchOne -> <Anonymous> -> dirname -> sys.frame\nIn addition: Warning message:\nIn value[[3L]](cond) : restarting interrupted promise evaluation\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in sys.frame(1) : not that many frames on the stack"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i4_b4/work_13742789/3-replication-package && /work/repro/renv/bin/Rscript Analysis_Exp1.R",
+   "rc": 1,
+   "tail": "\nAttaching package: \u2018Hmisc\u2019\n\nThe following objects are masked from \u2018package:plyr\u2019:\n\n    is.discrete, summarize\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    format.pval, units\n\n\nAttaching package: \u2018pracma\u2019\n\nThe following object is masked from \u2018package:Hmisc\u2019:\n\n    ceil\n\nLoading required package: iterators\nLoading required package: parallel\nLoading required package: sandwich\nLoading required package: lmtest\nLoading required package: zoo\n\nAttaching package: \u2018zoo\u2019\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    as.Date, as.Date.numeric\n\nLoading required package: MASS\nLoading required package: betareg\nLoading required package: dfidx\n\nAttaching package: \u2018dfidx\u2019\n\nThe following object is masked from \u2018package:MASS\u2019:\n\n    select\n\nThe following objects are masked from \u2018package:plyr\u2019:\n\n    arrange, mutate\n\nThe following object is masked from \u2018package:stats\u2019:\n\n    filter\n\n\nAttaching package: \u2018xtable\u2019\n\nThe following objects are masked from \u2018package:Hmisc\u2019:\n\n    label, label<-\n\nLoading required package: rngtools\nError in sys.frame(1) : not that many frames on the stack\nCalls: setwd ... tryCatchList -> tryCatchOne -> <Anonymous> -> dirname -> sys.frame\nIn addition: Warning message:\nIn value[[3L]](cond) : restarting interrupted promise evaluation\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in sys.frame(1) : not that many frames on the stack"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i4_b4/work_13742789/3-replication-package && /work/repro/renv/bin/Rscript Analysis_Exp2.R",
+   "rc": 1,
+   "tail": "\nAttaching package: \u2018Hmisc\u2019\n\nThe following objects are masked from \u2018package:plyr\u2019:\n\n    is.discrete, summarize\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    format.pval, units\n\n\nAttaching package: \u2018pracma\u2019\n\nThe following object is masked from \u2018package:Hmisc\u2019:\n\n    ceil\n\n\nAttaching package: \u2018zoo\u2019\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    as.Date, as.Date.numeric\n\n\nAttaching package: \u2018dfidx\u2019\n\nThe following object is masked from \u2018package:MASS\u2019:\n\n    select\n\nThe following objects are masked from \u2018package:plyr\u2019:\n\n    arrange, mutate\n\nThe following object is masked from \u2018package:stats\u2019:\n\n    filter\n\n\nAttaching package: \u2018latticeExtra\u2019\n\nThe following object is masked from \u2018package:ggplot2\u2019:\n\n    layer\n\nError in sys.frame(1) : not that many frames on the stack\nCalls: setwd ... tryCatchList -> tryCatchOne -> <Anonymous> -> dirname -> sys.frame\nIn addition: Warning message:\nIn value[[3L]](cond) : restarting interrupted promise evaluation\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in sys.frame(1) : not that many frames on the stack"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  }
+ ],
+ "files": [],
+ "entry_rule": "readme",
+ "entry_cwd": "/work/repro/formal_eval_work_v4i4_b4/work_13742789/3-replication-package",
+ "stata_only": false,
+ "pkg_install": {
+  "r_pkgs": [
+   "Control",
+   "Hmisc",
+   "PQ",
+   "Punishment",
+   "QP",
+   "Reward",
+   "S0",
+   "S1",
+   "S2",
+   "colorscience",
+   "doParallel",
+   "doRNG",
+   "foreach",
+   "ggplot2",
+   "latex2exp",
+   "lattice",
+   "latticeExtra",
+   "mfx",
+   "mlogit",
+   "multiwayvcov",
+   "plyr",
+   "reshape",
+   "scales",
+   "scatterplot3d",
+   "stratEst",
+   "x",
+   "xtable"
+  ],
+  "py_pkgs": [],
+  "failed": [
+   {
+    "package": "Control",
+    "lang": "R",
+    "tail": "Warning messages:\n1: package \u2018Control\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n2: Perhaps you meant \u2018control\u2019 ? \n"
+   },
+   {
+    "package": "PQ",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018PQ\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "Punishment",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018Punishment\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "QP",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018QP\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "Reward",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018Reward\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "S0",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018S0\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "S1",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018S1\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "S2",
+    "lang": "R",
+    "tail": "Warning messages:\n1: package \u2018S2\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n2: Perhaps you meant \u2018s2\u2019 ? \n"
+   },
+   {
+    "package": "x",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018x\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   }
+  ]
+ },
+ "compat_shims": [
+  "setwd/chdir to a missing path is ignored"
+ ],
+ "hashseed": [
+  "0"
+ ],
+ "run_errors": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i4_b4/work_13742789/3-replication-package && /work/repro/renv/bin/Rscript Data.R",
+   "pattern": "Error in",
+   "snippet": "Error in sys.frame(1) : not that many frames on the stack"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i4_b4/work_13742789/3-replication-package && /work/repro/renv/bin/Rscript Data.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i4_b4/work_13742789/3-replication-package && /work/repro/renv/bin/Rscript Main.R",
+   "pattern": "Error in",
+   "snippet": "Error in sys.frame(1) : not that many frames on the stack"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i4_b4/work_13742789/3-replication-package && /work/repro/renv/bin/Rscript Main.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i4_b4/work_13742789/3-replication-package && /work/repro/renv/bin/Rscript Theory.R",
+   "pattern": "Error in",
+   "snippet": "Error in sys.frame(1) : not that many frames on the stack"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i4_b4/work_13742789/3-replication-package && /work/repro/renv/bin/Rscript Theory.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i4_b4/work_13742789/3-replication-package && /work/repro/renv/bin/Rscript Analysis_Exp1.R",
+   "pattern": "Error in",
+   "snippet": "Error in sys.frame(1) : not that many frames on the stack"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i4_b4/work_13742789/3-replication-package && /work/repro/renv/bin/Rscript Analysis_Exp1.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i4_b4/work_13742789/3-replication-package && /work/repro/renv/bin/Rscript Analysis_Exp2.R",
+   "pattern": "Error in",
+   "snippet": "Error in sys.frame(1) : not that many frames on the stack"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i4_b4/work_13742789/3-replication-package && /work/repro/renv/bin/Rscript Analysis_Exp2.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  }
+ ],
+ "not_regenerated": [
+  "DICTIONARY.txt"
+ ],
+ "numbers_not_regenerated": 17,
+ "numbers_unstable": 0,
+ "unstable_indices": [],
+ "deterministic": true,
+ "numbers_compared": 0,
+ "mismatches": 0,
+ "verdict": "not-runnable",
+ "why": "runs failed and produced nothing comparable",
+ "wall_seconds": 36,
+ "hygiene": {
+  "issues": [
+   {
+    "kind": "no_master_script",
+    "where": null,
+    "detail": "no recognised master or entry script"
+   },
+   {
+    "kind": "no_lock_file",
+    "where": null,
+    "detail": "dependencies not declared (no renv.lock, requirements.txt, environment.yml, or Project.toml)"
+   }
+  ]
+ },
+ "env_repair": {
+  "rounds": 0,
+  "missing": {
+   "r": [],
+   "python": []
+  }
+ },
+ "infra_v4i": {
+  "mem_gb": "12",
+  "timeout": 7200,
+  "nproc_extra": 4000
+ },
+ "paper_target": {
+  "paper_source": null,
+  "targets": 0
+ },
+ "infra_v4i2": {},
+ "infra_v4i3": {
+  "x5_cwd": {},
+  "x4_args": {},
+  "x1_substitutions": [],
+  "x1_tool_versions": {},
+  "x2": {
+   "trigger": "failed scripts: 5",
+   "pinned": "",
+   "r": {
+    "date": "2024-09-10",
+    "lib": "/work/repro/infra_v4i/x2/r/2024-09-10",
+    "repo": "https://packagemanager.posit.co/cran/2024-09-10",
+    "tail": "hment\u2019, \u2018QP\u2019, \u2018Reward\u2019, \u2018S0\u2019, \u2018S1\u2019, \u2018S2\u2019, \u2018x\u2019 are not available for this version of R\n\nVersions of these packages for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n2: In install.packages(c(\"Control\", \"Hmisc\", \"PQ\", \"Punishment\", \"QP\",  :\n  installation of 2 packages failed:  \u2018png\u2019, \u2018latticeExtra\u2019\n",
+    "installed": [
+     "Hmisc",
+     "Matrix",
+     "RcppArmadillo",
+     "RcppEigen",
+     "betareg",
+     "boot",
+     "cluster",
+     "codetools",
+     "colorscience",
+     "deldir",
+     "dfidx",
+     "doParallel",
+     "doRNG",
+     "flexmix",
+     "foreach",
+     "foreign",
+     "ggplot2",
+     "gridExtra",
+     "htmlTable",
+     "htmlwidgets",
+     "interp",
+     "iterators",
+     "jpeg",
+     "latex2exp",
+     "lattice",
+     "mfx",
+     "mgcv",
+     "mlogit",
+     "modeltools",
+     "multiwayvcov",
+     "nnet",
+     "plyr",
+     "pracma",
+     "reshape",
+     "rngtools",
+     "rpart",
+     "scales",
+     "scatterplot3d",
+     "sp",
+     "statmod",
+     "stratEst",
+     "viridis",
+     "xtable"
+    ],
+    "missing": [
+     "S0",
+     "Control",
+     "Reward",
+     "S1",
+     "S2",
+     "PQ",
+     "x",
+     "latticeExtra",
+     "Punishment",
+     "QP"
+    ]
+   },
+   "date": "2024-09-10",
+   "applied": true,
+   "default_verdict": "not-runnable"
+  }
+ },
+ "infra_v4i4": {
+  "y1_y4_events": [],
+  "y3_rdata_files_compared": []
+ }
+}

@@ -1,0 +1,2294 @@
+{
+ "rule": "Zenodo community restud-replication, API sort=newest, records in that order; exclude 5 previously used (dev) records; total size <= 300 MB; zip listing via HTTP range; pass when >=1 R/Python file (.R .Rmd .qmd .py .ipynb) and no Stata/MATLAB/Julia/Fortran/GAMS/SAS/Dynare files. Held-out = first 12 passing; dev = passing records 13-16.",
+ "screened": [
+  {
+   "id": 23479159,
+   "date": "2026-11-13",
+   "title": "Replication Package for: Informed Choices: Gender Gaps in Career Advice",
+   "size_mb": 23.1,
+   "doi": "10.5281/zenodo.23479159",
+   "reason": "listing-error:URLError",
+   "langs": {}
+  },
+  {
+   "id": 23195869,
+   "date": "2026-10-06",
+   "title": "Replication package for: Fine Stratification of Survey Experiments",
+   "size_mb": 35.8,
+   "doi": "10.5281/zenodo.23195869",
+   "langs": {
+    "py": 137,
+    "R": 3
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 22001621,
+   "date": "2026-11-04",
+   "title": "Replication package for: Regulating Biological Resources: Lessons From Marine Fisheries in the United States",
+   "size_mb": 223.4,
+   "doi": "10.5281/zenodo.22001621",
+   "langs": {
+    "stata": 233,
+    "R": 36
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 22836436,
+   "date": "2026-11-03",
+   "title": "Replication package for: College as a Marriage Market",
+   "size_mb": 0.2,
+   "doi": "10.5281/zenodo.22836436",
+   "langs": {
+    "stata": 33
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 22822374,
+   "date": "2026-11-03",
+   "title": "Replication package for: The Impact of Privacy Protection on Online Advertising Markets",
+   "size_mb": 36.5,
+   "doi": "10.5281/zenodo.22822374",
+   "langs": {
+    "R": 16,
+    "julia": 20
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 23601448,
+   "date": "2026-10-23",
+   "title": "Replication package for: \"The Labor Demand and Labor Supply Channels of Monetary Policy\"",
+   "size_mb": 2301.4,
+   "doi": "10.5281/zenodo.23601448",
+   "reason": "size>300MB"
+  },
+  {
+   "id": 23010793,
+   "date": "2026-10-21",
+   "title": "Replication package for: Committing to Grow: Employment Targets and Firm Dynamics",
+   "size_mb": 1023.6,
+   "doi": "10.5281/zenodo.23010793",
+   "reason": "size>300MB"
+  },
+  {
+   "id": 23265022,
+   "date": "2026-11-03",
+   "title": "Replication package for: Does Speculation in Financial Markets Have Real Effects?",
+   "size_mb": 4.0,
+   "doi": "10.5281/zenodo.23265022",
+   "langs": {
+    "matlab": 10
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 22817811,
+   "date": "2026-10-23",
+   "title": "Replication package for The Roles of Borrower Private Information and Mortgage Relief Design in Foreclosure Prevention",
+   "size_mb": 3810.0,
+   "doi": "10.5281/zenodo.22817811",
+   "reason": "size>300MB"
+  },
+  {
+   "id": 20691634,
+   "date": "2026-10-20",
+   "title": "Replication Package: Fertility and Family Leave Policies in Germany: Optimal Policy Design in a Dynamic Framework",
+   "size_mb": 5.2,
+   "doi": "10.5281/zenodo.20691634",
+   "langs": {
+    "fortran": 74,
+    "stata": 18
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 23171136,
+   "date": "2026-10-05",
+   "title": "Replication package for: The Macroeconomics of Wage Rigidity and Job Separations",
+   "size_mb": 251.4,
+   "doi": "10.5281/zenodo.23171136",
+   "langs": {
+    "julia": 10,
+    "matlab": 66,
+    "stata": 6
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 21983902,
+   "date": "2026-10-04",
+   "title": "Replication package for: Optimal Bailouts in Diversified Financial Networks",
+   "size_mb": 0.1,
+   "doi": "10.5281/zenodo.21983902",
+   "langs": {
+    "py": 9
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 22819480,
+   "date": "2026-09-17",
+   "title": "Replication Package for Juking the Stats: Policing, Misreporting, and Policy Evaluation (34731)",
+   "size_mb": 0.0,
+   "doi": "10.5281/zenodo.22819480",
+   "langs": {
+    "R": 7
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 22144388,
+   "date": "2026-10-02",
+   "title": "Replication package for: A Model of Enclosures: Coordination, Conflict, and Efficiency in the Transformation of Land Property Rights",
+   "size_mb": 0.2,
+   "doi": "10.5281/zenodo.22144388",
+   "langs": {
+    "py": 1
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 22269510,
+   "date": "2026-09-03",
+   "title": "Replication package for: Structured Payment in Pawnshop Borrowing: Mandates vs. Choice",
+   "size_mb": 24.1,
+   "doi": "10.5281/zenodo.22269510",
+   "langs": {
+    "stata": 64,
+    "py": 1,
+    "R": 11
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 21684623,
+   "date": "2026-09-16",
+   "title": "Replication package for: The Marginal Propensity to Hire",
+   "size_mb": 0.7,
+   "doi": "10.5281/zenodo.21684623",
+   "reason": "dev"
+  },
+  {
+   "id": 21821769,
+   "date": "2026-09-07",
+   "title": "Replication Package for: Taxing Homeowners Who Can't or Won't Borrow",
+   "size_mb": 6182.7,
+   "doi": "10.5281/zenodo.21821769",
+   "reason": "size>300MB"
+  },
+  {
+   "id": 22146599,
+   "date": "2026-09-14",
+   "title": "Replication package for: Inflation and Real Activity over the Business Cycle",
+   "size_mb": 6.2,
+   "doi": "10.5281/zenodo.22146599",
+   "langs": {
+    "matlab": 101
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 21702419,
+   "date": "2026-09-06",
+   "title": "Replication package for: Conversations at Scale: Robust AI-led Interviews",
+   "size_mb": 2.7,
+   "doi": "10.5281/zenodo.21702419",
+   "reason": "dev"
+  },
+  {
+   "id": 19394597,
+   "date": "2026-09-14",
+   "title": "Replication package for: When Should We (Not) Interpret Linear IV Estimands as LATE?",
+   "size_mb": 516.1,
+   "doi": "10.5281/zenodo.19394597",
+   "reason": "size>300MB"
+  },
+  {
+   "id": 22044170,
+   "date": "2026-09-09",
+   "title": "Replication package for: The direct and indirect effects of online job search advice",
+   "size_mb": 2.9,
+   "doi": "10.5281/zenodo.22044170",
+   "langs": {
+    "stata": 19
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 22089220,
+   "date": "2026-09-03",
+   "title": "Replication package for \"The End of Oil\"",
+   "size_mb": 11.9,
+   "doi": "10.5281/zenodo.22089220",
+   "langs": {
+    "julia": 18
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 20442708,
+   "date": "2026-05-29",
+   "title": "Replication package for: Machine Learning for Dynamic Incentive Problems",
+   "size_mb": 31.1,
+   "doi": "10.5281/zenodo.20442708",
+   "langs": {
+    "py": 47
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 21646423,
+   "date": "2026-08-27",
+   "title": "Replication package for: Are Markups Too High? Competition, Strategic Innovation, and Industry Dynamics",
+   "size_mb": 3.3,
+   "doi": "10.5281/zenodo.21646423",
+   "langs": {
+    "matlab": 53,
+    "stata": 6
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 19709901,
+   "date": "2026-08-28",
+   "title": "Replication package for: \"Markup Estimation using Production and Demand Data: An Application to the US Brewing Industry\"",
+   "size_mb": 3461.4,
+   "doi": "10.5281/zenodo.19709901",
+   "reason": "size>300MB"
+  },
+  {
+   "id": 20732263,
+   "date": "2026-06-17",
+   "title": "Replication package for: \"Is the Customer Always Right? Customer Taste-Based Discrimination and Competition\"",
+   "size_mb": 7362.5,
+   "doi": "10.5281/zenodo.20732263",
+   "reason": "size>300MB"
+  },
+  {
+   "id": 21354677,
+   "date": "2026-07-14",
+   "title": "Replication package for: Company Wage Policy in a Low-Wage Labor Market",
+   "size_mb": 88.0,
+   "doi": "10.5281/zenodo.21354677",
+   "langs": {
+    "stata": 76
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 21540536,
+   "date": "2026-08-10",
+   "title": "Replication package for: Public Employee Pensions and Municipal Insolvency",
+   "size_mb": 431.1,
+   "doi": "10.5281/zenodo.21540536",
+   "reason": "size>300MB"
+  },
+  {
+   "id": 21419250,
+   "date": "2026-08-05",
+   "title": "Replication package for: Measuring Markets for Network Goods",
+   "size_mb": 2.8,
+   "doi": "10.5281/zenodo.21419250",
+   "reason": "dev"
+  },
+  {
+   "id": 18844018,
+   "date": "2026-07-07",
+   "title": "Replication package for: \"Entry and Profits in an Aging Economy: The Role of Consumer Inertia\"",
+   "size_mb": 24.7,
+   "doi": "10.5281/zenodo.18844018",
+   "langs": {
+    "matlab": 8,
+    "stata": 7
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 21731339,
+   "date": "2026-08-01",
+   "title": "Affective Polarization, Media Outlets, and Opinion Dynamics",
+   "size_mb": 5.9,
+   "doi": "10.5281/zenodo.21731339",
+   "langs": {},
+   "reason": "lang"
+  },
+  {
+   "id": 21562174,
+   "date": "2026-07-30",
+   "title": "Replication package for: Daddy's Girl: Daughters, Managerial Decisions, and Gender Inequality",
+   "size_mb": 2.0,
+   "doi": "10.5281/zenodo.21562174",
+   "langs": {
+    "stata": 13,
+    "sas": 1
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 21072287,
+   "date": "2026-07-27",
+   "title": "Replication package for: \"Early-Career Discrimination: Spiraling or Self-Correcting?\"",
+   "size_mb": 0.1,
+   "doi": "10.5281/zenodo.21072287",
+   "langs": {},
+   "reason": "lang"
+  },
+  {
+   "id": 21385256,
+   "date": "2026-07-15",
+   "title": "Recruiting Talent - Figure 2 code",
+   "size_mb": 0.5,
+   "doi": "10.5281/zenodo.21385256",
+   "langs": {
+    "matlab": 1
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 19598770,
+   "date": "2026-07-14",
+   "title": "Replication materials for \"An optimal test for strategic interaction in network formation games\"",
+   "size_mb": 42.6,
+   "doi": "10.5281/zenodo.19598770",
+   "reason": "dev"
+  },
+  {
+   "id": 20447227,
+   "date": "2026-05-29",
+   "title": "Replication Codes for Review of Economic Studies MS35674 \"Marriage, Assortative Mating and Wealth Inequality\"",
+   "size_mb": 0.8,
+   "doi": "10.5281/zenodo.20447227",
+   "langs": {
+    "stata": 12,
+    "R": 2
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 18849776,
+   "date": "2026-03-03",
+   "title": "Replication package for: An Evaluation of Protected Area Policies in the European Union",
+   "size_mb": 6067.0,
+   "doi": "10.5281/zenodo.18849776",
+   "reason": "size>300MB"
+  },
+  {
+   "id": 20671189,
+   "date": "2026-07-08",
+   "title": "Replication package for: Industrial clusters in the long run: Evidence from Million-Rouble plants in China",
+   "size_mb": 1052.9,
+   "doi": "10.5281/zenodo.20671189",
+   "reason": "size>300MB"
+  },
+  {
+   "id": 19010088,
+   "date": "2026-05-29",
+   "title": "Replication package for: Demographics, Wealth and Global Imbalances in the Twenty-First Century",
+   "size_mb": 1242.9,
+   "doi": "10.5281/zenodo.19010088",
+   "reason": "size>300MB"
+  },
+  {
+   "id": 20098361,
+   "date": "2026-06-20",
+   "title": "Replication package for: Capital Unemployment",
+   "size_mb": 309.2,
+   "doi": "10.5281/zenodo.20098361",
+   "reason": "size>300MB"
+  },
+  {
+   "id": 20383941,
+   "date": "2026-06-25",
+   "title": "\"Replication package for: Why Veil? Religious Headscarves and the Economic Role of Women\"",
+   "size_mb": 274.3,
+   "doi": "10.5281/zenodo.20383941",
+   "langs": {
+    "stata": 51
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 18378461,
+   "date": "2026-01-26",
+   "title": "Replication package for: A Model of the Data Economy",
+   "size_mb": 21.6,
+   "doi": "10.5281/zenodo.18378461",
+   "langs": {
+    "py": 6,
+    "julia": 2
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 20767114,
+   "date": "2026-06-19",
+   "title": "Transhumant Pastoralism, Climate Change, and Conflict in Africa",
+   "size_mb": 2658.1,
+   "doi": "10.5281/zenodo.20767114",
+   "reason": "size>300MB"
+  },
+  {
+   "id": 20214821,
+   "date": "2026-06-16",
+   "title": "Replication package for: Optimal Policy Rules in HANK",
+   "size_mb": 1.4,
+   "doi": "10.5281/zenodo.20214821",
+   "langs": {
+    "julia": 29,
+    "matlab": 24,
+    "stata": 6,
+    "py": 15
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 19415765,
+   "date": "2026-04-04",
+   "title": "Labor Supply and the Pension Contribution-Benefit Link",
+   "size_mb": 128.7,
+   "doi": "10.5281/zenodo.19415765",
+   "langs": {
+    "stata": 59,
+    "matlab": 382
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 19510533,
+   "date": "2026-06-10",
+   "title": "Replication package for Manuscript #32976 \"Monetary policy invariance, hysteresis, and optimal inflation\"",
+   "size_mb": 23.1,
+   "doi": "10.5281/zenodo.19510533",
+   "langs": {
+    "matlab": 127,
+    "dynare": 172
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 18825108,
+   "date": "2026-06-05",
+   "title": "Replication Package for: \"The Selective Disclosure of Evidence: An Experiment\"",
+   "size_mb": 4.2,
+   "doi": "10.5281/zenodo.18825108",
+   "reason": "dev"
+  },
+  {
+   "id": 19711795,
+   "date": "2026-06-05",
+   "title": "Replication package for \"The Micro and Macro Dynamics of Capital Flow\"",
+   "size_mb": 649.6,
+   "doi": "10.5281/zenodo.19711795",
+   "reason": "size>300MB"
+  },
+  {
+   "id": 20048287,
+   "date": "2026-05-06",
+   "title": "Customer Acquisition, Business Dynamism and Aggregate Growth",
+   "size_mb": 6.5,
+   "doi": "10.5281/zenodo.20048287",
+   "langs": {
+    "R": 13,
+    "py": 1,
+    "matlab": 37
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 18780294,
+   "date": "2026-03-13",
+   "title": "Replication package for: Structural Change in Production Networks and Economic Growth",
+   "size_mb": 2108.9,
+   "doi": "10.5281/zenodo.18780294",
+   "reason": "size>300MB"
+  },
+  {
+   "id": 20421039,
+   "date": "2026-05-28",
+   "title": "Replication package for: Competitive Advertising and Pricing",
+   "size_mb": 0.5,
+   "doi": "10.5281/zenodo.20421039",
+   "langs": {
+    "matlab": 7
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 19662388,
+   "date": "2026-05-15",
+   "title": "Replication package for How Do People React to Income-Based Fines? Evidence from Speeding Tickets Discontinuities",
+   "size_mb": 886.4,
+   "doi": "10.5281/zenodo.19662388",
+   "reason": "size>300MB"
+  },
+  {
+   "id": 17693302,
+   "date": "2026-02-26",
+   "title": "Replication package for \"Competing under Information Heterogeneity: Evidence from Auto Insurance\"",
+   "size_mb": 0.3,
+   "doi": "10.5281/zenodo.17693302",
+   "langs": {
+    "matlab": 114,
+    "stata": 7
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 17233931,
+   "date": "2025-09-30",
+   "title": "Replication package for Subjective Earnings Risk",
+   "size_mb": 1148.1,
+   "doi": "10.5281/zenodo.17233931",
+   "reason": "size>300MB"
+  },
+  {
+   "id": 17573595,
+   "date": "2025-11-10",
+   "title": "Replication Package for \"State Capacity as an Organizational Problem\" by Nicola Mastrorocco and Edoardo Teso",
+   "size_mb": 21309.8,
+   "doi": "10.5281/zenodo.17573595",
+   "reason": "size>300MB"
+  },
+  {
+   "id": 17965910,
+   "date": "2026-05-14",
+   "title": "\"Replication package for: Pigovian Transport Pricing in Practice\"",
+   "size_mb": 1074.5,
+   "doi": "10.5281/zenodo.17965910",
+   "reason": "size>300MB"
+  },
+  {
+   "id": 18527736,
+   "date": "2026-04-11",
+   "title": "Macro Shocks and Firm Dynamics with Oligopolistic Financial Intermediaries",
+   "size_mb": 43.6,
+   "doi": "10.5281/zenodo.18527736",
+   "langs": {
+    "matlab": 29,
+    "stata": 4,
+    "R": 3,
+    "py": 3
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 19240923,
+   "date": "2026-05-07",
+   "title": "Replication Package for \"The Dynamics of Internal Migration: A New Fact and its Implications\"",
+   "size_mb": 3047.1,
+   "doi": "10.5281/zenodo.19240923",
+   "reason": "size>300MB"
+  },
+  {
+   "id": 19660468,
+   "date": "2026-05-06",
+   "title": "Replication package for: Markov-perfect equilibria in differential games \u2014 with an application to climate policy",
+   "size_mb": 2.2,
+   "doi": "10.5281/zenodo.19660468",
+   "langs": {},
+   "reason": "lang"
+  },
+  {
+   "id": 19476977,
+   "date": "2026-05-05",
+   "title": "Replication package for: Smooth Diagnostic Expectations",
+   "size_mb": 180.9,
+   "doi": "10.5281/zenodo.19476977",
+   "langs": {
+    "matlab": 53
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 19175276,
+   "date": "2026-05-05",
+   "title": "Replication Package for Technology Transfer and Early Industrial Development: Evidence from the Sino-Soviet Alliance",
+   "size_mb": 51.2,
+   "doi": "10.5281/zenodo.19175276",
+   "langs": {
+    "stata": 164,
+    "py": 11
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 20021422,
+   "date": "2026-05-04",
+   "title": "Replication package for: Skill-Replacing Technology and Bottom-Half Inequality",
+   "size_mb": 392.4,
+   "doi": "10.5281/zenodo.20021422",
+   "reason": "size>300MB"
+  },
+  {
+   "id": 17863029,
+   "date": "2026-04-06",
+   "title": "Replication package for: Closing Gender Gaps Through Workplace Diversity: The Intergenerational Effects of World War I",
+   "size_mb": 617.9,
+   "doi": "10.5281/zenodo.17863029",
+   "reason": "size>300MB"
+  },
+  {
+   "id": 17712099,
+   "date": "2026-03-10",
+   "title": "Replication package for \"Jackknife Standard Errors for Clustered Regression\"",
+   "size_mb": 1.9,
+   "doi": "10.5281/zenodo.17712099",
+   "langs": {
+    "stata": 6,
+    "R": 5
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 18763475,
+   "date": "2026-04-29",
+   "title": "Replication package for: Open Rule Legislative Bargaining",
+   "size_mb": 0.0,
+   "doi": "10.5281/zenodo.18763475",
+   "langs": {
+    "py": 3
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 18580287,
+   "date": "2026-05-05",
+   "title": "Replication package for: A Temporary VAT Cut as Unconventional Fiscal Policy",
+   "size_mb": 39.7,
+   "doi": "10.5281/zenodo.18580287",
+   "langs": {
+    "stata": 44,
+    "matlab": 1,
+    "julia": 314
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 18343807,
+   "date": "2026-03-25",
+   "title": "Replication package for: Racial Disparities in Federal Sentencing: Evidence from Drug Mandatory Minimums",
+   "size_mb": 3370.2,
+   "doi": "10.5281/zenodo.18343807",
+   "reason": "size>300MB"
+  },
+  {
+   "id": 18376448,
+   "date": "2026-01-26",
+   "title": "Replication package for: Counterfactual Analysis for Structural Dynamic Discrete Choice Models",
+   "size_mb": 47802.3,
+   "doi": "10.5281/zenodo.18376448",
+   "reason": "size>300MB"
+  },
+  {
+   "id": 19036252,
+   "date": "2026-04-16",
+   "title": "Replication package for: Loose Monetary Policy and Financial Instability",
+   "size_mb": 2737.5,
+   "doi": "10.5281/zenodo.19036252",
+   "reason": "size>300MB"
+  },
+  {
+   "id": 19476914,
+   "date": "2026-04-17",
+   "title": "\"Replication package for: The Dynamics of Verification when Searching for Quality\"",
+   "size_mb": 0.1,
+   "doi": "10.5281/zenodo.19476914",
+   "langs": {},
+   "reason": "lang"
+  },
+  {
+   "id": 17506691,
+   "date": "2026-03-02",
+   "title": "Replication package for Competition in a spatially-differentiated product market with negotiated prices",
+   "size_mb": 25.0,
+   "doi": "10.5281/zenodo.17506691",
+   "langs": {
+    "stata": 7,
+    "matlab": 13
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 18946845,
+   "date": "2026-03-11",
+   "title": "Replication package for \"Testing Mechanisms\"",
+   "size_mb": 2.4,
+   "doi": "10.5281/zenodo.18946845",
+   "langs": {
+    "R": 18
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 18367172,
+   "date": "2026-02-19",
+   "title": "Replication Package for: Monopsony Makes Firms not only Small but also Unproductive: Why East Germany has not Converged",
+   "size_mb": 27.4,
+   "doi": "10.5281/zenodo.18367172",
+   "langs": {
+    "stata": 49,
+    "matlab": 1289
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 18166303,
+   "date": "2026-01-06",
+   "title": "Replication package for: Political Pressure on the Fed",
+   "size_mb": 13.2,
+   "doi": "10.5281/zenodo.18166303",
+   "langs": {
+    "matlab": 128,
+    "stata": 7
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 19237842,
+   "date": "2026-03-31",
+   "title": "Liquidity Traps, Prudential Policies and International Spillovers",
+   "size_mb": 31.1,
+   "doi": "10.5281/zenodo.19237842",
+   "langs": {
+    "fortran": 95,
+    "matlab": 23
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 18611450,
+   "date": "2026-03-16",
+   "title": "Replication package for: Income Inequality and Job Creation",
+   "size_mb": 216.6,
+   "doi": "10.5281/zenodo.18611450",
+   "langs": {
+    "stata": 12,
+    "matlab": 42
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 18224629,
+   "date": "2026-03-06",
+   "title": "Replication package for: Manager Pay Inequality and Market Power",
+   "size_mb": 0.3,
+   "doi": "10.5281/zenodo.18224629",
+   "langs": {
+    "matlab": 56,
+    "stata": 3
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 19001950,
+   "date": "2026-03-13",
+   "title": "Replication package for: \"How You Pay Drives What You Choose: Mental Accounting in Health Insurance Plan Choice\"",
+   "size_mb": 0.5,
+   "doi": "10.5281/zenodo.19001950",
+   "langs": {
+    "stata": 12
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 18377302,
+   "date": "2026-03-12",
+   "title": "Replication package for: Quantifying supply-side climate policies",
+   "size_mb": 3.8,
+   "doi": "10.5281/zenodo.18377302",
+   "langs": {
+    "stata": 17,
+    "R": 4
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 17361408,
+   "date": "2026-02-16",
+   "title": "Replication package for: The Confederate Diaspora",
+   "size_mb": 731.1,
+   "doi": "10.5281/zenodo.17361408",
+   "reason": "size>300MB"
+  },
+  {
+   "id": 18825708,
+   "date": "2026-03-01",
+   "title": "Replication code for paper: \"A model of Multiple Hypothesis Testing\"",
+   "size_mb": 0.7,
+   "doi": "10.5281/zenodo.18825708",
+   "langs": {
+    "R": 6
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 18939177,
+   "date": "2026-03-10",
+   "title": "Replication Packages for REStud Manuscript  31755",
+   "size_mb": 34.7,
+   "doi": "10.5281/zenodo.18939177",
+   "langs": {
+    "py": 7
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 16755528,
+   "date": "2025-12-23",
+   "title": "Replication Package For: De Gustibus and Disputes about Reference Dependence",
+   "size_mb": 8.4,
+   "doi": "10.5281/zenodo.16755528",
+   "langs": {
+    "stata": 26,
+    "R": 6
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 18166500,
+   "date": "2026-02-28",
+   "title": "Replication Package for \"Unpacking Aggregate Welfare in a Spatial Economy\"",
+   "size_mb": 1611.7,
+   "doi": "10.5281/zenodo.18166500",
+   "reason": "size>300MB"
+  },
+  {
+   "id": 18760575,
+   "date": "2026-02-24",
+   "title": "Replication package for \"Catastrophes, delays, and learning\" -- figure generation",
+   "size_mb": 0.5,
+   "doi": "10.5281/zenodo.18760575",
+   "langs": {
+    "py": 2,
+    "R": 1
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 18274236,
+   "date": "2026-02-10",
+   "title": "Replication files for \"Gendered Spheres of Learning and Household Decision Making over Fertility\"",
+   "size_mb": 4.9,
+   "doi": "10.5281/zenodo.18274236",
+   "langs": {
+    "stata": 111
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 18454407,
+   "date": "2026-02-02",
+   "title": "Replication Package for: Simple Adaptive Size-Exact Testing for Full-Vector and Subvector Inference in Moment Inequality Models",
+   "size_mb": 1.4,
+   "doi": "10.5281/zenodo.18454407",
+   "langs": {
+    "matlab": 19
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 18401797,
+   "date": "2026-01-28",
+   "title": "Replication package for: Should monetary policy care about redistribution? Optimal monetary and fiscal policy with heterogeneous agents",
+   "size_mb": 0.9,
+   "doi": "10.5281/zenodo.18401797",
+   "langs": {
+    "py": 46,
+    "matlab": 30,
+    "stata": 1
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 18399359,
+   "date": "2026-01-28",
+   "title": "Replication package for: College, cognitive ability, and socioeconomic disadvantage: policy lessons from the UK in 1960-2004",
+   "size_mb": 1.8,
+   "doi": "10.5281/zenodo.18399359",
+   "langs": {
+    "stata": 23,
+    "matlab": 23,
+    "R": 2
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 17711688,
+   "date": "2025-11-25",
+   "title": "Replication Package for: \"Decision Theory for Treatment Choice Problems with Partial Identification\"",
+   "size_mb": 0.7,
+   "doi": "10.5281/zenodo.17711688",
+   "langs": {
+    "R": 14
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 18157514,
+   "date": "2026-01-22",
+   "title": "Replication package for: Optimal Decision Rules when Payoffs are Partially Identified",
+   "size_mb": 0.0,
+   "doi": "10.5281/zenodo.18157514",
+   "langs": {
+    "julia": 1
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 16947470,
+   "date": "2025-12-02",
+   "title": "Replication package for: Monetary Policy and Endogenous Financial Crises",
+   "size_mb": 9.8,
+   "doi": "10.5281/zenodo.16947470",
+   "langs": {
+    "stata": 1,
+    "py": 26,
+    "julia": 52
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 16987699,
+   "date": "2025-10-28",
+   "title": "Replication package for: Dynamic Regulation with Firm Linkages: Evidence from Texas",
+   "size_mb": 4752.7,
+   "doi": "10.5281/zenodo.16987699",
+   "reason": "size>300MB"
+  },
+  {
+   "id": 17225325,
+   "date": "2025-09-29",
+   "title": "Investing in Influence: Investors, portfolio firms, and political giving",
+   "size_mb": 23736.4,
+   "doi": "10.5281/zenodo.17225325",
+   "reason": "size>300MB"
+  },
+  {
+   "id": 17909473,
+   "date": "2025-12-12",
+   "title": "Replication package for: Money Markets, Collateral and Monetary Policy",
+   "size_mb": 0.9,
+   "doi": "10.5281/zenodo.17909473",
+   "langs": {
+    "matlab": 27,
+    "dynare": 4,
+    "stata": 2
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 15356275,
+   "date": "2025-11-04",
+   "title": "\"Replication package for: The Macroeconomics of Irreversibility\"",
+   "size_mb": 2011.8,
+   "doi": "10.5281/zenodo.15356275",
+   "reason": "size>300MB"
+  },
+  {
+   "id": 16259430,
+   "date": "2025-11-22",
+   "title": "Replication Package for \"Selection in Surveys: Using Randomized Incentives to Detect and Account for Nonresponse Bias\"",
+   "size_mb": 43.0,
+   "doi": "10.5281/zenodo.16259430",
+   "langs": {
+    "R": 24,
+    "stata": 13
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 17085642,
+   "date": "2025-11-21",
+   "title": "Replication Package for: \"Bridges\"",
+   "size_mb": 1113.2,
+   "doi": "10.5281/zenodo.17085642",
+   "reason": "size>300MB"
+  },
+  {
+   "id": 17465449,
+   "date": "2025-10-28",
+   "title": "Replication package for: \"Bank Information Production Over the Business Cycle\"",
+   "size_mb": 79.0,
+   "doi": "10.5281/zenodo.17465449",
+   "langs": {
+    "stata": 31
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 17834787,
+   "date": "2025-10-07",
+   "title": "Replication package for: What Do Policies Value?",
+   "size_mb": 0.1,
+   "doi": "10.5281/zenodo.17834787",
+   "langs": {
+    "py": 22
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 15311300,
+   "date": "2025-04-30",
+   "title": "Replication package for: Narratives about the Macroeconomy",
+   "size_mb": 44.2,
+   "doi": "10.5281/zenodo.15311300",
+   "langs": {
+    "R": 26,
+    "stata": 61,
+    "py": 6
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 15699365,
+   "date": "2025-06-19",
+   "title": "Replication Package for: Identification Of Time-Inconsistent Models:The Case Of Insecticide Treated Nets",
+   "size_mb": 4.1,
+   "doi": "10.5281/zenodo.15699365",
+   "langs": {
+    "stata": 3,
+    "matlab": 99
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 16914834,
+   "date": "2025-08-20",
+   "title": "Replication package for: Diversification, Market Entry, and the Global Internet Backbone",
+   "size_mb": 5.8,
+   "doi": "10.5281/zenodo.16914834",
+   "langs": {
+    "R": 73,
+    "stata": 3
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 15758106,
+   "date": "2025-06-27",
+   "title": "Replication package for \"Demand Analysis under Latent Choice Constraints\"",
+   "size_mb": 81.6,
+   "doi": "10.5281/zenodo.15758106",
+   "langs": {
+    "stata": 52,
+    "py": 4,
+    "matlab": 40,
+    "R": 2
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 15814459,
+   "date": "2025-07-28",
+   "title": "Replication Package for \"Structural Change, Land Use and Urban Expansion\"",
+   "size_mb": 1335.3,
+   "doi": "10.5281/zenodo.15814459",
+   "reason": "size>300MB"
+  },
+  {
+   "id": 13732512,
+   "date": "2025-09-10",
+   "title": "replication package for ``The Surrogate Index: Combining Short-Term Proxies to Estimate Long-Term Treatment Effects More Rapidly and Precisely''",
+   "size_mb": 18.4,
+   "doi": "10.5281/zenodo.13732512",
+   "langs": {
+    "R": 3
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 17051002,
+   "date": "2025-09-03",
+   "title": "Replication package for: Inflation risk and the finance-growth nexus",
+   "size_mb": 1.3,
+   "doi": "10.5281/zenodo.17051002",
+   "langs": {
+    "py": 1,
+    "stata": 9,
+    "matlab": 49
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 16753407,
+   "date": "2025-08-06",
+   "title": "Replication Package for: Sanctions and the Exchange Rate",
+   "size_mb": 0.7,
+   "doi": "10.5281/zenodo.16753407",
+   "langs": {
+    "matlab": 5
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 15104193,
+   "date": "2025-08-07",
+   "title": "Replication package for: To Own or to Rent? The Effects of Transaction Taxes on Housing Markets",
+   "size_mb": 3.7,
+   "doi": "10.5281/zenodo.15104193",
+   "langs": {
+    "stata": 18,
+    "matlab": 25,
+    "py": 2,
+    "dynare": 1
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 15678041,
+   "date": "2025-08-03",
+   "title": "Replication package for: \"Slum Upgrading and Long-run Urban Development: Evidence from Indonesia\"",
+   "size_mb": 23.1,
+   "doi": "10.5281/zenodo.15678041",
+   "langs": {
+    "stata": 24,
+    "matlab": 18
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 15346747,
+   "date": "2025-05-06",
+   "title": "Replication Files for \"Demand Stimulus as Social Policy\"",
+   "size_mb": 1831.5,
+   "doi": "10.5281/zenodo.15346747",
+   "reason": "size>300MB"
+  },
+  {
+   "id": 16614282,
+   "date": "2025-07-30",
+   "title": "Replication package for: Supply Chain Disruption and Reorganization: Theory and Evidence From Ukraine's War",
+   "size_mb": 5.8,
+   "doi": "10.5281/zenodo.16614282",
+   "langs": {
+    "stata": 173,
+    "R": 12
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 16184777,
+   "date": "2025-07-20",
+   "title": "Replication package for: \"Temporal-Difference Estimation of Dynamic Discrete Choice Models\"",
+   "size_mb": 488.8,
+   "doi": "10.5281/zenodo.16184777",
+   "reason": "size>300MB"
+  },
+  {
+   "id": 16437164,
+   "date": "2025-07-26",
+   "title": "Replication package for: Normalizations and misspecification in skill formation models",
+   "size_mb": 5.2,
+   "doi": "10.5281/zenodo.16437164",
+   "langs": {
+    "matlab": 6,
+    "R": 1
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 16895137,
+   "date": "2025-11-28",
+   "title": "Firm Quality Dynamics and the Slippery Slope of Credit Intervention",
+   "size_mb": 28.9,
+   "doi": "10.5281/zenodo.16895137",
+   "langs": {
+    "R": 21
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 15658499,
+   "date": "2025-07-24",
+   "title": "Replication package for: A Dynamic Theory of Random Price Discounts",
+   "size_mb": 2.8,
+   "doi": "10.5281/zenodo.15658499",
+   "langs": {},
+   "reason": "lang"
+  },
+  {
+   "id": 15392098,
+   "date": "2025-05-12",
+   "title": "Replication package for: Globalization and the Ladder of Development: Pushed to the Top or Held at the Bottom?",
+   "size_mb": 870.5,
+   "doi": "10.5281/zenodo.15392098",
+   "reason": "size>300MB"
+  },
+  {
+   "id": 16539681,
+   "date": "2025-07-28",
+   "title": "Replication Package for: Religion, Education, and the State",
+   "size_mb": 1705.1,
+   "doi": "10.5281/zenodo.16539681",
+   "reason": "size>300MB"
+  },
+  {
+   "id": 15616807,
+   "date": "2025-07-11",
+   "title": "Replication Package for \"A Robust Test for Weak Instruments for 2SLS with Multiple Endogenous Regressors\"",
+   "size_mb": 8.9,
+   "doi": "10.5281/zenodo.15616807",
+   "langs": {
+    "matlab": 32,
+    "stata": 1
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 15590121,
+   "date": "2025-07-06",
+   "title": "Replication package for Policy Diffusion and Polarization across U.S. States",
+   "size_mb": 1093.4,
+   "doi": "10.5281/zenodo.15590121",
+   "reason": "size>300MB"
+  },
+  {
+   "id": 15122098,
+   "date": "2025-05-29",
+   "title": "Replication package for: The value of information in a congested fishery",
+   "size_mb": 20434.5,
+   "doi": "10.5281/zenodo.15122098",
+   "reason": "size>300MB"
+  },
+  {
+   "id": 14872058,
+   "date": "2025-02-14",
+   "title": "Replication package for: Capital Requirements with Non-Bank Finance",
+   "size_mb": 2471.7,
+   "doi": "10.5281/zenodo.14872058",
+   "reason": "size>300MB"
+  },
+  {
+   "id": 14968870,
+   "date": "2025-06-22",
+   "title": "Replication package for: Counterfactual Identification and Latent Space Enumeration in Discrete Outcome Models",
+   "size_mb": 51.8,
+   "doi": "10.5281/zenodo.14968870",
+   "langs": {
+    "R": 19
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 15260754,
+   "date": "2025-04-22",
+   "title": "Replication package for \"The Micro and Macro Effects of Changes in the Potential Benefit Duration''",
+   "size_mb": 32.7,
+   "doi": "10.5281/zenodo.15260754",
+   "langs": {
+    "stata": 33
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 15599527,
+   "date": "2025-06-05",
+   "title": "Estimating Welfare Effects in a Nonparametric Choice Model: The Case of School Vouchers",
+   "size_mb": 0.1,
+   "doi": "10.5281/zenodo.15599527",
+   "langs": {
+    "stata": 1,
+    "py": 6
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 15599174,
+   "date": "2025-06-05",
+   "title": "The impact of EITC on education, labor market trajectories, and inequalities",
+   "size_mb": 4085.5,
+   "doi": "10.5281/zenodo.15599174",
+   "reason": "size>300MB"
+  },
+  {
+   "id": 15529719,
+   "date": "2025-05-27",
+   "title": "Bewley Banks",
+   "size_mb": 686.5,
+   "doi": "10.5281/zenodo.15529719",
+   "reason": "size>300MB"
+  },
+  {
+   "id": 14968164,
+   "date": "2025-03-04",
+   "title": "Replication package for: The Economics and Econometrics of Gene\u2013Environment Interplay",
+   "size_mb": 0.0,
+   "doi": "10.5281/zenodo.14968164",
+   "langs": {
+    "stata": 4
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 14531500,
+   "date": "2025-03-28",
+   "title": "Replication package for: Public Listing Choice with Persistent Hidden Information",
+   "size_mb": 0.1,
+   "doi": "10.5281/zenodo.14531500",
+   "langs": {
+    "R": 4,
+    "matlab": 6,
+    "stata": 23
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 14565767,
+   "date": "2024-12-28",
+   "title": "Replication package for: A Q-Theory of Banks",
+   "size_mb": 579.3,
+   "doi": "10.5281/zenodo.14565767",
+   "reason": "size>300MB"
+  },
+  {
+   "id": 14293584,
+   "date": "2025-04-08",
+   "title": "Surviving Childhood: Effects of Removing a Child From Home",
+   "size_mb": 6.6,
+   "doi": "10.5281/zenodo.14293584",
+   "langs": {
+    "stata": 7
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 15108721,
+   "date": "2025-03-30",
+   "title": "Replication package for: \"Racial Discrimination and the Social Contract: Evidence from U.S. Army Enlistment During WWII.",
+   "size_mb": 10.0,
+   "doi": "10.5281/zenodo.15108721",
+   "langs": {
+    "stata": 19
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 14559686,
+   "date": "2025-03-31",
+   "title": "Replication package for \"Cascades and Fluctuations in an Economy with an Endogenous Production Network\"",
+   "size_mb": 155.2,
+   "doi": "10.5281/zenodo.14559686",
+   "langs": {
+    "julia": 25,
+    "matlab": 1,
+    "stata": 9
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 14393284,
+   "date": "2025-04-12",
+   "title": "Replication package for: \"Complexity and Satisficing: Theory with Evidence from Chess\"",
+   "size_mb": 30906.7,
+   "doi": "10.5281/zenodo.14393284",
+   "reason": "size>300MB"
+  },
+  {
+   "id": 14872511,
+   "date": "2025-04-10",
+   "title": "Replication package for: Barriers to Entry and Regional Economic Growth in China",
+   "size_mb": 5.2,
+   "doi": "10.5281/zenodo.14872511",
+   "langs": {
+    "stata": 43
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 15044955,
+   "date": "2025-03-18",
+   "title": "Replication package for: Retractions: Updating from Complex Information",
+   "size_mb": 46.7,
+   "doi": "10.5281/zenodo.15044955",
+   "langs": {
+    "py": 3
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 14692294,
+   "date": "2025-03-18",
+   "title": "Replication package for:  Attention Utility: Evidence From Individual Investors",
+   "size_mb": 3.4,
+   "doi": "10.5281/zenodo.14692294",
+   "langs": {
+    "R": 15
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 14230848,
+   "date": "2025-01-08",
+   "title": "Replication package for: Colluding against Environmental Regulation",
+   "size_mb": 0.3,
+   "doi": "10.5281/zenodo.14230848",
+   "langs": {
+    "stata": 20,
+    "matlab": 38
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 11412053,
+   "date": "2024-07-05",
+   "title": "Replication package for 'The Value of Privacy in Cartels: An Analysis of the Inner Workings of a Bidding Ring'",
+   "size_mb": 39.5,
+   "doi": "10.5281/zenodo.11412053",
+   "langs": {},
+   "reason": "lang"
+  },
+  {
+   "id": 14792036,
+   "date": "2025-02-03",
+   "title": "Replication package for: \"How to sample and when to stop sampling: The generalized Wald problem and minimax policies\"",
+   "size_mb": 1.3,
+   "doi": "10.5281/zenodo.14792036",
+   "langs": {
+    "R": 4
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 14171972,
+   "date": "2025-02-03",
+   "title": "Replication Package for Global Value Chains and Trade Policy",
+   "size_mb": 1205.1,
+   "doi": "10.5281/zenodo.14171972",
+   "reason": "size>300MB"
+  },
+  {
+   "id": 14218442,
+   "date": "2024-11-25",
+   "title": "Replication package for: \"A Network Formation Model Based on Subgraphs'' by Chandrasekhar and Jackson",
+   "size_mb": 1153.9,
+   "doi": "10.5281/zenodo.14218442",
+   "reason": "size>300MB"
+  },
+  {
+   "id": 14618503,
+   "date": "2025-01-08",
+   "title": "Replication package for: The Price Effects of Cash Versus In-Kind Transfers",
+   "size_mb": 57.4,
+   "doi": "10.5281/zenodo.14618503",
+   "langs": {
+    "stata": 6
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 14782004,
+   "date": "2025-01-31",
+   "title": "Institutions, Comparative Advantage, and the Environment",
+   "size_mb": 31794.6,
+   "doi": "10.5281/zenodo.14782004",
+   "reason": "size>300MB"
+  },
+  {
+   "id": 13909671,
+   "date": "2024-11-25",
+   "title": "Replication package for \"Melons as Lemons: Asymmetric Information, Consumer Learning and Seller Reputation\"",
+   "size_mb": 19.2,
+   "doi": "10.5281/zenodo.13909671",
+   "langs": {
+    "stata": 9,
+    "matlab": 18
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 14248965,
+   "date": "2024-11-30",
+   "title": "Replication package for \"Wealth inequality and asset prices\"",
+   "size_mb": 66.8,
+   "doi": "10.5281/zenodo.14248965",
+   "langs": {
+    "julia": 5,
+    "stata": 4
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 10869588,
+   "date": "2024-12-10",
+   "title": "Replication Package for: Arbitration with Uninformed Consumers",
+   "size_mb": 4.7,
+   "doi": "10.5281/zenodo.10869588",
+   "langs": {
+    "stata": 3,
+    "R": 6
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 13916906,
+   "date": "2024-11-18",
+   "title": "Replication Package for: A Theory of Cash Flow-Based Financing with Distress Resolution",
+   "size_mb": 0.1,
+   "doi": "10.5281/zenodo.13916906",
+   "langs": {
+    "matlab": 12
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 14156677,
+   "date": "2024-11-13",
+   "title": "Replication package for: \"Finite Sample Inference for the Maximum Score Estimand\"",
+   "size_mb": 0.9,
+   "doi": "10.5281/zenodo.14156677",
+   "langs": {
+    "R": 2
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 14015385,
+   "date": "2024-10-31",
+   "title": "Replication package for: The Long-Run Labor Market Effects of the Canada-U.S. Free Trade Agreement",
+   "size_mb": 2771.0,
+   "doi": "10.5281/zenodo.14015385",
+   "reason": "size>300MB"
+  },
+  {
+   "id": 13743402,
+   "date": "2024-09-10",
+   "title": "Replication for Assessing racial and educational segmentation in large marriage markets",
+   "size_mb": 1.2,
+   "doi": "10.5281/zenodo.13743402",
+   "langs": {
+    "stata": 1,
+    "julia": 9
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 13845033,
+   "date": "2024-09-26",
+   "title": "Replication package for: Fines and Financial Wellbeing",
+   "size_mb": 13665.3,
+   "doi": "10.5281/zenodo.13845033",
+   "reason": "size>300MB"
+  },
+  {
+   "id": 13314638,
+   "date": "2024-10-17",
+   "title": "Replication package for: Electoral Turnovers",
+   "size_mb": 105.3,
+   "doi": "10.5281/zenodo.13314638",
+   "langs": {
+    "stata": 133,
+    "py": 1
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 13869710,
+   "date": "2024-10-01",
+   "title": "Replication package for: The Economics of Financial Stress",
+   "size_mb": 34.2,
+   "doi": "10.5281/zenodo.13869710",
+   "langs": {
+    "matlab": 47,
+    "stata": 1
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 13896187,
+   "date": "2024-10-06",
+   "title": "Replication package for: State Building in a Diverse Society",
+   "size_mb": 523.9,
+   "doi": "10.5281/zenodo.13896187",
+   "reason": "size>300MB"
+  },
+  {
+   "id": 13826268,
+   "date": "2024-10-12",
+   "title": "Consumer Surplus of Alternative Payment Methods",
+   "size_mb": 0.2,
+   "doi": "10.5281/zenodo.13826268",
+   "langs": {
+    "stata": 25,
+    "matlab": 2
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 13851211,
+   "date": "2024-09-27",
+   "title": "Replication package for \"Wealth Taxation and Household Saving: Evidence from Assessment Discontinuities in Norway\"",
+   "size_mb": 5.9,
+   "doi": "10.5281/zenodo.13851211",
+   "langs": {
+    "stata": 32,
+    "matlab": 4
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 12784903,
+   "date": "2024-09-03",
+   "title": "Replication package for: Standard Errors for Calibrated Parameters",
+   "size_mb": 22.8,
+   "doi": "10.5281/zenodo.12784903",
+   "langs": {
+    "py": 12,
+    "matlab": 20
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 10608471,
+   "date": "2024-09-05",
+   "title": "Replication package for \"On the family origins of human capital formation: Evidence from donor children\"",
+   "size_mb": 0.4,
+   "doi": "10.5281/zenodo.10608471",
+   "langs": {
+    "stata": 15
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 11303395,
+   "date": "2024-07-28",
+   "title": "Replication package for: {Rational Expectations Models with Higher-Order Beliefs}",
+   "size_mb": 0.1,
+   "doi": "10.5281/zenodo.11303395",
+   "langs": {
+    "matlab": 4
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 13153322,
+   "date": "2024-08-01",
+   "title": "Reproducibility package for Direct and Indirect Effects of Subsidized Dual Apprenticeships",
+   "size_mb": 2.4,
+   "doi": "10.60572/HN8V-8X69",
+   "langs": {
+    "stata": 66
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 11529484,
+   "date": "2024-07-17",
+   "title": "Replication package for: Firm Inattention and the Efficacy of Monetary Policy: A Text-Based Approach",
+   "size_mb": 689.2,
+   "doi": "10.5281/zenodo.11529484",
+   "reason": "size>300MB"
+  },
+  {
+   "id": 11551801,
+   "date": "2024-06-10",
+   "title": "Replication Package for: No Free Lunch? Welfare Analysis of Firms Selling Through Expert Intermediaries",
+   "size_mb": 4459.6,
+   "doi": "10.5281/zenodo.11551801",
+   "reason": "size>300MB"
+  },
+  {
+   "id": 11100753,
+   "date": "2024-08-08",
+   "title": "Replication package for: Looming Large or Seeming Small? Attitudes Towards Losses in a Representative Sample",
+   "size_mb": 520.8,
+   "doi": "10.5281/zenodo.11100753",
+   "reason": "size>300MB"
+  },
+  {
+   "id": 10160768,
+   "date": "2024-06-02",
+   "title": "Replication package for: Identifying Network Ties from Panel Data: Theory and an Application to Tax Competition",
+   "size_mb": 3911.8,
+   "doi": "10.5281/zenodo.10160768",
+   "reason": "size>300MB"
+  },
+  {
+   "id": 11580494,
+   "date": "2024-06-11",
+   "title": "Replication Package for \"Regulating Carry Trades: Evidence from Foreign Currency Borrowing of Corporations in India\"",
+   "size_mb": 1.0,
+   "doi": "10.5281/zenodo.11580494",
+   "langs": {
+    "stata": 32
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 10913062,
+   "date": "2024-05-21",
+   "title": "Replication package for: Sowing the Seeds of Financial Crises: Endogenous Asset Creation and Adverse Selection",
+   "size_mb": 1.3,
+   "doi": "10.5281/zenodo.10913062",
+   "langs": {
+    "py": 2
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 10562596,
+   "date": "2024-01-24",
+   "title": "Replication package for: Moment Conditions for Dynamic Panel Logit Models with Fixed Effects",
+   "size_mb": 20.7,
+   "doi": "10.5281/zenodo.10562596",
+   "langs": {
+    "stata": 9,
+    "matlab": 101
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 10850867,
+   "date": "2024-04-25",
+   "title": "Replication package for: What Drives Demand for State-Run Lotteries? Evidence and Welfare Implications",
+   "size_mb": 36.1,
+   "doi": "10.5281/zenodo.10850867",
+   "langs": {
+    "stata": 33,
+    "matlab": 18,
+    "py": 7
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 12754807,
+   "date": "2024-07-17",
+   "title": "Replication package for: Economic Integration and the Transmission of Democracy",
+   "size_mb": 41.2,
+   "doi": "10.5281/zenodo.12754807",
+   "langs": {
+    "stata": 12
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 10983057,
+   "date": "2024-04-17",
+   "title": "Replication package for: The Causes of Ukrainian Famine Mortality, 1932-33",
+   "size_mb": 25.6,
+   "doi": "10.5281/zenodo.10983057",
+   "langs": {
+    "stata": 20
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 11482758,
+   "date": "2024-07-01",
+   "title": "Replication package for: Empirical Investigation of a Sufficient Statistic for Monetary Shocks",
+   "size_mb": 51.7,
+   "doi": "10.5281/zenodo.11482758",
+   "langs": {
+    "matlab": 33,
+    "stata": 49,
+    "sas": 7
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 10606469,
+   "date": "2024-04-08",
+   "title": "Replication package for: Unpaired Kidney Exchange: Overcoming the Double Coincidence of Wants without Money",
+   "size_mb": 3.9,
+   "doi": "10.5281/zenodo.10606469",
+   "langs": {
+    "R": 4,
+    "matlab": 61
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 11200742,
+   "date": "2024-05-15",
+   "title": "Replication package for: Feedback and Learning: The Causal Effects of Reversals on Judicial Decision-Making",
+   "size_mb": 2.6,
+   "doi": "10.5281/zenodo.11200742",
+   "langs": {
+    "stata": 42
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 11094818,
+   "date": "2024-04-30",
+   "title": "Replication package for: Excess Capacity and Demand Driven Business Cycles",
+   "size_mb": 3.4,
+   "doi": "10.5281/zenodo.11094818",
+   "langs": {
+    "matlab": 7,
+    "dynare": 8,
+    "stata": 9
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 11035383,
+   "date": "2024-04-22",
+   "title": "Replication package for: Convicting Corrupt Officials: Evidence from Randomly Assigned Cases",
+   "size_mb": 210.8,
+   "doi": "10.5281/zenodo.11035383",
+   "langs": {
+    "stata": 224
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 10937947,
+   "date": "2024-05-20",
+   "title": "Replication package for: \"Monetary Policy and Heterogeneity: An Analytical Framework\"",
+   "size_mb": 0.1,
+   "doi": "10.5281/zenodo.10937947",
+   "langs": {
+    "matlab": 2
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 10652207,
+   "date": "2024-05-14",
+   "title": "Replication Package for \"Inflation Levels and (In)Attention\"",
+   "size_mb": 59.2,
+   "doi": "10.5281/zenodo.10652207",
+   "langs": {
+    "stata": 4
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 10779518,
+   "date": "2024-04-16",
+   "title": "Replication package for: Stock Market Participation, Inequality, and Monetary Policy",
+   "size_mb": 3717.5,
+   "doi": "10.5281/zenodo.10779518",
+   "reason": "size>300MB"
+  },
+  {
+   "id": 10844051,
+   "date": "2024-04-11",
+   "title": "Replication Package for ``Trade Wars, Nominal Rigidities and Monetary Policy''",
+   "size_mb": 11.6,
+   "doi": "10.5281/zenodo.10844051",
+   "langs": {
+    "matlab": 272,
+    "dynare": 48
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 10194324,
+   "date": "2023-11-22",
+   "title": "Replication package for: Survey data and subjective beliefs in business cycle models",
+   "size_mb": 198.8,
+   "doi": "10.5281/zenodo.10194324",
+   "langs": {
+    "matlab": 67,
+    "dynare": 4
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 10462481,
+   "date": "2024-03-04",
+   "title": "Replication package for \"A Structural Analysis of Mental Health and Labor Market Trajectories\"",
+   "size_mb": 213.6,
+   "doi": "10.5281/zenodo.10462481",
+   "langs": {
+    "matlab": 108,
+    "stata": 14
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 10459739,
+   "date": "2024-03-26",
+   "title": "\"Replication package for: Should We Prevent Off-Label Drug Prescriptions? Empirical Evidence from France\"",
+   "size_mb": 0.4,
+   "doi": "10.5281/zenodo.10459739",
+   "langs": {
+    "matlab": 9,
+    "stata": 38
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 10607646,
+   "date": "2024-02-05",
+   "title": "Replication package for: What Good are Treatment Effects Without Treatment? Mental Health and the Reluctance to Use Talk Therapy",
+   "size_mb": 1352.6,
+   "doi": "10.5281/zenodo.10607646",
+   "reason": "size>300MB"
+  },
+  {
+   "id": 10668070,
+   "date": "2024-03-13",
+   "title": "Who Are the Hand-to-Mouth?",
+   "size_mb": 1890.0,
+   "doi": "10.5281/zenodo.10668070",
+   "reason": "size>300MB"
+  },
+  {
+   "id": 10530083,
+   "date": "2024-04-15",
+   "title": "Replication Package for Imagining the Future: Memory, Simulation, and Beliefs",
+   "size_mb": 17.3,
+   "doi": "10.5281/zenodo.10530083",
+   "langs": {
+    "stata": 4,
+    "R": 3
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 10655866,
+   "date": "2024-03-14",
+   "title": "Replication package for: Search Complementarities, Aggregate Fluctuations, and Fiscal Policy",
+   "size_mb": 118.5,
+   "doi": "10.5281/zenodo.10655866",
+   "langs": {
+    "matlab": 42,
+    "stata": 8
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 10791032,
+   "date": "2024-04-15",
+   "title": "Replication package for: Does Pricing Carbon Mitigate Climate Change? Firm-Level Evidence from the European Union Emissions Trading System",
+   "size_mb": 65.9,
+   "doi": "10.5281/zenodo.10791032",
+   "langs": {
+    "stata": 30,
+    "R": 4
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 10777625,
+   "date": "2024-03-04",
+   "title": "Replication_MotivatedSkepticism",
+   "size_mb": 1.8,
+   "doi": "10.5281/zenodo.10777625",
+   "langs": {
+    "stata": 6
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 10582004,
+   "date": "2024-03-04",
+   "title": "Replication package for: Efficient and Convergent Sequential Pseudo-Likelihood Estimation of Dynamic Discrete Games",
+   "size_mb": 18.9,
+   "doi": "10.5281/zenodo.10582004",
+   "langs": {
+    "matlab": 37,
+    "stata": 3,
+    "py": 1
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 10780393,
+   "date": "2024-03-04",
+   "title": "Replication package for: Expectations and Learning from Prices",
+   "size_mb": 0.1,
+   "doi": "10.5281/zenodo.10780393",
+   "langs": {
+    "matlab": 5
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 10318826,
+   "date": "2024-02-12",
+   "title": "\"Replication package for: Job applications and labor market flows\"",
+   "size_mb": 3554.5,
+   "doi": "10.5281/zenodo.10318826",
+   "reason": "size>300MB"
+  },
+  {
+   "id": 10966336,
+   "date": "2024-04-12",
+   "title": "Replication package for \"Falling Interest Rates and Credit Reallocation: Lessons from General Equilibrium\"",
+   "size_mb": 4.8,
+   "doi": "10.5281/zenodo.10966336",
+   "langs": {
+    "matlab": 20,
+    "stata": 10
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 10120113,
+   "date": "2023-11-13",
+   "title": "Replication package for: \"The Impact of Online Competition on Local Newspapers: Evidence from the Introduction of Craigslist\"",
+   "size_mb": 778.3,
+   "doi": "10.5281/zenodo.10120113",
+   "reason": "size>300MB"
+  },
+  {
+   "id": 10456771,
+   "date": "2024-03-02",
+   "title": "Replication package for: \"Tapping into Talent: Coupling Education and Innovation Policies for Economic Growth\"",
+   "size_mb": 0.7,
+   "doi": "10.5281/zenodo.10456771",
+   "langs": {
+    "matlab": 12
+   },
+   "reason": "lang"
+  },
+  {
+   "id": 10909964,
+   "date": "2024-04-03",
+   "title": "Replication Package for Gang Rule: Understanding and countering criminal governance",
+   "size_mb": 1006.3,
+   "doi": "10.5281/zenodo.10909964",
+   "reason": "size>300MB"
+  },
+  {
+   "id": 10591832,
+   "date": "2024-03-07",
+   "title": "Replication package for: Shallow Meritocracy",
+   "size_mb": 56.9,
+   "doi": "10.5281/zenodo.10591832",
+   "langs": {
+    "R": 67,
+    "stata": 1
+   },
+   "reason": "lang"
+  }
+ ],
+ "heldout": [
+  {
+   "id": 23195869,
+   "date": "2026-10-06",
+   "title": "Replication package for: Fine Stratification of Survey Experiments",
+   "size_mb": 35.8,
+   "doi": "10.5281/zenodo.23195869",
+   "langs": {
+    "py": 137,
+    "R": 3
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 21983902,
+   "date": "2026-10-04",
+   "title": "Replication package for: Optimal Bailouts in Diversified Financial Networks",
+   "size_mb": 0.1,
+   "doi": "10.5281/zenodo.21983902",
+   "langs": {
+    "py": 9
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 22819480,
+   "date": "2026-09-17",
+   "title": "Replication Package for Juking the Stats: Policing, Misreporting, and Policy Evaluation (34731)",
+   "size_mb": 0.0,
+   "doi": "10.5281/zenodo.22819480",
+   "langs": {
+    "R": 7
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 22144388,
+   "date": "2026-10-02",
+   "title": "Replication package for: A Model of Enclosures: Coordination, Conflict, and Efficiency in the Transformation of Land Property Rights",
+   "size_mb": 0.2,
+   "doi": "10.5281/zenodo.22144388",
+   "langs": {
+    "py": 1
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 20442708,
+   "date": "2026-05-29",
+   "title": "Replication package for: Machine Learning for Dynamic Incentive Problems",
+   "size_mb": 31.1,
+   "doi": "10.5281/zenodo.20442708",
+   "langs": {
+    "py": 47
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 18763475,
+   "date": "2026-04-29",
+   "title": "Replication package for: Open Rule Legislative Bargaining",
+   "size_mb": 0.0,
+   "doi": "10.5281/zenodo.18763475",
+   "langs": {
+    "py": 3
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 18946845,
+   "date": "2026-03-11",
+   "title": "Replication package for \"Testing Mechanisms\"",
+   "size_mb": 2.4,
+   "doi": "10.5281/zenodo.18946845",
+   "langs": {
+    "R": 18
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 18825708,
+   "date": "2026-03-01",
+   "title": "Replication code for paper: \"A model of Multiple Hypothesis Testing\"",
+   "size_mb": 0.7,
+   "doi": "10.5281/zenodo.18825708",
+   "langs": {
+    "R": 6
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 18939177,
+   "date": "2026-03-10",
+   "title": "Replication Packages for REStud Manuscript  31755",
+   "size_mb": 34.7,
+   "doi": "10.5281/zenodo.18939177",
+   "langs": {
+    "py": 7
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 18760575,
+   "date": "2026-02-24",
+   "title": "Replication package for \"Catastrophes, delays, and learning\" -- figure generation",
+   "size_mb": 0.5,
+   "doi": "10.5281/zenodo.18760575",
+   "langs": {
+    "py": 2,
+    "R": 1
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 17711688,
+   "date": "2025-11-25",
+   "title": "Replication Package for: \"Decision Theory for Treatment Choice Problems with Partial Identification\"",
+   "size_mb": 0.7,
+   "doi": "10.5281/zenodo.17711688",
+   "langs": {
+    "R": 14
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 17834787,
+   "date": "2025-10-07",
+   "title": "Replication package for: What Do Policies Value?",
+   "size_mb": 0.1,
+   "doi": "10.5281/zenodo.17834787",
+   "langs": {
+    "py": 22
+   },
+   "reason": "pass"
+  }
+ ],
+ "dev_extra": [
+  {
+   "id": 13732512,
+   "date": "2025-09-10",
+   "title": "replication package for ``The Surrogate Index: Combining Short-Term Proxies to Estimate Long-Term Treatment Effects More Rapidly and Precisely''",
+   "size_mb": 18.4,
+   "doi": "10.5281/zenodo.13732512",
+   "langs": {
+    "R": 3
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 16895137,
+   "date": "2025-11-28",
+   "title": "Firm Quality Dynamics and the Slippery Slope of Credit Intervention",
+   "size_mb": 28.9,
+   "doi": "10.5281/zenodo.16895137",
+   "langs": {
+    "R": 21
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 14968870,
+   "date": "2025-06-22",
+   "title": "Replication package for: Counterfactual Identification and Latent Space Enumeration in Discrete Outcome Models",
+   "size_mb": 51.8,
+   "doi": "10.5281/zenodo.14968870",
+   "langs": {
+    "R": 19
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 15044955,
+   "date": "2025-03-18",
+   "title": "Replication package for: Retractions: Updating from Complex Information",
+   "size_mb": 46.7,
+   "doi": "10.5281/zenodo.15044955",
+   "langs": {
+    "py": 3
+   },
+   "reason": "pass"
+  }
+ ],
+ "dev": [
+  {
+   "id": 13732512,
+   "date": "2025-09-10",
+   "title": "replication package for ``The Surrogate Index: Combining Short-Term Proxies to Estimate Long-Term Treatment Effects More Rapidly and Precisely''",
+   "size_mb": 18.4,
+   "doi": "10.5281/zenodo.13732512",
+   "langs": {
+    "R": 3
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 16895137,
+   "date": "2025-11-28",
+   "title": "Firm Quality Dynamics and the Slippery Slope of Credit Intervention",
+   "size_mb": 28.9,
+   "doi": "10.5281/zenodo.16895137",
+   "langs": {
+    "R": 21
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 14968870,
+   "date": "2025-06-22",
+   "title": "Replication package for: Counterfactual Identification and Latent Space Enumeration in Discrete Outcome Models",
+   "size_mb": 51.8,
+   "doi": "10.5281/zenodo.14968870",
+   "langs": {
+    "R": 19
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 15044955,
+   "date": "2025-03-18",
+   "title": "Replication package for: Retractions: Updating from Complex Information",
+   "size_mb": 46.7,
+   "doi": "10.5281/zenodo.15044955",
+   "langs": {
+    "py": 3
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 21419250,
+   "title": "Replication package for: Measuring Markets for Network Goods"
+  }
+ ]
+}

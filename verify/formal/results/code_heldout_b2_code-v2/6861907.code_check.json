@@ -1,0 +1,316 @@
+{
+ "sandbox": "bwrap: no network, no /work or /home, rlimits",
+ "languages": {
+  "R": 2
+ },
+ "entry": "R",
+ "readme_mentions_restricted_data": false,
+ "runs": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_6861907/MS28700_replication_package/code && /work/repro/renv/bin/Rscript stat_binscatter.R",
+   "rc": 1,
+   "tail": "Error in eval(`_inherit`, env, NULL) : object 'Stat' not found\nCalls: <Anonymous> -> find_super -> eval -> eval\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in eval(`_inherit`, env, NULL) : object 'Stat' not found"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_6861907/MS28700_replication_package/code && /work/repro/renv/bin/Rscript GenerateExhibits.R",
+   "rc": 0,
+   "tail": " -> `...160`\n\u2022 `` -> `...161`\n\u2022 `` -> `...162`\n\u2022 `` -> `...163`\n\u2022 `` -> `...164`\n\u2022 `` -> `...165`\n\u2022 `` -> `...166`\n\u2022 `` -> `...167`\n\u2022 `` -> `...168`\n\u2022 `` -> `...169`\n\u2022 `` -> `...170`\n\u2022 `` -> `...171`\n\u2022 `` -> `...172`\n\u2022 `` -> `...173`\n\u2022 `` -> `...174`\n\u2022 `` -> `...175`\n\u2022 `` -> `...176`\n\u2022 `` -> `...177`\n\u2022 `` -> `...178`\n\u2022 `` -> `...179`\n\u2022 `` -> `...180`\n\u2022 `` -> `...181`\n\u2022 `` -> `...182`\n\u2022 `` -> `...183`\n\u2022 `` -> `...184`\n\u2022 `` -> `...185`\n\u2022 `` -> `...186`\n\u2022 `` -> `...187`\n\u2022 `` -> `...188`\n\u2022 `` -> `...189`\n\u2022 `` -> `...190`\n\u2022 `` -> `...191`\n\u2022 `` -> `...192`\n\u2022 `` -> `...193`\n\u2022 `` -> `...194`\n\u2022 `` -> `...195`\n\u2022 `` -> `...196`\nWarning message:\nSome values were not matched unambiguously: Country, Netherlands Antilles\nTo fix unmatched values, please use the `custom_match` argument. If you think the default matching rules should be improved, please file an issue at https://github.com/vincentarelbundock/countrycode/issues\n \nWarning message:\nIn apply(rrdata[4:dim(rrdata)[1], ], 2, as.numeric) :\n  NAs introduced by coercion\nWarning message:\nThere was 1 warning in `mutate()`.\n\u2139 In argument: `rgdp = as.numeric(rgdp)/1e+09`.\nCaused by warning:\n! NAs introduced by coercion \nRows: 19 Columns: 4\n\u2500\u2500 Column specification \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\nDelimiter: \",\"\nchr (3): WMRCountry, Alpha3, EuroDate\ndbl (1): EuroYear\n\n\u2139 Use `spec()` to retrieve the full column specification for this data.\n\u2139 Specify the column types or set `show_col_types = FALSE` to quiet this message.\n"
+  }
+ ],
+ "files": [
+  {
+   "n_orig": 31,
+   "n_rerun": 31,
+   "n_compared": 31,
+   "n_mismatch": 7,
+   "count_equal": true,
+   "first_mismatches": [
+    [
+     0,
+     4.0,
+     4.4
+    ],
+    [
+     3,
+     -4.0,
+     -8.0
+    ],
+    [
+     4,
+     13.0,
+     22.0
+    ],
+    [
+     5,
+     14.0,
+     8.0
+    ],
+    [
+     6,
+     1.0,
+     29.0
+    ],
+    [
+     7,
+     56.0,
+     49.0
+    ],
+    [
+     8,
+     2022.0,
+     2026.0
+    ]
+   ],
+   "all_mismatches": [
+    [
+     0,
+     4.0,
+     4.4
+    ],
+    [
+     3,
+     -4.0,
+     -8.0
+    ],
+    [
+     4,
+     13.0,
+     22.0
+    ],
+    [
+     5,
+     14.0,
+     8.0
+    ],
+    [
+     6,
+     1.0,
+     29.0
+    ],
+    [
+     7,
+     56.0,
+     49.0
+    ],
+    [
+     8,
+     2022.0,
+     2026.0
+    ]
+   ],
+   "file": "out/Table_1.tex",
+   "decimals_in_output": 2,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 0,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 35,
+   "n_rerun": 35,
+   "n_compared": 35,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "out/Table_2_Panel_A.tex",
+   "decimals_in_output": 27,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 7,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 35,
+   "n_rerun": 35,
+   "n_compared": 35,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "out/Table_2_Panel_B.tex",
+   "decimals_in_output": 27,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 12,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 27,
+   "n_rerun": 27,
+   "n_compared": 27,
+   "n_mismatch": 7,
+   "count_equal": true,
+   "first_mismatches": [
+    [
+     0,
+     4.0,
+     4.4
+    ],
+    [
+     3,
+     -4.0,
+     -8.0
+    ],
+    [
+     4,
+     13.0,
+     22.0
+    ],
+    [
+     5,
+     14.0,
+     8.0
+    ],
+    [
+     6,
+     1.0,
+     29.0
+    ],
+    [
+     7,
+     52.0,
+     47.0
+    ],
+    [
+     8,
+     2022.0,
+     2026.0
+    ]
+   ],
+   "all_mismatches": [
+    [
+     0,
+     4.0,
+     4.4
+    ],
+    [
+     3,
+     -4.0,
+     -8.0
+    ],
+    [
+     4,
+     13.0,
+     22.0
+    ],
+    [
+     5,
+     14.0,
+     8.0
+    ],
+    [
+     6,
+     1.0,
+     29.0
+    ],
+    [
+     7,
+     52.0,
+     47.0
+    ],
+    [
+     8,
+     2022.0,
+     2026.0
+    ]
+   ],
+   "file": "out/Table_2_Panel_C.tex",
+   "decimals_in_output": 14,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 8,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  }
+ ],
+ "entry_rule": "readme",
+ "entry_cwd": "/work/repro/formal_eval_work_v2/work_6861907/MS28700_replication_package/code",
+ "stata_only": false,
+ "pkg_install": {
+  "r_pkgs": [
+   "broom",
+   "countrycode",
+   "data.table",
+   "ggplot2",
+   "ggthemes",
+   "haven",
+   "lfe",
+   "readxl",
+   "stargazer",
+   "texreg",
+   "tidyverse",
+   "xtable"
+  ],
+  "py_pkgs": [],
+  "failed": []
+ },
+ "compat_shims": [
+  "setwd/chdir to a missing path is ignored"
+ ],
+ "hashseed": [
+  "0"
+ ],
+ "run_errors": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_6861907/MS28700_replication_package/code && /work/repro/renv/bin/Rscript stat_binscatter.R",
+   "pattern": "Error in",
+   "snippet": "Error in eval(`_inherit`, env, NULL) : object 'Stat' not found"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_6861907/MS28700_replication_package/code && /work/repro/renv/bin/Rscript stat_binscatter.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  }
+ ],
+ "not_regenerated": [],
+ "numbers_not_regenerated": 0,
+ "numbers_unstable": 0,
+ "unstable_indices": [],
+ "deterministic": true,
+ "numbers_compared": 128,
+ "mismatches": 14,
+ "match_share": 0.8906,
+ "verdict": "failed",
+ "wall_seconds": 5,
+ "hygiene": {
+  "issues": [
+   {
+    "kind": "no_master_script",
+    "where": null,
+    "detail": "no recognised master or entry script"
+   },
+   {
+    "kind": "no_lock_file",
+    "where": null,
+    "detail": "dependencies not declared (no renv.lock, requirements.txt, environment.yml, or Project.toml)"
+   },
+   {
+    "kind": "no_readme_versions",
+    "where": "README.md",
+    "detail": "README does not name a runtime or software version"
+   }
+  ]
+ }
+}

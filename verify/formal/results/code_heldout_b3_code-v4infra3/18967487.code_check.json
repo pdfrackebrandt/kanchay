@@ -1,0 +1,252 @@
+{
+ "sandbox": "bwrap: no network, no /work or /home, rlimits",
+ "languages": {
+  "R": 2,
+  "Python": 3
+ },
+ "entry": "R",
+ "readme_mentions_restricted_data": false,
+ "runs": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_18967487/replication_package_R4 && /work/repro/renv/bin/Rscript docker/main.R",
+   "rc": 1,
+   "tail": "\nAttaching package: \u2018dplyr\u2019\n\nThe following objects are masked from \u2018package:stats\u2019:\n\n    filter, lag\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    intersect, setdiff, setequal, union\n\n\nAttaching package: \u2018purrr\u2019\n\nThe following object is masked from \u2018package:magrittr\u2019:\n\n    set_names\n\nType 'citation(\"pROC\")' for a citation.\n\nAttaching package: \u2018pROC\u2019\n\nThe following objects are masked from \u2018package:stats\u2019:\n\n    cov, smooth, var\n\nLoading required package: ggplot2\nLoading required package: lattice\n\nAttaching package: \u2018caret\u2019\n\nThe following object is masked from \u2018package:purrr\u2019:\n\n    lift\n\nLoaded glmnet 4.1-10\n\nPlease cite as: \n\n Hlavac, Marek (2022). stargazer: Well-Formatted Regression and Summary Statistics Tables.\n R package version 5.2.3. https://CRAN.R-project.org/package=stargazer \n\nError in library(hdi) : there is no package called \u2018hdi\u2019\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in library(hdi) : there is no package called \u2018hdi\u2019"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  }
+ ],
+ "files": [],
+ "entry_rule": "classic_R",
+ "entry_cwd": "/work/repro/formal_eval_work_v4i3_b3/work_18967487/replication_package_R4",
+ "stata_only": false,
+ "pkg_install": {
+  "r_pkgs": [
+   "Matrix",
+   "caret",
+   "dplyr",
+   "ggplot2",
+   "glmnet",
+   "hdi",
+   "magrittr",
+   "pROC",
+   "purrr",
+   "remotes",
+   "reshape2",
+   "stargazer",
+   "xgboost"
+  ],
+  "py_pkgs": [],
+  "failed": [
+   {
+    "package": "hdi",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018hdi\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   }
+  ]
+ },
+ "compat_shims": [
+  "setwd/chdir to a missing path is ignored"
+ ],
+ "hashseed": [
+  "0"
+ ],
+ "run_errors": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_18967487/replication_package_R4 && /work/repro/renv/bin/Rscript docker/main.R",
+   "pattern": "Error in",
+   "snippet": "Error in library(hdi) : there is no package called \u2018hdi\u2019"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_18967487/replication_package_R4 && /work/repro/renv/bin/Rscript docker/main.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  }
+ ],
+ "not_regenerated": [],
+ "numbers_not_regenerated": 0,
+ "numbers_unstable": 0,
+ "unstable_indices": [],
+ "deterministic": true,
+ "numbers_compared": 0,
+ "mismatches": 0,
+ "verdict": "not-runnable",
+ "why": "runs failed and produced nothing comparable",
+ "wall_seconds": 984,
+ "hygiene": {
+  "issues": [
+   {
+    "kind": "absolute_path",
+    "where": "docker/setup.R",
+    "detail": "s://cloud.r-project.org\")"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "docker/main.R",
+    "detail": "o:\\n\")"
+   },
+   {
+    "kind": "backslash_path",
+    "where": "docker/main.R",
+    "detail": "o:\\n\")"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "code/empirical_application.ipynb",
+    "detail": "s://CRAN.R-project.org/package=stargazer \\n\","
+   },
+   {
+    "kind": "backslash_path",
+    "where": "code/empirical_application.ipynb",
+    "detail": "e:\\n\","
+   },
+   {
+    "kind": "absolute_path",
+    "where": "code/simulations.ipynb",
+    "detail": "s:\\n\","
+   },
+   {
+    "kind": "backslash_path",
+    "where": "code/simulations.ipynb",
+    "detail": "s:\\n\","
+   },
+   {
+    "kind": "absolute_path",
+    "where": "code/data_cleaning.ipynb",
+    "detail": "s://github.com/propublica/compas-analysis/raw/master/compas.db'\\n\","
+   },
+   {
+    "kind": "backslash_path",
+    "where": "code/data_cleaning.ipynb",
+    "detail": "e:\\n\","
+   },
+   {
+    "kind": "no_lock_file",
+    "where": null,
+    "detail": "dependencies not declared (no renv.lock, requirements.txt, environment.yml, or Project.toml)"
+   }
+  ]
+ },
+ "env_repair": {
+  "rounds": 0,
+  "missing": {
+   "r": [
+    "hdi"
+   ],
+   "python": []
+  },
+  "install_failed": [
+   "hdi"
+  ]
+ },
+ "infra_v4i": {
+  "mem_gb": "12",
+  "timeout": 7200,
+  "nproc_extra": 4000
+ },
+ "paper_target": {
+  "paper_source": "manifest",
+  "targets": 138,
+  "found": 118,
+  "coverage": 0.8551,
+  "chance_rate": 0.4678,
+  "p_value": 2.73e-21
+ },
+ "infra_v4i2": {
+  "remote_installs": {
+   "github": {},
+   "version": {
+    "dplyr": {
+     "ref": "1.1.4",
+     "installed": true,
+     "resolved": "1.1.4",
+     "tail": ""
+    },
+    "magrittr": {
+     "ref": "2.0.4",
+     "installed": true,
+     "resolved": "2.0.4",
+     "tail": ""
+    },
+    "purrr": {
+     "ref": "1.2.0",
+     "installed": true,
+     "resolved": "1.2.0",
+     "tail": ""
+    },
+    "pROC": {
+     "ref": "1.19.0.1",
+     "installed": true,
+     "resolved": "1.19.0.1",
+     "tail": ""
+    },
+    "xgboost": {
+     "ref": "3.1.2.1",
+     "installed": true,
+     "resolved": "3.1.2.1",
+     "tail": ""
+    },
+    "Matrix": {
+     "ref": "1.7-4",
+     "installed": true,
+     "resolved": "1.7-4",
+     "tail": ""
+    },
+    "caret": {
+     "ref": "7.0-1",
+     "installed": true,
+     "resolved": "7.0-1",
+     "tail": ""
+    },
+    "glmnet": {
+     "ref": "4.1-10",
+     "installed": true,
+     "resolved": "4.1-10",
+     "tail": ""
+    },
+    "reshape2": {
+     "ref": "1.4.5",
+     "installed": true,
+     "resolved": "1.4.5",
+     "tail": ""
+    },
+    "stargazer": {
+     "ref": "5.2.3",
+     "installed": true,
+     "resolved": "5.2.3",
+     "tail": ""
+    },
+    "hdi": {
+     "ref": "0.1-10",
+     "installed": false,
+     "resolved": "",
+     "tail": "Installing 1 packages: linprog\nWarning message:\nIn i.p(...) :\n  installation of package \u2018/work/repro/infra_v4i/netbuild/RtmpadopyB/remotes240d793ab/hdi\u2019 had non-zero exit status\n"
+    },
+    "ggplot2": {
+     "ref": "4.0.1",
+     "installed": true,
+     "resolved": "4.0.1",
+     "tail": ""
+    }
+   }
+  }
+ },
+ "infra_v4i3": {
+  "x5_cwd": {},
+  "x4_args": {},
+  "x1_substitutions": [],
+  "x1_tool_versions": {},
+  "x2": {
+   "trigger": "failed scripts: 1",
+   "pinned": "install_version",
+   "applied": false
+  }
+ }
+}

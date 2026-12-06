@@ -1,0 +1,102 @@
+{
+ "sandbox": "bwrap: no network, no /work or /home, rlimits",
+ "languages": {
+  "R": 4
+ },
+ "entry": "R",
+ "readme_mentions_restricted_data": false,
+ "runs": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i/work_8226636/replication_package && /work/repro/renv/bin/Rscript code/data_collection.r",
+   "rc": 0,
+   "tail": "Warning message:\nIn read.dta13(\"data/wtbb_publicdata.dta\", generate.factors = TRUE) : \n   Factor codes of type double or float detected in variables\n\n   type\n\n   No labels have been assigned.\n   Set option 'nonint.factors = TRUE' to assign labels anyway.\n\n"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i/work_8226636/replication_package && /work/repro/renv/bin/Rscript code/analysis.r",
+   "rc": 0,
+   "tail": "null device \n          1 \nrandomForest 4.7-1.2\nType rfNews() to see new features/changes/bug fixes.\nWarning message:\nIn randomForest.default(x = full_data[, c(5:11, 13:20, 22:28)],  :\n  The response has five or fewer unique values.  Are you sure you want to do regression?\nWarning message:\nIn randomForest.default(x = full_data[, c(5:11, 13:20, 22:28)],  :\n  The response has five or fewer unique values.  Are you sure you want to do regression?\n"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i/work_8226636/replication_package && /work/repro/renv/bin/Rscript code/simulation.r",
+   "rc": 137,
+   "tail": "randomForest 4.7-1.2\nType rfNews() to see new features/changes/bug fixes.\n"
+  }
+ ],
+ "files": [
+  {
+   "n_orig": 8,
+   "n_rerun": 8,
+   "n_compared": 8,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "tables/table_1.txt",
+   "decimals_in_output": 8,
+   "decimals_found_in_paper": 8,
+   "paper_match": {
+    "found": 4,
+    "of": 4,
+    "chance_rate": 0.0375,
+    "p_value": 1.98e-06
+   }
+  }
+ ],
+ "entry_rule": "readme",
+ "entry_cwd": "/work/repro/formal_eval_work_v4i/work_8226636/replication_package",
+ "stata_only": false,
+ "pkg_install": {
+  "r_pkgs": [
+   "randomForest",
+   "readstata13"
+  ],
+  "py_pkgs": [],
+  "failed": []
+ },
+ "compat_shims": [
+  "setwd/chdir to a missing path is ignored"
+ ],
+ "hashseed": [
+  "0"
+ ],
+ "not_regenerated": [
+  "tables/st_errors.txt",
+  "tables/table_1_M1_results.txt",
+  "tables/table_2.txt"
+ ],
+ "numbers_not_regenerated": 15,
+ "numbers_unstable": 0,
+ "unstable_indices": [],
+ "deterministic": true,
+ "numbers_compared": 8,
+ "mismatches": 0,
+ "match_share": 1.0,
+ "verdict": "partial",
+ "wall_seconds": 7670,
+ "hygiene": {
+  "issues": [
+   {
+    "kind": "no_master_script",
+    "where": null,
+    "detail": "no recognised master or entry script"
+   },
+   {
+    "kind": "no_lock_file",
+    "where": null,
+    "detail": "dependencies not declared (no renv.lock, requirements.txt, environment.yml, or Project.toml)"
+   }
+  ]
+ },
+ "env_repair": {
+  "rounds": 0,
+  "missing": {
+   "r": [],
+   "python": []
+  }
+ },
+ "infra_v4i": {
+  "mem_gb": "12",
+  "timeout": 7200,
+  "nproc_extra": 4000
+ }
+}

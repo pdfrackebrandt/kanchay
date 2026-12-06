@@ -1,0 +1,20 @@
+{
+ "version": "code-v2",
+ "id": 21527658,
+ "title": "Identification of daily oil price shocks and their uncertainties via conditional heteroskedasticity",
+ "paper_text": true,
+ "outcome": "partial",
+ "reason": "match share 1.0",
+ "evidence": {
+  "code_check_verdict": "partial",
+  "numbers_compared_to_shipped": 294,
+  "mismatches": 0,
+  "runs": 4,
+  "failed_runs": 2,
+  "paper_decimals_found": 0,
+  "paper_decimals_of": 0,
+  "paper_match_min_p": null,
+  "matches_paper": false
+ },
+ "seconds": 51
+}

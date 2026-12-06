@@ -1,0 +1,567 @@
+{
+ "version": "code-v1",
+ "selection": "heldout",
+ "data_dir": "/work/lean_eval/code/data_b2",
+ "records": [
+  {
+   "id": 14692294,
+   "doi": "10.5281/zenodo.14692294",
+   "title": "Attention Utility: Evidence From Individual Investors",
+   "files": [
+    {
+     "name": "Replication_Package_Attention_Utility.zip",
+     "sha256": "fade1e69241baed4e03ec71acd3bf5f375280df9512f900f23529995b9715203",
+     "bytes": 3435630
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W3008056285",
+    "pdf_url": "https://eprints.whiterose.ac.uk/id/eprint/219205/14/rdaf028.pdf",
+    "sha256": "b0057a2febd18fe4d29945a8fd063f82c1a41f6367ee884a6731da95425729c6"
+   }
+  },
+  {
+   "id": 14792036,
+   "doi": "10.5281/zenodo.14792036",
+   "title": "How to sample and when to stop sampling: The generalized Wald problem and minimax policies",
+   "files": [
+    {
+     "name": "Replication package.zip",
+     "sha256": "1d02f0f05aa91743b866931f06b90825cc4014fac83b955e6d6ac36b42dc120e",
+     "bytes": 1256819
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W4409171728",
+    "pdf_url": "https://arxiv.org/pdf/2210.15841",
+    "sha256": "a64356d500e56b3dc331af31f5495747d0c32cabe3928fe8d0d3f81590c35626"
+   }
+  },
+  {
+   "id": 14156677,
+   "doi": "10.5281/zenodo.14156677",
+   "title": "Finite Sample Inference for the Maximum Score Estimand",
+   "files": [
+    {
+     "name": "R_code.zip",
+     "sha256": "0a33ce5921fc8e3d2d3fca5ff8cee149ce11ce0c9492672c88371a5afe5f0740",
+     "bytes": 891101
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W4406185294",
+    "pdf_url": "https://arxiv.org/pdf/1903.01511",
+    "sha256": "43ef7a39ca21fd3d9b0828cadb96d5d95b1602c5b0ac5875a7d77cd66a57e0c6"
+   }
+  },
+  {
+   "id": 10913062,
+   "doi": "10.5281/zenodo.10913062",
+   "title": "Sowing the Seeds of Financial Crises: Endogenous Asset Creation and Adverse Selection",
+   "files": [
+    {
+     "name": "Replication.zip",
+     "sha256": "cd944dec1c07ae082cac5238c15a1a0d3b9231684287ac0cab629ccb93983bca",
+     "bytes": 1338264
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W3210286057",
+    "pdf_url": "https://repec.dss.ucdavis.edu/files/RFWmJM6yxJuG2ZY7crU9dm2D/sowing-the-seeds-2.pdf",
+    "sha256": "376794c7e8713212358c5a3986511854c5de8afec5651b9c9877f0f958522a33"
+   }
+  },
+  {
+   "id": 10693520,
+   "doi": "10.5281/zenodo.10693520",
+   "title": "Policy Targeting under Network Interference",
+   "files": [
+    {
+     "name": "code_final_submission.zip",
+     "sha256": "2eff75e407d07c54ffee4ef5f064665be740a823c1d0015937ee204580ae131d",
+     "bytes": 264810798
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W2954761944",
+    "why": "no downloadable open-access PDF (0 candidate urls)"
+   }
+  },
+  {
+   "id": 10020030,
+   "doi": "10.5281/zenodo.10020030",
+   "title": "Migration and the Value of Social Networks",
+   "files": [
+    {
+     "name": "migration_networks_replication-main.zip",
+     "sha256": "e6cf793062ffc927399df7923d2d279d922a82e5a92e14ca9965dc97fc5fbf9f",
+     "bytes": 126126
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W2943882609",
+    "why": "no downloadable open-access PDF (1 candidate urls)"
+   }
+  },
+  {
+   "id": 8226636,
+   "doi": "10.5281/zenodo.8226636",
+   "title": "Fixed Effects and the Generalized Mundlak Estimator",
+   "files": [
+    {
+     "name": "replication_package.zip",
+     "sha256": "f8df85e7d3ea1a9e7527502640a17c054e4ba1477d821244f8b3330a14df7214",
+     "bytes": 904409
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W4386520866",
+    "pdf_url": "https://arxiv.org/pdf/1807.02099",
+    "sha256": "555e7ee21b104cac6083c3ac869aab3517f080596038a36ab1a9fb5ec61e6a79"
+   }
+  },
+  {
+   "id": 8192998,
+   "doi": "10.5281/zenodo.8192998",
+   "title": "Which Investors Matter for Equity Valuations and Expected Returns?",
+   "files": [
+    {
+     "name": "Koijen_Richmond_Yogo.zip",
+     "sha256": "39817d0cefe2b0409c3f4fc737ce2cf9f09e20cd9aa7dd0c264e86f0e7915f39",
+     "bytes": 94772
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W3151853105",
+    "why": "no downloadable open-access PDF (0 candidate urls)"
+   }
+  },
+  {
+   "id": 7690023,
+   "doi": "10.5281/zenodo.7690023",
+   "title": "Fair Matching under Constraints: Theory and Applications",
+   "files": [
+    {
+     "name": "Archive-for-REStud (fair-match).zip",
+     "sha256": "67c5525260abf7a5f8bdaa39bdb1a79c89289482bd08c2ba83c5b3a261a63c59",
+     "bytes": 22962219
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W4366680526",
+    "why": "no downloadable open-access PDF (1 candidate urls)"
+   }
+  },
+  {
+   "id": 7686525,
+   "doi": "10.5281/zenodo.7686525",
+   "title": "Motives and Consequences of Libor Strategic Reporting: How Much Can We Learn from Banks' Self-Reported Borrowing Rates?",
+   "files": [
+    {
+     "name": "replication_package_bonaldi_2023.zip",
+     "sha256": "2f68b517a0e8e70e48bdd67ae4f107eebfc33b9e0917730e40eece0524daec4c",
+     "bytes": 97207943
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W4399025513",
+    "why": "no downloadable open-access PDF (1 candidate urls)"
+   }
+  },
+  {
+   "id": 7379460,
+   "doi": "10.5281/zenodo.7379460",
+   "title": "Left-Digit Bias at Lyft",
+   "files": [
+    {
+     "name": "LyftReplication.zip",
+     "sha256": "242d586ae8a3484f7ffc6bd97fcdd2c87c4dd996dea7439dba35fc0efd3196b2",
+     "bytes": 4257189
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W4321327327",
+    "pdf_url": "http://s3.amazonaws.com/fieldexperiments-papers2/papers/00771.pdf",
+    "sha256": "e5da23ef54607dd313175f8a554612bf23818dc412d4231940d7712743a9a099"
+   }
+  },
+  {
+   "id": 7502048,
+   "doi": "10.5281/zenodo.7502048",
+   "title": "Misspecified Moment Inequality Models: Inference and Diagnostics",
+   "files": [
+    {
+     "name": "code_and_data.zip",
+     "sha256": "1f3431e8ec386a0da852c0d021c25575e1cc3a94d879b1d6ced6eaf3cfd2559b",
+     "bytes": 162828
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W4323051036",
+    "why": "no downloadable open-access PDF (0 candidate urls)"
+   }
+  },
+  {
+   "id": 7459498,
+   "doi": "10.5281/zenodo.7459498",
+   "title": "A Theory of Falling Growth and Rising Rents",
+   "files": [
+    {
+     "name": "Replication.zip",
+     "sha256": "ebea4df5467df046138fdec0693fb528ea0d24fb64605dd1945e5b2d83ddc4e0",
+     "bytes": 4444203
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W2925969946",
+    "why": "no downloadable open-access PDF (0 candidate urls)"
+   }
+  },
+  {
+   "id": 7075310,
+   "doi": "10.5281/zenodo.7075310",
+   "title": "More than a Penny's Worth: Left-Digit Bias and Firm Pricing",
+   "files": [
+    {
+     "name": "27601_v2.zip",
+     "sha256": "af7b5a59f182f50f110b3330203ecacdabe72c312d5f3fc2926eacbd0271bd60",
+     "bytes": 3606187
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W4313389595",
+    "why": "no downloadable open-access PDF (0 candidate urls)"
+   }
+  },
+  {
+   "id": 6861907,
+   "doi": "10.5281/zenodo.6861907",
+   "title": "A Risk-based Theory of Exchange Rate Stabilization",
+   "files": [
+    {
+     "name": "MS28700_replication_package.zip",
+     "sha256": "e93c78f6c894308f9d6a51a46c95450d5f3ce96fcc8d43497cbfaac0fe509414",
+     "bytes": 1168309
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W4289689543",
+    "why": "no downloadable open-access PDF (0 candidate urls)"
+   }
+  },
+  {
+   "id": 5715212,
+   "doi": "10.5281/zenodo.5715212",
+   "title": "Cupid's Invisible Hand",
+   "files": [
+    {
+     "name": "ReplicationPackagev3.zip",
+     "sha256": "02e7f9a6983805fb120c339195bf1f052f9f343b240347a87f8a0661043a0b73",
+     "bytes": 12455828
+    }
+   ],
+   "paper": {
+    "why": "no OpenAlex work with a matching title"
+   }
+  },
+  {
+   "id": 5529688,
+   "doi": "10.5281/zenodo.5529688",
+   "title": "Informal Risk Sharing with Local Information",
+   "files": [
+    {
+     "name": "Replications 3.zip",
+     "sha256": "bf822a9e7c360271a397e710909973f5ba5c284dfda866c8298afbda15d6b08a",
+     "bytes": 285694
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W4206204398",
+    "why": "no downloadable open-access PDF (0 candidate urls)"
+   }
+  },
+  {
+   "id": 4266119,
+   "doi": "10.5281/zenodo.4266119",
+   "title": "Nonparametric Analysis of Time-Inconsistent Preferences",
+   "files": [
+    {
+     "name": "Archive.zip",
+     "sha256": "333fb5178b87d09e2daf9057d14d218b6f3728dd8bf33ee2e9410669e0cabc8f",
+     "bytes": 3005048
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W3124258247",
+    "pdf_url": "https://ora.ox.ac.uk/objects/uuid:4fd9565e-be29-4f4d-bc04-d9c6cc3af08e/files/sbr86b397b",
+    "sha256": "57b9c5a37251906c642d0497cd871fd4ca20fc9e63c93de7561162d97429d3cc"
+   }
+  },
+  {
+   "id": 22085713,
+   "doi": "10.5281/zenodo.22085713",
+   "title": "Stockups, Stockouts, and the Role for Strategic Reserves",
+   "files": [
+    {
+     "name": "Replication_Package.zip",
+     "sha256": "bbe94873bcdadc0dc5b38753d116a1bedb3b090c913e678045e19a65d51659bc",
+     "bytes": 31438
+    },
+    {
+     "name": "README.md",
+     "sha256": "623fd24f97a4051c51dce26a98754436e71ebe3ed108e616035f7e3c048659fe",
+     "bytes": 5671
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W7212292333",
+    "why": "no downloadable open-access PDF (0 candidate urls)"
+   }
+  },
+  {
+   "id": 20598953,
+   "doi": "10.5281/zenodo.20598953",
+   "title": "Foreign Exchange Intervention with UIP and CIP Deviations",
+   "files": [
+    {
+     "name": "ReplicationPackageRestud_v2.zip",
+     "sha256": "4780bef1f89e068d49f8163f65af94328d02a3bb046cb060c0139fe7e9b25544",
+     "bytes": 463648
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W7196931042",
+    "why": "no downloadable open-access PDF (1 candidate urls)"
+   }
+  },
+  {
+   "id": 13759561,
+   "doi": "10.5281/zenodo.13759561",
+   "title": "Bad oil, worse oil and carbon misallocation",
+   "files": [
+    {
+     "name": "Replication_Package_BadOil 3 2.zip",
+     "sha256": "45e5d81a81b48db2cbee092225eb0128fd9849f3d89dc7900c2e81cba8a741be",
+     "bytes": 131373233
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W3185774210",
+    "why": "no downloadable open-access PDF (1 candidate urls)"
+   }
+  },
+  {
+   "id": 14171433,
+   "doi": "10.5281/zenodo.14171433",
+   "title": "Inference with a single treated cluster",
+   "files": [
+    {
+     "name": "data.zip",
+     "sha256": "24512e85b0be75a6f25111431ddc8c1866e7bd3e1f97ad3942c5bdfb43744ad5",
+     "bytes": 181241
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W3092116024",
+    "pdf_url": "https://arxiv.org/pdf/2010.04076",
+    "sha256": "750c71a6fc23cfbbef3d51f0edc4c83638d29b0b85f2a7fe863a5a26b0d46324"
+   }
+  },
+  {
+   "id": 24317267,
+   "doi": "10.5281/zenodo.24317267",
+   "title": "Nonparametric Analysis of Reference-Dependent Preferences",
+   "files": [
+    {
+     "name": "Replication package.zip",
+     "sha256": "3ac62a32f07ba174a4eaa8750e75e0204727c9aa671fe7a6fead104ae33efbdb",
+     "bytes": 3775945
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W7171727568",
+    "why": "no downloadable open-access PDF (0 candidate urls)"
+   }
+  },
+  {
+   "id": 24113303,
+   "doi": "10.5281/zenodo.24113303",
+   "title": "Estimating Nonlinear Heterogeneous Agent Models with Neural Networks",
+   "files": [
+    {
+     "name": "KMR_replication_ECTA.zip",
+     "sha256": "00ec3890d35385869381e475c748ce69e9226b2f35c0885022227786d14896cb",
+     "bytes": 51363088
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W4285162615",
+    "pdf_url": "https://doi.org/10.21033/wp-2022-26",
+    "sha256": "171c7f5ba6f788c380fba37503e0b8a6935884823c1651b9dc075c364c6a70f0"
+   }
+  },
+  {
+   "id": 24111758,
+   "doi": "10.5281/zenodo.24111758",
+   "title": "Local Projections Inference with High-Dimensional Covariates without Exact Sparsity",
+   "files": [
+    {
+     "name": "261109_Replication package.zip",
+     "sha256": "96568caa504a2a516036fde7e4f64f75974d9643977ab4a1fe76fee7a92f5646",
+     "bytes": 25000864
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W4391800216",
+    "pdf_url": "https://arxiv.org/pdf/2402.07743",
+    "sha256": "8c92f02f011d1ffa1df005dbd30a10eb13be95d260ae3da8afb51640a044ca91"
+   }
+  },
+  {
+   "id": 24021488,
+   "doi": "10.5281/zenodo.24021488",
+   "title": "Nonparametric identification, estimation, and inference with discrete instruments\".",
+   "files": [
+    {
+     "name": "replication_package.zip",
+     "sha256": "ef3d6ef89786d88a7aa6313168449340f01c887befd0cdca0880228168509c56",
+     "bytes": 26977970
+    }
+   ],
+   "paper": {
+    "why": "no OpenAlex work with a matching title"
+   }
+  },
+  {
+   "id": 23717327,
+   "doi": "10.5281/zenodo.23717327",
+   "title": "Observational price variation in scanner data does not reproduce experimental price elasticities",
+   "files": [
+    {
+     "name": "public_package_for_Zenodo.zip",
+     "sha256": "fe23c571bb7e08d1e1fd08e99b3995737ebbf3f087d37ce1d76179ddb388168d",
+     "bytes": 15704686
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W4401576784",
+    "why": "no downloadable open-access PDF (0 candidate urls)"
+   }
+  },
+  {
+   "id": 22788559,
+   "doi": "10.5281/zenodo.22788559",
+   "title": "Arellano-Bond LASSO Estimator for Dynamic Linear Panel Models",
+   "files": [
+    {
+     "name": "replication package.zip",
+     "sha256": "321aa9aff3f432803185bc8558ae5baaddb1f36f734901c1f86b8312a4d4c960",
+     "bytes": 31572803
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W4399641320",
+    "pdf_url": "https://cran.r-project.org/web/packages/ablasso/ablasso.pdf",
+    "sha256": "3024c5947f1e2c18b4b7be291eade06d28b94edc5d275282638e1f94075b66e6"
+   }
+  },
+  {
+   "id": 22114729,
+   "doi": "10.5281/zenodo.22114729",
+   "title": "Finite-Sample Auction Inference Using Transaction Prices",
+   "files": [
+    {
+     "name": "Kaplan_Liu_bid_dist_inf_QE_replication_pkg.zip",
+     "sha256": "ecdebc3ca958be41caca29d3a5ff51800c7414072196e795fd590c6058bcc3af",
+     "bytes": 337230
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W7112539950",
+    "why": "no downloadable open-access PDF (0 candidate urls)"
+   }
+  },
+  {
+   "id": 22108378,
+   "doi": "10.5281/zenodo.22108378",
+   "title": "Testable Implications of Parametric Assumptions in Ordered Random Utility Models",
+   "files": [
+    {
+     "name": "Replication package.zip",
+     "sha256": "b308b8578bb19f7dd98f5c276c6604b019ee30ada7663053106eee2ca25284b2",
+     "bytes": 3773093
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W7204239816",
+    "why": "no downloadable open-access PDF (0 candidate urls)"
+   }
+  },
+  {
+   "id": 21527658,
+   "doi": "10.5281/zenodo.21527658",
+   "title": "Identification of daily oil price shocks and their uncertainties via conditional heteroskedasticity",
+   "files": [
+    {
+     "name": "replication_package.zip",
+     "sha256": "0ba42b2de0f199b053cb0db0a59ded6a8b27ff28a22627e1296ec126c9c7517e",
+     "bytes": 17414625
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W4406751415",
+    "pdf_url": "https://www.econstor.eu/bitstream/10419/307602/1/1911757490.pdf",
+    "sha256": "56665e8ae153d6ee711328679547668efc4d35a73df4e58c993f6e95fe0a368e"
+   }
+  },
+  {
+   "id": 21522732,
+   "doi": "10.5281/zenodo.21522732",
+   "title": "Taming the Curse of Dimensionality: Quantitative Economics with Deep Learning",
+   "files": [
+    {
+     "name": "Taming_Replication_Package.zip",
+     "sha256": "ae10d4cbfdb2bf4bf920139036148f4e6ef9fbfb8d53936b2e82f22bcd938766",
+     "bytes": 569649
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W4404026633",
+    "why": "no downloadable open-access PDF (1 candidate urls)"
+   }
+  },
+  {
+   "id": 21070344,
+   "doi": "10.5281/zenodo.21070344",
+   "title": "Informal Redistribution Through Work [Replication Package]",
+   "files": [
+    {
+     "name": "replication_package.zip",
+     "sha256": "83fa113a256e7251617e1568f9aa536246e0d367e4d3518d7ba22ec006397f6f",
+     "bytes": 4416600
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W7169786880",
+    "why": "no downloadable open-access PDF (0 candidate urls)"
+   }
+  },
+  {
+   "id": 21358842,
+   "doi": "10.5281/zenodo.21358842",
+   "title": "Bias-Variance Games",
+   "files": [
+    {
+     "name": "Replication package.zip",
+     "sha256": "c4088ba54d01fff025df1f9faa6e7bb810b36d877cae4e3b70da3613ef0b5cde",
+     "bytes": 5568408
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W2972116685",
+    "pdf_url": "https://arxiv.org/pdf/1909.03618",
+    "sha256": "9bb9bf798db122411ecf1640418f368e5197ee8913696060dcae18c0cff2e8a1"
+   }
+  }
+ ]
+}

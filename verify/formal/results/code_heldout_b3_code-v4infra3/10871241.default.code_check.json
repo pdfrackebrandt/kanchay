@@ -1,0 +1,3028 @@
+{
+ "sandbox": "bwrap: no network, no /work or /home, rlimits",
+ "languages": {
+  "R": 16
+ },
+ "entry": "R",
+ "readme_mentions_restricted_data": false,
+ "runs": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code0.R",
+   "rc": 1,
+   "tail": " required package: mvtnorm\nLoading required package: survival\n\nAttaching package: \u2018survival\u2019\n\nThe following object is masked from \u2018package:caret\u2019:\n\n    cluster\n\nThe following object is masked from \u2018package:quantreg\u2019:\n\n    untangle.specials\n\nLoading required package: TH.data\n\nAttaching package: \u2018TH.data\u2019\n\nThe following object is masked from \u2018package:MASS\u2019:\n\n    geyser\n\nLoading required package: cowplot\nLoading required package: data.table\nLoading required package: dplyr\n\nAttaching package: \u2018dplyr\u2019\n\nThe following objects are masked from \u2018package:data.table\u2019:\n\n    between, first, last\n\nThe following object is masked from \u2018package:car\u2019:\n\n    recode\n\nThe following object is masked from \u2018package:matrixStats\u2019:\n\n    count\n\nThe following object is masked from \u2018package:randomForest\u2019:\n\n    combine\n\nThe following object is masked from \u2018package:MASS\u2019:\n\n    select\n\nThe following objects are masked from \u2018package:stats\u2019:\n\n    filter, lag\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    intersect, setdiff, setequal, union\n\nError:\n! The `...` argument of `group_indices()` was deprecated in dplyr 1.0.0\n  and is now defunct.\n\u2139 Please `group_by()` first\nBacktrace:\n    \u2586\n 1. \u251c\u2500dplyr::group_indices(data, id_district, created_year, created_month)\n 2. \u2514\u2500dplyr:::group_indices.data.frame(...)\n 3.   \u2514\u2500lifecycle::deprecate_stop(\"1.0.0\", \"group_indices(... = )\", details = \"Please `group_by()` first\")\n 4.     \u2514\u2500lifecycle:::deprecate_stop0(msg)\n 5.       \u2514\u2500rlang::cnd_signal(...)\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error:",
+     "snippet": "Error:"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code1.R",
+   "rc": 1,
+   "tail": ".SOCKnode -> unserialize\nExecution halted\nError in unserialize(node$con) : error reading from connection\nCalls: <Anonymous> ... doTryCatch -> recvData -> recvData.SOCKnode -> unserialize\nExecution halted\nError in unserialize(node$con) : error reading from connection\nCalls: <Anonymous> ... doTryCatch -> recvData -> recvData.SOCKnode -> unserialize\nExecution halted\nError in unserialize(node$con) : error reading from connection\nCalls: <Anonymous> ... doTryCatch -> recvData -> recvData.SOCKnodError in unserialize(node$con) : error reading from connection\nCalls: <Anonymous> ... doTryCatch -> recvData -> recvData.SOCKnode -> unserialize\nExecution halted\ne -> unserialize\nExecution halted\nError in unserialize(node$con) : error reading from connection\nCalls: <Anonymous> ... doTryCatch -> recvData -> recvData.SOCKnode -> unserialize\nExecution halted\nError in unserialize(node$con) : error reading from connection\nCalls: <Anonymous> ... doTryCatch -> recvData -> recvData.SOCKnode -> unserialize\nExecution halted\nError in unserialize(node$con) : error reading from connection\nCalls: <Anonymous> ... doTryCatch -> recvData -> recvData.SOCKnode -> unserialize\nExecution halted\nError in unserialize(node$con) : error reading from connection\nCalls: <Anonymous> ... doTryCatch -> recvData -> recvData.SOCKnode -> unserialize\nExecution halted\nError in unserialize(node$con) : error reading from connection\nCalls: <Anonymous> ... doTryCatch -> recvData -> recvData.SOCKnode -> unserialize\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error:",
+     "snippet": "Error:"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code2.R",
+   "rc": 1,
+   "tail": " halted\nError in unserialize(node$con) : error reading from connection\nCalls: <Anonymous> ... doTryCatch -> recvData -> recvData.SOCKnode -> unserialize\nExecution halted\nError in unserialize(node$con) : error reading from connection\nCalls: <Anonymous> ... doTryCatch -> recvData -> recvData.SOCKnodError in unserialize(node$con) : error reading from connection\nCalls: <Anonymous> ... doTryCatch -> recvData -> recvData.SOCKnode -> unserialize\ne -> unserialize\nExecution halted\nExecution halted\nError in unserialize(node$con) : error reading from connection\nCalls: <Anonymous> ... doTryCatch -> recvData -> recvData.SOCKnode -> unserialize\nExecution halted\nError in unserialize(node$con) : error reading from connection\nCalls: <Anonymous> ... doTryCatch -> recvData -> recvData.SOCKnode -> unserialize\nExecution halted\nError in unserialize(node$con) : error reading from connection\nCalls: <Anonymous> ... doTryCatch -> recvData -> recvData.SOCKnode -> unserialize\nExecution halted\nError in unserialize(node$con) : error reading from connection\nCalls: <Anonymous> ... doTryCatch -> recvData -> recvData.SOCKnode -> unserialize\nExecution halted\nError in unserialize(node$con) : error reading from connection\nCalls: <Anonymous> ... doTryCatch -> recvData -> recvData.SOCKnode -> unserialize\nExecution halted\ne -> unserialize\nExecution halted\nError in unserialize(node$con) : error reading from connection\nCalls: <Anonymous> ... doTryCatch -> recvData -> recvData.SOCKnode -> unserialize\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error:",
+     "snippet": "Error:"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code3.R",
+   "rc": 1,
+   "tail": " halted\nError in unserialize(node$con) : error reading from connection\nCalls: <Anonymous> ... doTryCatch -> recvData -> recvData.SOCKnodError in unserialize(node$con) : error reading from connection\nCalls: <Anonymous> ... doTryCatch -> recvData -> recvData.SOCKnode -> unserialize\nError in unserialize(node$con) : error reading from connection\nCalls: <Anonymous> ... doTryCatch -> recvData -> recvData.SOCKnodError in unserialize(node$con) : error reading from connection\nCalls: <Anonymous> ... doTryCatch -> recvData -> recvData.SOCKnode -> unserialize\ne -> unserialize\ne -> unserialize\nExecution halted\nExecution halted\nExecution halted\nExecution halted\nError in unserialize(node$con) : error reading from connection\nCalls: <Anonymous> ... doTryCatch -> recvData -> recvData.SOCKnode -> unserialize\nExecution halted\nError in unserialize(node$con) : error reading from connection\nCalls: <Anonymous> ... doTryCatch -> recvData -> recvData.SOCKnodError in unserialize(node$con) : error reading from connection\nCalls: <Anonymous> ... doTryCatch -> recvData -> recvData.SOCKnode -> unserialize\nError in unserialize(node$con) : error reading from connection\nCalls: <Anonymous> ... doTryCatch -> recvData -> recvData.SOCKnode -> unserialize\ne -> unserialize\nExecution halted\nExecution halted\nExecution halted\ne -> unserialize\nExecution halted\nError in unserialize(node$con) : error reading from connection\nCalls: <Anonymous> ... doTryCatch -> recvData -> recvData.SOCKnode -> unserialize\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error:",
+     "snippet": "Error:"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code4.R",
+   "rc": 1,
+   "tail": "rialize\nError in unserialize(node$con) : error reading from connection\nCalls: <Anonymous> ... doTryCatch -> recvData -> recvData.SOCKnode -> unserialize\nExecution halted\nExecution halted\nError in unserialize(node$con) : error reading from connection\nCalls: <Anonymous> ... doTryCatch -> recvData -> recvData.SOCKnode -> unserialize\nExecution halted\nExecution halted\nError in unserialize(node$con) : error reading from connection\nCalls: <Anonymous> ... doTryCatch -> recvData -> recvData.SOCKnode -> unserialize\nExecution halted\nError in unserialize(node$con) : error reading from connection\nCalls: <Anonymous> ... doTryCatch -> recvData -> recvData.SOCKnode -> unserialize\nExecution halted\nError in unserialize(node$con) : error reading from connection\nCalls: <Anonymous> ... doTryCatch -> recvData -> recvData.SOCKnode -> unserialize\nError in unserialize(node$con) : error reading from connection\nCalls: <Anonymous> ... doTryCatch -> recvData -> recvData.SOCKnode -> unserialize\nExecution halted\nError in unserialize(node$con) : error reading from connection\nCalls: <Anonymous> ... doTryCatch -> recvData -> recvData.SOCKnode -> unserialize\nExecution halted\nExecution halted\nError in unserialize(node$con) : error reading from connection\nCalls: <Anonymous> ... doTryCatch -> recvData -> recvData.SOCKnode -> unserialize\nExecution halted\nError in unserialize(node$con) : error reading from connection\nCalls: <Anonymous> ... doTryCatch -> recvData -> recvData.SOCKnode -> unserialize\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error:",
+     "snippet": "Error:"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code5.R",
+   "rc": 1,
+   "tail": "rialize\nExecution halted\nError in unserialize(node$con) : error reading from connection\nCalls: <Anonymous> ... doTryCatch -> recvData -> recvData.SOCKnode -> unserialize\nExecution halted\nError in unserialize(node$con) : error reading from connection\nCalls: <Anonymous> ... doTryCatch -> recvData -> recvData.SOCKnode -> unserialize\nExecution halted\nError in unserialize(node$con) : error reading from connection\nCalls: <Anonymous> ... doTryCatch -> recvData -> recvData.SOCKnode -> unserialize\nExecution halted\nError in unserialize(node$con) : error reading from connection\nCalls: <Anonymous> ... doTryCatch -> recvData -> recvData.SOCKnode -> unserialize\nExecution halted\nExecution halted\nError in unserialize(node$con) : error reading from connection\nCalls: <Anonymous> ... doTryCatch -> recvData -> recvData.SOCKnode -> unserialize\nExecution halted\nError in unserialize(node$con) : error reading from connection\nCalls: <Anonymous> ... doTryCatch -> recvData -> recvData.SOCKnode -> unserialize\nExecution halted\nError in unserialize(node$con) : error reading from connection\nCalls: <Anonymous> ... doTryCatch -> recvData -> recvData.SOCKnode -> unserialize\nError in unserialize(node$con) : error reading from connection\nCalls: <Anonymous> ... doTryCatch -> recvData -> recvData.SOCKnodExecution halted\ne -> unserialize\nExecution halted\nError in unserialize(node$con) : error reading from connection\nCalls: <Anonymous> ... doTryCatch -> recvData -> recvData.SOCKnode -> unserialize\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error:",
+     "snippet": "Error:"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code6.R",
+   "rc": 1,
+   "tail": " halted\nExecution halted\nExecution halted\nError in unserialize(node$con) : error reading from connection\nCalls: <Anonymous> ... doTryCatch -> recvData -> recvData.SOCKnode -> unserialize\nError in unserialize(node$con) : error reading from connection\nCalls: <Anonymous> ... doTryCatch -> recvData -> recvData.SOCKnodExecution halted\ne -> unserialize\nExecution halted\nError in unserialize(node$con) : error reading from connection\nCalls: <Anonymous> ... doTryCatch -> recvData -> recvData.SOCKnode -> unserialize\nError in unserialize(node$con) : error reading from connection\nCalls: <Anonymous> ... doTryCatch -> recvData -> recvData.SOCKnodError in unserialize(node$con) : error reading from connection\nCalls: <Anonymous> ... doTryCatch -> recvData -> recvData.SOCKnode -> unserialize\ne -> unserialize\nExecution halted\nExecution halted\nExecution halted\nError in unserialize(node$con) : error reading from connection\nCalls: <Anonymous> ... doTryCatch -> recvData -> recvData.SOCKnode -> unserialize\nExecution halted\nError in unserialize(node$con) : error reading from connection\nCalls: <Anonymous> ... doTryCatch -> recvData -> recvData.SOCKnode -> unserialize\nExecution halted\nError in unserialize(node$con) : error reading from connection\nCalls: <Anonymous> ... doTryCatch -> recvData -> recvData.SOCKnode -> unserialize\nExecution halted\nError in unserialize(node$con) : error reading from connection\nCalls: <Anonymous> ... doTryCatch -> recvData -> recvData.SOCKnode -> unserialize\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error:",
+     "snippet": "Error:"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code7.R",
+   "rc": 1,
+   "tail": ".SOCKnode -> unserialize\nExecution halted\nError in unserialize(node$con) : error reading from connection\nCalls: <Anonymous> ... doTryCatch -> recvData -> recvData.SOCKnode -> unserialize\nExecution halted\nError in unserialize(node$con) : error reading from connection\nCalls: <Anonymous> ... doTryCatch -> recvData -> recvData.SOCKnode -> unserialize\nExecution halted\nError in unserialize(node$con) : error reading from connection\nCalls: <Anonymous> ... doTryCatch -> recvData -> recvData.SOCKnode -> unserialize\nExecution halted\nError in unserialize(node$con) : error reading from connection\nCalls: <Anonymous> ... doTryCatch -> recvData -> recvData.SOCKnode -> unserialize\nError in unserialize(node$con) : error reading from connection\nCalls: <Anonymous> ... doTryCatch -> recvData -> recvData.SOCKnodError in unserialize(node$con) : error reading from connection\nCalls: <Anonymous> ... doTryCatch -> recvData -> recvData.SOCKnode -> unserialize\ne -> unserialize\nExecution halted\nExecution halted\nExecution halted\nError in unserialize(node$con) : error reading from connection\nCalls: <Anonymous> ... doTryCatch -> recvData -> recvData.SOCKnode -> unserialize\nExecution halted\nError in unserialize(node$con) : error reading from connection\nCalls: <Anonymous> ... doTryCatch -> recvData -> recvData.SOCKnode -> unserialize\nExecution halted\nError in unserialize(node$con) : error reading from connection\nCalls: <Anonymous> ... doTryCatch -> recvData -> recvData.SOCKnode -> unserialize\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error:",
+     "snippet": "Error:"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    },
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(node$con) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript Figure1-het.R",
+   "rc": 0,
+   "tail": "dard error: 0.479 on 498 degrees of freedom\nMultiple R-squared:  0.3468,\tAdjusted R-squared:  0.3455 \nF-statistic: 264.4 on 1 and 498 DF,  p-value: < 2.2e-16\n\n[1] 4\nnull device \n          1 \nLoading required package: foreign\nLoading required package: quantreg\nLoading required package: SparseM\nLoading required package: mnormt\nLoading required package: gbm\nLoaded gbm 2.3.1\nThis version of gbm is no longer under development. Consider transitioning to gbm3, https://github.com/gbm-developers/gbm3\nLoading required package: glmnet\nLoading required package: Matrix\n\nAttaching package: \u2018Matrix\u2019\n\nThe following object is masked from \u2018package:SparseM\u2019:\n\n    det\n\nLoaded glmnet 5.2\nLoading required package: MASS\nLoading required package: rpart\nLoading required package: doParallel\nLoading required package: foreach\nLoading required package: iterators\nLoading required package: parallel\nLoading required package: sandwich\nLoading required package: hdm\nLoading required package: randomForest\nrandomForest 4.7-1.2\nType rfNews() to see new features/changes/bug fixes.\nLoading required package: nnet\nLoading required package: matrixStats\nLoading required package: quadprog\nLoading required package: ivmodel\nLoading required package: xtable\nLoading required package: ranger\n\nAttaching package: \u2018ranger\u2019\n\nThe following object is masked from \u2018package:randomForest\u2019:\n\n    importance\n\nWarning message:\nIn lm.fit(x, y, offset = offset, singular.ok = singular.ok, ...) :\n extra argument \u2018weighs\u2019 will be disregarded \n"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript Figure1-hom.R",
+   "rc": 0,
+   "tail": "red package: foreign\nLoading required package: quantreg\nLoading required package: SparseM\nLoading required package: mnormt\nLoading required package: gbm\nLoaded gbm 2.3.1\nThis version of gbm is no longer under development. Consider transitioning to gbm3, https://github.com/gbm-developers/gbm3\nLoading required package: glmnet\nLoading required package: Matrix\n\nAttaching package: \u2018Matrix\u2019\n\nThe following object is masked from \u2018package:SparseM\u2019:\n\n    det\n\nLoaded glmnet 5.2\nLoading required package: MASS\nLoading required package: rpart\nLoading required package: doParallel\nLoading required package: foreach\nLoading required package: iterators\nLoading required package: parallel\nLoading required package: sandwich\nLoading required package: hdm\nLoading required package: randomForest\nrandomForest 4.7-1.2\nType rfNews() to see new features/changes/bug fixes.\nLoading required package: nnet\nLoading required package: matrixStats\nLoading required package: quadprog\nLoading required package: ivmodel\nLoading required package: xtable\nLoading required package: ranger\n\nAttaching package: \u2018ranger\u2019\n\nThe following object is masked from \u2018package:randomForest\u2019:\n\n    importance\n\nLoading required package: caret\nLoading required package: ggplot2\n\nAttaching package: \u2018ggplot2\u2019\n\nThe following object is masked from \u2018package:randomForest\u2019:\n\n    margin\n\nLoading required package: lattice\nWarning message:\nIn lm.fit(x, y, offset = offset, singular.ok = singular.ok, ...) :\n extra argument \u2018weighs\u2019 will be disregarded \n"
+  }
+ ],
+ "files": [],
+ "entry_rule": "readme",
+ "entry_cwd": "/work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code",
+ "stata_only": false,
+ "pkg_install": {
+  "r_pkgs": [
+   "Hmisc",
+   "MASS",
+   "c060",
+   "car",
+   "caret",
+   "clubSandwich",
+   "cowplot",
+   "data.table",
+   "doParallel",
+   "dplyr",
+   "dummies",
+   "foreach",
+   "foreign",
+   "gbm",
+   "glmnet",
+   "grf",
+   "hdm",
+   "ivmodel",
+   "lettercase",
+   "lfe",
+   "matrixStats",
+   "mnormt",
+   "multcomp",
+   "nnet",
+   "quadprog",
+   "quantreg",
+   "randomForest",
+   "ranger",
+   "readstata13",
+   "rpart",
+   "sandwich",
+   "stargazer",
+   "stringr",
+   "xtable"
+  ],
+  "py_pkgs": [],
+  "failed": [
+   {
+    "package": "dummies",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018dummies\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "lettercase",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018lettercase\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   }
+  ]
+ },
+ "compat_shims": [
+  "setwd/chdir to a missing path is ignored"
+ ],
+ "hashseed": [
+  "0"
+ ],
+ "run_errors": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code0.R",
+   "pattern": "Error:",
+   "snippet": "Error:"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code0.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code1.R",
+   "pattern": "Error:",
+   "snippet": "Error:"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code1.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code1.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code1.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code1.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code1.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code1.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code1.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code1.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code1.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code1.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code1.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code1.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code1.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code1.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code1.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code1.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code1.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code1.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code1.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code1.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code1.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code1.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code1.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code1.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code1.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code1.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code1.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code1.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code1.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code1.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code1.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code1.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code1.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code1.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code1.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code1.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code1.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code1.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code1.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code1.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code1.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code1.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code1.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code1.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code1.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code1.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code1.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code1.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code2.R",
+   "pattern": "Error:",
+   "snippet": "Error:"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code2.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code2.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code2.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code2.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code2.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code2.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code2.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code2.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code2.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code2.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code2.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code2.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code2.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code2.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code2.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code2.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code2.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code2.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code2.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code2.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code2.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code2.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code2.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code2.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code2.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code2.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code2.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code2.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code2.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code2.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code2.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code2.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code2.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code2.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code2.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code3.R",
+   "pattern": "Error:",
+   "snippet": "Error:"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code3.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code3.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code3.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code3.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code3.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code3.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code3.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code3.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code3.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code3.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code3.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code3.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code3.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code3.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code3.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code3.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code3.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code3.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code3.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code3.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code3.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code3.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code3.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code3.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code3.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code3.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code3.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code3.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code3.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code3.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code3.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code3.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code3.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code3.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code3.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code3.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code3.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code3.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code3.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code3.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code4.R",
+   "pattern": "Error:",
+   "snippet": "Error:"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code4.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code4.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code4.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code4.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code4.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code4.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code4.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code4.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code4.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code4.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code4.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code4.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code4.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code4.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code4.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code4.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code4.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code4.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code4.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code4.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code4.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code4.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code4.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code4.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code4.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code4.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code4.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code4.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code4.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code4.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code4.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code4.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code4.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code4.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code4.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code4.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code4.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code4.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code4.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code4.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code4.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code5.R",
+   "pattern": "Error:",
+   "snippet": "Error:"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code5.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code5.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code5.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code5.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code5.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code5.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code5.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code5.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code5.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code5.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code5.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code5.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code5.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code5.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code5.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code5.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code5.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code5.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code5.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code5.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code5.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code5.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code5.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code5.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code5.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code5.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code5.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code5.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code5.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code5.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code5.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code5.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code5.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code5.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code5.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code5.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code5.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code5.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code5.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code5.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code5.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code5.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code5.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code5.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code5.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code5.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code5.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code6.R",
+   "pattern": "Error:",
+   "snippet": "Error:"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code6.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code6.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code6.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code6.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code6.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code6.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code6.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code6.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code6.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code6.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code6.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code6.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code6.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code6.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code6.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code6.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code6.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code6.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code6.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code6.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code6.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code6.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code6.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code6.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code6.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code6.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code6.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code6.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code6.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code6.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code6.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code6.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code6.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code6.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code6.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code6.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code6.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code6.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code6.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code6.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code6.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code6.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code6.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code6.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code6.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code6.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code7.R",
+   "pattern": "Error:",
+   "snippet": "Error:"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code7.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code7.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code7.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code7.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code7.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code7.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code7.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code7.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code7.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code7.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code7.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code7.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code7.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code7.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code7.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code7.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code7.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code7.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code7.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code7.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code7.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code7.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code7.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code7.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code7.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code7.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code7.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code7.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code7.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code7.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code7.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code7.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code7.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code7.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code7.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code7.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code7.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code7.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code7.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code7.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code7.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code7.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code7.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code7.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code7.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(node$con) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code7.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  }
+ ],
+ "not_regenerated": [
+  "Code/Desc Stat/Baseline_Village_updated_new_measures.csv",
+  "Code/Desc Stat/Tablet_Village.csv",
+  "Tables/Appendix-Table1.txt",
+  "Tables/Appendix-Table10.txt",
+  "Tables/Appendix-Table11.txt",
+  "Tables/Appendix-Table2.txt",
+  "Tables/Appendix-Table3.txt",
+  "Tables/Appendix-Table4.txt",
+  "Tables/Appendix-Table5.txt",
+  "Tables/Appendix-Table6.txt",
+  "Tables/Appendix-Table7.txt",
+  "Tables/Appendix-Table8.txt",
+  "Tables/Appendix-Table9.txt",
+  "Tables/Table2.txt",
+  "Tables/Table3.txt",
+  "Tables/Table4-1.txt",
+  "Tables/Table4-2.txt",
+  "Tables/Table5.txt",
+  "Tables/Table6.txt"
+ ],
+ "numbers_not_regenerated": 187127,
+ "numbers_unstable": 0,
+ "unstable_indices": [],
+ "deterministic": true,
+ "numbers_compared": 0,
+ "mismatches": 0,
+ "verdict": "not-runnable",
+ "why": "runs failed and produced nothing comparable",
+ "wall_seconds": 185,
+ "hygiene": {
+  "issues": [
+   {
+    "kind": "no_master_script",
+    "where": null,
+    "detail": "no recognised master or entry script"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "Code/figure3-OLS.R",
+    "detail": "/Users/vchern/Dropbox/Research/DML/DML_sorted_effects/Code/Figure4\")"
+   },
+   {
+    "kind": "no_lock_file",
+    "where": null,
+    "detail": "dependencies not declared (no renv.lock, requirements.txt, environment.yml, or Project.toml)"
+   },
+   {
+    "kind": "no_readme_versions",
+    "where": null,
+    "detail": "no README that names runtime or software versions"
+   }
+  ]
+ },
+ "env_repair": {
+  "rounds": 0,
+  "missing": {
+   "r": [],
+   "python": []
+  }
+ },
+ "infra_v4i": {
+  "mem_gb": "12",
+  "timeout": 7200,
+  "nproc_extra": 4000
+ },
+ "paper_target": {
+  "paper_source": "manifest",
+  "targets": 490,
+  "found": 11,
+  "coverage": 0.0224,
+  "chance_rate": 0.0216,
+  "p_value": 0.492
+ },
+ "infra_v4i2": {},
+ "infra_v4i3": {
+  "x5_cwd": {},
+  "x4_args": {},
+  "x1_substitutions": [],
+  "x1_tool_versions": {}
+ }
+}

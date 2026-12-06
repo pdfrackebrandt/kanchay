@@ -1,0 +1,20 @@
+{
+ "version": "code-v4infra",
+ "id": 22085713,
+ "title": "Stockups, Stockouts, and the Role for Strategic Reserves",
+ "paper_text": false,
+ "outcome": "partial",
+ "reason": "match share 0.9977",
+ "evidence": {
+  "code_check_verdict": "partial",
+  "numbers_compared_to_shipped": 1745,
+  "mismatches": 4,
+  "runs": 1,
+  "failed_runs": 0,
+  "paper_decimals_found": 0,
+  "paper_decimals_of": 1496,
+  "paper_match_min_p": 1.0,
+  "matches_paper": false
+ },
+ "seconds": 28
+}

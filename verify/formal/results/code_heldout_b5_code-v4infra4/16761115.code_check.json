@@ -1,0 +1,315 @@
+{
+ "sandbox": "bwrap: no network, no /work or /home, rlimits",
+ "languages": {
+  "R": 35
+ },
+ "entry": "R",
+ "readme_mentions_restricted_data": false,
+ "runs": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i4_b5/work_16761115/lbr-negotiation-JEEA && /work/repro/renv/bin/Rscript code/_clean-raw-data.R",
+   "rc": 1,
+   "tail": "[v4i4-Y4] skipped runtime install of installed: ggpubr\n\nggpubr installed\nInstalling package into \u2018/work/repro/infra_v4i/x2/r/2025-08-07\u2019\n(as \u2018lib\u2019 is unspecified)\nWarning in orig(pkgs, ...) :\n  'lib = \"/work/repro/infra_v4i/x2/r/2025-08-07\"' is not writable\nError in orig(pkgs, ...) : unable to install packages\nCalls: preamble ... p_install -> withCallingHandlers -> <Anonymous> -> orig\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in orig(pkgs, ...) : unable to install packages"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i4_b5/work_16761115/lbr-negotiation-JEEA && /work/repro/renv/bin/Rscript code/_preamble.R",
+   "rc": 0,
+   "tail": ""
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i4_b5/work_16761115/lbr-negotiation-JEEA && /work/repro/renv/bin/Rscript code/_estimators.R",
+   "rc": 0,
+   "tail": "    \u2714 readr     2.2.0\n\u2714 forcats   1.0.1     \u2714 stringr   1.6.0\n\u2714 lubridate 1.9.5     \u2714 tibble    3.3.1\n\u2714 purrr     1.2.0     \u2714 tidyr     1.3.2\n\u2500\u2500 Conflicts \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 tidyverse_conflicts() \u2500\u2500\n\u2716 dplyr::between()     masks data.table::between()\n\u2716 dplyr::filter()      masks stats::filter()\n\u2716 dplyr::first()       masks data.table::first()\n\u2716 lubridate::hour()    masks data.table::hour()\n\u2716 lubridate::isoweek() masks data.table::isoweek()\n\u2716 dplyr::lag()         masks stats::lag()\n\u2716 dplyr::last()        masks data.table::last()\n\u2716 lubridate::mday()    masks data.table::mday()\n\u2716 lubridate::minute()  masks data.table::minute()\n\u2716 lubridate::month()   masks data.table::month()\n\u2716 lubridate::quarter() masks data.table::quarter()\n\u2716 lubridate::second()  masks data.table::second()\n\u2716 purrr::transpose()   masks data.table::transpose()\n\u2716 lubridate::wday()    masks data.table::wday()\n\u2716 lubridate::week()    masks data.table::week()\n\u2716 lubridate::yday()    masks data.table::yday()\n\u2716 lubridate::year()    masks data.table::year()\n\u2139 Use the conflicted package (<http://conflicted.r-lib.org/>) to force all conflicts to become errors\nThis is lavaan 0.6-19\nlavaan is FREE software! Please report any bugs.\nThe current project used 'fixest' version 0.14.2, but the current version is\nonly 0.12.1. Maybe update the package?\nDuring startup - Warning messages:\n1: package \u2018ggpubr\u2019 in options(\"defaultPackages\") was not found \n2: package \u2018gt\u2019 in options(\"defaultPackages\") was not found \n"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i4_b5/work_16761115/lbr-negotiation-JEEA && /work/repro/renv/bin/Rscript code/table-1.R",
+   "rc": 1,
+   "tail": "\n\u2716 lubridate::isoweek() masks data.table::isoweek()\n\u2716 dplyr::lag()         masks stats::lag()\n\u2716 dplyr::last()        masks data.table::last()\n\u2716 lubridate::mday()    masks data.table::mday()\n\u2716 lubridate::minute()  masks data.table::minute()\n\u2716 lubridate::month()   masks data.table::month()\n\u2716 lubridate::quarter() masks data.table::quarter()\n\u2716 lubridate::second()  masks data.table::second()\n\u2716 purrr::transpose()   masks data.table::transpose()\n\u2716 lubridate::wday()    masks data.table::wday()\n\u2716 lubridate::week()    masks data.table::week()\n\u2716 lubridate::yday()    masks data.table::yday()\n\u2716 lubridate::year()    masks data.table::year()\n\u2139 Use the conflicted package (<http://conflicted.r-lib.org/>) to force all conflicts to become errors\nThis is lavaan 0.6-19\nlavaan is FREE software! Please report any bugs.\nThe current project used 'fixest' version 0.14.2, but the current version is\nonly 0.12.1. Maybe update the package?\nDuring startup - Warning messages:\n1: package \u2018ggpubr\u2019 in options(\"defaultPackages\") was not found \n2: package \u2018gt\u2019 in options(\"defaultPackages\") was not found \n[v4i4-Y4] skipped runtime install of installed: ggpubr\n\nggpubr installed\nInstalling package into \u2018/work/repro/infra_v4i/x2/r/2025-08-07\u2019\n(as \u2018lib\u2019 is unspecified)\nWarning in orig(pkgs, ...) :\n  'lib = \"/work/repro/infra_v4i/x2/r/2025-08-07\"' is not writable\nError in orig(pkgs, ...) : unable to install packages\nCalls: preamble ... p_install -> withCallingHandlers -> <Anonymous> -> orig\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in orig(pkgs, ...) : unable to install packages"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i4_b5/work_16761115/lbr-negotiation-JEEA && /work/repro/renv/bin/Rscript code/figure-2.R",
+   "rc": 1,
+   "tail": "\n\u2716 lubridate::isoweek() masks data.table::isoweek()\n\u2716 dplyr::lag()         masks stats::lag()\n\u2716 dplyr::last()        masks data.table::last()\n\u2716 lubridate::mday()    masks data.table::mday()\n\u2716 lubridate::minute()  masks data.table::minute()\n\u2716 lubridate::month()   masks data.table::month()\n\u2716 lubridate::quarter() masks data.table::quarter()\n\u2716 lubridate::second()  masks data.table::second()\n\u2716 purrr::transpose()   masks data.table::transpose()\n\u2716 lubridate::wday()    masks data.table::wday()\n\u2716 lubridate::week()    masks data.table::week()\n\u2716 lubridate::yday()    masks data.table::yday()\n\u2716 lubridate::year()    masks data.table::year()\n\u2139 Use the conflicted package (<http://conflicted.r-lib.org/>) to force all conflicts to become errors\nThis is lavaan 0.6-19\nlavaan is FREE software! Please report any bugs.\nThe current project used 'fixest' version 0.14.2, but the current version is\nonly 0.12.1. Maybe update the package?\nDuring startup - Warning messages:\n1: package \u2018ggpubr\u2019 in options(\"defaultPackages\") was not found \n2: package \u2018gt\u2019 in options(\"defaultPackages\") was not found \n[v4i4-Y4] skipped runtime install of installed: ggpubr\n\nggpubr installed\nInstalling package into \u2018/work/repro/infra_v4i/x2/r/2025-08-07\u2019\n(as \u2018lib\u2019 is unspecified)\nWarning in orig(pkgs, ...) :\n  'lib = \"/work/repro/infra_v4i/x2/r/2025-08-07\"' is not writable\nError in orig(pkgs, ...) : unable to install packages\nCalls: preamble ... p_install -> withCallingHandlers -> <Anonymous> -> orig\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in orig(pkgs, ...) : unable to install packages"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  }
+ ],
+ "files": [],
+ "entry_rule": "readme",
+ "entry_cwd": "/work/repro/formal_eval_work_v4i4_b5/work_16761115/lbr-negotiation-JEEA",
+ "stata_only": false,
+ "pkg_install": {
+  "r_pkgs": [
+   "broom",
+   "data.table",
+   "dplyr",
+   "estimatr",
+   "fastDummies",
+   "fixest",
+   "ggpubr",
+   "gt",
+   "haven",
+   "labelled",
+   "lavaan",
+   "lmtest",
+   "modelsummary",
+   "nFactors",
+   "pacman",
+   "polycor",
+   "psych",
+   "sandwich",
+   "sf",
+   "tidyverse",
+   "units",
+   "wildrwolf"
+  ],
+  "py_pkgs": [],
+  "failed": [
+   {
+    "package": "sf",
+    "lang": "R",
+    "tail": "onda-linux-gnu-cc\nchecking whether the compiler supports GNU C... yes\nchecking whether x86_64-conda-linux-gnu-cc accepts -g... yes\nchecking for x86_64-conda-linux-gnu-cc option to enable C11 features... none needed\nchecking for brew... no\nchecking for XML_ParserCreate in -lexpat... no\nchecking for udunits2.h... no\nchecking for udunits2/udunits2.h... no\nchecking for ut_read_xml in -ludunits2... no\n"
+   },
+   {
+    "package": "units",
+    "lang": "R",
+    "tail": "onda-linux-gnu-cc\nchecking whether the compiler supports GNU C... yes\nchecking whether x86_64-conda-linux-gnu-cc accepts -g... yes\nchecking for x86_64-conda-linux-gnu-cc option to enable C11 features... none needed\nchecking for brew... no\nchecking for XML_ParserCreate in -lexpat... no\nchecking for udunits2.h... no\nchecking for udunits2/udunits2.h... no\nchecking for ut_read_xml in -ludunits2... no\n"
+   },
+   {
+    "package": "wildrwolf",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018wildrwolf\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   }
+  ]
+ },
+ "compat_shims": [
+  "setwd/chdir to a missing path is ignored"
+ ],
+ "hashseed": [
+  "0"
+ ],
+ "run_errors": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i4_b5/work_16761115/lbr-negotiation-JEEA && /work/repro/renv/bin/Rscript code/_clean-raw-data.R",
+   "pattern": "Error in",
+   "snippet": "Error in orig(pkgs, ...) : unable to install packages"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i4_b5/work_16761115/lbr-negotiation-JEEA && /work/repro/renv/bin/Rscript code/_clean-raw-data.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i4_b5/work_16761115/lbr-negotiation-JEEA && /work/repro/renv/bin/Rscript code/table-1.R",
+   "pattern": "Error in",
+   "snippet": "Error in orig(pkgs, ...) : unable to install packages"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i4_b5/work_16761115/lbr-negotiation-JEEA && /work/repro/renv/bin/Rscript code/table-1.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i4_b5/work_16761115/lbr-negotiation-JEEA && /work/repro/renv/bin/Rscript code/figure-2.R",
+   "pattern": "Error in",
+   "snippet": "Error in orig(pkgs, ...) : unable to install packages"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i4_b5/work_16761115/lbr-negotiation-JEEA && /work/repro/renv/bin/Rscript code/figure-2.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  }
+ ],
+ "not_regenerated": [],
+ "numbers_not_regenerated": 0,
+ "numbers_unstable": 0,
+ "unstable_indices": [],
+ "deterministic": true,
+ "numbers_compared": 0,
+ "mismatches": 0,
+ "verdict": "not-runnable",
+ "why": "runs failed and produced nothing comparable",
+ "wall_seconds": 143,
+ "hygiene": {
+  "issues": [
+   {
+    "kind": "no_master_script",
+    "where": null,
+    "detail": "no recognised master or entry script"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "_compile-results/compile_files/libs/clipboard/clipboard.min.js",
+    "detail": "s://clipboardjs.com/"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "_compile-results/compile_files/libs/quarto-html/tippy.umd.min.js",
+    "detail": "p://www.w3.org/2000/svg\"><path d=\"M0 6s1.796-.013 4.67-3.615C5.851.9 6.93.006 8 0c1.07-.006 2.148.887 3.343 2.385C14.233 6.005 16 6 16 6H0z\"></svg>',F}));"
+   },
+   {
+    "kind": "no_lock_file",
+    "where": null,
+    "detail": "dependencies not declared (no renv.lock, requirements.txt, environment.yml, or Project.toml)"
+   }
+  ]
+ },
+ "env_repair": {
+  "rounds": 0,
+  "missing": {
+   "r": [],
+   "python": []
+  }
+ },
+ "infra_v4i": {
+  "mem_gb": "12",
+  "timeout": 7200,
+  "nproc_extra": 4000
+ },
+ "paper_target": {
+  "paper_source": null,
+  "targets": 0
+ },
+ "infra_v4i2": {
+  "remote_installs": {
+   "github": {
+    "s3alfisc/fwildclusterboot": {
+     "ref": "",
+     "installed": false,
+     "resolved": "",
+     "tail": "Warning message:\nIn i.p(...) :\n  installation of package \u2018/work/repro/infra_v4i/netbuild/RtmpPd1tCa/file228126d0f/fwildclusterboot_0.14.3.tar.gz\u2019 had non-zero exit status\n"
+    },
+    "s3alfisc/wildrwolf": {
+     "ref": "",
+     "installed": false,
+     "resolved": "",
+     "tail": "Warning message:\nIn i.p(...) :\n  installation of package \u2018/work/repro/infra_v4i/netbuild/Rtmp6XvjJX/file279ba9766/wildrwolf_0.7.0.tar.gz\u2019 had non-zero exit status\n"
+    }
+   },
+   "version": {}
+  }
+ },
+ "infra_v4i3": {
+  "x5_cwd": {},
+  "x4_args": {},
+  "x1_substitutions": [],
+  "x1_tool_versions": {},
+  "x2": {
+   "trigger": "failed scripts: 3",
+   "pinned": "",
+   "r": {
+    "date": "2025-08-07",
+    "lib": "/work/repro/infra_v4i/x2/r/2025-08-07",
+    "repo": "https://packagemanager.posit.co/cran/2025-08-07",
+    "tail": "r your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n2: In install.packages(c(\"broom\", \"data.table\", \"dplyr\", \"estimatr\",  :\n  installation of 15 packages failed:\n  \u2018nloptr\u2019, \u2018V8\u2019, \u2018haven\u2019, \u2018units\u2019, \u2018juicyjuice\u2019, \u2018s2\u2019, \u2018labelled\u2019, \u2018lme4\u2019, \u2018tidyverse\u2019, \u2018pbkrtest\u2019, \u2018gt\u2019, \u2018sf\u2019, \u2018car\u2019, \u2018rstatix\u2019, \u2018ggpubr\u2019\n",
+    "installed": [
+     "Deriv",
+     "GPArotation",
+     "KernSmooth",
+     "Matrix",
+     "MatrixModels",
+     "RcppEigen",
+     "SparseM",
+     "abind",
+     "admisc",
+     "bigD",
+     "bitops",
+     "boot",
+     "broom",
+     "carData",
+     "class",
+     "classInt",
+     "commonmark",
+     "corrplot",
+     "cowplot",
+     "data.table",
+     "doBy",
+     "dplyr",
+     "e1071",
+     "estimatr",
+     "fastDummies",
+     "fixest",
+     "ggrepel",
+     "ggsci",
+     "ggsignif",
+     "gridExtra",
+     "htmlwidgets",
+     "lavaan",
+     "litedown",
+     "lmtest",
+     "markdown",
+     "mgcv",
+     "microbenchmark",
+     "minqa",
+     "mnormt",
+     "modelsummary",
+     "mvtnorm",
+     "nFactors",
+     "nnet",
+     "pacman",
+     "pbivnorm",
+     "polycor",
+     "polynom",
+     "proxy",
+     "psych",
+     "quadprog",
+     "quantreg",
+     "reactR",
+     "reactable",
+     "reformulas",
+     "remotes",
+     "sandwich",
+     "survival",
+     "wk"
+    ],
+    "missing": [
+     "tidyverse",
+     "labelled",
+     "units",
+     "haven",
+     "gt",
+     "ggpubr",
+     "sf",
+     "wildrwolf"
+    ]
+   },
+   "date": "2025-08-07",
+   "applied": true,
+   "default_verdict": "not-runnable"
+  }
+ },
+ "infra_v4i4": {
+  "y1_y4_events": [
+   "[v4i4-Y4] skipped runtime install of installed: ggpubr"
+  ],
+  "y3_rdata_files_compared": []
+ }
+}

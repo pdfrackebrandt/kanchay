@@ -1,0 +1,50 @@
+{
+ "20801242": {
+  "source": "manifest",
+  "note": "paper text already in the frozen manifest data"
+ },
+ "19866751": {
+  "source": "manifest",
+  "note": "paper text already in the frozen manifest data"
+ },
+ "19614763": {
+  "title": "Information Design in Common Value Auction with Moral Hazard: Application to OCS Leasing Auctions",
+  "tried": [
+   "https://doi.org/10.3982/ecta21839"
+  ]
+ },
+ "19568729": {
+  "source": "manifest",
+  "note": "paper text already in the frozen manifest data"
+ },
+ "19023733": {
+  "source": "manifest",
+  "note": "paper text already in the frozen manifest data"
+ },
+ "18589897": {
+  "source": "manifest",
+  "note": "paper text already in the frozen manifest data"
+ },
+ "17835777": {
+  "source": "manifest",
+  "note": "paper text already in the frozen manifest data"
+ },
+ "17552893": {
+  "source": "manifest",
+  "note": "paper text already in the frozen manifest data"
+ },
+ "16754824": {
+  "source": "manifest",
+  "note": "paper text already in the frozen manifest data"
+ },
+ "16364650": {
+  "title": "Competing Platforms and Transport Equilibrium\".",
+  "tried": [
+   "https://www.econometricsociety.org/publications/econometrica/2025/11/01/Competing-Platforms-and-Transport-Equilibrium/supp/21773SUPP.pdf"
+  ],
+  "source": "openalex:https://openalex.org/W7105856384",
+  "source_title": "Competing Platforms and Transport Equilibrium",
+  "pdf_url": "https://www.econometricsociety.org/publications/econometrica/2025/11/01/Competing-Platforms-and-Transport-Equilibrium/supp/21773SUPP.pdf",
+  "sha256": "b97374f75590eec539bde76a1d34c874cb27df90946e686ac68673d3ca0684c2"
+ }
+}

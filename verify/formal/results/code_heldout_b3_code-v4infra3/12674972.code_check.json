@@ -1,0 +1,192 @@
+{
+ "sandbox": "bwrap: no network, no /work or /home, rlimits",
+ "languages": {
+  "Python": 3
+ },
+ "entry": "python",
+ "readme_mentions_restricted_data": false,
+ "runs": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_12674972/replication && /work/repro/pyenv/bin/python adjustment_replication.py '[cores]'",
+   "rc": 1,
+   "tail": "Traceback (most recent call last):\n  File \"/work/repro/formal_eval_work_v4i3_b3/work_12674972/replication/adjustment_replication.py\", line 2, in <module>\n    from adjustment import *\n  File \"/work/repro/formal_eval_work_v4i3_b3/work_12674972/replication/adjustment.py\", line 26, in <module>\n    from sklearn.utils.fixes import loguniform\nImportError: cannot import name 'loguniform' from 'sklearn.utils.fixes' (/run/verify-ro/6f5a32349e0a/sklearn/utils/fixes.py)\n",
+   "run_errors": [
+    {
+     "pattern": "Traceback (most recent call last)",
+     "snippet": "Traceback (most recent call last):"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_12674972/replication && /work/repro/pyenv/bin/python adjustment_replication.py 24",
+   "rc": 1,
+   "tail": "Traceback (most recent call last):\n  File \"/work/repro/formal_eval_work_v4i3_b3/work_12674972/replication/adjustment_replication.py\", line 2, in <module>\n    from adjustment import *\n  File \"/work/repro/formal_eval_work_v4i3_b3/work_12674972/replication/adjustment.py\", line 26, in <module>\n    from sklearn.utils.fixes import loguniform\nImportError: cannot import name 'loguniform' from 'sklearn.utils.fixes' (/run/verify-ro/6f5a32349e0a/sklearn/utils/fixes.py)\n",
+   "run_errors": [
+    {
+     "pattern": "Traceback (most recent call last)",
+     "snippet": "Traceback (most recent call last):"
+    }
+   ]
+  }
+ ],
+ "files": [],
+ "entry_rule": "readme",
+ "entry_cwd": "/work/repro/formal_eval_work_v4i3_b3/work_12674972/replication",
+ "stata_only": false,
+ "pkg_install": {
+  "r_pkgs": [],
+  "py_pkgs": [
+   "adjustment",
+   "adjustment_experiments",
+   "et-xmlfile",
+   "joblib",
+   "networkx",
+   "numpy",
+   "openpyxl",
+   "packaging",
+   "pandas",
+   "patsy",
+   "pip",
+   "python-dateutil",
+   "pytz",
+   "scikit-learn",
+   "scipy",
+   "setuptools",
+   "six",
+   "sklearn",
+   "statsmodels",
+   "threadpoolctl",
+   "wheel"
+  ],
+  "failed": [
+   {
+    "package": "adjustment",
+    "lang": "python",
+    "tail": "ERROR: Could not find a version that satisfies the requirement adjustment (from versions: none)\nERROR: No matching distribution found for adjustment\n"
+   },
+   {
+    "package": "adjustment_experiments",
+    "lang": "python",
+    "tail": "ERROR: Could not find a version that satisfies the requirement adjustment_experiments (from versions: none)\nERROR: No matching distribution found for adjustment_experiments\n"
+   }
+  ]
+ },
+ "compat_shims": [
+  "random.sample(set) restored as in Python <= 3.10 (tuple(set)); set-order-dependent results may still differ",
+  "setwd/chdir to a missing path is ignored"
+ ],
+ "hashseed": [
+  "0"
+ ],
+ "run_errors": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_12674972/replication && /work/repro/pyenv/bin/python adjustment_replication.py '[cores]'",
+   "pattern": "Traceback (most recent call last)",
+   "snippet": "Traceback (most recent call last):"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_12674972/replication && /work/repro/pyenv/bin/python adjustment_replication.py 24",
+   "pattern": "Traceback (most recent call last)",
+   "snippet": "Traceback (most recent call last):"
+  }
+ ],
+ "not_regenerated": [
+  "requirements.txt"
+ ],
+ "numbers_not_regenerated": 33,
+ "numbers_unstable": 0,
+ "unstable_indices": [],
+ "deterministic": true,
+ "numbers_compared": 0,
+ "mismatches": 0,
+ "verdict": "not-runnable",
+ "why": "runs failed and produced nothing comparable",
+ "wall_seconds": 32,
+ "hygiene": {
+  "issues": [
+   {
+    "kind": "no_master_script",
+    "where": null,
+    "detail": "no recognised master or entry script"
+   },
+   {
+    "kind": "no_readme_versions",
+    "where": null,
+    "detail": "no README that names runtime or software versions"
+   }
+  ]
+ },
+ "env_repair": {
+  "rounds": 0,
+  "missing": {
+   "r": [],
+   "python": []
+  }
+ },
+ "infra_v4i": {
+  "mem_gb": "12",
+  "timeout": 7200,
+  "nproc_extra": 4000,
+  "pins": {
+   "pinned": {
+    "et-xmlfile": "1.1.0",
+    "joblib": "1.2.0",
+    "networkx": "3.1",
+    "numpy": "1.24.0",
+    "openpyxl": "3.1.2",
+    "packaging": "23.1",
+    "pandas": "1.5.2",
+    "patsy": "0.5.3",
+    "pip": "23.1.2",
+    "python-dateutil": "2.8.2",
+    "pytz": "2023.3",
+    "scikit-learn": "1.2.2",
+    "scipy": "1.9.3",
+    "setuptools": "67.7.2",
+    "six": "1.16.0",
+    "statsmodels": "0.13.5",
+    "threadpoolctl": "3.1.0",
+    "wheel": "0.40.0"
+   },
+   "differs": {
+    "networkx": "3.1",
+    "numpy": "1.24.0",
+    "pandas": "1.5.2",
+    "scikit-learn": "1.2.2",
+    "scipy": "1.9.3",
+    "statsmodels": "0.13.5"
+   },
+   "dir": "/work/repro/infra_v4i/pins/e5362ba54ae20f8d",
+   "failed": "\", {\"config_settings\": config_settings}\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"/work/repro/pyenv/lib/python3.13/site-packages/pip/_vendor/pyproject_hooks/_impl.py\", line 402, in _call_hook\n    raise BackendUnavailable(\n    ...<4 lines>...\n    )\npip._vendor.pyproject_hooks._impl.BackendUnavailable: Cannot import 'setuptools.build_meta'\n"
+  }
+ },
+ "paper_target": {
+  "paper_source": "manifest",
+  "targets": 5,
+  "found": 0,
+  "coverage": 0.0,
+  "chance_rate": 0.0,
+  "p_value": 1.0
+ },
+ "infra_v4i2": {},
+ "infra_v4i3": {
+  "x5_cwd": {},
+  "x4_args": {
+   "adjustment_replication.py": [
+    [
+     "[cores]"
+    ],
+    [
+     "24"
+    ]
+   ]
+  },
+  "x1_substitutions": [],
+  "x1_tool_versions": {},
+  "x2": {
+   "trigger": "failed scripts: 2",
+   "pinned": "requirements.txt",
+   "applied": false
+  }
+ }
+}

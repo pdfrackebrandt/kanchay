@@ -1,0 +1,79 @@
+{
+ "coef": [
+  -1.426356,
+  0.06563,
+  0.606354
+ ],
+ "features": "intercept, ln n, -log10 p",
+ "bench": {
+  "n": 39,
+  "replicated": 24,
+  "source": "sibling-project replication benchmark (not released) (39 claims)",
+  "rows": [
+   {
+    "name": "0.5 (no information)",
+    "brier": 0.25,
+    "brier_ci": [
+     0.25,
+     0.25
+    ],
+    "auroc": 0.5,
+    "vs_0.5": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   {
+    "name": "stats only: LOO logistic on log n, -log10 p (no LLM)",
+    "brier": 0.2232,
+    "brier_ci": [
+     0.173,
+     0.284
+    ],
+    "auroc": 0.642,
+    "vs_0.5": {
+     "delta": -0.0268,
+     "ci": [
+      -0.0807,
+      0.031
+     ]
+    }
+   },
+   {
+    "name": "ensemble LOO Platt",
+    "brier": 0.2464,
+    "brier_ci": [
+     0.204,
+     0.291
+    ],
+    "auroc": 0.367,
+    "vs_0.5": {
+     "delta": -0.0036,
+     "ci": [
+      -0.0448,
+      0.0427
+     ]
+    }
+   },
+   {
+    "name": "prediction market (humans)",
+    "brier": 0.1731,
+    "brier_ci": [
+     0.116,
+     0.239
+    ],
+    "auroc": 0.828,
+    "vs_0.5": {
+     "delta": -0.0769,
+     "ci": [
+      -0.1356,
+      -0.0124
+     ]
+    }
+   }
+  ]
+ }
+}

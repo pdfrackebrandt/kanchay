@@ -1,0 +1,149 @@
+{
+ "sandbox": "bwrap: no network, no /work or /home, rlimits",
+ "languages": {
+  "Python": 9
+ },
+ "entry": "python",
+ "readme_mentions_restricted_data": false,
+ "runs": [
+  {
+   "cmd": "cd '/work/repro/formal_eval_work_v4i3_b3/work_8423395/Replication package' && /work/repro/pyenv/bin/python programs/data_prep.py",
+   "rc": 1,
+   "tail": "Basque study...\nTraceback (most recent call last):\n  File \"/work/repro/formal_eval_work_v4i3_b3/work_8423395/Replication package/programs/data_prep.py\", line 17, in <module>\n    result = pyreadr.read_r('../data/raw/basque.RData')\n  File \"/run/verify-ro/6f5a32349e0a/pyreadr/pyreadr.py\", line 96, in read_r\n    _parse(parser, path)\n    ~~~~~~^^^^^^^^^^^^^^\n  File \"/run/verify-ro/6f5a32349e0a/pyreadr/pyreadr.py\", line 39, in _parse\n    raise PyreadrError(\"File {0} does not exist!\".format(filename_bytes))\npyreadr.custom_errors.PyreadrError: File b'../data/raw/basque.RData' does not exist!\n",
+   "run_errors": [
+    {
+     "pattern": "Traceback (most recent call last)",
+     "snippet": "Traceback (most recent call last):"
+    }
+   ]
+  },
+  {
+   "cmd": "cd '/work/repro/formal_eval_work_v4i3_b3/work_8423395/Replication package' && /work/repro/pyenv/bin/python programs/teasers.py",
+   "rc": 0,
+   "tail": "**********************************\nLoading basque data...\n\ndata configuration: (16, 15)\nols rank: 15\n\nComputing...\nComputing completed!\n\nPlotting estimation results...\nPlotting confidence intervals...\nDone!\n\n"
+  },
+  {
+   "cmd": "cd '/work/repro/formal_eval_work_v4i3_b3/work_8423395/Replication package' && /work/repro/pyenv/bin/python programs/simulations.py",
+   "rc": 0,
+   "tail": "**********************************\nLoading basque data...\n\nspectral rank: 2\ndata configuration: (16, 15)\nComputing...\nComputing completed!\n\nPrinting coverage results...\nDone!\n\n**********************************\nLoading california data...\n\nspectral rank: 3\ndata configuration: (38, 18)\nComputing...\nComputing completed!\n\nPrinting coverage results...\nDone!\n\n**********************************\nLoading germany data...\n\nspectral rank: 2\ndata configuration: (16, 30)\nComputing...\nComputing completed!\n\nPrinting coverage results...\nDone!\n\n"
+  },
+  {
+   "cmd": "cd '/work/repro/formal_eval_work_v4i3_b3/work_8423395/Replication package' && /work/repro/pyenv/bin/python programs/empirics.py",
+   "rc": 0,
+   "tail": "**********************************\nLoading basque data...\n\ndata configuration: (16, 15)\nols rank: 15\n\nComputing...\nComputing completed!\n\nPlotting estimation results...\nPlotting confidence intervals...\nDone!\n\n**********************************\nLoading california data...\n\ndata configuration: (38, 18)\nols rank: 18\n\nComputing...\nComputing completed!\n\nPlotting estimation results...\nPlotting confidence intervals...\nDone!\n\n**********************************\nLoading germany data...\n\ndata configuration: (16, 30)\nols rank: 16\n\nComputing...\nComputing completed!\n\nPlotting estimation results...\nPlotting confidence intervals...\nDone!\n\n"
+  },
+  {
+   "cmd": "cd '/work/repro/formal_eval_work_v4i3_b3/work_8423395/Replication package' && /work/repro/pyenv/bin/python programs/appendixA.py",
+   "rc": 0,
+   "tail": "**********************************\nLoading basque data...\n\ndata configuration: (16, 15)\nols rank: 15\n\nComputing...\nComputing completed!\n\nPlotting confidence intervals...\nDone!\n\n**********************************\nLoading california data...\n\ndata configuration: (38, 18)\nols rank: 18\n\nComputing...\nComputing completed!\n\nPlotting confidence intervals...\nDone!\n\n**********************************\nLoading germany data...\n\ndata configuration: (16, 30)\nols rank: 16\n\nComputing...\nComputing completed!\n\nPlotting confidence intervals...\nDone!\n\n"
+  },
+  {
+   "cmd": "cd '/work/repro/formal_eval_work_v4i3_b3/work_8423395/Replication package' && /work/repro/pyenv/bin/python programs/appendixB.py",
+   "rc": 0,
+   "tail": "**********************************\nLoading basque data...\n\ndata configuration: (16, 15)\npcr rank: 2\n\nComputing...\nComputing completed!\n\nPlotting confidence intervals...\nDone!\n\n**********************************\nLoading california data...\n\ndata configuration: (38, 18)\npcr rank: 3\n\nComputing...\nComputing completed!\n\nPlotting confidence intervals...\nDone!\n\n**********************************\nLoading germany data...\n\ndata configuration: (16, 30)\npcr rank: 2\n\nComputing...\nComputing completed!\n\nPlotting confidence intervals...\nDone!\n\n"
+  }
+ ],
+ "files": [],
+ "entry_rule": "readme",
+ "entry_cwd": "/work/repro/formal_eval_work_v4i3_b3/work_8423395/Replication package",
+ "stata_only": false,
+ "pkg_install": {
+  "r_pkgs": [],
+  "py_pkgs": [
+   "matplotlib",
+   "numpy",
+   "pandas",
+   "pyreadr",
+   "rank",
+   "regr",
+   "scikit-learn",
+   "scipy",
+   "seaborn",
+   "sklearn",
+   "toolz",
+   "var"
+  ],
+  "failed": [
+   {
+    "package": "regr",
+    "lang": "python",
+    "tail": "ERROR: Could not find a version that satisfies the requirement regr (from versions: none)\nERROR: No matching distribution found for regr\n"
+   }
+  ]
+ },
+ "compat_shims": [
+  "random.sample(set) restored as in Python <= 3.10 (tuple(set)); set-order-dependent results may still differ",
+  "setwd/chdir to a missing path is ignored"
+ ],
+ "hashseed": [
+  "0"
+ ],
+ "run_errors": [
+  {
+   "cmd": "cd '/work/repro/formal_eval_work_v4i3_b3/work_8423395/Replication package' && /work/repro/pyenv/bin/python programs/data_prep.py",
+   "pattern": "Traceback (most recent call last)",
+   "snippet": "Traceback (most recent call last):"
+  }
+ ],
+ "not_regenerated": [
+  "output/simulations/basque_coverage.txt",
+  "output/simulations/california_coverage.txt",
+  "output/simulations/germany_coverage.txt",
+  "requirements.txt"
+ ],
+ "numbers_not_regenerated": 54,
+ "numbers_unstable": 0,
+ "unstable_indices": [],
+ "deterministic": true,
+ "numbers_compared": 0,
+ "mismatches": 0,
+ "verdict": "not-runnable",
+ "why": "runs failed and produced nothing comparable",
+ "wall_seconds": 57,
+ "hygiene": {
+  "issues": [
+   {
+    "kind": "no_master_script",
+    "where": null,
+    "detail": "no recognised master or entry script"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "programs/rank.py",
+    "detail": "s://arxiv.org/pdf/1305.5870.pdf"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "programs/regr.py",
+    "detail": "s://matheusfacure.github.io/python-causality-handbook/15-Synthetic-Control.html"
+   }
+  ]
+ },
+ "env_repair": {
+  "rounds": 0,
+  "missing": {
+   "r": [],
+   "python": []
+  }
+ },
+ "infra_v4i": {
+  "mem_gb": "12",
+  "timeout": 7200,
+  "nproc_extra": 4000
+ },
+ "paper_target": {
+  "paper_source": "manifest",
+  "targets": 0,
+  "found": 0,
+  "coverage": 0.0,
+  "chance_rate": 0.0,
+  "p_value": 1.0
+ },
+ "infra_v4i2": {},
+ "infra_v4i3": {
+  "x5_cwd": {},
+  "x4_args": {},
+  "x1_substitutions": [],
+  "x1_tool_versions": {}
+ }
+}

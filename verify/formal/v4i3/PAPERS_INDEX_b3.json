@@ -1,0 +1,150 @@
+{
+ "15597345": {
+  "title": "Testing Mean Stationarity of Intraday Volatility Curves",
+  "tried": [
+   "https://www.econometricsociety.org/publications/quantitative-economics/2025/07/01/Testing-Mean-Stationarity-of-Intraday-Volatility-Curves/supp/QE2644SUPP.pdf"
+  ],
+  "source": "openalex:https://openalex.org/W4412917118",
+  "source_title": "Testing mean stationarity of intraday volatility curves",
+  "pdf_url": "https://www.econometricsociety.org/publications/quantitative-economics/2025/07/01/Testing-Mean-Stationarity-of-Intraday-Volatility-Curves/supp/QE2644SUPP.pdf",
+  "sha256": "1bbdde4cedaa401b76fdc4a920544ce9678d9594896f53c66994bf6973a9783a"
+ },
+ "15171317": {
+  "title": "Gaussian Transforms Modeling and the Estimation of Distributional Regression Functions\".",
+  "tried": [
+   "https://www.econometricsociety.org/publications/econometrica/2025/09/01/Gaussian-Transforms-Modeling-and-the-Estimation-of-Distributional-Regression-Functions/supp/19153SUPP.pdf"
+  ],
+  "source": "openalex:https://openalex.org/W3123605147",
+  "source_title": "Gaussian Transforms Modeling and the Estimation of Distributional Regression Functions",
+  "pdf_url": "https://www.econometricsociety.org/publications/econometrica/2025/09/01/Gaussian-Transforms-Modeling-and-the-Estimation-of-Distributional-Regression-Functions/supp/19153SUPP.pdf",
+  "sha256": "dfea2e1989cb3b000a4ada0cc0cdb2fa6a9bee6a87a17344af3291116b8f964a"
+ },
+ "15042114": {
+  "title": "Adaptive maximization of social welfare",
+  "tried": [
+   "https://www.econometricsociety.org/publications/econometrica/2025/05/01/Adaptive-Maximization-of-Social-Welfare/supp/22351SUPP.pdf"
+  ],
+  "source": "openalex:https://openalex.org/W4410940431",
+  "source_title": "Adaptive Maximization of Social Welfare",
+  "pdf_url": "https://www.econometricsociety.org/publications/econometrica/2025/05/01/Adaptive-Maximization-of-Social-Welfare/supp/22351SUPP.pdf",
+  "sha256": "63439364a1f9edbfd0a09c537a201b9c608cf513ee11905839e619161b090d85"
+ },
+ "14946864": {
+  "title": "Reply to: Comments on \"Fisher- Schultz Lecture: Generic Machine Learning Inference on Heterogenous Treatment Effects in Randomized Experiments, with an Application to Immunization in India",
+  "tried": [
+   "https://dspace.mit.edu/bitstream/1721.1/162900/2/Econometrica%20-%202025%20-%20Chernozhukov%20-%20Reply%20to%20%20Comments%20on%20%20Fisher%20Schultz%20Lecture%20%20Generic%20Machine%20Learning%20Inference%20on.pdf",
+   "https://doi.org/10.3982/ecta23706"
+  ]
+ },
+ "14040733": {
+  "source": "manifest",
+  "note": "paper text already in the frozen manifest data"
+ },
+ "14009344": {
+  "source": "manifest",
+  "note": "paper text already in the frozen manifest data"
+ },
+ "13350919": {
+  "title": "Fisher-Schultz Lecture: Contracting over Pharmaceutical Formularies and Rebates",
+  "tried": []
+ },
+ "13323460": {
+  "source": "manifest",
+  "note": "paper text already in the frozen manifest data"
+ },
+ "12811612": {
+  "source": "manifest",
+  "note": "paper text already in the frozen manifest data"
+ },
+ "12789158": {
+  "title": "Replication files for \"Comment on 'Generic machine learning inference on heterogeneous treatment effects in randomized experiments",
+  "tried": []
+ },
+ "12674972": {
+  "source": "manifest",
+  "note": "paper text already in the frozen manifest data"
+ },
+ "12637091": {
+  "source": "manifest",
+  "note": "paper text already in the frozen manifest data"
+ },
+ "11392582": {
+  "title": "Selecting the Most Effective Nudge: Evidence from a Large-Scale Experiment on Immunization",
+  "tried": [
+   "https://doi.org/10.3386/w28726",
+   "http://arxiv.org/pdf/2104.09645",
+   "https://arxiv.org/pdf/2104.09645"
+  ],
+  "source": "openalex:https://openalex.org/W3170338703",
+  "source_title": "Selecting the Most Effective Nudge: Evidence From a Large‐Scale Experiment on Immunization",
+  "pdf_url": "https://arxiv.org/pdf/2104.09645",
+  "sha256": "d3aa497cec2297e7569d9bb34b5c4ab9f0fccb1a494a778a477c9770d2e46851"
+ },
+ "10957107": {
+  "source": "manifest",
+  "note": "paper text already in the frozen manifest data"
+ },
+ "10871241": {
+  "source": "manifest",
+  "note": "paper text already in the frozen manifest data"
+ },
+ "10724847": {
+  "source": "manifest",
+  "note": "paper text already in the frozen manifest data"
+ },
+ "10601297": {
+  "source": "manifest",
+  "note": "paper text already in the frozen manifest data"
+ },
+ "8423395": {
+  "source": "manifest",
+  "note": "paper text already in the frozen manifest data"
+ },
+ "8336416": {
+  "source": "manifest",
+  "note": "paper text already in the frozen manifest data"
+ },
+ "8322609": {
+  "source": "manifest",
+  "note": "paper text already in the frozen manifest data"
+ },
+ "24359237": {
+  "source": "manifest",
+  "note": "paper text already in the frozen manifest data"
+ },
+ "22959748": {
+  "title": "Clustering for Multi-Dimensional Heterogeneity with an Application to Production Function Estimation",
+  "tried": [
+   "https://economics.sas.upenn.edu/system/files/working-papers/23-0016%20PIER%20Paper%20Submission.pdf"
+  ]
+ },
+ "21539794": {
+  "title": "Improved Bayes Risk Can Yield Reduced Collective Accuracy Under Competition",
+  "tried": []
+ },
+ "18967487": {
+  "source": "manifest",
+  "note": "paper text already in the frozen manifest data"
+ },
+ "17074824": {
+  "title": "Choosing Who Chooses: Selection-Driven Targeting in Energy Rebate Programs",
+  "tried": [
+   "https://doi.org/10.2139/ssrn.4221194",
+   "https://www.rieti.go.jp/jp/publications/dp/23e011.pdf"
+  ],
+  "source": "openalex:https://openalex.org/W4296434492",
+  "source_title": "Choosing Who Chooses: Selection-Driven Targeting in Energy Rebate Programs",
+  "pdf_url": "https://www.rieti.go.jp/jp/publications/dp/23e011.pdf",
+  "sha256": "9a3aa1a63f2bc405f2a4227929ed6b078fb951808db5d861e8cd1a80d6e2ff62"
+ },
+ "16963156": {
+  "source": "manifest",
+  "note": "paper text already in the frozen manifest data"
+ },
+ "15851727": {
+  "title": "Extreme Value Theory with Heterogeneous Agents",
+  "tried": [
+   "https://doi.org/10.3982/ecta22276"
+  ]
+ }
+}

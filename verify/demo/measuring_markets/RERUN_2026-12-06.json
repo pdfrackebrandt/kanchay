@@ -1,0 +1,12 @@
+{
+ "date": "2026-12-06",
+ "what": "rerun of the Network Goods package (Zenodo 10.5281/zenodo.21419250) from this tree with verify/run.sh, maths and AI opinion skipped",
+ "verdict": "reproduced",
+ "tier": "reproduced",
+ "numbers_compared": 492,
+ "mismatches": 0,
+ "package_wall_seconds": 54,
+ "metamorphic": "skipped",
+ "files_compared": 19,
+ "note": "development package, not held-out"
+}

@@ -1,0 +1,87 @@
+{
+ "sandbox": "bwrap: no network, no /work or /home, rlimits",
+ "languages": {
+  "Python": 1
+ },
+ "entry": "python",
+ "readme_mentions_restricted_data": false,
+ "runs": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_15851727 && /work/repro/pyenv/bin/python Figures.py",
+   "rc": 0,
+   "tail": "/work/repro/formal_eval_work_v4i3_b3/work_15851727/Figures.py:74: SyntaxWarning: invalid escape sequence '\\g'\n  plt.ylabel('pdf $h_{\\gamma, \\mathbb{P}}(x)$', fontsize = label_size, labelpad=15)\n/work/repro/formal_eval_work_v4i3_b3/work_15851727/Figures.py:97: SyntaxWarning: invalid escape sequence '\\g'\n  plt.ylabel('pdf $h_{\\gamma, \\mathbb{P}}(x)$', fontsize = label_size, labelpad=15)\n"
+  }
+ ],
+ "files": [],
+ "entry_rule": "readme",
+ "entry_cwd": "/work/repro/formal_eval_work_v4i3_b3/work_15851727",
+ "stata_only": false,
+ "pkg_install": {
+  "r_pkgs": [],
+  "py_pkgs": [
+   "matplotlib",
+   "numpy",
+   "scipy"
+  ],
+  "failed": []
+ },
+ "compat_shims": [
+  "random.sample(set) restored as in Python <= 3.10 (tuple(set)); set-order-dependent results may still differ",
+  "setwd/chdir to a missing path is ignored"
+ ],
+ "hashseed": [
+  "0"
+ ],
+ "not_regenerated": [],
+ "numbers_not_regenerated": 0,
+ "numbers_unstable": 0,
+ "unstable_indices": [],
+ "deterministic": true,
+ "numbers_compared": 0,
+ "mismatches": 0,
+ "verdict": "partial",
+ "why": "no shipped outputs to compare against",
+ "wall_seconds": 5,
+ "hygiene": {
+  "issues": [
+   {
+    "kind": "no_master_script",
+    "where": null,
+    "detail": "no recognised master or entry script"
+   },
+   {
+    "kind": "no_lock_file",
+    "where": null,
+    "detail": "dependencies not declared (no renv.lock, requirements.txt, environment.yml, or Project.toml)"
+   },
+   {
+    "kind": "no_readme_versions",
+    "where": null,
+    "detail": "no README that names runtime or software versions"
+   }
+  ]
+ },
+ "env_repair": {
+  "rounds": 0,
+  "missing": {
+   "r": [],
+   "python": []
+  }
+ },
+ "infra_v4i": {
+  "mem_gb": "12",
+  "timeout": 7200,
+  "nproc_extra": 4000
+ },
+ "paper_target": {
+  "paper_source": null,
+  "targets": 0
+ },
+ "infra_v4i2": {},
+ "infra_v4i3": {
+  "x5_cwd": {},
+  "x4_args": {},
+  "x1_substitutions": [],
+  "x1_tool_versions": {}
+ }
+}

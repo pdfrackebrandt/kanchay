@@ -1,0 +1,6 @@
+.git
+.venv
+quickstart_out
+verify_out
+__pycache__
+verify/formal/results

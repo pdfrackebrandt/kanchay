@@ -1,0 +1,2437 @@
+{
+ "label": "INTERIM",
+ "lean": {
+  "v1_b1": {
+   "papers_scored": 12,
+   "papers_pending": [],
+   "claims_scored": 54,
+   "claims_in_scored_papers": 54,
+   "claims_in_set": 54,
+   "coverage_attempted_of_scored": "54/54",
+   "outcomes": {
+    "proved": {
+     "n": 0,
+     "wilson95": [
+      0.0,
+      0.066
+     ],
+     "paper_cluster95": [
+      0.0,
+      0.0
+     ]
+    },
+    "disproved": {
+     "n": 0,
+     "wilson95": [
+      0.0,
+      0.066
+     ],
+     "paper_cluster95": [
+      0.0,
+      0.0
+     ]
+    },
+    "could-not-prove": {
+     "n": 0,
+     "wilson95": [
+      0.0,
+      0.066
+     ],
+     "paper_cluster95": [
+      0.0,
+      0.0
+     ]
+    },
+    "could-not-state": {
+     "n": 54,
+     "wilson95": [
+      0.934,
+      1.0
+     ],
+     "paper_cluster95": [
+      1.0,
+      1.0
+     ]
+    }
+   },
+   "faithful_statements": {
+    "n": 0,
+    "of_claims": 54,
+    "wilson95": [
+     0.0,
+     0.066
+    ]
+   },
+   "funnel": {
+    "claims": 54,
+    "statement_elaborated": 23,
+    "vacuous": 7,
+    "judged_unfaithful": 16,
+    "faithful": 0
+   },
+   "proofs_rejected_unfaithful": 13,
+   "disproofs_rejected_unfaithful": 1,
+   "could_not_state_reasons": {
+    "did not elaborate": 31,
+    "vacuous": 7,
+    "judged unfaithful": 16
+   },
+   "infra_reruns": 1
+  },
+  "v2_b1": {
+   "papers_scored": 12,
+   "papers_pending": [],
+   "claims_scored": 54,
+   "claims_in_scored_papers": 54,
+   "claims_in_set": 54,
+   "coverage_attempted_of_scored": "54/54",
+   "outcomes": {
+    "proved": {
+     "n": 0,
+     "wilson95": [
+      0.0,
+      0.066
+     ],
+     "paper_cluster95": [
+      0.0,
+      0.0
+     ]
+    },
+    "disproved": {
+     "n": 0,
+     "wilson95": [
+      0.0,
+      0.066
+     ],
+     "paper_cluster95": [
+      0.0,
+      0.0
+     ]
+    },
+    "could-not-prove": {
+     "n": 1,
+     "wilson95": [
+      0.003,
+      0.098
+     ],
+     "paper_cluster95": [
+      0.0,
+      0.058
+     ]
+    },
+    "could-not-state": {
+     "n": 53,
+     "wilson95": [
+      0.902,
+      0.997
+     ],
+     "paper_cluster95": [
+      0.942,
+      1.0
+     ]
+    }
+   },
+   "faithful_statements": {
+    "n": 1,
+    "of_claims": 54,
+    "wilson95": [
+     0.003,
+     0.098
+    ]
+   },
+   "funnel": {
+    "claims": 54,
+    "statement_elaborated": 22,
+    "vacuous": 6,
+    "judged_unfaithful": 15,
+    "faithful": 1
+   },
+   "proofs_rejected_unfaithful": 11,
+   "disproofs_rejected_unfaithful": 0,
+   "could_not_state_reasons": {
+    "did not elaborate": 32,
+    "vacuous": 6,
+    "judged unfaithful": 15
+   },
+   "infra_reruns": 0
+  },
+  "v2_b2": {
+   "papers_scored": 27,
+   "papers_pending": [
+    "2610.19496v1",
+    "2610.19516v1",
+    "2610.20125v1"
+   ],
+   "claims_scored": 126,
+   "claims_in_scored_papers": 126,
+   "claims_in_set": 141,
+   "coverage_attempted_of_scored": "126/126",
+   "outcomes": {
+    "proved": {
+     "n": 0,
+     "wilson95": [
+      0.0,
+      0.03
+     ],
+     "paper_cluster95": [
+      0.0,
+      0.0
+     ]
+    },
+    "disproved": {
+     "n": 0,
+     "wilson95": [
+      0.0,
+      0.03
+     ],
+     "paper_cluster95": [
+      0.0,
+      0.0
+     ]
+    },
+    "could-not-prove": {
+     "n": 1,
+     "wilson95": [
+      0.001,
+      0.044
+     ],
+     "paper_cluster95": [
+      0.0,
+      0.026
+     ]
+    },
+    "could-not-state": {
+     "n": 125,
+     "wilson95": [
+      0.956,
+      0.999
+     ],
+     "paper_cluster95": [
+      0.974,
+      1.0
+     ]
+    }
+   },
+   "faithful_statements": {
+    "n": 1,
+    "of_claims": 126,
+    "wilson95": [
+     0.001,
+     0.044
+    ]
+   },
+   "funnel": {
+    "claims": 126,
+    "statement_elaborated": 78,
+    "vacuous": 21,
+    "judged_unfaithful": 56,
+    "faithful": 1
+   },
+   "proofs_rejected_unfaithful": 29,
+   "disproofs_rejected_unfaithful": 0,
+   "could_not_state_reasons": {
+    "vacuous": 21,
+    "did not elaborate": 47,
+    "judged unfaithful": 56,
+    "declined by model": 1
+   },
+   "infra_reruns": 0
+  },
+  "v2_pooled": {
+   "papers_scored": 39,
+   "papers_pending": [
+    "2610.19496v1",
+    "2610.19516v1",
+    "2610.20125v1"
+   ],
+   "claims_scored": 180,
+   "claims_in_scored_papers": 180,
+   "claims_in_set": 195,
+   "coverage_attempted_of_scored": "180/180",
+   "outcomes": {
+    "proved": {
+     "n": 0,
+     "wilson95": [
+      0.0,
+      0.021
+     ],
+     "paper_cluster95": [
+      0.0,
+      0.0
+     ]
+    },
+    "disproved": {
+     "n": 0,
+     "wilson95": [
+      0.0,
+      0.021
+     ],
+     "paper_cluster95": [
+      0.0,
+      0.0
+     ]
+    },
+    "could-not-prove": {
+     "n": 2,
+     "wilson95": [
+      0.003,
+      0.04
+     ],
+     "paper_cluster95": [
+      0.0,
+      0.029
+     ]
+    },
+    "could-not-state": {
+     "n": 178,
+     "wilson95": [
+      0.96,
+      0.997
+     ],
+     "paper_cluster95": [
+      0.971,
+      1.0
+     ]
+    }
+   },
+   "faithful_statements": {
+    "n": 2,
+    "of_claims": 180,
+    "wilson95": [
+     0.003,
+     0.04
+    ]
+   },
+   "funnel": {
+    "claims": 180,
+    "statement_elaborated": 100,
+    "vacuous": 27,
+    "judged_unfaithful": 71,
+    "faithful": 2
+   },
+   "proofs_rejected_unfaithful": 40,
+   "disproofs_rejected_unfaithful": 0,
+   "could_not_state_reasons": {
+    "did not elaborate": 79,
+    "vacuous": 27,
+    "judged unfaithful": 71,
+    "declined by model": 1
+   },
+   "infra_reruns": 0
+  }
+ },
+ "code": {
+  "v1_b1": {
+   "all_packages": {
+    "n": 12,
+    "outcomes": {
+     "replicated": {
+      "n": 0,
+      "wilson95": [
+       0.0,
+       0.243
+      ]
+     },
+     "partial": {
+      "n": 1,
+      "wilson95": [
+       0.015,
+       0.354
+      ]
+     },
+     "failed": {
+      "n": 0,
+      "wilson95": [
+       0.0,
+       0.243
+      ]
+     },
+     "could-not-run": {
+      "n": 11,
+      "wilson95": [
+       0.646,
+       0.985
+      ]
+     }
+    },
+    "matches_paper": 0
+   },
+   "public_data_subset": {
+    "n": 8,
+    "outcomes": {
+     "replicated": {
+      "n": 0,
+      "wilson95": [
+       0.0,
+       0.324
+      ]
+     },
+     "partial": {
+      "n": 1,
+      "wilson95": [
+       0.022,
+       0.471
+      ]
+     },
+     "failed": {
+      "n": 0,
+      "wilson95": [
+       0.0,
+       0.324
+      ]
+     },
+     "could-not-run": {
+      "n": 7,
+      "wilson95": [
+       0.529,
+       0.978
+      ]
+     }
+    },
+    "matches_paper": 0
+   },
+   "excluded_private_or_proprietary": 4,
+   "pending": [],
+   "could_not_run_causes": {
+    "no entry point or unsupported": 5,
+    "crash": 4,
+    "missing data": 2
+   },
+   "llm_readme_entry": [],
+   "harness_timeout": [],
+   "infra_reruns": [],
+   "per_package": [
+    {
+     "id": 23195869,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 21983902,
+     "outcome": "partial",
+     "public": true
+    },
+    {
+     "id": 22819480,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 22144388,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 20442708,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 18763475,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 18946845,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 18825708,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 18939177,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 18760575,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 17711688,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 17834787,
+     "outcome": "could-not-run",
+     "public": true
+    }
+   ]
+  },
+  "v2_b1": {
+   "all_packages": {
+    "n": 12,
+    "outcomes": {
+     "replicated": {
+      "n": 1,
+      "wilson95": [
+       0.015,
+       0.354
+      ]
+     },
+     "partial": {
+      "n": 3,
+      "wilson95": [
+       0.089,
+       0.532
+      ]
+     },
+     "failed": {
+      "n": 0,
+      "wilson95": [
+       0.0,
+       0.243
+      ]
+     },
+     "could-not-run": {
+      "n": 8,
+      "wilson95": [
+       0.391,
+       0.862
+      ]
+     }
+    },
+    "matches_paper": 0
+   },
+   "public_data_subset": {
+    "n": 8,
+    "outcomes": {
+     "replicated": {
+      "n": 0,
+      "wilson95": [
+       0.0,
+       0.324
+      ]
+     },
+     "partial": {
+      "n": 3,
+      "wilson95": [
+       0.137,
+       0.694
+      ]
+     },
+     "failed": {
+      "n": 0,
+      "wilson95": [
+       0.0,
+       0.324
+      ]
+     },
+     "could-not-run": {
+      "n": 5,
+      "wilson95": [
+       0.306,
+       0.863
+      ]
+     }
+    },
+    "matches_paper": 0
+   },
+   "excluded_private_or_proprietary": 4,
+   "pending": [],
+   "could_not_run_causes": {
+    "crash": 5,
+    "missing data": 3
+   },
+   "llm_readme_entry": [
+    22819480,
+    18763475,
+    18939177
+   ],
+   "harness_timeout": [],
+   "infra_reruns": [],
+   "per_package": [
+    {
+     "id": 23195869,
+     "outcome": "replicated",
+     "public": false
+    },
+    {
+     "id": 21983902,
+     "outcome": "partial",
+     "public": true
+    },
+    {
+     "id": 22819480,
+     "outcome": "partial",
+     "public": true
+    },
+    {
+     "id": 22144388,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 20442708,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 18763475,
+     "outcome": "partial",
+     "public": true
+    },
+    {
+     "id": 18946845,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 18825708,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 18939177,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 18760575,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 17711688,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 17834787,
+     "outcome": "could-not-run",
+     "public": true
+    }
+   ]
+  },
+  "v1_b2": {
+   "all_packages": {
+    "n": 33,
+    "outcomes": {
+     "replicated": {
+      "n": 0,
+      "wilson95": [
+       0.0,
+       0.104
+      ]
+     },
+     "partial": {
+      "n": 7,
+      "wilson95": [
+       0.107,
+       0.378
+      ]
+     },
+     "failed": {
+      "n": 1,
+      "wilson95": [
+       0.005,
+       0.153
+      ]
+     },
+     "could-not-run": {
+      "n": 25,
+      "wilson95": [
+       0.59,
+       0.872
+      ]
+     }
+    },
+    "matches_paper": 0
+   },
+   "public_data_subset": {
+    "n": 21,
+    "outcomes": {
+     "replicated": {
+      "n": 0,
+      "wilson95": [
+       0.0,
+       0.155
+      ]
+     },
+     "partial": {
+      "n": 6,
+      "wilson95": [
+       0.138,
+       0.5
+      ]
+     },
+     "failed": {
+      "n": 1,
+      "wilson95": [
+       0.008,
+       0.227
+      ]
+     },
+     "could-not-run": {
+      "n": 14,
+      "wilson95": [
+       0.454,
+       0.828
+      ]
+     }
+    },
+    "matches_paper": 0
+   },
+   "excluded_private_or_proprietary": 12,
+   "pending": [
+    21358842
+   ],
+   "could_not_run_causes": {
+    "missing data": 8,
+    "crash": 16,
+    "no entry point or unsupported": 1
+   },
+   "llm_readme_entry": [],
+   "harness_timeout": [],
+   "infra_reruns": [],
+   "per_package": [
+    {
+     "id": 14692294,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 14792036,
+     "outcome": "partial",
+     "public": true
+    },
+    {
+     "id": 14156677,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 10913062,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 10693520,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 10020030,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 8226636,
+     "outcome": "partial",
+     "public": true
+    },
+    {
+     "id": 8192998,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 7690023,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 7686525,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 7379460,
+     "outcome": "partial",
+     "public": true
+    },
+    {
+     "id": 7502048,
+     "outcome": "partial",
+     "public": true
+    },
+    {
+     "id": 7459498,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 7075310,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 6861907,
+     "outcome": "failed",
+     "public": true
+    },
+    {
+     "id": 5715212,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 5529688,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 4266119,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 22085713,
+     "outcome": "partial",
+     "public": true
+    },
+    {
+     "id": 20598953,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 13759561,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 14171433,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 24317267,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 24113303,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 24111758,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 24021488,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 23717327,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 22788559,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 22114729,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 22108378,
+     "outcome": "partial",
+     "public": false
+    },
+    {
+     "id": 21527658,
+     "outcome": "partial",
+     "public": true
+    },
+    {
+     "id": 21522732,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 21070344,
+     "outcome": "could-not-run",
+     "public": false
+    }
+   ]
+  },
+  "v2_b2": {
+   "all_packages": {
+    "n": 29,
+    "outcomes": {
+     "replicated": {
+      "n": 0,
+      "wilson95": [
+       0.0,
+       0.117
+      ]
+     },
+     "partial": {
+      "n": 5,
+      "wilson95": [
+       0.076,
+       0.345
+      ]
+     },
+     "failed": {
+      "n": 1,
+      "wilson95": [
+       0.006,
+       0.172
+      ]
+     },
+     "could-not-run": {
+      "n": 23,
+      "wilson95": [
+       0.616,
+       0.902
+      ]
+     }
+    },
+    "matches_paper": 0
+   },
+   "public_data_subset": {
+    "n": 19,
+    "outcomes": {
+     "replicated": {
+      "n": 0,
+      "wilson95": [
+       0.0,
+       0.168
+      ]
+     },
+     "partial": {
+      "n": 4,
+      "wilson95": [
+       0.085,
+       0.433
+      ]
+     },
+     "failed": {
+      "n": 1,
+      "wilson95": [
+       0.009,
+       0.246
+      ]
+     },
+     "could-not-run": {
+      "n": 14,
+      "wilson95": [
+       0.512,
+       0.882
+      ]
+     }
+    },
+    "matches_paper": 0
+   },
+   "excluded_private_or_proprietary": 10,
+   "pending": [
+    22108378,
+    21527658,
+    21522732,
+    21070344,
+    21358842
+   ],
+   "could_not_run_causes": {
+    "crash": 16,
+    "missing data": 7
+   },
+   "llm_readme_entry": [
+    14171433
+   ],
+   "harness_timeout": [],
+   "infra_reruns": [],
+   "per_package": [
+    {
+     "id": 14692294,
+     "outcome": "partial",
+     "public": false
+    },
+    {
+     "id": 14792036,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 14156677,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 10913062,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 10693520,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 10020030,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 8226636,
+     "outcome": "partial",
+     "public": true
+    },
+    {
+     "id": 8192998,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 7690023,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 7686525,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 7379460,
+     "outcome": "partial",
+     "public": true
+    },
+    {
+     "id": 7502048,
+     "outcome": "partial",
+     "public": true
+    },
+    {
+     "id": 7459498,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 7075310,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 6861907,
+     "outcome": "failed",
+     "public": true
+    },
+    {
+     "id": 5715212,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 5529688,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 4266119,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 22085713,
+     "outcome": "partial",
+     "public": true
+    },
+    {
+     "id": 20598953,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 13759561,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 14171433,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 24317267,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 24113303,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 24111758,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 24021488,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 23717327,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 22788559,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 22114729,
+     "outcome": "could-not-run",
+     "public": true
+    }
+   ]
+  },
+  "v2_b1_without_contaminated": {
+   "all_packages": {
+    "n": 11,
+    "outcomes": {
+     "replicated": {
+      "n": 0,
+      "wilson95": [
+       0.0,
+       0.259
+      ]
+     },
+     "partial": {
+      "n": 3,
+      "wilson95": [
+       0.097,
+       0.566
+      ]
+     },
+     "failed": {
+      "n": 0,
+      "wilson95": [
+       0.0,
+       0.259
+      ]
+     },
+     "could-not-run": {
+      "n": 8,
+      "wilson95": [
+       0.434,
+       0.903
+      ]
+     }
+    },
+    "matches_paper": 0
+   },
+   "public_data_subset": {
+    "n": 8,
+    "outcomes": {
+     "replicated": {
+      "n": 0,
+      "wilson95": [
+       0.0,
+       0.324
+      ]
+     },
+     "partial": {
+      "n": 3,
+      "wilson95": [
+       0.137,
+       0.694
+      ]
+     },
+     "failed": {
+      "n": 0,
+      "wilson95": [
+       0.0,
+       0.324
+      ]
+     },
+     "could-not-run": {
+      "n": 5,
+      "wilson95": [
+       0.306,
+       0.863
+      ]
+     }
+    },
+    "matches_paper": 0
+   },
+   "excluded_private_or_proprietary": 3,
+   "pending": [],
+   "could_not_run_causes": {
+    "crash": 5,
+    "missing data": 3
+   },
+   "llm_readme_entry": [
+    22819480,
+    18763475,
+    18939177
+   ],
+   "harness_timeout": [],
+   "infra_reruns": [],
+   "per_package": [
+    {
+     "id": 21983902,
+     "outcome": "partial",
+     "public": true
+    },
+    {
+     "id": 22819480,
+     "outcome": "partial",
+     "public": true
+    },
+    {
+     "id": 22144388,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 20442708,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 18763475,
+     "outcome": "partial",
+     "public": true
+    },
+    {
+     "id": 18946845,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 18825708,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 18939177,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 18760575,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 17711688,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 17834787,
+     "outcome": "could-not-run",
+     "public": true
+    }
+   ]
+  },
+  "v1_pooled": {
+   "all_packages": {
+    "n": 45,
+    "outcomes": {
+     "replicated": {
+      "n": 0,
+      "wilson95": [
+       0.0,
+       0.079
+      ]
+     },
+     "partial": {
+      "n": 8,
+      "wilson95": [
+       0.093,
+       0.313
+      ]
+     },
+     "failed": {
+      "n": 1,
+      "wilson95": [
+       0.004,
+       0.116
+      ]
+     },
+     "could-not-run": {
+      "n": 36,
+      "wilson95": [
+       0.662,
+       0.891
+      ]
+     }
+    },
+    "matches_paper": 0
+   },
+   "public_data_subset": {
+    "n": 29,
+    "outcomes": {
+     "replicated": {
+      "n": 0,
+      "wilson95": [
+       0.0,
+       0.117
+      ]
+     },
+     "partial": {
+      "n": 7,
+      "wilson95": [
+       0.122,
+       0.421
+      ]
+     },
+     "failed": {
+      "n": 1,
+      "wilson95": [
+       0.006,
+       0.172
+      ]
+     },
+     "could-not-run": {
+      "n": 21,
+      "wilson95": [
+       0.543,
+       0.853
+      ]
+     }
+    },
+    "matches_paper": 0
+   },
+   "excluded_private_or_proprietary": 16,
+   "pending": [
+    21358842
+   ],
+   "could_not_run_causes": {
+    "no entry point or unsupported": 6,
+    "crash": 20,
+    "missing data": 10
+   },
+   "llm_readme_entry": [],
+   "harness_timeout": [],
+   "infra_reruns": [],
+   "per_package": [
+    {
+     "id": 23195869,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 21983902,
+     "outcome": "partial",
+     "public": true
+    },
+    {
+     "id": 22819480,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 22144388,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 20442708,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 18763475,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 18946845,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 18825708,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 18939177,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 18760575,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 17711688,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 17834787,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 14692294,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 14792036,
+     "outcome": "partial",
+     "public": true
+    },
+    {
+     "id": 14156677,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 10913062,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 10693520,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 10020030,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 8226636,
+     "outcome": "partial",
+     "public": true
+    },
+    {
+     "id": 8192998,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 7690023,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 7686525,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 7379460,
+     "outcome": "partial",
+     "public": true
+    },
+    {
+     "id": 7502048,
+     "outcome": "partial",
+     "public": true
+    },
+    {
+     "id": 7459498,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 7075310,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 6861907,
+     "outcome": "failed",
+     "public": true
+    },
+    {
+     "id": 5715212,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 5529688,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 4266119,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 22085713,
+     "outcome": "partial",
+     "public": true
+    },
+    {
+     "id": 20598953,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 13759561,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 14171433,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 24317267,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 24113303,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 24111758,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 24021488,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 23717327,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 22788559,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 22114729,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 22108378,
+     "outcome": "partial",
+     "public": false
+    },
+    {
+     "id": 21527658,
+     "outcome": "partial",
+     "public": true
+    },
+    {
+     "id": 21522732,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 21070344,
+     "outcome": "could-not-run",
+     "public": false
+    }
+   ]
+  },
+  "v1_pooled_without_contaminated": {
+   "all_packages": {
+    "n": 44,
+    "outcomes": {
+     "replicated": {
+      "n": 0,
+      "wilson95": [
+       0.0,
+       0.08
+      ]
+     },
+     "partial": {
+      "n": 8,
+      "wilson95": [
+       0.095,
+       0.32
+      ]
+     },
+     "failed": {
+      "n": 1,
+      "wilson95": [
+       0.004,
+       0.118
+      ]
+     },
+     "could-not-run": {
+      "n": 35,
+      "wilson95": [
+       0.655,
+       0.888
+      ]
+     }
+    },
+    "matches_paper": 0
+   },
+   "public_data_subset": {
+    "n": 29,
+    "outcomes": {
+     "replicated": {
+      "n": 0,
+      "wilson95": [
+       0.0,
+       0.117
+      ]
+     },
+     "partial": {
+      "n": 7,
+      "wilson95": [
+       0.122,
+       0.421
+      ]
+     },
+     "failed": {
+      "n": 1,
+      "wilson95": [
+       0.006,
+       0.172
+      ]
+     },
+     "could-not-run": {
+      "n": 21,
+      "wilson95": [
+       0.543,
+       0.853
+      ]
+     }
+    },
+    "matches_paper": 0
+   },
+   "excluded_private_or_proprietary": 15,
+   "pending": [
+    21358842
+   ],
+   "could_not_run_causes": {
+    "no entry point or unsupported": 5,
+    "crash": 20,
+    "missing data": 10
+   },
+   "llm_readme_entry": [],
+   "harness_timeout": [],
+   "infra_reruns": [],
+   "per_package": [
+    {
+     "id": 21983902,
+     "outcome": "partial",
+     "public": true
+    },
+    {
+     "id": 22819480,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 22144388,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 20442708,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 18763475,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 18946845,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 18825708,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 18939177,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 18760575,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 17711688,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 17834787,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 14692294,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 14792036,
+     "outcome": "partial",
+     "public": true
+    },
+    {
+     "id": 14156677,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 10913062,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 10693520,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 10020030,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 8226636,
+     "outcome": "partial",
+     "public": true
+    },
+    {
+     "id": 8192998,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 7690023,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 7686525,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 7379460,
+     "outcome": "partial",
+     "public": true
+    },
+    {
+     "id": 7502048,
+     "outcome": "partial",
+     "public": true
+    },
+    {
+     "id": 7459498,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 7075310,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 6861907,
+     "outcome": "failed",
+     "public": true
+    },
+    {
+     "id": 5715212,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 5529688,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 4266119,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 22085713,
+     "outcome": "partial",
+     "public": true
+    },
+    {
+     "id": 20598953,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 13759561,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 14171433,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 24317267,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 24113303,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 24111758,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 24021488,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 23717327,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 22788559,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 22114729,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 22108378,
+     "outcome": "partial",
+     "public": false
+    },
+    {
+     "id": 21527658,
+     "outcome": "partial",
+     "public": true
+    },
+    {
+     "id": 21522732,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 21070344,
+     "outcome": "could-not-run",
+     "public": false
+    }
+   ]
+  },
+  "v2_pooled": {
+   "all_packages": {
+    "n": 41,
+    "outcomes": {
+     "replicated": {
+      "n": 1,
+      "wilson95": [
+       0.004,
+       0.126
+      ]
+     },
+     "partial": {
+      "n": 8,
+      "wilson95": [
+       0.102,
+       0.34
+      ]
+     },
+     "failed": {
+      "n": 1,
+      "wilson95": [
+       0.004,
+       0.126
+      ]
+     },
+     "could-not-run": {
+      "n": 31,
+      "wilson95": [
+       0.607,
+       0.862
+      ]
+     }
+    },
+    "matches_paper": 0
+   },
+   "public_data_subset": {
+    "n": 27,
+    "outcomes": {
+     "replicated": {
+      "n": 0,
+      "wilson95": [
+       0.0,
+       0.125
+      ]
+     },
+     "partial": {
+      "n": 7,
+      "wilson95": [
+       0.132,
+       0.447
+      ]
+     },
+     "failed": {
+      "n": 1,
+      "wilson95": [
+       0.007,
+       0.183
+      ]
+     },
+     "could-not-run": {
+      "n": 19,
+      "wilson95": [
+       0.515,
+       0.841
+      ]
+     }
+    },
+    "matches_paper": 0
+   },
+   "excluded_private_or_proprietary": 14,
+   "pending": [
+    22108378,
+    21527658,
+    21522732,
+    21070344,
+    21358842
+   ],
+   "could_not_run_causes": {
+    "crash": 21,
+    "missing data": 10
+   },
+   "llm_readme_entry": [
+    22819480,
+    18763475,
+    18939177,
+    14171433
+   ],
+   "harness_timeout": [],
+   "infra_reruns": [],
+   "per_package": [
+    {
+     "id": 23195869,
+     "outcome": "replicated",
+     "public": false
+    },
+    {
+     "id": 21983902,
+     "outcome": "partial",
+     "public": true
+    },
+    {
+     "id": 22819480,
+     "outcome": "partial",
+     "public": true
+    },
+    {
+     "id": 22144388,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 20442708,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 18763475,
+     "outcome": "partial",
+     "public": true
+    },
+    {
+     "id": 18946845,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 18825708,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 18939177,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 18760575,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 17711688,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 17834787,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 14692294,
+     "outcome": "partial",
+     "public": false
+    },
+    {
+     "id": 14792036,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 14156677,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 10913062,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 10693520,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 10020030,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 8226636,
+     "outcome": "partial",
+     "public": true
+    },
+    {
+     "id": 8192998,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 7690023,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 7686525,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 7379460,
+     "outcome": "partial",
+     "public": true
+    },
+    {
+     "id": 7502048,
+     "outcome": "partial",
+     "public": true
+    },
+    {
+     "id": 7459498,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 7075310,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 6861907,
+     "outcome": "failed",
+     "public": true
+    },
+    {
+     "id": 5715212,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 5529688,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 4266119,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 22085713,
+     "outcome": "partial",
+     "public": true
+    },
+    {
+     "id": 20598953,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 13759561,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 14171433,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 24317267,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 24113303,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 24111758,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 24021488,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 23717327,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 22788559,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 22114729,
+     "outcome": "could-not-run",
+     "public": true
+    }
+   ]
+  },
+  "v2_pooled_without_contaminated": {
+   "all_packages": {
+    "n": 40,
+    "outcomes": {
+     "replicated": {
+      "n": 0,
+      "wilson95": [
+       0.0,
+       0.088
+      ]
+     },
+     "partial": {
+      "n": 8,
+      "wilson95": [
+       0.105,
+       0.348
+      ]
+     },
+     "failed": {
+      "n": 1,
+      "wilson95": [
+       0.004,
+       0.129
+      ]
+     },
+     "could-not-run": {
+      "n": 31,
+      "wilson95": [
+       0.625,
+       0.877
+      ]
+     }
+    },
+    "matches_paper": 0
+   },
+   "public_data_subset": {
+    "n": 27,
+    "outcomes": {
+     "replicated": {
+      "n": 0,
+      "wilson95": [
+       0.0,
+       0.125
+      ]
+     },
+     "partial": {
+      "n": 7,
+      "wilson95": [
+       0.132,
+       0.447
+      ]
+     },
+     "failed": {
+      "n": 1,
+      "wilson95": [
+       0.007,
+       0.183
+      ]
+     },
+     "could-not-run": {
+      "n": 19,
+      "wilson95": [
+       0.515,
+       0.841
+      ]
+     }
+    },
+    "matches_paper": 0
+   },
+   "excluded_private_or_proprietary": 13,
+   "pending": [
+    22108378,
+    21527658,
+    21522732,
+    21070344,
+    21358842
+   ],
+   "could_not_run_causes": {
+    "crash": 21,
+    "missing data": 10
+   },
+   "llm_readme_entry": [
+    22819480,
+    18763475,
+    18939177,
+    14171433
+   ],
+   "harness_timeout": [],
+   "infra_reruns": [],
+   "per_package": [
+    {
+     "id": 21983902,
+     "outcome": "partial",
+     "public": true
+    },
+    {
+     "id": 22819480,
+     "outcome": "partial",
+     "public": true
+    },
+    {
+     "id": 22144388,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 20442708,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 18763475,
+     "outcome": "partial",
+     "public": true
+    },
+    {
+     "id": 18946845,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 18825708,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 18939177,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 18760575,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 17711688,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 17834787,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 14692294,
+     "outcome": "partial",
+     "public": false
+    },
+    {
+     "id": 14792036,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 14156677,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 10913062,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 10693520,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 10020030,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 8226636,
+     "outcome": "partial",
+     "public": true
+    },
+    {
+     "id": 8192998,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 7690023,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 7686525,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 7379460,
+     "outcome": "partial",
+     "public": true
+    },
+    {
+     "id": 7502048,
+     "outcome": "partial",
+     "public": true
+    },
+    {
+     "id": 7459498,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 7075310,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 6861907,
+     "outcome": "failed",
+     "public": true
+    },
+    {
+     "id": 5715212,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 5529688,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 4266119,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 22085713,
+     "outcome": "partial",
+     "public": true
+    },
+    {
+     "id": 20598953,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 13759561,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 14171433,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 24317267,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 24113303,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 24111758,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 24021488,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 23717327,
+     "outcome": "could-not-run",
+     "public": true
+    },
+    {
+     "id": 22788559,
+     "outcome": "could-not-run",
+     "public": false
+    },
+    {
+     "id": 22114729,
+     "outcome": "could-not-run",
+     "public": true
+    }
+   ]
+  }
+ }
+}

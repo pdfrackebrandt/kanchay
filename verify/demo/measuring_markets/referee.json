@@ -1,0 +1,64 @@
+{
+ "questions": {
+  "p_headline_reproduces": "An independent team reruns the authors' code and data: probability the headline estimate is reproduced within rounding.",
+  "p_headline_robust": "Probability the headline result keeps its sign and significance under reasonable alternative specifications.",
+  "p_proof_gap": "Probability that at least one formal proposition/theorem has a substantive gap or error (0.0 if the paper has none).",
+  "p_top_journal": "Probability this paper is (or will be) published in a top-5 economics journal."
+ },
+ "referees": [
+  {
+   "ts": "2026-11-04T16:45:05+00:00",
+   "pdf_sha256": "b4501e5f1ccf8690b58e5a6081c1d535429feb9fda774cb01d7dfdc222ce9fd8",
+   "referee": "model:ollama:qwen2.5-coder:7b-instruct",
+   "prompt_sha256": "3e3218cdf3f0102e5631ab1e8785fd0373e16e4b6e438ec37e1498560bad76d8",
+   "questions_version": 1,
+   "calls": {
+    "p_headline_reproduces": 0.8,
+    "p_headline_robust": 0.7,
+    "p_proof_gap": 0.1,
+    "p_top_journal": 0.6,
+    "importance": 4,
+    "novelty": 3,
+    "method_fit": 4,
+    "key_risks": [
+     "network effects",
+     "individual-level substitution",
+     "market definition"
+    ],
+    "summary": "The paper investigates how network effects influence substitution patterns in social media, using an incentivized experiment to compare collective and individual deactivation scenarios. It finds that collective deactivation leads to higher valuations of alternative social apps compared to individual deactivation, suggesting that individual-level substitution estimates may be unreliable for market "
+   },
+   "raw_sha256": "c473ab5c681ff35fb06f92d78f220885d669a7d3104d8381e535f2ddcfed6b31",
+   "record_sha256": "3a91e4d61f756d5a96c3eee1030dfc62c1698e89d07509a85f907113551d411e"
+  },
+  {
+   "ts": "2026-11-04T16:45:58+00:00",
+   "pdf_sha256": "b4501e5f1ccf8690b58e5a6081c1d535429feb9fda774cb01d7dfdc222ce9fd8",
+   "referee": "model:ollama:llama3.2:3b-orig",
+   "prompt_sha256": "3e3218cdf3f0102e5631ab1e8785fd0373e16e4b6e438ec37e1498560bad76d8",
+   "questions_version": 1,
+   "calls": {
+    "p_headline_reproduces": 0.8,
+    "p_headline_robust": 0.9,
+    "p_proof_gap": 0.1,
+    "p_top_journal": 0.2,
+    "importance": 5,
+    "novelty": 4,
+    "method_fit": 5,
+    "key_risks": [
+     "Methodological limitations",
+     "Generalizability to other contexts",
+     "Interpretability of results"
+    ],
+    "summary": "This study provides new evidence on the gap between substitution patterns that account for network effects and those that do not, using a pre-registered online experiment with 900 active U.S. TikTok users."
+   },
+   "raw_sha256": "069f83e2e3054d133974cd616e661a416588cacc6f3263d5416f3efe5da3a49e",
+   "record_sha256": "653753082fd4c7480160ddb54eca7bb97edd96343586d0fd7b5f47d6196b43a6"
+  }
+ ],
+ "mean": {
+  "p_headline_reproduces": 0.8,
+  "p_headline_robust": 0.8,
+  "p_proof_gap": 0.1,
+  "p_top_journal": 0.4
+ }
+}

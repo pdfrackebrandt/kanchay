@@ -1,0 +1,69 @@
+{
+ "sandbox": "bwrap: no network, no /work or /home, rlimits",
+ "languages": {},
+ "entry": "R",
+ "readme_mentions_restricted_data": false,
+ "runs": [
+  {
+   "cmd": "/work/repro/formal_eval_work_v2/work_14792036/Replication package' && /work/repro/renv/bin/Rscript -e 'rmarkdown::render(\"Minimax_risk_profile_Bernoulli/Minimax_risk_profile_Bernoulli.Rmd\")'",
+   "rc": 0,
+   "tail": "med-chunk-8] \n17/21                   \n18/21 [unnamed-chunk-9] \n19/21                   \n20/21 [unnamed-chunk-10]\n21/21                   \n/work/repro/renv/bin/pandoc +RTS -K512m -RTS Minimax_risk_profile_Bernoulli.knit.md --to html4 --from markdown+autolink_bare_uris+tex_math_single_backslash --output Minimax_risk_profile_Bernoulli.html --lua-filter /work/repro/renv/lib/R/library/rmarkdown/rmarkdown/lua/pagebreak.lua --lua-filter /work/repro/renv/lib/R/library/rmarkdown/rmarkdown/lua/latex-div.lua --lua-filter /work/repro/renv/lib/R/library/rmarkdown/rmarkdown/lua/table-classes.lua --embed-resources --standalone --variable bs3=TRUE --section-divs --template /work/repro/renv/lib/R/library/rmarkdown/rmd/h/default.html --syntax-highlighting none --variable highlightjs=1 --variable theme=bootstrap --mathjax --variable 'mathjax-url=https://mathjax.rstudio.com/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML' --include-in-header /work/repro/formal_eval_work_v2/Rtmp7hiJbV/rmarkdown-str21611d1a5.html --variable code_folding=show --variable source_embed=Minimax_risk_profile_Bernoulli.Rmd --include-after-body /work/repro/formal_eval_work_v2/Rtmp7hiJbV/file22d8b0a37.html --variable code_menu=1 --variable kable-scroll=1 \n\n\nprocessing file: Minimax_risk_profile_Bernoulli.Rmd\noutput file: Minimax_risk_profile_Bernoulli.knit.md\n\n[WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.\n\nOutput created: Minimax_risk_profile_Bernoulli.nb.html\n"
+  },
+  {
+   "cmd": "cd '/work/repro/formal_eval_work_v2/work_14792036/Replication package' && /work/repro/renv/bin/Rscript -e 'rmarkdown::render(\"Best_response_functions/Best_reponse.Rmd\")'",
+   "rc": 0,
+   "tail": "1/7                  \n2/7 [unnamed-chunk-1]\n3/7                  \n4/7 [unnamed-chunk-2]\n5/7                  \n6/7 [unnamed-chunk-3]\n7/7                  \n/work/repro/renv/bin/pandoc +RTS -K512m -RTS Best_reponse.knit.md --to html4 --from markdown+autolink_bare_uris+tex_math_single_backslash --output Best_reponse.html --lua-filter /work/repro/renv/lib/R/library/rmarkdown/rmarkdown/lua/pagebreak.lua --lua-filter /work/repro/renv/lib/R/library/rmarkdown/rmarkdown/lua/latex-div.lua --lua-filter /work/repro/renv/lib/R/library/rmarkdown/rmarkdown/lua/table-classes.lua --embed-resources --standalone --variable bs3=TRUE --section-divs --template /work/repro/renv/lib/R/library/rmarkdown/rmd/h/default.html --syntax-highlighting none --variable highlightjs=1 --variable theme=bootstrap --mathjax --variable 'mathjax-url=https://mathjax.rstudio.com/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML' --include-in-header /work/repro/formal_eval_work_v2/RtmpGyzZ66/rmarkdown-str2184c03d3.html --variable code_folding=show --variable source_embed=Best_reponse.Rmd --include-after-body /work/repro/formal_eval_work_v2/RtmpGyzZ66/file2e12d9f5.html --variable code_menu=1 --variable kable-scroll=1 \n\n\nprocessing file: Best_reponse.Rmd\noutput file: Best_reponse.knit.md\n\n[WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.\n\nOutput created: Best_reponse.nb.html\n"
+  },
+  {
+   "cmd": "epro/formal_eval_work_v2/work_14792036/Replication package' && /work/repro/renv/bin/Rscript -e 'rmarkdown::render(\"Minimax_risk_profile_Bernoulli_prior/Minimax_risk_profile_Bernoulli_prior.Rmd\")'",
+   "rc": 134,
+   "tail": "1/14                  \n2/14 [unnamed-chunk-1]\n3/14                  \n4/14 [unnamed-chunk-2]\n5/14                  \n6/14 [unnamed-chunk-3]\n7/14                  \n8/14 [unnamed-chunk-4]\n9/14                  \n10/14 [unnamed-chunk-5]\n11/14                  \n12/14 [unnamed-chunk-6]\n13/14                  \n14/14 [unnamed-chunk-7]\n\n\nprocessing file: Minimax_risk_profile_Bernoulli_prior.Rmd\n\n(process:2): GLib-ERROR **: 00:01:01.807: creating thread '[pango] fontconfig': Error creating thread: Resource temporarily unavailable\n"
+  },
+  {
+   "cmd": "cd '/work/repro/formal_eval_work_v2/work_14792036/Replication package' && /work/repro/renv/bin/Rscript -e 'rmarkdown::render(\"Minimax_risk_profile_Gaussian/Minimax_risk_profile.Rmd\")'",
+   "rc": 0,
+   "tail": "      \n10/17 [unnamed-chunk-5]\n11/17                  \n12/17 [unnamed-chunk-6]\n13/17                  \n14/17 [unnamed-chunk-7]\n15/17                  \n16/17 [unnamed-chunk-8]\n17/17                  \n/work/repro/renv/bin/pandoc +RTS -K512m -RTS Minimax_risk_profile.knit.md --to html4 --from markdown+autolink_bare_uris+tex_math_single_backslash --output Minimax_risk_profile.html --lua-filter /work/repro/renv/lib/R/library/rmarkdown/rmarkdown/lua/pagebreak.lua --lua-filter /work/repro/renv/lib/R/library/rmarkdown/rmarkdown/lua/latex-div.lua --lua-filter /work/repro/renv/lib/R/library/rmarkdown/rmarkdown/lua/table-classes.lua --embed-resources --standalone --variable bs3=TRUE --section-divs --template /work/repro/renv/lib/R/library/rmarkdown/rmd/h/default.html --syntax-highlighting none --variable highlightjs=1 --variable theme=bootstrap --mathjax --variable 'mathjax-url=https://mathjax.rstudio.com/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML' --include-in-header /work/repro/formal_eval_work_v2/RtmpWbECVH/rmarkdown-str262d1d805.html --variable code_folding=show --variable source_embed=Minimax_risk_profile.Rmd --include-after-body /work/repro/formal_eval_work_v2/RtmpWbECVH/file26af2b260.html --variable code_menu=1 --variable kable-scroll=1 \n\n\nprocessing file: Minimax_risk_profile.Rmd\noutput file: Minimax_risk_profile.knit.md\n\n[WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.\n\nOutput created: Minimax_risk_profile.nb.html\n"
+  }
+ ],
+ "files": [],
+ "entry_rule": "readme",
+ "entry_cwd": "/work/repro/formal_eval_work_v2/work_14792036/Replication package",
+ "stata_only": false,
+ "pkg_install": {
+  "r_pkgs": [
+   "tidyverse"
+  ],
+  "py_pkgs": [],
+  "failed": []
+ },
+ "compat_shims": [
+  "setwd/chdir to a missing path is ignored"
+ ],
+ "hashseed": [
+  "0"
+ ],
+ "not_regenerated": [],
+ "numbers_not_regenerated": 0,
+ "numbers_unstable": 0,
+ "unstable_indices": [],
+ "deterministic": true,
+ "numbers_compared": 0,
+ "mismatches": 0,
+ "verdict": "not-runnable",
+ "why": "runs failed and produced nothing comparable",
+ "wall_seconds": 4180,
+ "hygiene": {
+  "issues": [
+   {
+    "kind": "no_master_script",
+    "where": null,
+    "detail": "no recognised master or entry script"
+   },
+   {
+    "kind": "no_lock_file",
+    "where": null,
+    "detail": "dependencies not declared (no renv.lock, requirements.txt, environment.yml, or Project.toml)"
+   }
+  ]
+ }
+}

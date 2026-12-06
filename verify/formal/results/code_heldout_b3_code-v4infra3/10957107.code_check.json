@@ -1,0 +1,161 @@
+{
+ "sandbox": "bwrap: no network, no /work or /home, rlimits",
+ "languages": {
+  "R": 2
+ },
+ "entry": "R",
+ "readme_mentions_restricted_data": false,
+ "runs": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10957107/Replication_package && /work/repro/renv/bin/Rscript table1_mte.R",
+   "rc": 1,
+   "tail": "                      |   0%\n                                                                               \n\n                                                                               \n\n  |                                                                            \n  |                                                                      |   0%\nProgress interrupted by FutureError condition: Failed to retrieve the result of MulticoreFuture (doFuture2-2) from the forked worker (on localhost; PID 14). Post-mortem diagnostic: No process exists with this PID, i.e. the forked localhost worker is no longer alive. The total size of the 11 globals exported is 28.93 KiB. The three largest globals are \u2018...future.seeds_ii\u2019 (6.48 KiB of class \u2018list\u2019), \u2018get_MTE\u2019 (5.91 KiB of class \u2018function\u2019) and \u2018progress\u2019 (5.38 KiB of class \u2018function\u2019)\nError: Failed to retrieve the result of MulticoreFuture (doFuture2-2) from the forked worker (on localhost; PID 14). Post-mortem diagnostic: No process exists with this PID, i.e. the forked localhost worker is no longer alive. The total size of the 11 globals exported is 28.93 KiB. The three largest globals are \u2018...future.seeds_ii\u2019 (6.48 KiB of class \u2018list\u2019), \u2018get_MTE\u2019 (5.91 KiB of class \u2018function\u2019) and \u2018progress\u2019 (5.38 KiB of class \u2018function\u2019)\nIn addition: Warning message:\nIn mccollect(jobs = jobs, wait = TRUE) :\n  1 parallel job did not deliver a result\n\n                                                                               \nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error:",
+     "snippet": "Error: Failed to retrieve the result of MulticoreFuture (doFuture2-2) from the forked worker (on localhost; PID 14). Post-mortem diagnostic: No process exists with this PID, i.e. the forked localhost "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10957107/Replication_package && /work/repro/renv/bin/Rscript table2_panelmodel.R",
+   "rc": 0,
+   "tail": "ical (ages 0-2)     -8.2  19.0  20.7     0.06\nAnalytical (ages 3-5)     -8.2  37.4  38.3     0.05\nAnalytical (ages 6-17)    -1.1 102.9 102.9     0.03\nJackknife (ages 0-2)      21.2  16.7  27.0     0.14\nJackknife (ages 3-5)      20.9  30.6  37.1     0.03\nJackknife (ages 6-17)     22.4  88.8  91.6     0.02\nSplit-sample (ages 0-2)   37.7  49.5  62.2     0.53\nSplit-sample (ages 3-5)   35.2  99.5 105.5     0.46\nSplit-sample (ages 6-17)  31.2 303.7 305.3     0.44\n                          Bias   SD RMSE Rej - 5%\nMLE (ages 0-2)           -16.9 11.2 20.3     0.36\nMLE (ages 3-5)           -16.8 18.6 25.1     0.18\nMLE (ages 6-17)          -18.6 50.7 54.0     0.09\nAnalytical (ages 0-2)     -3.9 10.0 10.7     0.05\nAnalytical (ages 3-5)     -3.7 16.6 17.0     0.05\nAnalytical (ages 6-17)    -4.8 45.2 45.5     0.05\nJackknife (ages 0-2)       4.3  9.3 10.2     0.04\nJackknife (ages 3-5)       4.4 15.6 16.2     0.04\nJackknife (ages 6-17)      3.1 42.2 42.3     0.03\nSplit-sample (ages 0-2)    7.1 16.3 17.8     0.25\nSplit-sample (ages 3-5)    7.1 30.6 31.4     0.27\nSplit-sample (ages 6-17)   8.6 82.1 82.5     0.28\nLoading required package: Matrix\nLoading required package: MASS\nLoading required package: biglm\nLoading required package: DBI\nThere were 46 warnings (use warnings() to see them)\nWarning messages:\n1: Absence of convergence: Maximum number of iterations reached (25). Final deviance: 1,413.4. \n2: Absence of convergence: Maximum number of iterations reached (25). Final deviance: 1,445.9. \n"
+  }
+ ],
+ "files": [],
+ "entry_rule": "llm_readme",
+ "entry_cwd": ".",
+ "stata_only": false,
+ "pkg_install": {
+  "r_pkgs": [
+   "abind",
+   "bife",
+   "bootstrap",
+   "doFuture",
+   "fixest",
+   "foreach",
+   "future",
+   "magrittr",
+   "pbapply",
+   "progressr",
+   "speedglm"
+  ],
+  "py_pkgs": [],
+  "failed": []
+ },
+ "compat_shims": [
+  "setwd/chdir to a missing path is ignored"
+ ],
+ "hashseed": [
+  "0"
+ ],
+ "run_errors": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10957107/Replication_package && /work/repro/renv/bin/Rscript table1_mte.R",
+   "pattern": "Error:",
+   "snippet": "Error: Failed to retrieve the result of MulticoreFuture (doFuture2-2) from the forked worker (on localhost; PID 14). Post-mortem diagnostic: No process exists with this PID, i.e. the forked localhost "
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10957107/Replication_package && /work/repro/renv/bin/Rscript table1_mte.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  }
+ ],
+ "not_regenerated": [],
+ "numbers_not_regenerated": 0,
+ "numbers_unstable": 0,
+ "unstable_indices": [],
+ "deterministic": true,
+ "numbers_compared": 0,
+ "mismatches": 0,
+ "verdict": "not-runnable",
+ "why": "runs failed and produced nothing comparable",
+ "wall_seconds": 3203,
+ "hygiene": {
+  "issues": [
+   {
+    "kind": "no_master_script",
+    "where": null,
+    "detail": "no recognised master or entry script"
+   },
+   {
+    "kind": "no_lock_file",
+    "where": null,
+    "detail": "dependencies not declared (no renv.lock, requirements.txt, environment.yml, or Project.toml)"
+   },
+   {
+    "kind": "no_readme_versions",
+    "where": null,
+    "detail": "no README that names runtime or software versions"
+   }
+  ]
+ },
+ "env_repair": {
+  "rounds": 0,
+  "missing": {
+   "r": [],
+   "python": []
+  }
+ },
+ "infra_v4i": {
+  "mem_gb": "12",
+  "timeout": 7200,
+  "nproc_extra": 4000
+ },
+ "paper_target": {
+  "paper_source": "manifest",
+  "targets": 175,
+  "found": 56,
+  "coverage": 0.32,
+  "chance_rate": 0.0271,
+  "p_value": 2.19e-43
+ },
+ "infra_v4i2": {},
+ "infra_v4i3": {
+  "x5_cwd": {},
+  "x4_args": {},
+  "x1_substitutions": [],
+  "x1_tool_versions": {},
+  "x2": {
+   "trigger": "failed scripts: 1",
+   "pinned": "",
+   "r": {
+    "date": "2024-04-10",
+    "lib": "/work/repro/infra_v4i/x2/r/2024-04-10",
+    "repo": "https://packagemanager.posit.co/cran/2024-04-10",
+    "tail": "also installing the dependencies \u2018RcppArmadillo\u2019, \u2018future.apply\u2019, \u2018globals\u2019, \u2018iterators\u2019, \u2018codetools\u2019, \u2018listenv\u2019, \u2018parallelly\u2019, \u2018Matrix\u2019, \u2018biglm\u2019\n\n",
+    "installed": [
+     "Matrix",
+     "RcppArmadillo",
+     "abind",
+     "bife",
+     "biglm",
+     "bootstrap",
+     "codetools",
+     "doFuture",
+     "fixest",
+     "foreach",
+     "future",
+     "future.apply",
+     "globals",
+     "iterators",
+     "listenv",
+     "magrittr",
+     "parallelly",
+     "pbapply",
+     "progressr",
+     "speedglm"
+    ],
+    "missing": []
+   },
+   "date": "2024-04-10",
+   "applied": true,
+   "default_verdict": "not-runnable"
+  }
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "version": "code-v2",
+ "id": 21070344,
+ "title": "Informal Redistribution Through Work [Replication Package]",
+ "paper_text": false,
+ "outcome": "could-not-run",
+ "reason": "runs failed and produced nothing comparable",
+ "evidence": {
+  "code_check_verdict": "not-runnable",
+  "numbers_compared_to_shipped": 0,
+  "mismatches": 0,
+  "runs": 34,
+  "failed_runs": 33,
+  "paper_decimals_found": 0,
+  "paper_decimals_of": 0,
+  "paper_match_min_p": null,
+  "could_not_run_cause": "crash"
+ },
+ "seconds": 361
+}

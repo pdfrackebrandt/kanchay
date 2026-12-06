@@ -1,0 +1,20 @@
+{
+ "version": "code-v2",
+ "id": 6861907,
+ "title": "A Risk-based Theory of Exchange Rate Stabilization",
+ "paper_text": false,
+ "outcome": "failed",
+ "reason": "match share 0.8906 against shipped outputs",
+ "evidence": {
+  "code_check_verdict": "failed",
+  "numbers_compared_to_shipped": 128,
+  "mismatches": 14,
+  "runs": 2,
+  "failed_runs": 1,
+  "paper_decimals_found": 0,
+  "paper_decimals_of": 27,
+  "paper_match_min_p": 1.0,
+  "matches_paper": false
+ },
+ "seconds": 5
+}

@@ -1,0 +1,22 @@
+{
+ "model": "ollama:qwen2.5-coder:7b-instruct",
+ "n_statements": 1,
+ "statements": [
+  {
+   "label": "Proposition 1",
+   "statement": "Proposition 1 of Conlon and Mortimer (2021) requires five conditions. Condition (a), single-homing, is our Assumption 1 (b). Condition (b), exclusion (that uik does not depend on pj for k \u0338= j) is embedded in our utility specification uik (pk , qk ). Conditions (c) and (d), i.e., monotonicity and first stage, are satisfied by construction under product removal: all baseline j-users are compliers. Condition (e), random assignment of the price instrument, is unnecessary: with full compliance, the Wald estimator reduces to the sample average of second choices among baseline j-users, so no exogeneity condition is required. The substantive content of Assumption 1(a) is that individual removal does not change q, which holds with a continuum of consumers. 2 fixed-network Wald estimator among baseline j-users as the ratio of the",
+   "sympy": {
+    "status": "not-formalisable",
+    "method": "sympy",
+    "why": "The statement is not an explicit algebraic identity or inequality between explicit expressions. It is a description of conditions and assumptions in an economics paper."
+   },
+   "lean": {
+    "status": "not-formalisable",
+    "method": "lean",
+    "why": "NOT_FORMALISABLE: The statement provided is a summary of conditions from an economics paper and does not contain a formal mathematical proposition that can be directly translated into a Lean 4 file. The conditions mentioned are economic concepts and assumptions, which are not formalized in a way tha",
+    "attempts": 1
+   },
+   "status": "not-formalisable"
+  }
+ ]
+}

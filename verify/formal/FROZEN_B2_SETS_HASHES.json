@@ -1,0 +1,548 @@
+{
+ "batch": "heldout-b2",
+ "lean": {
+  "heldout": [
+   {
+    "arxiv": "2610.08096v1",
+    "source_sha256": "272a48af0373257a720773ae02bc6504f96a5c296b2893a70de0e9e8e7dcbc4a",
+    "n_claims": 5
+   },
+   {
+    "arxiv": "2610.08435v1",
+    "source_sha256": "75867bbc3ba760284f4d8ac4c2b7edfa83a4b0f7ffce52183525829552f133dc",
+    "n_claims": 5
+   },
+   {
+    "arxiv": "2610.08661v1",
+    "source_sha256": "554351e29d1edf3ce536c196991306dd7766ef79a8d9f232130e2ebe1f0ee16e",
+    "n_claims": 5
+   },
+   {
+    "arxiv": "2610.08968v2",
+    "source_sha256": "79d625f912675b9f235894396456d78643c679ce44b1d4fbf57ce3e719a0e4b5",
+    "n_claims": 5
+   },
+   {
+    "arxiv": "2610.09899v1",
+    "source_sha256": "80395d7cfdb49a44b860d3a68a4ee677783a8d6989469850be152b461ba6142d",
+    "n_claims": 5
+   },
+   {
+    "arxiv": "2610.10131v2",
+    "source_sha256": "3a3b014bc0176dea686880fe76f3dc554358f82e5745b802655d9613daa8fb70",
+    "n_claims": 5
+   },
+   {
+    "arxiv": "2610.10172v1",
+    "source_sha256": "d5c33064b8743124fe9cbb79261bba2d89de3fef5b03d33b513826ab847be316",
+    "n_claims": 5
+   },
+   {
+    "arxiv": "2610.10207v1",
+    "source_sha256": "a57ee372a252d2069906ee113c9874824f7ebf6f8751c30d6613e59a50751a30",
+    "n_claims": 5
+   },
+   {
+    "arxiv": "2610.10316v1",
+    "source_sha256": "a64060343af274923937db2b53b0b13b911d8070c1780491830e7e963b7f5f37",
+    "n_claims": 1
+   },
+   {
+    "arxiv": "2610.10456v1",
+    "source_sha256": "670ecea5c13965d8144af907083db90fdb8a58418acc35696c04a19799587a96",
+    "n_claims": 5
+   },
+   {
+    "arxiv": "2610.10939v1",
+    "source_sha256": "920f36519ea09ee9321260fac735f030d0c245afe00c9b513e27598fc93eb3de",
+    "n_claims": 3
+   },
+   {
+    "arxiv": "2610.11089v1",
+    "source_sha256": "40c21146db2cf31b21c79fa34c481bdd636d28961049639dec1cca9cf299aa71",
+    "n_claims": 5
+   },
+   {
+    "arxiv": "2610.11177v3",
+    "source_sha256": "af33e92d687dba256b1c299e1b4b474188d5f2f79f5012f7a4021f97dfa58e46",
+    "n_claims": 5
+   },
+   {
+    "arxiv": "2610.11615v1",
+    "source_sha256": "4af92a9dd55e8f7c97395e79848da758c089123252a41dbde2f2550322b42bd9",
+    "n_claims": 5
+   },
+   {
+    "arxiv": "2610.11675v2",
+    "source_sha256": "f5c48657652ed9f1cb73f85ba72309bfe306c03df2b09604eba7b9fb45b51ed4",
+    "n_claims": 5
+   },
+   {
+    "arxiv": "2610.11851v1",
+    "source_sha256": "20c90fc8cb18d4d605c2a9e0ba23b3806d09adbba4c8efee114cc0754934c2d8",
+    "n_claims": 2
+   },
+   {
+    "arxiv": "2610.12204v1",
+    "source_sha256": "1542dc8fd56c7a9c727de6bec4e3eb454b43b9666cf86a2776255f291bb4859b",
+    "n_claims": 5
+   },
+   {
+    "arxiv": "2610.13702v1",
+    "source_sha256": "5709c36c8cdbbde70f9ea6dda9ea3173f3466a308f016c71022d42a034d41bbd",
+    "n_claims": 5
+   },
+   {
+    "arxiv": "2610.14225v1",
+    "source_sha256": "fa614d0086cec7beb4070fb14156fb5648f773fea0b4e41580b5a0a5698aabeb",
+    "n_claims": 5
+   },
+   {
+    "arxiv": "2610.14391v1",
+    "source_sha256": "6155c424034c186c5e44013a62160fbc814afad18d038be58bfa460b134d8955",
+    "n_claims": 5
+   },
+   {
+    "arxiv": "2610.14569v1",
+    "source_sha256": "bd59c62e59271722264d71ff35736e1dbd9b0064d8546cf4b0ad8c3467d1c7a0",
+    "n_claims": 5
+   },
+   {
+    "arxiv": "2610.14969v3",
+    "source_sha256": "519edee60a62487686c8861db874bccd1b7607601a03c01fa01527391c473fc0",
+    "n_claims": 5
+   },
+   {
+    "arxiv": "2610.15087v2",
+    "source_sha256": "65fe203680e596254b5c1d2b95c3a81a8635178fa753ad277693dd33d61d2026",
+    "n_claims": 5
+   },
+   {
+    "arxiv": "2610.15786v4",
+    "source_sha256": "4433506d2796ae3f581be7c90c0fd4bbed16f3618d64e64967eb3e89a67d75ae",
+    "n_claims": 5
+   },
+   {
+    "arxiv": "2610.17460v1",
+    "source_sha256": "31117133ac9cf2c5c892dacbe4947dd2e038fb3f2f4e22fee72a4762ce457c4b",
+    "n_claims": 5
+   },
+   {
+    "arxiv": "2610.17674v1",
+    "source_sha256": "21729a60f01781d2dd040a15383feae085388f368222b1ef0767730919477e00",
+    "n_claims": 5
+   },
+   {
+    "arxiv": "2610.18581v1",
+    "source_sha256": "6fba48ec1acdf490f1f2f38464a1c53a06f6b6e5e7d5e77c56d852286e36300c",
+    "n_claims": 5
+   },
+   {
+    "arxiv": "2610.19496v1",
+    "source_sha256": "10e28d3b2358c2f6c600e5148fe45714194fffa75dd0f8e11b36bad221872c7e",
+    "n_claims": 5
+   },
+   {
+    "arxiv": "2610.19516v1",
+    "source_sha256": "9fc77ebc4de7919b0c9744cd5e2a74d70d010059ca9b4cc960b2488bb72be306",
+    "n_claims": 5
+   },
+   {
+    "arxiv": "2610.20125v1",
+    "source_sha256": "3abd0d7bd9c8303585e7b8eeb41e8670c87690c284d8b3887c983da8afd5f632",
+    "n_claims": 5
+   }
+  ],
+  "heldout_claims_sha256": "e25899e6d840127c594ab270636454a6f18d2ccb7368248858fb11aba7aab877",
+  "heldout_n_claims": 141
+ },
+ "code": {
+  "selection_rule": "Batch 2 (code). Same per-record rule as batch 1 (total size <= 300 MB; zip listing via HTTP range; pass when >=1 R/Python file (.R .Rmd .qmd .py .ipynb) and no Stata/MATLAB/Julia/Fortran/GAMS/SAS/Dynare files). Records: every remaining passing record of Zenodo community restud-replication (API sort=newest, all 558 screened), then the first 12 passing records of community es-replication-repository (API sort=newest). Excludes all batch-1 held-out and dev records. Fixed before any batch-2 run.",
+  "heldout": [
+   {
+    "zenodo": 14692294,
+    "files": [
+     {
+      "name": "Replication_Package_Attention_Utility.zip",
+      "sha256": "fade1e69241baed4e03ec71acd3bf5f375280df9512f900f23529995b9715203",
+      "bytes": 3435630
+     }
+    ],
+    "paper_pdf_sha256": "b0057a2febd18fe4d29945a8fd063f82c1a41f6367ee884a6731da95425729c6"
+   },
+   {
+    "zenodo": 14792036,
+    "files": [
+     {
+      "name": "Replication package.zip",
+      "sha256": "1d02f0f05aa91743b866931f06b90825cc4014fac83b955e6d6ac36b42dc120e",
+      "bytes": 1256819
+     }
+    ],
+    "paper_pdf_sha256": "a64356d500e56b3dc331af31f5495747d0c32cabe3928fe8d0d3f81590c35626"
+   },
+   {
+    "zenodo": 14156677,
+    "files": [
+     {
+      "name": "R_code.zip",
+      "sha256": "0a33ce5921fc8e3d2d3fca5ff8cee149ce11ce0c9492672c88371a5afe5f0740",
+      "bytes": 891101
+     }
+    ],
+    "paper_pdf_sha256": "43ef7a39ca21fd3d9b0828cadb96d5d95b1602c5b0ac5875a7d77cd66a57e0c6"
+   },
+   {
+    "zenodo": 10913062,
+    "files": [
+     {
+      "name": "Replication.zip",
+      "sha256": "cd944dec1c07ae082cac5238c15a1a0d3b9231684287ac0cab629ccb93983bca",
+      "bytes": 1338264
+     }
+    ],
+    "paper_pdf_sha256": "376794c7e8713212358c5a3986511854c5de8afec5651b9c9877f0f958522a33"
+   },
+   {
+    "zenodo": 10693520,
+    "files": [
+     {
+      "name": "code_final_submission.zip",
+      "sha256": "2eff75e407d07c54ffee4ef5f064665be740a823c1d0015937ee204580ae131d",
+      "bytes": 264810798
+     }
+    ],
+    "paper_pdf_sha256": null
+   },
+   {
+    "zenodo": 10020030,
+    "files": [
+     {
+      "name": "migration_networks_replication-main.zip",
+      "sha256": "e6cf793062ffc927399df7923d2d279d922a82e5a92e14ca9965dc97fc5fbf9f",
+      "bytes": 126126
+     }
+    ],
+    "paper_pdf_sha256": null
+   },
+   {
+    "zenodo": 8226636,
+    "files": [
+     {
+      "name": "replication_package.zip",
+      "sha256": "f8df85e7d3ea1a9e7527502640a17c054e4ba1477d821244f8b3330a14df7214",
+      "bytes": 904409
+     }
+    ],
+    "paper_pdf_sha256": "555e7ee21b104cac6083c3ac869aab3517f080596038a36ab1a9fb5ec61e6a79"
+   },
+   {
+    "zenodo": 8192998,
+    "files": [
+     {
+      "name": "Koijen_Richmond_Yogo.zip",
+      "sha256": "39817d0cefe2b0409c3f4fc737ce2cf9f09e20cd9aa7dd0c264e86f0e7915f39",
+      "bytes": 94772
+     }
+    ],
+    "paper_pdf_sha256": null
+   },
+   {
+    "zenodo": 7690023,
+    "files": [
+     {
+      "name": "Archive-for-REStud (fair-match).zip",
+      "sha256": "67c5525260abf7a5f8bdaa39bdb1a79c89289482bd08c2ba83c5b3a261a63c59",
+      "bytes": 22962219
+     }
+    ],
+    "paper_pdf_sha256": null
+   },
+   {
+    "zenodo": 7686525,
+    "files": [
+     {
+      "name": "replication_package_bonaldi_2023.zip",
+      "sha256": "2f68b517a0e8e70e48bdd67ae4f107eebfc33b9e0917730e40eece0524daec4c",
+      "bytes": 97207943
+     }
+    ],
+    "paper_pdf_sha256": null
+   },
+   {
+    "zenodo": 7379460,
+    "files": [
+     {
+      "name": "LyftReplication.zip",
+      "sha256": "242d586ae8a3484f7ffc6bd97fcdd2c87c4dd996dea7439dba35fc0efd3196b2",
+      "bytes": 4257189
+     }
+    ],
+    "paper_pdf_sha256": "e5da23ef54607dd313175f8a554612bf23818dc412d4231940d7712743a9a099"
+   },
+   {
+    "zenodo": 7502048,
+    "files": [
+     {
+      "name": "code_and_data.zip",
+      "sha256": "1f3431e8ec386a0da852c0d021c25575e1cc3a94d879b1d6ced6eaf3cfd2559b",
+      "bytes": 162828
+     }
+    ],
+    "paper_pdf_sha256": null
+   },
+   {
+    "zenodo": 7459498,
+    "files": [
+     {
+      "name": "Replication.zip",
+      "sha256": "ebea4df5467df046138fdec0693fb528ea0d24fb64605dd1945e5b2d83ddc4e0",
+      "bytes": 4444203
+     }
+    ],
+    "paper_pdf_sha256": null
+   },
+   {
+    "zenodo": 7075310,
+    "files": [
+     {
+      "name": "27601_v2.zip",
+      "sha256": "af7b5a59f182f50f110b3330203ecacdabe72c312d5f3fc2926eacbd0271bd60",
+      "bytes": 3606187
+     }
+    ],
+    "paper_pdf_sha256": null
+   },
+   {
+    "zenodo": 6861907,
+    "files": [
+     {
+      "name": "MS28700_replication_package.zip",
+      "sha256": "e93c78f6c894308f9d6a51a46c95450d5f3ce96fcc8d43497cbfaac0fe509414",
+      "bytes": 1168309
+     }
+    ],
+    "paper_pdf_sha256": null
+   },
+   {
+    "zenodo": 5715212,
+    "files": [
+     {
+      "name": "ReplicationPackagev3.zip",
+      "sha256": "02e7f9a6983805fb120c339195bf1f052f9f343b240347a87f8a0661043a0b73",
+      "bytes": 12455828
+     }
+    ],
+    "paper_pdf_sha256": null
+   },
+   {
+    "zenodo": 5529688,
+    "files": [
+     {
+      "name": "Replications 3.zip",
+      "sha256": "bf822a9e7c360271a397e710909973f5ba5c284dfda866c8298afbda15d6b08a",
+      "bytes": 285694
+     }
+    ],
+    "paper_pdf_sha256": null
+   },
+   {
+    "zenodo": 4266119,
+    "files": [
+     {
+      "name": "Archive.zip",
+      "sha256": "333fb5178b87d09e2daf9057d14d218b6f3728dd8bf33ee2e9410669e0cabc8f",
+      "bytes": 3005048
+     }
+    ],
+    "paper_pdf_sha256": "57b9c5a37251906c642d0497cd871fd4ca20fc9e63c93de7561162d97429d3cc"
+   },
+   {
+    "zenodo": 22085713,
+    "files": [
+     {
+      "name": "Replication_Package.zip",
+      "sha256": "bbe94873bcdadc0dc5b38753d116a1bedb3b090c913e678045e19a65d51659bc",
+      "bytes": 31438
+     },
+     {
+      "name": "README.md",
+      "sha256": "623fd24f97a4051c51dce26a98754436e71ebe3ed108e616035f7e3c048659fe",
+      "bytes": 5671
+     }
+    ],
+    "paper_pdf_sha256": null
+   },
+   {
+    "zenodo": 20598953,
+    "files": [
+     {
+      "name": "ReplicationPackageRestud_v2.zip",
+      "sha256": "4780bef1f89e068d49f8163f65af94328d02a3bb046cb060c0139fe7e9b25544",
+      "bytes": 463648
+     }
+    ],
+    "paper_pdf_sha256": null
+   },
+   {
+    "zenodo": 13759561,
+    "files": [
+     {
+      "name": "Replication_Package_BadOil 3 2.zip",
+      "sha256": "45e5d81a81b48db2cbee092225eb0128fd9849f3d89dc7900c2e81cba8a741be",
+      "bytes": 131373233
+     }
+    ],
+    "paper_pdf_sha256": null
+   },
+   {
+    "zenodo": 14171433,
+    "files": [
+     {
+      "name": "data.zip",
+      "sha256": "24512e85b0be75a6f25111431ddc8c1866e7bd3e1f97ad3942c5bdfb43744ad5",
+      "bytes": 181241
+     }
+    ],
+    "paper_pdf_sha256": "750c71a6fc23cfbbef3d51f0edc4c83638d29b0b85f2a7fe863a5a26b0d46324"
+   },
+   {
+    "zenodo": 24317267,
+    "files": [
+     {
+      "name": "Replication package.zip",
+      "sha256": "3ac62a32f07ba174a4eaa8750e75e0204727c9aa671fe7a6fead104ae33efbdb",
+      "bytes": 3775945
+     }
+    ],
+    "paper_pdf_sha256": null
+   },
+   {
+    "zenodo": 24113303,
+    "files": [
+     {
+      "name": "KMR_replication_ECTA.zip",
+      "sha256": "00ec3890d35385869381e475c748ce69e9226b2f35c0885022227786d14896cb",
+      "bytes": 51363088
+     }
+    ],
+    "paper_pdf_sha256": "171c7f5ba6f788c380fba37503e0b8a6935884823c1651b9dc075c364c6a70f0"
+   },
+   {
+    "zenodo": 24111758,
+    "files": [
+     {
+      "name": "261109_Replication package.zip",
+      "sha256": "96568caa504a2a516036fde7e4f64f75974d9643977ab4a1fe76fee7a92f5646",
+      "bytes": 25000864
+     }
+    ],
+    "paper_pdf_sha256": "8c92f02f011d1ffa1df005dbd30a10eb13be95d260ae3da8afb51640a044ca91"
+   },
+   {
+    "zenodo": 24021488,
+    "files": [
+     {
+      "name": "replication_package.zip",
+      "sha256": "ef3d6ef89786d88a7aa6313168449340f01c887befd0cdca0880228168509c56",
+      "bytes": 26977970
+     }
+    ],
+    "paper_pdf_sha256": null
+   },
+   {
+    "zenodo": 23717327,
+    "files": [
+     {
+      "name": "public_package_for_Zenodo.zip",
+      "sha256": "fe23c571bb7e08d1e1fd08e99b3995737ebbf3f087d37ce1d76179ddb388168d",
+      "bytes": 15704686
+     }
+    ],
+    "paper_pdf_sha256": null
+   },
+   {
+    "zenodo": 22788559,
+    "files": [
+     {
+      "name": "replication package.zip",
+      "sha256": "321aa9aff3f432803185bc8558ae5baaddb1f36f734901c1f86b8312a4d4c960",
+      "bytes": 31572803
+     }
+    ],
+    "paper_pdf_sha256": "3024c5947f1e2c18b4b7be291eade06d28b94edc5d275282638e1f94075b66e6"
+   },
+   {
+    "zenodo": 22114729,
+    "files": [
+     {
+      "name": "Kaplan_Liu_bid_dist_inf_QE_replication_pkg.zip",
+      "sha256": "ecdebc3ca958be41caca29d3a5ff51800c7414072196e795fd590c6058bcc3af",
+      "bytes": 337230
+     }
+    ],
+    "paper_pdf_sha256": null
+   },
+   {
+    "zenodo": 22108378,
+    "files": [
+     {
+      "name": "Replication package.zip",
+      "sha256": "b308b8578bb19f7dd98f5c276c6604b019ee30ada7663053106eee2ca25284b2",
+      "bytes": 3773093
+     }
+    ],
+    "paper_pdf_sha256": null
+   },
+   {
+    "zenodo": 21527658,
+    "files": [
+     {
+      "name": "replication_package.zip",
+      "sha256": "0ba42b2de0f199b053cb0db0a59ded6a8b27ff28a22627e1296ec126c9c7517e",
+      "bytes": 17414625
+     }
+    ],
+    "paper_pdf_sha256": "56665e8ae153d6ee711328679547668efc4d35a73df4e58c993f6e95fe0a368e"
+   },
+   {
+    "zenodo": 21522732,
+    "files": [
+     {
+      "name": "Taming_Replication_Package.zip",
+      "sha256": "ae10d4cbfdb2bf4bf920139036148f4e6ef9fbfb8d53936b2e82f22bcd938766",
+      "bytes": 569649
+     }
+    ],
+    "paper_pdf_sha256": null
+   },
+   {
+    "zenodo": 21070344,
+    "files": [
+     {
+      "name": "replication_package.zip",
+      "sha256": "83fa113a256e7251617e1568f9aa536246e0d367e4d3518d7ba22ec006397f6f",
+      "bytes": 4416600
+     }
+    ],
+    "paper_pdf_sha256": null
+   },
+   {
+    "zenodo": 21358842,
+    "files": [
+     {
+      "name": "Replication package.zip",
+      "sha256": "c4088ba54d01fff025df1f9faa6e7bb810b36d877cae4e3b70da3613ef0b5cde",
+      "bytes": 5568408
+     }
+    ],
+    "paper_pdf_sha256": "9bb9bf798db122411ecf1640418f368e5197ee8913696060dcae18c0cff2e8a1"
+   }
+  ]
+ },
+ "set_files": {
+  "lean_heldout_b2.json": "ba7b2d70db9c9d4a835a9abe03b691b5fb8fc9f9e39dd5f51b3a03a2cc55c513",
+  "code_selection_b2.json": "bfff7adc08b911f130c57136e2ef3af111aab0432b89f40e960d62dfb7de5fbf",
+  "code_heldout_b2.json": "db9e9d640bfc27945907a235ee172dd4d252c7e232af71bfaff402250ae5168b"
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "sandbox": "bwrap: no network, no /work or /home, rlimits",
+ "languages": {
+  "Python": 1
+ },
+ "entry": "notebooks",
+ "readme_mentions_restricted_data": false,
+ "runs": [
+  {
+   "cmd": "nbconvert code.ipynb",
+   "rc": "timeout",
+   "tail": ""
+  }
+ ],
+ "files": [],
+ "entry_rule": "notebooks",
+ "entry_cwd": "/work/repro/formal_eval_work/work_21358842/Replication package",
+ "stata_only": false,
+ "pkg_install": {
+  "r_pkgs": [],
+  "py_pkgs": [
+   "jupyter",
+   "matplotlib",
+   "numpy",
+   "pandas",
+   "scikit-learn",
+   "scipy",
+   "seaborn"
+  ],
+  "failed": []
+ },
+ "compat_shims": [
+  "random.sample(set) restored as in Python <= 3.10 (tuple(set)); set-order-dependent results may still differ",
+  "setwd/chdir to a missing path is ignored"
+ ],
+ "hashseed": [
+  "0"
+ ],
+ "not_regenerated": [
+  "requirements.txt",
+  "winequality/winequality-red.csv",
+  "winequality/winequality-white.csv"
+ ],
+ "numbers_not_regenerated": 77978,
+ "numbers_unstable": 0,
+ "unstable_indices": [],
+ "deterministic": true,
+ "numbers_compared": 0,
+ "mismatches": 0,
+ "verdict": "not-runnable",
+ "why": "runs failed and produced nothing comparable",
+ "wall_seconds": 5868,
+ "hygiene": {
+  "issues": [
+   {
+    "kind": "absolute_path",
+    "where": "code.ipynb",
+    "detail": "e:\\n\","
+   },
+   {
+    "kind": "backslash_path",
+    "where": "code.ipynb",
+    "detail": "e:\\n\","
+   },
+   {
+    "kind": "no_readme_versions",
+    "where": null,
+    "detail": "no README that names runtime or software versions"
+   }
+  ]
+ }
+}

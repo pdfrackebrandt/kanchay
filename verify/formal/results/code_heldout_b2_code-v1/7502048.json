@@ -1,0 +1,20 @@
+{
+ "version": "code-v1",
+ "id": 7502048,
+ "title": "Misspecified Moment Inequality Models: Inference and Diagnostics",
+ "paper_text": false,
+ "outcome": "partial",
+ "reason": "ran, but 0 of 0 regenerated decimals found in the paper text (no shipped outputs)",
+ "evidence": {
+  "code_check_verdict": "partial",
+  "numbers_compared_to_shipped": 0,
+  "mismatches": 0,
+  "runs": 3,
+  "failed_runs": 0,
+  "paper_decimals_found": 0,
+  "paper_decimals_of": 0,
+  "paper_match_min_p": null,
+  "matches_paper": false
+ },
+ "seconds": 0
+}

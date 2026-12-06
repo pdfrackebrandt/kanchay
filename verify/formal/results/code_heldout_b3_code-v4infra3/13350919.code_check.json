@@ -1,0 +1,118 @@
+{
+ "sandbox": "bwrap: no network, no /work or /home, rlimits",
+ "languages": {
+  "Python": 17
+ },
+ "entry": "python",
+ "readme_mentions_restricted_data": false,
+ "runs": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_13350919/Code && /work/repro/pyenv/bin/python contracting/example.py",
+   "rc": 1,
+   "tail": "Traceback (most recent call last):\n  File \"/work/repro/formal_eval_work_v4i3_b3/work_13350919/Code/contracting/example.py\", line 9, in <module>\n    from contracting.primitives import Params, DataConfig, SimulateConfig, EstimateConfig, CounterfactualConfig, Spec\nModuleNotFoundError: No module named 'contracting'\n",
+   "run_errors": [
+    {
+     "pattern": "Traceback (most recent call last)",
+     "snippet": "Traceback (most recent call last):"
+    }
+   ]
+  }
+ ],
+ "files": [],
+ "entry_rule": "readme",
+ "entry_cwd": "/work/repro/formal_eval_work_v4i3_b3/work_13350919/Code",
+ "stata_only": false,
+ "pkg_install": {
+  "r_pkgs": [],
+  "py_pkgs": [
+   "contracting",
+   "jax",
+   "numpy",
+   "pandas",
+   "scipy"
+  ],
+  "failed": [
+   {
+    "package": "contracting",
+    "lang": "python",
+    "tail": "3/site-packages/setuptools/_distutils/command/build_ext.py)\n      [end of output]\n  \n  note: This error originates from a subprocess, and is likely not a problem with pip.\nerror: subprocess-exited-with-error\n\n\u00d7 Getting requirements to build wheel did not run successfully.\n\u2502 exit code: 1\n\u2570\u2500> See above for output.\n\nnote: This error originates from a subprocess, and is likely not a problem with pip.\n"
+   }
+  ]
+ },
+ "compat_shims": [
+  "random.sample(set) restored as in Python <= 3.10 (tuple(set)); set-order-dependent results may still differ",
+  "setwd/chdir to a missing path is ignored"
+ ],
+ "hashseed": [
+  "0"
+ ],
+ "run_errors": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_13350919/Code && /work/repro/pyenv/bin/python contracting/example.py",
+   "pattern": "Traceback (most recent call last)",
+   "snippet": "Traceback (most recent call last):"
+  }
+ ],
+ "not_regenerated": [],
+ "numbers_not_regenerated": 0,
+ "numbers_unstable": 0,
+ "unstable_indices": [],
+ "deterministic": true,
+ "numbers_compared": 0,
+ "mismatches": 0,
+ "verdict": "not-runnable",
+ "why": "runs failed and produced nothing comparable",
+ "wall_seconds": 4,
+ "hygiene": {
+  "issues": [
+   {
+    "kind": "no_master_script",
+    "where": null,
+    "detail": "no recognised master or entry script"
+   },
+   {
+    "kind": "no_readme_versions",
+    "where": null,
+    "detail": "no README that names runtime or software versions"
+   },
+   {
+    "kind": "no_seed",
+    "where": "contracting/example.py",
+    "detail": "sample/rnorm/np.random/bootstrap appears and no seed is set in the package"
+   }
+  ]
+ },
+ "env_repair": {
+  "rounds": 0,
+  "missing": {
+   "r": [],
+   "python": [
+    "contracting"
+   ]
+  },
+  "install_failed": [
+   "contracting"
+  ]
+ },
+ "infra_v4i": {
+  "mem_gb": "12",
+  "timeout": 7200,
+  "nproc_extra": 4000
+ },
+ "paper_target": {
+  "paper_source": null,
+  "targets": 0
+ },
+ "infra_v4i2": {},
+ "infra_v4i3": {
+  "x5_cwd": {},
+  "x4_args": {},
+  "x1_substitutions": [],
+  "x1_tool_versions": {},
+  "x2": {
+   "trigger": "failed scripts: 1",
+   "pinned": "environment.yml",
+   "applied": false
+  }
+ }
+}

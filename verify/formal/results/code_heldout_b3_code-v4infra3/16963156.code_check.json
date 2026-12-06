@@ -1,0 +1,174 @@
+{
+ "sandbox": "bwrap: no network, no /work or /home, rlimits",
+ "languages": {
+  "Python": 12
+ },
+ "entry": "python",
+ "readme_mentions_restricted_data": false,
+ "runs": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_16963156/replication/src/constants && /work/repro/pyenv/bin/python classical.py",
+   "rc": 0,
+   "tail": ""
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_16963156/replication && /work/repro/pyenv/bin/python src/exhibits/plots_and_figures.py",
+   "rc": 1,
+   "tail": "workspace/repro/formal_eval_work_v4i3_b3/work_16963156/replication/src/exhibits/plots_and_figures.py\", line 355, in generate_table_d1\n    results_table.to_csv('../../results/tables/table_D1.csv', index=False)\n    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/run/verify-ro/6f5a32349e0a/pandas/core/generic.py\", line 4026, in to_csv\n    return DataFrameRenderer(formatter).to_csv(\n           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^\n        path_or_buf,\n        ^^^^^^^^^^^^\n    ...<14 lines>...\n        storage_options=storage_options,\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"/run/verify-ro/6f5a32349e0a/pandas/io/formats/format.py\", line 1027, in to_csv\n    csv_formatter.save()\n    ~~~~~~~~~~~~~~~~~~^^\n  File \"/run/verify-ro/6f5a32349e0a/pandas/io/formats/csvs.py\", line 251, in save\n    with get_handle(\n         ~~~~~~~~~~^\n        self.filepath_or_buffer,\n        ^^^^^^^^^^^^^^^^^^^^^^^^\n    ...<4 lines>...\n        storage_options=self.storage_options,\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    ) as handles:\n    ^\n  File \"/run/verify-ro/6f5a32349e0a/pandas/io/common.py\", line 805, in get_handle\n    check_parent_directory(str(handle))\n    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^\n  File \"/run/verify-ro/6f5a32349e0a/pandas/io/common.py\", line 662, in check_parent_directory\n    raise OSError(rf\"Cannot save file into a non-existent directory: '{parent}'\")\nOSError: Cannot save file into a non-existent directory: '../../results/tables'\n",
+   "run_errors": [
+    {
+     "pattern": "Traceback (most recent call last)",
+     "snippet": "Traceback (most recent call last):"
+    }
+   ]
+  }
+ ],
+ "files": [],
+ "entry_rule": "readme",
+ "entry_cwd": "/work/repro/formal_eval_work_v4i3_b3/work_16963156/replication",
+ "stata_only": false,
+ "pkg_install": {
+  "r_pkgs": [],
+  "py_pkgs": [
+   "constants",
+   "dimod",
+   "dwave",
+   "dwave-system",
+   "dwave_samplers",
+   "matplotlib",
+   "networkx",
+   "numpy",
+   "pandas",
+   "scipy",
+   "seaborn",
+   "sympy",
+   "utilities"
+  ],
+  "failed": [
+   {
+    "package": "dwave",
+    "lang": "python",
+    "tail": "ERROR: Could not find a version that satisfies the requirement dwave (from versions: none)\nERROR: No matching distribution found for dwave\n"
+   },
+   {
+    "package": "utilities",
+    "lang": "python",
+    "tail": "ERROR: Could not find a version that satisfies the requirement utilities (from versions: none)\nERROR: No matching distribution found for utilities\n"
+   }
+  ]
+ },
+ "compat_shims": [
+  "random.sample(set) restored as in Python <= 3.10 (tuple(set)); set-order-dependent results may still differ",
+  "setwd/chdir to a missing path is ignored"
+ ],
+ "hashseed": [
+  "0"
+ ],
+ "run_errors": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_16963156/replication && /work/repro/pyenv/bin/python src/exhibits/plots_and_figures.py",
+   "pattern": "Traceback (most recent call last)",
+   "snippet": "Traceback (most recent call last):"
+  }
+ ],
+ "n_gap": [
+  {
+   "file": "results/figures/figure_1.tex",
+   "paper": 2,
+   "rerun": 4
+  }
+ ],
+ "not_regenerated": [
+  "requirements.txt",
+  "results/figures/figure_1.tex",
+  "results/figures/figure_4.tex",
+  "results/figures/figure_A1.tex",
+  "results/other/classical_combinatorial_results.csv",
+  "results/other/classical_results.csv",
+  "results/tables/table_1.tex",
+  "results/tables/table_2.csv",
+  "results/tables/table_3.csv",
+  "results/tables/table_4.csv",
+  "results/tables/table_5.csv",
+  "results/tables/table_D1.csv"
+ ],
+ "numbers_not_regenerated": 214,
+ "numbers_unstable": 0,
+ "unstable_indices": [],
+ "deterministic": true,
+ "numbers_compared": 0,
+ "mismatches": 0,
+ "verdict": "not-runnable",
+ "why": "runs failed and produced nothing comparable",
+ "wall_seconds": 106,
+ "hygiene": {
+  "issues": [
+   {
+    "kind": "no_master_script",
+    "where": null,
+    "detail": "no recognised master or entry script"
+   },
+   {
+    "kind": "no_readme_versions",
+    "where": "README.md",
+    "detail": "README does not name a runtime or software version"
+   }
+  ]
+ },
+ "env_repair": {
+  "rounds": 0,
+  "missing": {
+   "r": [],
+   "python": []
+  }
+ },
+ "infra_v4i": {
+  "mem_gb": "12",
+  "timeout": 7200,
+  "nproc_extra": 4000,
+  "pins": {
+   "pinned": {
+    "dimod": "0.12.3",
+    "dwave_samplers": "1.0.0",
+    "numpy": "1.21.2",
+    "pandas": "1.3.0",
+    "scipy": "1.9.1",
+    "sympy": "1.10.0",
+    "matplotlib": "3.5.3",
+    "dwave-system": "1.32.0"
+   },
+   "differs": {
+    "dimod": "0.12.3",
+    "numpy": "1.21.2",
+    "pandas": "1.3.0",
+    "scipy": "1.9.1",
+    "sympy": "1.10.0",
+    "matplotlib": "3.5.3"
+   },
+   "dir": "/work/repro/infra_v4i/pins/98cb04891a67125e",
+   "failed": "r.Errors.CompileError: dimod/binary/cybqm/cybqm_float32.pyx\n      [end of output]\n  \n  note: This error originates from a subprocess, and is likely not a problem with pip.\nerror: subprocess-exited-with-error\n\n\u00d7 Getting requirements to build wheel did not run successfully.\n\u2502 exit code: 1\n\u2570\u2500> See above for output.\n\nnote: This error originates from a subprocess, and is likely not a problem with pip.\n"
+  }
+ },
+ "paper_target": {
+  "paper_source": "manifest",
+  "targets": 1,
+  "found": 1,
+  "coverage": 1.0,
+  "chance_rate": 0.55,
+  "p_value": 0.55
+ },
+ "infra_v4i2": {},
+ "infra_v4i3": {
+  "x5_cwd": {
+   "src/constants/classical.py": "src/constants"
+  },
+  "x4_args": {},
+  "x1_substitutions": [],
+  "x1_tool_versions": {},
+  "x2": {
+   "trigger": "failed scripts: 1",
+   "pinned": "requirements.txt",
+   "applied": false
+  }
+ }
+}

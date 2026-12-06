@@ -1,0 +1,29 @@
+{
+ "version": "code-v4infra3",
+ "id": 14009344,
+ "title": "Replication for:  \"Comment on Fisher-Schultz Lecture: Generic Machine Learning Inference on Heterogenous Treatment Effects in Randomized Experiments, with an Application to Immunization in India",
+ "paper_text": true,
+ "outcome": "partial",
+ "reason": "ran, but 0 of 0 regenerated decimals found in the paper text (no shipped outputs)",
+ "evidence": {
+  "code_check_verdict": "partial",
+  "numbers_compared_to_shipped": 0,
+  "mismatches": 0,
+  "runs": 1,
+  "failed_runs": 0,
+  "paper_decimals_found": 0,
+  "paper_decimals_of": 0,
+  "paper_match_min_p": null,
+  "matches_paper": false,
+  "paper_target": {
+   "paper_source": "manifest",
+   "targets": 490,
+   "found": 0,
+   "coverage": 0.0,
+   "chance_rate": 0.0008,
+   "p_value": 1.0
+  },
+  "paper_target_pass": false
+ },
+ "seconds": 195
+}

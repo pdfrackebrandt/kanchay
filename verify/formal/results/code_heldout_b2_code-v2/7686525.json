@@ -1,0 +1,20 @@
+{
+ "version": "code-v2",
+ "id": 7686525,
+ "title": "Motives and Consequences of Libor Strategic Reporting: How Much Can We Learn from Banks' Self-Reported Borrowing Rates?",
+ "paper_text": false,
+ "outcome": "could-not-run",
+ "reason": "runs failed and produced nothing comparable",
+ "evidence": {
+  "code_check_verdict": "not-runnable",
+  "numbers_compared_to_shipped": 0,
+  "mismatches": 0,
+  "runs": 9,
+  "failed_runs": 6,
+  "paper_decimals_found": 0,
+  "paper_decimals_of": 65,
+  "paper_match_min_p": 1.0,
+  "could_not_run_cause": "missing data"
+ },
+ "seconds": 897
+}

@@ -1,0 +1,334 @@
+{
+ "sandbox": "bwrap: no network, no /work or /home, rlimits",
+ "languages": {
+  "R": 16
+ },
+ "entry": "R",
+ "readme_mentions_restricted_data": false,
+ "runs": [
+  {
+   "cmd": "cd '/work/repro/formal_eval_work_v2/work_22788559/replication package' && /work/repro/renv/bin/Rscript simulation/simulation_single.R",
+   "rc": "timeout",
+   "tail": ""
+  }
+ ],
+ "files": [],
+ "entry_rule": "readme",
+ "entry_cwd": "/work/repro/formal_eval_work_v2/work_22788559/replication package",
+ "stata_only": false,
+ "pkg_install": {
+  "r_pkgs": [
+   "AK",
+   "AL",
+   "AR",
+   "AZ",
+   "CA",
+   "CO",
+   "CT",
+   "adm",
+   "adm_total",
+   "assistedliving",
+   "bar",
+   "bit64",
+   "church",
+   "college",
+   "college_ma",
+   "data.table",
+   "date",
+   "dplyr",
+   "dpm",
+   "fips",
+   "fullwork",
+   "ggplot2",
+   "ggthemes",
+   "glmnet",
+   "grocery",
+   "grocery_sept",
+   "gym",
+   "hdm",
+   "home",
+   "matrixStats",
+   "mvtnorm",
+   "nursing",
+   "parks",
+   "parks_sept",
+   "partwork",
+   "pcollegehigh",
+   "pcollegelow",
+   "pcollegemiddle",
+   "plm",
+   "pschoolhigh",
+   "pschoollow",
+   "pschoolmiddle",
+   "readxl",
+   "residential",
+   "residential_sept",
+   "restaurant",
+   "retail",
+   "retail_sept",
+   "school",
+   "school_ma",
+   "stringr",
+   "tidyverse",
+   "transit",
+   "transit_sept",
+   "workplaces",
+   "workplaces_sept",
+   "xtable",
+   "zoo"
+  ],
+  "py_pkgs": [],
+  "failed": [
+   {
+    "package": "AK",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018AK\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "AL",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018AL\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "AR",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018AR\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "AZ",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018AZ\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "CA",
+    "lang": "R",
+    "tail": "Warning messages:\n1: package \u2018CA\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n2: Perhaps you meant \u2018ca\u2019 ? \n"
+   },
+   {
+    "package": "CO",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018CO\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "CT",
+    "lang": "R",
+    "tail": "Warning messages:\n1: package \u2018CT\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n2: Perhaps you meant \u2018ct\u2019 ? \n"
+   },
+   {
+    "package": "adm",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018adm\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "adm_total",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018adm_total\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "assistedliving",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018assistedliving\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "bar",
+    "lang": "R",
+    "tail": "Warning messages:\n1: package \u2018bar\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n2: Perhaps you meant \u2018BAR\u2019 ? \n"
+   },
+   {
+    "package": "church",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018church\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "college",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018college\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "college_ma",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018college_ma\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "fips",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018fips\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "fullwork",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018fullwork\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "grocery",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018grocery\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "grocery_sept",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018grocery_sept\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "home",
+    "lang": "R",
+    "tail": "Warning messages:\n1: package \u2018home\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n2: Perhaps you meant \u2018HOME\u2019 ? \n"
+   },
+   {
+    "package": "nursing",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018nursing\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "parks",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018parks\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "parks_sept",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018parks_sept\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "partwork",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018partwork\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "pcollegehigh",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018pcollegehigh\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "pcollegelow",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018pcollegelow\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "pcollegemiddle",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018pcollegemiddle\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "pschoolhigh",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018pschoolhigh\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "pschoollow",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018pschoollow\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "pschoolmiddle",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018pschoolmiddle\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "residential",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018residential\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "residential_sept",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018residential_sept\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "retail",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018retail\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "retail_sept",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018retail_sept\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "school",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018school\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "school_ma",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018school_ma\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "transit",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018transit\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "transit_sept",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018transit_sept\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "workplaces",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018workplaces\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "workplaces_sept",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018workplaces_sept\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   }
+  ]
+ },
+ "compat_shims": [
+  "setwd/chdir to a missing path is ignored"
+ ],
+ "hashseed": [
+  "0"
+ ],
+ "not_regenerated": [],
+ "numbers_not_regenerated": 0,
+ "numbers_unstable": 0,
+ "unstable_indices": [],
+ "deterministic": true,
+ "numbers_compared": 0,
+ "mismatches": 0,
+ "verdict": "not-runnable",
+ "why": "runs failed and produced nothing comparable",
+ "wall_seconds": 11046,
+ "hygiene": {
+  "issues": [
+   {
+    "kind": "no_master_script",
+    "where": null,
+    "detail": "no recognised master or entry script"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "calibration/bash/calibration_single_bash.R",
+    "detail": "s:\\n\")"
+   },
+   {
+    "kind": "backslash_path",
+    "where": "calibration/bash/calibration_single_bash.R",
+    "detail": "s:\\n\")"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "simulation/bash/simulation_single_bash.R",
+    "detail": "s:\\n\")"
+   },
+   {
+    "kind": "backslash_path",
+    "where": "simulation/bash/simulation_single_bash.R",
+    "detail": "s:\\n\")"
+   },
+   {
+    "kind": "no_lock_file",
+    "where": null,
+    "detail": "dependencies not declared (no renv.lock, requirements.txt, environment.yml, or Project.toml)"
+   },
+   {
+    "kind": "no_readme_versions",
+    "where": null,
+    "detail": "no README that names runtime or software versions"
+   }
+  ]
+ }
+}

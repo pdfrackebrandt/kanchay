@@ -1,0 +1,351 @@
+{
+ "paper_pdf": "mm.pdf",
+ "pdf_sha256": "b4501e5f1ccf8690b58e5a6081c1d535429feb9fda774cb01d7dfdc222ce9fd8",
+ "run_date": "2026-11-04",
+ "math": {
+  "model": "ollama:qwen2.5-coder:7b-instruct",
+  "n_statements": 1,
+  "statements": [
+   {
+    "label": "Proposition 1",
+    "statement": "Proposition 1 of Conlon and Mortimer (2021) requires five conditions. Condition (a), single-homing, is our Assumption 1 (b). Condition (b), exclusion (that uik does not depend on pj for k \u0338= j) is embedded in our utility specification uik (pk , qk ). Conditions (c) and (d), i.e., monotonicity and first stage, are satisfied by construction under product removal: all baseline j-users are compliers. Condition (e), random assignment of the price instrument, is unnecessary: with full compliance, the Wald estimator reduces to the sample average of second choices among baseline j-users, so no exogeneity condition is required. The substantive content of Assumption 1(a) is that individual removal does not change q, which holds with a continuum of consumers. 2 fixed-network Wald estimator among baseline j-users as the ratio of the",
+    "sympy": {
+     "status": "not-formalisable",
+     "method": "sympy",
+     "why": "The statement is not an explicit algebraic identity or inequality between explicit expressions. It is a description of conditions and assumptions in an economics paper."
+    },
+    "lean": {
+     "status": "not-formalisable",
+     "method": "lean",
+     "why": "NOT_FORMALISABLE: The statement provided is a summary of conditions from an economics paper and does not contain a formal mathematical proposition that can be directly translated into a Lean 4 file. The conditions mentioned are economic concepts and assumptions, which are not formalized in a way tha",
+     "attempts": 1
+    },
+    "status": "not-formalisable"
+   }
+  ]
+ },
+ "code": {
+  "languages": {
+   "R": 20,
+   "Python": 1
+  },
+  "entry": "shell",
+  "readme_mentions_restricted_data": false,
+  "runs": [
+   {
+    "cmd": "cd '<work>/MS37335/1_tiktok_deactivation' && bash get_inputs.sh",
+    "rc": 0,
+    "tail": "\nAll input links were created!\n"
+   },
+   {
+    "cmd": "cd '<work>/MS37335/2_collective_time_limit' && bash get_inputs.sh",
+    "rc": 0,
+    "tail": "\nAll input links were created!\n"
+   },
+   {
+    "cmd": "cd '<work>/MS37335/3_polymarket_odds' && bash get_inputs.sh",
+    "rc": 0,
+    "tail": "\nAll input links were created!\n"
+   },
+   {
+    "cmd": "cd '<work>/MS37335/4_mechanism' && bash get_inputs.sh",
+    "rc": 0,
+    "tail": "\nAll input links were created!\n"
+   },
+   {
+    "cmd": "cd '<work>/MS37335' && SHELL=/bin/bash bash run_all.sh",
+    "rc": 0,
+    "tail": "input links were created!\n\nmake.sh started at 2026-11-04 16:33:55\n\nScript master.R in Rscript started at 2026-11-04 16:33:55\nScript master.R finished successfully at 2026-11-04 16:34:20\n\nmake.sh finished at 2026-11-04 16:34:20\nSetup check complete.\n\n\nMaking module \u001b[35m3_polymarket_odds\u001b[0m with shell /bin/bash\n\nAll input links were created!\n\nmake.sh started at 2026-11-04 16:34:20\n\nScript polymarket_figure.R in Rscript started at 2026-11-04 16:34:20\nScript polymarket_figure.R finished successfully at 2026-11-04 16:34:22\n\nmake.sh finished at 2026-11-04 16:34:22\nSetup check complete.\n\n\nMaking module \u001b[35m4_mechanism\u001b[0m with shell /bin/bash\n\nAll input links were created!\n\nmake.sh started at 2026-11-04 16:34:22\n\nScript scalars.R in Rscript started at 2026-11-04 16:34:22\nScript scalars.R finished successfully at 2026-11-04 16:34:24\n\nScript figures.R in Rscript started at 2026-11-04 16:34:24\nScript figures.R finished successfully at 2026-11-04 16:34:26\n\nmake.sh finished at 2026-11-04 16:34:26\nbasename: extra operand \u2018<work>/MS37335/1_tiktok_deactivation/output/tables/table_sample.tex\u2019\nTry 'basename --help' for more information.\nbasename: extra operand \u2018<work>/MS37335/2_collective_time_limit/output/unused/tables/communication_apps.tex\u2019\nTry 'basename --help' for more information.\nbasename: extra operand \u2018<work>/MS37335/4_mechanism/output/statistics/mechanism_scalars.tex\u2019\nTry 'basename --help' for more information.\n"
+   }
+  ],
+  "files": [
+   {
+    "n_orig": 94,
+    "n_rerun": 94,
+    "n_compared": 94,
+    "n_mismatch": 0,
+    "count_equal": true,
+    "first_mismatches": [],
+    "file": "1_tiktok_deactivation/output/statistics/scalar_statistics.tex",
+    "decimals_in_output": 60,
+    "decimals_found_in_paper": 53
+   },
+   {
+    "n_orig": 25,
+    "n_rerun": 25,
+    "n_compared": 25,
+    "n_mismatch": 0,
+    "count_equal": true,
+    "first_mismatches": [],
+    "file": "1_tiktok_deactivation/output/tables/table_a1.tex",
+    "decimals_in_output": 21,
+    "decimals_found_in_paper": 20
+   },
+   {
+    "n_orig": 34,
+    "n_rerun": 34,
+    "n_compared": 34,
+    "n_mismatch": 0,
+    "count_equal": true,
+    "first_mismatches": [],
+    "file": "1_tiktok_deactivation/output/tables/table_a2.tex",
+    "decimals_in_output": 28,
+    "decimals_found_in_paper": 28
+   },
+   {
+    "n_orig": 25,
+    "n_rerun": 25,
+    "n_compared": 25,
+    "n_mismatch": 0,
+    "count_equal": true,
+    "first_mismatches": [],
+    "file": "1_tiktok_deactivation/output/tables/table_a3.tex",
+    "decimals_in_output": 21,
+    "decimals_found_in_paper": 20
+   },
+   {
+    "n_orig": 17,
+    "n_rerun": 17,
+    "n_compared": 17,
+    "n_mismatch": 0,
+    "count_equal": true,
+    "first_mismatches": [],
+    "file": "1_tiktok_deactivation/output/tables/table_a4.tex",
+    "decimals_in_output": 14,
+    "decimals_found_in_paper": 14
+   },
+   {
+    "n_orig": 17,
+    "n_rerun": 17,
+    "n_compared": 17,
+    "n_mismatch": 0,
+    "count_equal": true,
+    "first_mismatches": [],
+    "file": "1_tiktok_deactivation/output/tables/table_a5.tex",
+    "decimals_in_output": 14,
+    "decimals_found_in_paper": 14
+   },
+   {
+    "n_orig": 17,
+    "n_rerun": 17,
+    "n_compared": 17,
+    "n_mismatch": 0,
+    "count_equal": true,
+    "first_mismatches": [],
+    "file": "1_tiktok_deactivation/output/tables/table_a6.tex",
+    "decimals_in_output": 14,
+    "decimals_found_in_paper": 13
+   },
+   {
+    "n_orig": 17,
+    "n_rerun": 17,
+    "n_compared": 17,
+    "n_mismatch": 0,
+    "count_equal": true,
+    "first_mismatches": [],
+    "file": "1_tiktok_deactivation/output/tables/table_a7.tex",
+    "decimals_in_output": 14,
+    "decimals_found_in_paper": 13
+   },
+   {
+    "n_orig": 47,
+    "n_rerun": 47,
+    "n_compared": 47,
+    "n_mismatch": 0,
+    "count_equal": true,
+    "first_mismatches": [],
+    "file": "1_tiktok_deactivation/output/tables/table_a8.tex",
+    "decimals_in_output": 36,
+    "decimals_found_in_paper": 36
+   },
+   {
+    "n_orig": 43,
+    "n_rerun": 43,
+    "n_compared": 43,
+    "n_mismatch": 0,
+    "count_equal": true,
+    "first_mismatches": [],
+    "file": "1_tiktok_deactivation/output/tables/table_sample.tex",
+    "decimals_in_output": 39,
+    "decimals_found_in_paper": 39
+   },
+   {
+    "n_orig": 78,
+    "n_rerun": 78,
+    "n_compared": 78,
+    "n_mismatch": 0,
+    "count_equal": true,
+    "first_mismatches": [],
+    "file": "2_collective_time_limit/output/nomo_scalars.tex",
+    "decimals_in_output": 38,
+    "decimals_found_in_paper": 31
+   },
+   {
+    "n_orig": 78,
+    "n_rerun": 78,
+    "n_compared": 78,
+    "n_mismatch": 0,
+    "count_equal": true,
+    "first_mismatches": [],
+    "file": "4_mechanism/output/statistics/mechanism_scalars.tex",
+    "decimals_in_output": 53,
+    "decimals_found_in_paper": 32
+   },
+   {
+    "n_orig": 0,
+    "n_rerun": 20,
+    "n_compared": 0,
+    "n_mismatch": 0,
+    "count_equal": false,
+    "first_mismatches": [],
+    "file": "2_collective_time_limit/output/unused/csv/all_apps_by_category.csv (new)",
+    "decimals_in_output": 0,
+    "decimals_found_in_paper": 0
+   },
+   {
+    "n_orig": 0,
+    "n_rerun": 6,
+    "n_compared": 0,
+    "n_mismatch": 0,
+    "count_equal": false,
+    "first_mismatches": [],
+    "file": "2_collective_time_limit/output/unused/csv/app_counts_by_category.csv (new)",
+    "decimals_in_output": 0,
+    "decimals_found_in_paper": 0
+   },
+   {
+    "n_orig": 0,
+    "n_rerun": 28,
+    "n_compared": 0,
+    "n_mismatch": 0,
+    "count_equal": false,
+    "first_mismatches": [],
+    "file": "2_collective_time_limit/output/unused/csv/first_differences.csv (new)",
+    "decimals_in_output": 28,
+    "decimals_found_in_paper": 0
+   },
+   {
+    "n_orig": 0,
+    "n_rerun": 50,
+    "n_compared": 0,
+    "n_mismatch": 0,
+    "count_equal": false,
+    "first_mismatches": [],
+    "file": "2_collective_time_limit/output/unused/tables/communication_apps.tex (new)",
+    "decimals_in_output": 32,
+    "decimals_found_in_paper": 23
+   },
+   {
+    "n_orig": 0,
+    "n_rerun": 18,
+    "n_compared": 0,
+    "n_mismatch": 0,
+    "count_equal": false,
+    "first_mismatches": [],
+    "file": "2_collective_time_limit/output/unused/tables/deactivated_apps.tex (new)",
+    "decimals_in_output": 8,
+    "decimals_found_in_paper": 1
+   },
+   {
+    "n_orig": 0,
+    "n_rerun": 50,
+    "n_compared": 0,
+    "n_mismatch": 0,
+    "count_equal": false,
+    "first_mismatches": [],
+    "file": "2_collective_time_limit/output/unused/tables/other_apps.tex (new)",
+    "decimals_in_output": 32,
+    "decimals_found_in_paper": 24
+   },
+   {
+    "n_orig": 0,
+    "n_rerun": 50,
+    "n_compared": 0,
+    "n_mismatch": 0,
+    "count_equal": false,
+    "first_mismatches": [],
+    "file": "2_collective_time_limit/output/unused/tables/social_apps.tex (new)",
+    "decimals_in_output": 32,
+    "decimals_found_in_paper": 19
+   }
+  ],
+  "numbers_compared": 492,
+  "mismatches": 0,
+  "match_share": 1.0,
+  "verdict": "reproduced",
+  "wall_seconds": 90
+ },
+ "summary": {
+  "math": {
+   "verified": 0,
+   "not-falsified": 0,
+   "failed": 0,
+   "not-formalisable": 1
+  },
+  "code": "reproduced"
+ },
+ "referee": {
+  "questions": {
+   "p_headline_reproduces": "An independent team reruns the authors' code and data: probability the headline estimate is reproduced within rounding.",
+   "p_headline_robust": "Probability the headline result keeps its sign and significance under reasonable alternative specifications.",
+   "p_proof_gap": "Probability that at least one formal proposition/theorem has a substantive gap or error (0.0 if the paper has none).",
+   "p_top_journal": "Probability this paper is (or will be) published in a top-5 economics journal."
+  },
+  "referees": [
+   {
+    "ts": "2026-11-04T16:45:05+00:00",
+    "pdf_sha256": "b4501e5f1ccf8690b58e5a6081c1d535429feb9fda774cb01d7dfdc222ce9fd8",
+    "referee": "model:ollama:qwen2.5-coder:7b-instruct",
+    "prompt_sha256": "3e3218cdf3f0102e5631ab1e8785fd0373e16e4b6e438ec37e1498560bad76d8",
+    "questions_version": 1,
+    "calls": {
+     "p_headline_reproduces": 0.8,
+     "p_headline_robust": 0.7,
+     "p_proof_gap": 0.1,
+     "p_top_journal": 0.6,
+     "importance": 4,
+     "novelty": 3,
+     "method_fit": 4,
+     "key_risks": [
+      "network effects",
+      "individual-level substitution",
+      "market definition"
+     ],
+     "summary": "The paper investigates how network effects influence substitution patterns in social media, using an incentivized experiment to compare collective and individual deactivation scenarios. It finds that collective deactivation leads to higher valuations of alternative social apps compared to individual deactivation, suggesting that individual-level substitution estimates may be unreliable for market "
+    },
+    "raw_sha256": "c473ab5c681ff35fb06f92d78f220885d669a7d3104d8381e535f2ddcfed6b31",
+    "record_sha256": "3a91e4d61f756d5a96c3eee1030dfc62c1698e89d07509a85f907113551d411e"
+   },
+   {
+    "ts": "2026-11-04T16:45:58+00:00",
+    "pdf_sha256": "b4501e5f1ccf8690b58e5a6081c1d535429feb9fda774cb01d7dfdc222ce9fd8",
+    "referee": "model:ollama:llama3.2:3b-orig",
+    "prompt_sha256": "3e3218cdf3f0102e5631ab1e8785fd0373e16e4b6e438ec37e1498560bad76d8",
+    "questions_version": 1,
+    "calls": {
+     "p_headline_reproduces": 0.8,
+     "p_headline_robust": 0.9,
+     "p_proof_gap": 0.1,
+     "p_top_journal": 0.2,
+     "importance": 5,
+     "novelty": 4,
+     "method_fit": 5,
+     "key_risks": [
+      "Methodological limitations",
+      "Generalizability to other contexts",
+      "Interpretability of results"
+     ],
+     "summary": "This study provides new evidence on the gap between substitution patterns that account for network effects and those that do not, using a pre-registered online experiment with 900 active U.S. TikTok users."
+    },
+    "raw_sha256": "069f83e2e3054d133974cd616e661a416588cacc6f3263d5416f3efe5da3a49e",
+    "record_sha256": "653753082fd4c7480160ddb54eca7bb97edd96343586d0fd7b5f47d6196b43a6"
+   }
+  ],
+  "mean": {
+   "p_headline_reproduces": 0.8,
+   "p_headline_robust": 0.8,
+   "p_proof_gap": 0.1,
+   "p_top_journal": 0.4
+  }
+ }
+}

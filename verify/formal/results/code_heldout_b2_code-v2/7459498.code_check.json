@@ -1,0 +1,165 @@
+{
+ "sandbox": "bwrap: no network, no /work or /home, rlimits",
+ "languages": {
+  "Python": 11
+ },
+ "entry": "python",
+ "readme_mentions_restricted_data": false,
+ "runs": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_7459498 && /work/repro/pyenv/bin/python Code/fig1.py",
+   "rc": 1,
+   "tail": "Traceback (most recent call last):\n  File \"/work/repro/formal_eval_work_v2/work_7459498/Code/fig1.py\", line 8, in <module>\n    with open('./Replication/Code/config.json', 'r', encoding='utf-8') as f:\n         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: './Replication/Code/config.json'\n",
+   "run_errors": [
+    {
+     "pattern": "Traceback (most recent call last)",
+     "snippet": "Traceback (most recent call last):"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_7459498 && /work/repro/pyenv/bin/python Code/figA1.py",
+   "rc": 1,
+   "tail": "Traceback (most recent call last):\n  File \"/work/repro/formal_eval_work_v2/work_7459498/Code/figA1.py\", line 27, in <module>\n    with open('./Replication/Code/config.json', 'r', encoding='utf-8') as f:\n         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: './Replication/Code/config.json'\n",
+   "run_errors": [
+    {
+     "pattern": "Traceback (most recent call last)",
+     "snippet": "Traceback (most recent call last):"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_7459498 && /work/repro/pyenv/bin/python Code/figA2.py",
+   "rc": 1,
+   "tail": "Traceback (most recent call last):\n  File \"/work/repro/formal_eval_work_v2/work_7459498/Code/figA2.py\", line 7, in <module>\n    with open('./Replication/Code/config.json', 'r', encoding='utf-8') as f:\n         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: './Replication/Code/config.json'\n",
+   "run_errors": [
+    {
+     "pattern": "Traceback (most recent call last)",
+     "snippet": "Traceback (most recent call last):"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_7459498 && /work/repro/pyenv/bin/python Code/figA3A4.py",
+   "rc": 1,
+   "tail": "/work/repro/formal_eval_work_v2/work_7459498/Code/figA3A4.py:118: SyntaxWarning: invalid escape sequence '\\s'\n  plt.xlabel('$S^\\star$')\n/work/repro/formal_eval_work_v2/work_7459498/Code/figA3A4.py:119: SyntaxWarning: invalid escape sequence '\\s'\n  plt.ylabel('$z^\\star$')\n/work/repro/formal_eval_work_v2/work_7459498/Code/figA3A4.py:125: SyntaxWarning: invalid escape sequence '\\s'\n  plt.xlabel('$S^\\star$')\n/work/repro/formal_eval_work_v2/work_7459498/Code/figA3A4.py:126: SyntaxWarning: invalid escape sequence '\\m'\n  plt.ylabel('$\\mu^\\star$')\nTraceback (most recent call last):\n  File \"/work/repro/formal_eval_work_v2/work_7459498/Code/figA3A4.py\", line 8, in <module>\n    with open('./Replication/Code/config.json', 'r', encoding='utf-8') as f:\n         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: './Replication/Code/config.json'\n",
+   "run_errors": [
+    {
+     "pattern": "Traceback (most recent call last)",
+     "snippet": "Traceback (most recent call last):"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_7459498 && /work/repro/pyenv/bin/python Code/calibration.py",
+   "rc": 1,
+   "tail": "Traceback (most recent call last):\n  File \"/work/repro/formal_eval_work_v2/work_7459498/Code/calibration.py\", line 5, in <module>\n    with open('./Replication/Code/config.json', 'r', encoding='utf-8') as f:\n         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: './Replication/Code/config.json'\n",
+   "run_errors": [
+    {
+     "pattern": "Traceback (most recent call last)",
+     "snippet": "Traceback (most recent call last):"
+    }
+   ]
+  }
+ ],
+ "files": [],
+ "entry_rule": "readme",
+ "entry_cwd": "/work/repro/formal_eval_work_v2/work_7459498",
+ "stata_only": false,
+ "pkg_install": {
+  "r_pkgs": [],
+  "py_pkgs": [
+   "calibration_class_RF",
+   "cmath",
+   "matplotlib",
+   "model_class_RF",
+   "numpy",
+   "openpyxl",
+   "pandas",
+   "scipy"
+  ],
+  "failed": [
+   {
+    "package": "calibration_class_RF",
+    "lang": "python",
+    "tail": "ERROR: Could not find a version that satisfies the requirement calibration_class_RF (from versions: none)\nERROR: No matching distribution found for calibration_class_RF\n"
+   },
+   {
+    "package": "model_class_RF",
+    "lang": "python",
+    "tail": "ERROR: Could not find a version that satisfies the requirement model_class_RF (from versions: none)\nERROR: No matching distribution found for model_class_RF\n"
+   }
+  ]
+ },
+ "compat_shims": [
+  "random.sample(set) restored as in Python <= 3.10 (tuple(set)); set-order-dependent results may still differ",
+  "setwd/chdir to a missing path is ignored"
+ ],
+ "hashseed": [
+  "0"
+ ],
+ "run_errors": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_7459498 && /work/repro/pyenv/bin/python Code/fig1.py",
+   "pattern": "Traceback (most recent call last)",
+   "snippet": "Traceback (most recent call last):"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_7459498 && /work/repro/pyenv/bin/python Code/figA1.py",
+   "pattern": "Traceback (most recent call last)",
+   "snippet": "Traceback (most recent call last):"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_7459498 && /work/repro/pyenv/bin/python Code/figA2.py",
+   "pattern": "Traceback (most recent call last)",
+   "snippet": "Traceback (most recent call last):"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_7459498 && /work/repro/pyenv/bin/python Code/figA3A4.py",
+   "pattern": "Traceback (most recent call last)",
+   "snippet": "Traceback (most recent call last):"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_7459498 && /work/repro/pyenv/bin/python Code/calibration.py",
+   "pattern": "Traceback (most recent call last)",
+   "snippet": "Traceback (most recent call last):"
+  }
+ ],
+ "not_regenerated": [
+  "Data Sources/bds_f_szsic_release.csv",
+  "requirements.txt"
+ ],
+ "numbers_not_regenerated": 111644,
+ "numbers_unstable": 0,
+ "unstable_indices": [],
+ "deterministic": true,
+ "numbers_compared": 0,
+ "mismatches": 0,
+ "verdict": "not-runnable",
+ "why": "runs failed and produced nothing comparable",
+ "wall_seconds": 6,
+ "hygiene": {
+  "issues": [
+   {
+    "kind": "no_master_script",
+    "where": null,
+    "detail": "no recognised master or entry script"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "Calibration/moment_calculator_RF.py",
+    "detail": "e:\\nMay 20, 2021','NAICS','Duration Title','1987-1990','1987-2019','1990-2000','2000-2007','2007-2019'],axis=1,inplace = True) #Drops unneccessary columns"
+   },
+   {
+    "kind": "backslash_path",
+    "where": "Calibration/moment_calculator_RF.py",
+    "detail": "e:\\nMay 20, 2021','NAICS','Duration Title','1987-1990','1987-2019','1990-2000','2000-2007','2007-2019'],axis=1,inplace = True) #Drops unneccessary columns"
+   },
+   {
+    "kind": "no_readme_versions",
+    "where": null,
+    "detail": "no README that names runtime or software versions"
+   }
+  ]
+ }
+}

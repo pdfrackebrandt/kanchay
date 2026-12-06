@@ -1,0 +1,14 @@
+Kanchay
+Copyright 2026 ecc research
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This product includes software developed by third parties:
+
+- third_party/DSR/ — DSR (https://github.com/XiaoyangLiu-sjtu/DSR), upstream commit recorded in
+  third_party/DSR/UPSTREAM_COMMIT. Licensed under the Apache License, Version 2.0 (third_party/DSR/LICENSE).
+  Copied unchanged (src/, configs/, main.py, utils.py).
+- web/static/vendor/fonts/ — Carlito font, SIL Open Font License 1.1 (web/static/vendor/fonts/LICENSE-Carlito).
+
+Projects used for ideas or public APIs only (no code copied) are listed with their licences in
+third_party/README.md and third_party/licenses/.

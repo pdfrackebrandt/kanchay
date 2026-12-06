@@ -1,0 +1,8 @@
+{
+ "24358451": {
+  "official_label": "partial",
+  "full_replication": false,
+  "near_miss": true,
+  "note": "Audit (not headline; label from frozen rule unchanged). run_all.R rc 0; 2239 shipped numbers in regenerated files, 2225 match; the per-file mismatches (9 + 9; package total 14 after the run's unstable-number handling) are leading extra numbers in two regenerated .tex tables (main_summary.tex, main_blf_summary.tex: n_rerun = n_orig + 9, mismatch indices 0-8 with no shipped counterpart) i.e. the xtable header comment with R/xtable versions and the run timestamp, which the shipped tables lack; every shipped number matched. No paper text found by the blind fetch (0 frozen targets), so agreement with the paper itself is not verified. 4 numbers flagged unstable across reruns."
+ }
+}

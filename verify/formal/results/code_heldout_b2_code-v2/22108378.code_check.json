@@ -1,0 +1,2132 @@
+{
+ "sandbox": "bwrap: no network, no /work or /home, rlimits",
+ "languages": {
+  "R": 3
+ },
+ "entry": "R",
+ "readme_mentions_restricted_data": false,
+ "runs": [
+  {
+   "cmd": "cd '/work/repro/formal_eval_work_v2/work_22108378/Replication package' && /work/repro/renv/bin/Rscript code_final/00_main.R",
+   "rc": 0,
+   "tail": "\n(`geom_point()`). \n3: In geom_segment(aes(x = x_start, y = y_start, xend = x_end, yend = y_end,  :\n  All aesthetics have length 1, but the data has 2004 rows.\n\u2139 Please consider using `annotate()` or provide this layer with data containing\n  a single row.\n4: Removed 4 rows containing missing values or values outside the scale range\n(`geom_point()`). \nWarning message:\nThe `x` argument of `as_tibble.matrix()` must have unique column names if\n`.name_repair` is omitted as of tibble 2.0.0.\n\u2139 Using compatibility `.name_repair`. \n`summarise()` has regrouped the output.\n\u2139 Summaries were computed grouped by menu and n_obs.\n\u2139 Output is grouped by menu.\n\u2139 Use `summarise(.groups = \"drop_last\")` to silence this message.\n\u2139 Use `summarise(.by = c(menu, n_obs))` for per-operation grouping\n  (`?dplyr::dplyr_by`) instead.\nWarning messages:\n1: In geom_segment(aes(x = x_start, y = y_start, xend = x_end, yend = y_end,  :\n  All aesthetics have length 1, but the data has 2004 rows.\n\u2139 Please consider using `annotate()` or provide this layer with data containing\n  a single row.\n2: Removed 4 rows containing missing values or values outside the scale range\n(`geom_point()`). \n3: In geom_segment(aes(x = x_start, y = y_start, xend = x_end, yend = y_end,  :\n  All aesthetics have length 1, but the data has 2004 rows.\n\u2139 Please consider using `annotate()` or provide this layer with data containing\n  a single row.\n4: Removed 4 rows containing missing values or values outside the scale range\n(`geom_point()`). \n"
+  }
+ ],
+ "files": [
+  {
+   "n_orig": 34329,
+   "n_rerun": 34329,
+   "n_compared": 34329,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "data_simulated/altruism_choice_data_n160.csv",
+   "decimals_in_output": 25847,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 25807,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 4380,
+   "n_rerun": 4380,
+   "n_compared": 4380,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "data_simulated/altruism_choice_data_n20.csv",
+   "decimals_in_output": 2918,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 2918,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 103018,
+   "n_rerun": 103018,
+   "n_compared": 103018,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "data_simulated/altruism_choice_data_n480.csv",
+   "decimals_in_output": 78314,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 78274,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 17580,
+   "n_rerun": 17580,
+   "n_compared": 17580,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "data_simulated/altruism_choice_data_n80.csv",
+   "decimals_in_output": 12800,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 12760,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 80,
+   "n_rerun": 80,
+   "n_compared": 80,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "data_simulated/altruism_menu_data.csv",
+   "decimals_in_output": 60,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 60,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 51200,
+   "n_rerun": 51200,
+   "n_compared": 51200,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "data_simulated/risk_choice_data_n160.csv",
+   "decimals_in_output": 43636,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 43596,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 6400,
+   "n_rerun": 6400,
+   "n_compared": 6400,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "data_simulated/risk_choice_data_n20.csv",
+   "decimals_in_output": 5088,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 5088,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 25600,
+   "n_rerun": 25600,
+   "n_compared": 25600,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "data_simulated/risk_choice_data_n80.csv",
+   "decimals_in_output": 21604,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 21564,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 200,
+   "n_rerun": 200,
+   "n_compared": 200,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "data_simulated/risk_menu_data.csv",
+   "decimals_in_output": 180,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 180,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 85,
+   "n_rerun": 85,
+   "n_compared": 85,
+   "n_mismatch": 74,
+   "count_equal": true,
+   "first_mismatches": [
+    [
+     1,
+     -8.0,
+     -11.0
+    ],
+    [
+     2,
+     -15.0,
+     -22.0
+    ],
+    [
+     3,
+     14.0,
+     15.0
+    ],
+    [
+     4,
+     25.0,
+     28.0
+    ],
+    [
+     5,
+     21.0,
+     12.0
+    ],
+    [
+     7,
+     -8.0,
+     -11.0
+    ],
+    [
+     8,
+     -15.0,
+     -22.0
+    ],
+    [
+     9,
+     14.0,
+     15.0
+    ],
+    [
+     10,
+     25.0,
+     28.0
+    ],
+    [
+     11,
+     23.0,
+     13.0
+    ]
+   ],
+   "all_mismatches": [
+    [
+     1,
+     -8.0,
+     -11.0
+    ],
+    [
+     2,
+     -15.0,
+     -22.0
+    ],
+    [
+     3,
+     14.0,
+     15.0
+    ],
+    [
+     4,
+     25.0,
+     28.0
+    ],
+    [
+     5,
+     21.0,
+     12.0
+    ],
+    [
+     7,
+     -8.0,
+     -11.0
+    ],
+    [
+     8,
+     -15.0,
+     -22.0
+    ],
+    [
+     9,
+     14.0,
+     15.0
+    ],
+    [
+     10,
+     25.0,
+     28.0
+    ],
+    [
+     11,
+     23.0,
+     13.0
+    ],
+    [
+     13,
+     -8.0,
+     -11.0
+    ],
+    [
+     14,
+     -15.0,
+     -22.0
+    ],
+    [
+     15,
+     14.0,
+     15.0
+    ],
+    [
+     16,
+     25.0,
+     28.0
+    ],
+    [
+     17,
+     31.0,
+     19.0
+    ],
+    [
+     19,
+     -8.0,
+     -11.0
+    ],
+    [
+     20,
+     -15.0,
+     -22.0
+    ],
+    [
+     21,
+     14.0,
+     15.0
+    ],
+    [
+     22,
+     25.0,
+     28.0
+    ],
+    [
+     23,
+     43.0,
+     32.0
+    ],
+    [
+     25,
+     -8.0,
+     -11.0
+    ],
+    [
+     26,
+     -15.0,
+     -22.0
+    ],
+    [
+     27,
+     14.0,
+     15.0
+    ],
+    [
+     28,
+     25.0,
+     28.0
+    ],
+    [
+     29,
+     47.0,
+     38.0
+    ],
+    [
+     31,
+     -8.0,
+     -11.0
+    ],
+    [
+     32,
+     -15.0,
+     -22.0
+    ],
+    [
+     33,
+     14.0,
+     15.0
+    ],
+    [
+     34,
+     25.0,
+     28.0
+    ],
+    [
+     35,
+     51.0,
+     46.0
+    ],
+    [
+     37,
+     -8.0,
+     -11.0
+    ],
+    [
+     38,
+     -15.0,
+     -22.0
+    ],
+    [
+     39,
+     14.0,
+     15.0
+    ],
+    [
+     40,
+     26.0,
+     30.0
+    ],
+    [
+     41,
+     21.0,
+     19.0
+    ],
+    [
+     43,
+     -8.0,
+     -11.0
+    ],
+    [
+     44,
+     -15.0,
+     -22.0
+    ],
+    [
+     45,
+     14.0,
+     15.0
+    ],
+    [
+     46,
+     26.0,
+     30.0
+    ],
+    [
+     49,
+     -8.0,
+     -11.0
+    ],
+    [
+     50,
+     -15.0,
+     -22.0
+    ],
+    [
+     51,
+     14.0,
+     15.0
+    ],
+    [
+     52,
+     null,
+     30.0
+    ],
+    [
+     53,
+     24.0,
+     null
+    ],
+    [
+     55,
+     -8.0,
+     -11.0
+    ],
+    [
+     56,
+     -15.0,
+     -22.0
+    ],
+    [
+     57,
+     14.0,
+     15.0
+    ],
+    [
+     58,
+     32.0,
+     33.0
+    ],
+    [
+     59,
+     2.0,
+     25.0
+    ],
+    [
+     61,
+     -8.0,
+     -11.0
+    ],
+    [
+     62,
+     -15.0,
+     -22.0
+    ],
+    [
+     63,
+     14.0,
+     15.0
+    ],
+    [
+     64,
+     32.0,
+     33.0
+    ],
+    [
+     65,
+     8.0,
+     26.0
+    ],
+    [
+     67,
+     -8.0,
+     -11.0
+    ],
+    [
+     68,
+     -15.0,
+     -22.0
+    ],
+    [
+     69,
+     14.0,
+     15.0
+    ],
+    [
+     70,
+     32.0,
+     null
+    ],
+    [
+     71,
+     16.0,
+     null
+    ],
+    [
+     72,
+     2026.0,
+     null
+    ],
+    [
+     73,
+     -8.0,
+     null
+    ],
+    [
+     74,
+     -15.0,
+     null
+    ],
+    [
+     75,
+     14.0,
+     null
+    ],
+    [
+     79,
+     -8.0,
+     -11.0
+    ],
+    [
+     80,
+     -15.0,
+     -22.0
+    ],
+    [
+     81,
+     14.0,
+     15.0
+    ],
+    [
+     83,
+     28.0,
+     36.0
+    ],
+    [
+     84,
+     8.3,
+     2026.0
+    ],
+    [
+     79,
+     null,
+     -11.0
+    ],
+    [
+     80,
+     null,
+     -22.0
+    ],
+    [
+     81,
+     null,
+     15.0
+    ],
+    [
+     82,
+     null,
+     33.0
+    ],
+    [
+     83,
+     null,
+     36.0
+    ],
+    [
+     84,
+     null,
+     5.5
+    ]
+   ],
+   "file": "output_final/run_log.txt",
+   "decimals_in_output": 1,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 0,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 96,
+   "n_rerun": 107,
+   "n_compared": 96,
+   "n_mismatch": 118,
+   "count_equal": false,
+   "first_mismatches": [
+    [
+     0,
+     4.3,
+     4.4
+    ],
+    [
+     1,
+     2.0,
+     3.0
+    ],
+    [
+     2,
+     2023.0,
+     2025.0
+    ],
+    [
+     3,
+     -10.0,
+     -2.0
+    ],
+    [
+     4,
+     -31.0,
+     -28.0
+    ],
+    [
+     7,
+     null,
+     13.0
+    ],
+    [
+     8,
+     null,
+     3.12
+    ],
+    [
+     9,
+     null,
+     0.0
+    ],
+    [
+     10,
+     null,
+     1.0
+    ],
+    [
+     11,
+     null,
+     8.0
+    ]
+   ],
+   "all_mismatches": [
+    [
+     0,
+     4.3,
+     4.4
+    ],
+    [
+     1,
+     2.0,
+     3.0
+    ],
+    [
+     2,
+     2023.0,
+     2025.0
+    ],
+    [
+     3,
+     -10.0,
+     -2.0
+    ],
+    [
+     4,
+     -31.0,
+     -28.0
+    ],
+    [
+     7,
+     null,
+     13.0
+    ],
+    [
+     8,
+     null,
+     3.12
+    ],
+    [
+     9,
+     null,
+     0.0
+    ],
+    [
+     10,
+     null,
+     1.0
+    ],
+    [
+     11,
+     null,
+     8.0
+    ],
+    [
+     12,
+     null,
+     8.0
+    ],
+    [
+     8,
+     2.0,
+     8.0
+    ],
+    [
+     9,
+     4.0,
+     8.0
+    ],
+    [
+     10,
+     64.0,
+     8.0
+    ],
+    [
+     11,
+     11.0,
+     7.0
+    ],
+    [
+     12,
+     4.0,
+     8.0
+    ],
+    [
+     13,
+     26200.0,
+     10.0
+    ],
+    [
+     14,
+     1.0,
+     8.0
+    ],
+    [
+     15,
+     3.0,
+     null
+    ],
+    [
+     16,
+     5.0,
+     null
+    ],
+    [
+     20,
+     -10.0,
+     -12.0
+    ],
+    [
+     26,
+     4.0,
+     4.1
+    ],
+    [
+     27,
+     11.0,
+     21.0
+    ],
+    [
+     29,
+     33.0,
+     82.0
+    ],
+    [
+     30,
+     0.3,
+     3.4
+    ],
+    [
+     33,
+     5.0,
+     6.0
+    ],
+    [
+     34,
+     5.1,
+     0.3
+    ],
+    [
+     35,
+     1.2,
+     null
+    ],
+    [
+     36,
+     1.0,
+     null
+    ],
+    [
+     42,
+     null,
+     1.4
+    ],
+    [
+     43,
+     null,
+     6.0
+    ],
+    [
+     44,
+     null,
+     4.0
+    ],
+    [
+     45,
+     null,
+     8.9
+    ],
+    [
+     46,
+     null,
+     1.0
+    ],
+    [
+     47,
+     null,
+     6.39
+    ],
+    [
+     41,
+     5.0,
+     0.5
+    ],
+    [
+     42,
+     9.0,
+     0.5
+    ],
+    [
+     51,
+     null,
+     4.3
+    ],
+    [
+     52,
+     null,
+     10.0
+    ],
+    [
+     53,
+     null,
+     1.0
+    ],
+    [
+     54,
+     null,
+     -3.0
+    ],
+    [
+     55,
+     null,
+     2.0
+    ],
+    [
+     56,
+     null,
+     2.2
+    ],
+    [
+     57,
+     null,
+     13.0
+    ],
+    [
+     58,
+     null,
+     4.3
+    ],
+    [
+     59,
+     null,
+     4.0
+    ],
+    [
+     60,
+     null,
+     2.0
+    ],
+    [
+     61,
+     null,
+     -20.0
+    ],
+    [
+     62,
+     null,
+     16.0
+    ],
+    [
+     63,
+     null,
+     0.5
+    ],
+    [
+     64,
+     null,
+     6.6
+    ],
+    [
+     65,
+     null,
+     3.0
+    ],
+    [
+     66,
+     null,
+     19.0
+    ],
+    [
+     67,
+     null,
+     50.0
+    ],
+    [
+     68,
+     null,
+     0.3
+    ],
+    [
+     69,
+     null,
+     3.0
+    ],
+    [
+     70,
+     null,
+     22.0
+    ],
+    [
+     71,
+     null,
+     4.3
+    ],
+    [
+     72,
+     null,
+     4.3
+    ],
+    [
+     73,
+     null,
+     20.0
+    ],
+    [
+     74,
+     null,
+     25.0
+    ],
+    [
+     75,
+     null,
+     7.3
+    ],
+    [
+     45,
+     21.0,
+     28.0
+    ],
+    [
+     46,
+     9.0,
+     5.2
+    ],
+    [
+     80,
+     null,
+     0.3
+    ],
+    [
+     81,
+     null,
+     11.1
+    ],
+    [
+     82,
+     null,
+     31.0
+    ],
+    [
+     83,
+     null,
+     3.6
+    ],
+    [
+     84,
+     null,
+     8.1
+    ],
+    [
+     85,
+     null,
+     18.6
+    ],
+    [
+     86,
+     null,
+     1.0
+    ],
+    [
+     87,
+     null,
+     34.0
+    ],
+    [
+     48,
+     1.1,
+     62.0
+    ],
+    [
+     49,
+     0.1,
+     null
+    ],
+    [
+     50,
+     0.4,
+     null
+    ],
+    [
+     51,
+     13.0,
+     null
+    ],
+    [
+     52,
+     4.2,
+     null
+    ],
+    [
+     54,
+     3.6,
+     null
+    ],
+    [
+     55,
+     2.0,
+     null
+    ],
+    [
+     56,
+     -19.0,
+     null
+    ],
+    [
+     57,
+     17.0,
+     null
+    ],
+    [
+     58,
+     6.1,
+     null
+    ],
+    [
+     59,
+     1.1,
+     null
+    ],
+    [
+     60,
+     36.0,
+     null
+    ],
+    [
+     61,
+     5.0,
+     null
+    ],
+    [
+     62,
+     21.0,
+     null
+    ],
+    [
+     63,
+     5.0,
+     null
+    ],
+    [
+     64,
+     3.2,
+     null
+    ],
+    [
+     65,
+     3.2,
+     null
+    ],
+    [
+     66,
+     1.0,
+     null
+    ],
+    [
+     67,
+     -0.0,
+     null
+    ],
+    [
+     68,
+     25.0,
+     null
+    ],
+    [
+     69,
+     16.2,
+     null
+    ],
+    [
+     70,
+     6.3,
+     null
+    ],
+    [
+     71,
+     5.1,
+     null
+    ],
+    [
+     72,
+     0.4,
+     null
+    ],
+    [
+     73,
+     29.0,
+     null
+    ],
+    [
+     74,
+     2.5,
+     null
+    ],
+    [
+     75,
+     0.3,
+     null
+    ],
+    [
+     76,
+     9.0,
+     null
+    ],
+    [
+     77,
+     3.6,
+     null
+    ],
+    [
+     78,
+     33.0,
+     null
+    ],
+    [
+     79,
+     6.2,
+     null
+    ],
+    [
+     80,
+     15.4,
+     null
+    ],
+    [
+     81,
+     0.4,
+     null
+    ],
+    [
+     82,
+     39.0,
+     null
+    ],
+    [
+     85,
+     2.0,
+     19.0
+    ],
+    [
+     86,
+     15.0,
+     52.0
+    ],
+    [
+     87,
+     43.0,
+     40.0
+    ],
+    [
+     88,
+     41.0,
+     0.0
+    ],
+    [
+     97,
+     null,
+     -1.0
+    ],
+    [
+     91,
+     4.2,
+     43.0
+    ],
+    [
+     92,
+     23.0,
+     4.3
+    ],
+    [
+     93,
+     45.0,
+     32.0
+    ],
+    [
+     94,
+     1.3,
+     2.2
+    ],
+    [
+     95,
+     3.2,
+     46.0
+    ],
+    [
+     105,
+     null,
+     4.3
+    ],
+    [
+     106,
+     null,
+     2.2
+    ]
+   ],
+   "file": "output_final/session_info.txt",
+   "decimals_in_output": 54,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 9,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 124,
+   "n_rerun": 124,
+   "n_compared": 124,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "output_final/table10_altruism_largest_v.csv",
+   "decimals_in_output": 100,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 100,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 124,
+   "n_rerun": 124,
+   "n_compared": 124,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "output_final/table10_altruism_largest_v.tex",
+   "decimals_in_output": 100,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 92,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 12,
+   "n_rerun": 12,
+   "n_compared": 12,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "output_final/table11_altruism_bootstrap_ad_test.csv",
+   "decimals_in_output": 8,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 8,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 16,
+   "n_rerun": 16,
+   "n_compared": 16,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "output_final/table11_altruism_mle.csv",
+   "decimals_in_output": 12,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 11,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 12,
+   "n_rerun": 12,
+   "n_compared": 12,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "output_final/table11_risk_bootstrap_ad_test.csv",
+   "decimals_in_output": 8,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 7,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 16,
+   "n_rerun": 16,
+   "n_compared": 16,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "output_final/table11_risk_mle.csv",
+   "decimals_in_output": 12,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 12,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 140,
+   "n_rerun": 140,
+   "n_compared": 140,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "output_final/table1a_risk_menus.csv",
+   "decimals_in_output": 120,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 120,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 141,
+   "n_rerun": 141,
+   "n_compared": 141,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "output_final/table1a_risk_menus.tex",
+   "decimals_in_output": 120,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 64,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 80,
+   "n_rerun": 80,
+   "n_compared": 80,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "output_final/table1b_altruism_menus.csv",
+   "decimals_in_output": 60,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 60,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 81,
+   "n_rerun": 81,
+   "n_compared": 81,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "output_final/table1b_altruism_menus.tex",
+   "decimals_in_output": 60,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 20,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 54,
+   "n_rerun": 54,
+   "n_compared": 54,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "output_final/table3_risk_nonrationalizable_quantiles.csv",
+   "decimals_in_output": 0,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 0,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 13,
+   "n_rerun": 13,
+   "n_compared": 13,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "output_final/table4_altruism_warp_violations.csv",
+   "decimals_in_output": 0,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 0,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 8,
+   "n_rerun": 8,
+   "n_compared": 8,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "output_final/table5_altruism_median_alpha.csv",
+   "decimals_in_output": 4,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 4,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 16,
+   "n_rerun": 16,
+   "n_compared": 16,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "output_final/table6_altruism_ad_test.tex",
+   "decimals_in_output": 12,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 12,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 16,
+   "n_rerun": 16,
+   "n_compared": 16,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "output_final/table6_risk_ad_test.tex",
+   "decimals_in_output": 12,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 11,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 124,
+   "n_rerun": 124,
+   "n_compared": 124,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "output_final/table7_risk_mass_at0.csv",
+   "decimals_in_output": 70,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 70,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 124,
+   "n_rerun": 124,
+   "n_compared": 124,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "output_final/table7_risk_mass_at0.tex",
+   "decimals_in_output": 80,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 80,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 124,
+   "n_rerun": 124,
+   "n_compared": 124,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "output_final/table8_risk_largest_r.csv",
+   "decimals_in_output": 100,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 100,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 124,
+   "n_rerun": 124,
+   "n_compared": 124,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "output_final/table8_risk_largest_r.tex",
+   "decimals_in_output": 100,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 100,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 124,
+   "n_rerun": 124,
+   "n_compared": 124,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "output_final/table9_altruism_mass_at0.csv",
+   "decimals_in_output": 72,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 72,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 124,
+   "n_rerun": 124,
+   "n_compared": 124,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "output_final/table9_altruism_mass_at0.tex",
+   "decimals_in_output": 80,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 80,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  }
+ ],
+ "entry_rule": "readme",
+ "entry_cwd": "/work/repro/formal_eval_work_v2/work_22108378/Replication package",
+ "stata_only": false,
+ "pkg_install": {
+  "r_pkgs": [
+   "MASS",
+   "Matrix",
+   "R6",
+   "RColorBrewer",
+   "SuppDists",
+   "base64enc",
+   "bslib",
+   "cachem",
+   "cli",
+   "codetools",
+   "colorspace",
+   "cpp11",
+   "data.table",
+   "digest",
+   "dplyr",
+   "ellipsis",
+   "evaluate",
+   "fansi",
+   "farver",
+   "fastmap",
+   "fontawesome",
+   "fs",
+   "future",
+   "future.apply",
+   "generics",
+   "ggplot2",
+   "globals",
+   "glue",
+   "gtable",
+   "highr",
+   "htmltools",
+   "igraph",
+   "isoband",
+   "jquerylib",
+   "jsonlite",
+   "kSamples",
+   "kableExtra",
+   "knitr",
+   "labeling",
+   "latex2exp",
+   "lattice",
+   "lifecycle",
+   "listenv",
+   "magrittr",
+   "memoise",
+   "mgcv",
+   "mime",
+   "munsell",
+   "nlme",
+   "parallelly",
+   "pillar",
+   "pkgconfig",
+   "purrr",
+   "rappdirs",
+   "rlang",
+   "rmarkdown",
+   "rstudioapi",
+   "sass",
+   "scales",
+   "slam",
+   "stringi",
+   "stringr",
+   "svglite",
+   "systemfonts",
+   "textshape",
+   "tibble",
+   "tidyr",
+   "tidyselect",
+   "tinytex",
+   "utf8",
+   "vctrs",
+   "viridisLite",
+   "withr",
+   "xfun",
+   "xml2",
+   "yaml"
+  ],
+  "py_pkgs": [],
+  "failed": []
+ },
+ "compat_shims": [
+  "setwd/chdir to a missing path is ignored"
+ ],
+ "hashseed": [
+  "0",
+  "1"
+ ],
+ "not_regenerated": [],
+ "numbers_not_regenerated": 0,
+ "numbers_unstable": 87,
+ "unstable_indices": [
+  {
+   "file": "output_final/run_log.txt",
+   "index": 3
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 4
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 5
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 9
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 10
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 11
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 15
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 16
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 17
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 21
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 22
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 23
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 27
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 28
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 29
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 33
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 34
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 35
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 36
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 37
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 38
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 39
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 40
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 41
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 42
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 43
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 44
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 45
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 46
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 47
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 48
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 49
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 50
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 51
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 52
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 53
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 54
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 55
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 56
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 57
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 58
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 59
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 60
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 61
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 62
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 63
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 64
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 39
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 40
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 41
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 45
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 46
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 47
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 51
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 52
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 53
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 54
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 55
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 56
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 57
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 58
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 59
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 60
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 61
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 62
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 63
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 64
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 65
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 66
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 67
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 68
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 69
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 70
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 71
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 72
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 73
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 74
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 75
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 76
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 77
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 78
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 79
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 80
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 81
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 82
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 83
+  },
+  {
+   "file": "output_final/run_log.txt",
+   "index": 84
+  }
+ ],
+ "deterministic": false,
+ "numbers_compared": 244565,
+ "mismatches": 130,
+ "match_share": 0.9995,
+ "verdict": "partial",
+ "wall_seconds": 5773,
+ "hygiene": {
+  "issues": [
+   {
+    "kind": "no_master_script",
+    "where": null,
+    "detail": "no recognised master or entry script"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "code_final/02_altruism.R",
+    "detail": "s://cran.r-project.org/web/packages/kSamples/kSamples.pdf"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "code_final/01_risk.R",
+    "detail": "s://cran.r-project.org/web/packages/kSamples/kSamples.pdf"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "code_final/00_main.R",
+    "detail": "s://cloud.r-project.org\")"
+   }
+  ]
+ }
+}

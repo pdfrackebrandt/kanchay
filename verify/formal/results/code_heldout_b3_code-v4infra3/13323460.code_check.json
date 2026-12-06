@@ -1,0 +1,146 @@
+{
+ "sandbox": "bwrap: no network, no /work or /home, rlimits",
+ "languages": {
+  "R": 27
+ },
+ "entry": "R",
+ "readme_mentions_restricted_data": false,
+ "runs": [
+  {
+   "cmd": "cd '/work/repro/formal_eval_work_v4i3_b3/work_13323460/Replication Package/Monte Carlo Simulations/Testing Parametric Models/Section 5.2' && /work/repro/renv/bin/Rscript test-par-JH.R",
+   "rc": "timeout",
+   "tail": ""
+  }
+ ],
+ "files": [],
+ "entry_rule": "readme",
+ "entry_cwd": "/work/repro/formal_eval_work_v4i3_b3/work_13323460/Replication Package",
+ "stata_only": false,
+ "pkg_install": {
+  "r_pkgs": [
+   "MASS",
+   "Matrix",
+   "coneproj",
+   "expm",
+   "gdata",
+   "gmm",
+   "osqp",
+   "pracma",
+   "readxl",
+   "rngtools",
+   "splines2",
+   "splus2R"
+  ],
+  "py_pkgs": [],
+  "failed": []
+ },
+ "compat_shims": [
+  "setwd/chdir to a missing path is ignored"
+ ],
+ "hashseed": [
+  "0"
+ ],
+ "not_regenerated": [
+  "Applications/Demand for Differential Products/simulated_data.csv"
+ ],
+ "numbers_not_regenerated": 56000,
+ "numbers_unstable": 0,
+ "unstable_indices": [],
+ "deterministic": true,
+ "numbers_compared": 0,
+ "mismatches": 0,
+ "verdict": "not-runnable",
+ "why": "runs failed and produced nothing comparable",
+ "wall_seconds": 12442,
+ "hygiene": {
+  "issues": [
+   {
+    "kind": "no_master_script",
+    "where": null,
+    "detail": "no recognised master or entry script"
+   },
+   {
+    "kind": "no_lock_file",
+    "where": null,
+    "detail": "dependencies not declared (no renv.lock, requirements.txt, environment.yml, or Project.toml)"
+   },
+   {
+    "kind": "no_readme_versions",
+    "where": null,
+    "detail": "no README that names runtime or software versions"
+   }
+  ]
+ },
+ "env_repair": {
+  "rounds": 0,
+  "missing": {
+   "r": [],
+   "python": []
+  }
+ },
+ "infra_v4i": {
+  "mem_gb": "12",
+  "timeout": 7200,
+  "nproc_extra": 4000
+ },
+ "paper_target": {
+  "paper_source": "manifest",
+  "targets": 61,
+  "found": 0,
+  "coverage": 0.0,
+  "chance_rate": 0.0033,
+  "p_value": 1.0
+ },
+ "infra_v4i2": {},
+ "infra_v4i3": {
+  "x5_cwd": {
+   "Monte Carlo Simulations/Testing Parametric Models/Section 5.2/test-par-JH.R": "Monte Carlo Simulations/Testing Parametric Models/Section 5.2",
+   "Monte Carlo Simulations/Testing Parametric Models/Section 5.2/test-par-t.R": "Monte Carlo Simulations/Testing Parametric Models/Section 5.2",
+   "Monte Carlo Simulations/Testing Parametric Models/Online Supplement Appendix C.2/test-par.R": "Monte Carlo Simulations/Testing Parametric Models/Online Supplement Appendix C.2",
+   "Monte Carlo Simulations/Testing Parametric Models/Online Supplement Appendix C.2/test-par-mult.R": "Monte Carlo Simulations/Testing Parametric Models/Online Supplement Appendix C.2",
+   "Monte Carlo Simulations/Testing Parametric Models/Online Supplement Appendix C.2/test-par-im.R": "Monte Carlo Simulations/Testing Parametric Models/Online Supplement Appendix C.2",
+   "Monte Carlo Simulations/Testing Parametric Models/Online Supplement Appendix C.2/test-par-im-mult.R": "Monte Carlo Simulations/Testing Parametric Models/Online Supplement Appendix C.2",
+   "Applications/Demand for Differential Products/test-price-own.R": "Applications/Demand for Differential Products",
+   "Applications/Demand for Differential Products/test-share-own.R": "Applications/Demand for Differential Products",
+   "Applications/Demand for Differential Products/test-share-other.R": "Applications/Demand for Differential Products",
+   "Applications/Demand for Differential Products/test-diagonal.R": "Applications/Demand for Differential Products",
+   "Applications/Engel Curves/test-Engel-monotonicity.R": "Applications/Engel Curves",
+   "Applications/Engel Curves/test-Engel-convexity.R": "Applications/Engel Curves",
+   "Applications/Engel Curves/test-Engel-par.R": "Applications/Engel Curves"
+  },
+  "x4_args": {},
+  "x1_substitutions": [],
+  "x1_tool_versions": {},
+  "x2": {
+   "trigger": "failed scripts: 1",
+   "pinned": "",
+   "r": {
+    "date": "2024-08-14",
+    "lib": "/work/repro/infra_v4i/x2/r/2024-08-14",
+    "repo": "https://packagemanager.posit.co/cran/2024-08-14",
+    "tail": "also installing the dependencies \u2018RcppArmadillo\u2019, \u2018gtools\u2019\n\nWarning message:\nIn install.packages(c(\"MASS\", \"Matrix\", \"coneproj\", \"expm\", \"gdata\",  :\n  installation of package \u2018readxl\u2019 failed\n",
+    "installed": [
+     "MASS",
+     "Matrix",
+     "RcppArmadillo",
+     "coneproj",
+     "expm",
+     "gdata",
+     "gmm",
+     "gtools",
+     "osqp",
+     "pracma",
+     "rngtools",
+     "splines2",
+     "splus2R"
+    ],
+    "missing": [
+     "readxl"
+    ]
+   },
+   "date": "2024-08-14",
+   "applied": true,
+   "default_verdict": "not-runnable"
+  }
+ }
+}

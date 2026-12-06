@@ -1,0 +1,267 @@
+{
+ "version": "code-v4infra4",
+ "selection": "b5",
+ "data_dir": "/work/lean_eval/code/data_b5",
+ "records": [
+  {
+   "id": 24358451,
+   "doi": "10.5281/zenodo.24358451",
+   "title": "On the Decision-Relevance of Subjective Beliefs",
+   "files": [
+    {
+     "name": "replication_package.zip",
+     "sha256": "9f6d4278c89fccfe9a877f3ca2e7d69597b50e7b128cd6866ce0f7b26cb2f609",
+     "bytes": 4947784
+    }
+   ],
+   "paper": {}
+  },
+  {
+   "id": 18348137,
+   "doi": "10.5281/zenodo.18348137",
+   "title": "Recursive Preferences, Correlation Aversion, and the Temporal Resolution of Uncertainty\".",
+   "files": [
+    {
+     "name": "jeea_replication.zip",
+     "sha256": "ab89dfadaac11c7a78c9c7a5f9da78fe76f1b1213ae0003c3c9dc116c02cb398",
+     "bytes": 5458
+    }
+   ],
+   "paper": {}
+  },
+  {
+   "id": 17490923,
+   "doi": "10.5281/zenodo.17490923",
+   "title": "The Animal-Welfare Levy",
+   "files": [
+    {
+     "name": "AnimalWelfareLevy-main.zip",
+     "sha256": "64b253b352f2ee023345e269c33f8f33b55bc36bfbda733155408be9fc79011f",
+     "bytes": 34964742
+    }
+   ],
+   "paper": {}
+  },
+  {
+   "id": 17342654,
+   "doi": "10.5281/zenodo.17342654",
+   "title": "The Heterogeneous Effects of Entry on Prices",
+   "files": [
+    {
+     "name": "fischer_martin_schmidtdengler_replication.zip",
+     "sha256": "67c54d000eeb985788234c3c71790606cac8de3d08cbcea68c619029a229f560",
+     "bytes": 118531450
+    }
+   ],
+   "paper": {}
+  },
+  {
+   "id": 16270303,
+   "doi": "10.5281/zenodo.16270303",
+   "title": "Prospect Theory for Intertemporal Choice",
+   "files": [
+    {
+     "name": "PT_FOR_INTERTEMP_CHOICE.zip",
+     "sha256": "cf1bb64bec2dc01462e84ddcdc7c8482c809463ea89a1f69de5f131aa67f4b57",
+     "bytes": 29394608
+    }
+   ],
+   "paper": {}
+  },
+  {
+   "id": 16924797,
+   "doi": "10.5281/zenodo.16924797",
+   "title": "On the Fragility of Mediation: Theory and Experimental Evidence",
+   "files": [
+    {
+     "name": "Final package.zip",
+     "sha256": "e0522cff03b4e10b247e427aa6e4049209f638d53654ef1d89898f803b83cd74",
+     "bytes": 4636285
+    }
+   ],
+   "paper": {}
+  },
+  {
+   "id": 16761115,
+   "doi": "10.5281/zenodo.16761115",
+   "title": "Interest-based Negotiation over Natural Resources: Experimental Evidence from Liberia",
+   "files": [
+    {
+     "name": "lbr-negotiation-JEEA.zip",
+     "sha256": "989648ddeac57ac5b0b422b18af9df21295de98483cf770a55305c5eebf03f0b",
+     "bytes": 4548369
+    }
+   ],
+   "paper": {}
+  },
+  {
+   "id": 24076071,
+   "doi": "10.5281/zenodo.24076071",
+   "title": "Explosive Dynamics in Climate Time-Series: A Mixed Causal Non-Causal Model with Random-Walk Trend",
+   "files": [
+    {
+     "name": "3-replication-package.zip",
+     "sha256": "30a0f435aff37a22d6f302c8c80dda90e3742bdbd0d4063f164bc4c86193987f",
+     "bytes": 2431553
+    }
+   ],
+   "paper": {}
+  },
+  {
+   "id": 23883156,
+   "doi": "10.5281/zenodo.23883156",
+   "title": "A Dynamic Nonlinear Panel Decomposition Model for the Global Environmental Kuznets Curve",
+   "files": [
+    {
+     "name": "3-replicationpackage.zip",
+     "sha256": "5f2d0e9d41a4f9b93a8709884136c050c67cff3bc9ecad9b38bb77c13b8227b8",
+     "bytes": 995688
+    }
+   ],
+   "paper": {}
+  },
+  {
+   "id": 22643167,
+   "doi": "10.5281/zenodo.22643167",
+   "title": "Bootstrapping likelihood-ratio-type tests based on convex M-estimation",
+   "files": [
+    {
+     "name": "3-replication-package.zip",
+     "sha256": "6467989ef6573684400e06ac83323f39783fc5f881dc9ea10b9d3bdb8e9f85ae",
+     "bytes": 2342382
+    }
+   ],
+   "paper": {}
+  },
+  {
+   "id": 21712473,
+   "doi": "10.5281/zenodo.21712473",
+   "title": "The exact variance of the average treatment effect estimator in cluster randomised controlled trials",
+   "files": [
+    {
+     "name": "3-replication-package.zip",
+     "sha256": "f69bc226a6eb9d7e7a8f25017b158de82dfcaa3791263b7581b84fdacb77a0e2",
+     "bytes": 42727831
+    }
+   ],
+   "paper": {}
+  },
+  {
+   "id": 21030557,
+   "doi": "10.5281/zenodo.21030557",
+   "title": "Double Machine Learning for Time Series",
+   "files": [
+    {
+     "name": "3-replication-package.zip",
+     "sha256": "0f5a2145afcc9c3955f9544e8a937bf7447e90d13b9f8ea3922b44f81257cdd0",
+     "bytes": 9799894
+    }
+   ],
+   "paper": {}
+  },
+  {
+   "id": 19751269,
+   "doi": "10.5281/zenodo.19751269",
+   "title": "Robust specification testing for rank-based linear regression",
+   "files": [
+    {
+     "name": "3-replication-package.zip",
+     "sha256": "7884b7dab61917c18249725cd2500cc796099118101d5dfeb6fb0d64df149bf2",
+     "bytes": 177658
+    }
+   ],
+   "paper": {}
+  },
+  {
+   "id": 19712368,
+   "doi": "10.5281/zenodo.19712368",
+   "title": "Causal Inference in High-dimensional Generalized Linear Models with Binary Outcomes",
+   "files": [
+    {
+     "name": "3-replication-package.zip",
+     "sha256": "625f4f6a97e7dc88633b2dddde641ca4e22c8c64187afeaf99972cf188d70573",
+     "bytes": 111749
+    }
+   ],
+   "paper": {}
+  },
+  {
+   "id": 19066186,
+   "doi": "10.5281/zenodo.19066186",
+   "title": "Identification and Bayesian Inference for Synthetic Control Methods with Spillover Effects",
+   "files": [
+    {
+     "name": "03-replication-package.zip",
+     "sha256": "228093b540e5952725898a4ce24b3b803c220472f10605e527d33141ae2aaf60",
+     "bytes": 22322393
+    }
+   ],
+   "paper": {}
+  },
+  {
+   "id": 18931234,
+   "doi": "10.5281/zenodo.18931234",
+   "title": "Synthetic Controls with Multiple Outcomes",
+   "files": [
+    {
+     "name": "3-replication-package.zip",
+     "sha256": "4d5b53d84f277c1e4768877bc77dc5027d3b79958dc288eb825b73c97391ee93",
+     "bytes": 8857370
+    }
+   ],
+   "paper": {}
+  },
+  {
+   "id": 18890696,
+   "doi": "10.5281/zenodo.18890696",
+   "title": "Economic vulnerability is state dependent",
+   "files": [
+    {
+     "name": "Replication_package_CataniaLuatiVallarino.zip",
+     "sha256": "2e3e2f68ba8d6ee7633af6803e54f0f3fc3ef8f713f2d8dbf5fc15bd86b7c053",
+     "bytes": 10732606
+    }
+   ],
+   "paper": {}
+  },
+  {
+   "id": 23976450,
+   "doi": "10.5281/zenodo.23976450",
+   "title": "Building Macroeconomically Relevant Climate Indices via the Assemblage VAR",
+   "files": [
+    {
+     "name": "3-replication-package.zip",
+     "sha256": "6e0ad532893d18ef75ee91890cdd06073cd06aa5983706366ca665cc8bce6432",
+     "bytes": 171896898
+    }
+   ],
+   "paper": {}
+  },
+  {
+   "id": 21632822,
+   "doi": "10.5281/zenodo.21632822",
+   "title": "Carbon Pricing and Inflation Expectations",
+   "files": [
+    {
+     "name": "3-replication_package.zip",
+     "sha256": "02b0beaf22f30a852770d145d9cb5f3ad818d7f120f79243c2c55f87b11ed913",
+     "bytes": 27332744
+    }
+   ],
+   "paper": {}
+  },
+  {
+   "id": 20821606,
+   "doi": "10.5281/zenodo.20821606",
+   "title": "A Copula-Based Panel Data Model for Pricing Insurance Contracts with Endogenous Deductibles",
+   "files": [
+    {
+     "name": "3-replication-package.zip",
+     "sha256": "df76aef95af1cea4000d602aadd6683af03cdc6d71e6025f9783b73ad1b849ba",
+     "bytes": 1562185
+    }
+   ],
+   "paper": {}
+  }
+ ]
+}

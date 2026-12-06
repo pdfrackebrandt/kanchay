@@ -1,0 +1,1560 @@
+{
+ "sandbox": "bwrap: no network, no /work or /home, rlimits",
+ "languages": {
+  "R": 18
+ },
+ "entry": "R",
+ "readme_mentions_restricted_data": false,
+ "runs": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_7686525/Code && /work/repro/renv/bin/Rscript Main_estimation.R",
+   "rc": 1,
+   "tail": "Loading required package: zoo\n\nAttaching package: \u2018zoo\u2019\n\nThe following objects are masked from \u2018package:data.table\u2019:\n\n    yearmon, yearqtr\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    as.Date, as.Date.numeric\n\n\nPlease cite as: \n\n Hlavac, Marek (2022). stargazer: Well-Formatted Regression and Summary Statistics Tables.\n R package version 5.2.3. https://CRAN.R-project.org/package=stargazer \n\nError in file(filename, \"r\", encoding = encoding) : \n  cannot open the connection\nCalls: source -> <Anonymous> -> file\nIn addition: Warning message:\nIn file(filename, \"r\", encoding = encoding) :\n  cannot open file 'estimation_functions.r': No such file or directory\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in file(filename, \"r\", encoding = encoding) : "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_7686525/Code && /work/repro/renv/bin/Rscript Main_BNE_simulation.R",
+   "rc": 0,
+   "tail": "[[1]]\n[1] \"optimx\"    \"stats\"     \"graphics\"  \"grDevices\" \"utils\"     \"datasets\" \n[7] \"methods\"   \"base\"     \n\n[[2]]\n[1] \"optimx\"    \"stats\"     \"graphics\"  \"grDevices\" \"utils\"     \"datasets\" \n[7] \"methods\"   \"base\"     \n\n[[1]]\n [1] \"kSamples\"  \"SuppDists\" \"optimx\"    \"stats\"     \"graphics\"  \"grDevices\"\n [7] \"utils\"     \"datasets\"  \"methods\"   \"base\"     \n\n[[2]]\n [1] \"kSamples\"  \"SuppDists\" \"optimx\"    \"stats\"     \"graphics\"  \"grDevices\"\n [7] \"utils\"     \"datasets\"  \"methods\"   \"base\"     \n\nTime difference of 2.945199 mins\nnull device \n          1 \nnull device \n          1 \nnull device \n          1 \nnull device \n          1 \nLoading required package: SuppDists\n"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_7686525/Code && /work/repro/renv/bin/Rscript Main_estimation_monte_carlo.R",
+   "rc": 0,
+   "tail": "Time difference of 5.545949 mins\nss: 50 \nss: 100 \nss: 150 \nss: 200 \nss: 250 \nss: 300 \nss: 350 \nss: 400 \nss: 450 \nss: 500 \nss: 550 \nss: 600 \nss: 650 \nss: 700 \nss: 750 \nss: 800 \nss: 850 \nss: 900 \nss: 950 \nss: 1000 \npdf \n  2 \nLoading required package: SuppDists\nThere were 50 or more warnings (use warnings() to see the first 50)\n"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_7686525/Code && /work/repro/renv/bin/Rscript Main_BNE_uniqueness_test.R",
+   "rc": 1,
+   "tail": "Loading required package: SuppDists\nError in readChar(con, 5L, useBytes = TRUE) : cannot open the connection\nCalls: load -> readChar\nIn addition: Warning message:\nIn readChar(con, 5L, useBytes = TRUE) :\n  cannot open compressed file 'BNE_unique_test\\estimation_parameters_p2.RData', probable reason 'No such file or directory'\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_7686525/Code && /work/repro/renv/bin/Rscript Libor_common_cost_pre_BNP_plot.R",
+   "rc": 1,
+   "tail": "Error: object 'DATA' not found\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error:",
+     "snippet": "Error: object 'DATA' not found"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_7686525/Code && /work/repro/renv/bin/Rscript exposure_signal_tables.R",
+   "rc": 1,
+   "tail": "Error: object 'sub.smpls' not found\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error:",
+     "snippet": "Error: object 'sub.smpls' not found"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_7686525/Code && /work/repro/renv/bin/Rscript reg_signaling_cds_spreads.R",
+   "rc": 1,
+   "tail": "Error: object 'names0' not found\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error:",
+     "snippet": "Error: object 'names0' not found"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_7686525/Code && /work/repro/renv/bin/Rscript exposure_signal_table_robustness.R",
+   "rc": 1,
+   "tail": "Error: object 'sub.smpls' not found\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error:",
+     "snippet": "Error: object 'sub.smpls' not found"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_7686525/Code && /work/repro/renv/bin/Rscript BNE_unique_test_table.R",
+   "rc": 0,
+   "tail": ""
+  }
+ ],
+ "files": [
+  {
+   "n_orig": 0,
+   "n_rerun": 148,
+   "n_compared": 0,
+   "n_mismatch": 148,
+   "count_equal": false,
+   "first_mismatches": [
+    [
+     0,
+     null,
+     1.0
+    ],
+    [
+     1,
+     null,
+     3.0
+    ],
+    [
+     2,
+     null,
+     1.0
+    ],
+    [
+     3,
+     null,
+     3.0
+    ],
+    [
+     4,
+     null,
+     1.0
+    ],
+    [
+     5,
+     null,
+     0.06
+    ],
+    [
+     6,
+     null,
+     0.06
+    ],
+    [
+     7,
+     null,
+     0.06
+    ],
+    [
+     8,
+     null,
+     0.06
+    ],
+    [
+     9,
+     null,
+     0.28
+    ]
+   ],
+   "all_mismatches": [
+    [
+     0,
+     null,
+     1.0
+    ],
+    [
+     1,
+     null,
+     3.0
+    ],
+    [
+     2,
+     null,
+     1.0
+    ],
+    [
+     3,
+     null,
+     3.0
+    ],
+    [
+     4,
+     null,
+     1.0
+    ],
+    [
+     5,
+     null,
+     0.06
+    ],
+    [
+     6,
+     null,
+     0.06
+    ],
+    [
+     7,
+     null,
+     0.06
+    ],
+    [
+     8,
+     null,
+     0.06
+    ],
+    [
+     9,
+     null,
+     0.28
+    ],
+    [
+     10,
+     null,
+     0.22
+    ],
+    [
+     11,
+     null,
+     0.19
+    ],
+    [
+     12,
+     null,
+     0.25
+    ],
+    [
+     13,
+     null,
+     2.0
+    ],
+    [
+     14,
+     null,
+     0.05
+    ],
+    [
+     15,
+     null,
+     0.05
+    ],
+    [
+     16,
+     null,
+     0.05
+    ],
+    [
+     17,
+     null,
+     0.06
+    ],
+    [
+     18,
+     null,
+     0.21
+    ],
+    [
+     19,
+     null,
+     0.18
+    ],
+    [
+     20,
+     null,
+     0.16
+    ],
+    [
+     21,
+     null,
+     0.21
+    ],
+    [
+     22,
+     null,
+     3.0
+    ],
+    [
+     23,
+     null,
+     0.05
+    ],
+    [
+     24,
+     null,
+     0.05
+    ],
+    [
+     25,
+     null,
+     0.04
+    ],
+    [
+     26,
+     null,
+     0.05
+    ],
+    [
+     27,
+     null,
+     0.18
+    ],
+    [
+     28,
+     null,
+     0.17
+    ],
+    [
+     29,
+     null,
+     0.15
+    ],
+    [
+     30,
+     null,
+     0.19
+    ],
+    [
+     31,
+     null,
+     4.0
+    ],
+    [
+     32,
+     null,
+     0.04
+    ],
+    [
+     33,
+     null,
+     0.04
+    ],
+    [
+     34,
+     null,
+     0.04
+    ],
+    [
+     35,
+     null,
+     0.04
+    ],
+    [
+     36,
+     null,
+     0.16
+    ],
+    [
+     37,
+     null,
+     0.14
+    ],
+    [
+     38,
+     null,
+     0.13
+    ],
+    [
+     39,
+     null,
+     0.17
+    ],
+    [
+     40,
+     null,
+     5.0
+    ],
+    [
+     41,
+     null,
+     0.04
+    ],
+    [
+     42,
+     null,
+     0.04
+    ],
+    [
+     43,
+     null,
+     0.03
+    ],
+    [
+     44,
+     null,
+     0.04
+    ],
+    [
+     45,
+     null,
+     0.14
+    ],
+    [
+     46,
+     null,
+     0.13
+    ],
+    [
+     47,
+     null,
+     0.11
+    ],
+    [
+     48,
+     null,
+     0.16
+    ],
+    [
+     49,
+     null,
+     6.0
+    ],
+    [
+     50,
+     null,
+     0.03
+    ],
+    [
+     51,
+     null,
+     0.03
+    ],
+    [
+     52,
+     null,
+     0.03
+    ],
+    [
+     53,
+     null,
+     0.04
+    ],
+    [
+     54,
+     null,
+     0.13
+    ],
+    [
+     55,
+     null,
+     0.12
+    ],
+    [
+     56,
+     null,
+     0.09
+    ],
+    [
+     57,
+     null,
+     0.15
+    ],
+    [
+     58,
+     null,
+     7.0
+    ],
+    [
+     59,
+     null,
+     0.03
+    ],
+    [
+     60,
+     null,
+     0.03
+    ],
+    [
+     61,
+     null,
+     0.03
+    ],
+    [
+     62,
+     null,
+     0.03
+    ],
+    [
+     63,
+     null,
+     0.12
+    ],
+    [
+     64,
+     null,
+     0.11
+    ],
+    [
+     65,
+     null,
+     0.09
+    ],
+    [
+     66,
+     null,
+     0.15
+    ],
+    [
+     67,
+     null,
+     8.0
+    ],
+    [
+     68,
+     null,
+     0.03
+    ],
+    [
+     69,
+     null,
+     0.03
+    ],
+    [
+     70,
+     null,
+     0.02
+    ],
+    [
+     71,
+     null,
+     0.03
+    ],
+    [
+     72,
+     null,
+     0.19
+    ],
+    [
+     73,
+     null,
+     0.1
+    ],
+    [
+     74,
+     null,
+     0.07
+    ],
+    [
+     75,
+     null,
+     0.13
+    ],
+    [
+     76,
+     null,
+     9.0
+    ],
+    [
+     77,
+     null,
+     0.09
+    ],
+    [
+     78,
+     null,
+     0.09
+    ],
+    [
+     79,
+     null,
+     0.09
+    ],
+    [
+     80,
+     null,
+     0.1
+    ],
+    [
+     81,
+     null,
+     0.22
+    ],
+    [
+     82,
+     null,
+     0.21
+    ],
+    [
+     83,
+     null,
+     0.19
+    ],
+    [
+     84,
+     null,
+     0.23
+    ],
+    [
+     85,
+     null,
+     10.0
+    ],
+    [
+     86,
+     null,
+     0.1
+    ],
+    [
+     87,
+     null,
+     0.1
+    ],
+    [
+     88,
+     null,
+     0.09
+    ],
+    [
+     89,
+     null,
+     0.1
+    ],
+    [
+     90,
+     null,
+     0.24
+    ],
+    [
+     91,
+     null,
+     0.23
+    ],
+    [
+     92,
+     null,
+     0.22
+    ],
+    [
+     93,
+     null,
+     0.25
+    ],
+    [
+     94,
+     null,
+     11.0
+    ],
+    [
+     95,
+     null,
+     0.09
+    ],
+    [
+     96,
+     null,
+     0.09
+    ],
+    [
+     97,
+     null,
+     0.09
+    ],
+    [
+     98,
+     null,
+     0.1
+    ],
+    [
+     99,
+     null,
+     0.26
+    ],
+    [
+     100,
+     null,
+     0.25
+    ],
+    [
+     101,
+     null,
+     0.23
+    ],
+    [
+     102,
+     null,
+     0.27
+    ],
+    [
+     103,
+     null,
+     12.0
+    ],
+    [
+     104,
+     null,
+     0.1
+    ],
+    [
+     105,
+     null,
+     0.1
+    ],
+    [
+     106,
+     null,
+     0.1
+    ],
+    [
+     107,
+     null,
+     0.11
+    ],
+    [
+     108,
+     null,
+     0.26
+    ],
+    [
+     109,
+     null,
+     0.26
+    ],
+    [
+     110,
+     null,
+     0.24
+    ],
+    [
+     111,
+     null,
+     0.28
+    ],
+    [
+     112,
+     null,
+     13.0
+    ],
+    [
+     113,
+     null,
+     0.1
+    ],
+    [
+     114,
+     null,
+     0.1
+    ],
+    [
+     115,
+     null,
+     0.09
+    ],
+    [
+     116,
+     null,
+     0.1
+    ],
+    [
+     117,
+     null,
+     0.27
+    ],
+    [
+     118,
+     null,
+     0.27
+    ],
+    [
+     119,
+     null,
+     0.24
+    ],
+    [
+     120,
+     null,
+     0.29
+    ],
+    [
+     121,
+     null,
+     14.0
+    ],
+    [
+     122,
+     null,
+     0.09
+    ],
+    [
+     123,
+     null,
+     0.09
+    ],
+    [
+     124,
+     null,
+     0.09
+    ],
+    [
+     125,
+     null,
+     0.1
+    ],
+    [
+     126,
+     null,
+     0.28
+    ],
+    [
+     127,
+     null,
+     0.28
+    ],
+    [
+     128,
+     null,
+     0.26
+    ],
+    [
+     129,
+     null,
+     0.31
+    ],
+    [
+     130,
+     null,
+     15.0
+    ],
+    [
+     131,
+     null,
+     0.09
+    ],
+    [
+     132,
+     null,
+     0.09
+    ],
+    [
+     133,
+     null,
+     0.09
+    ],
+    [
+     134,
+     null,
+     0.1
+    ],
+    [
+     135,
+     null,
+     0.33
+    ],
+    [
+     136,
+     null,
+     0.33
+    ],
+    [
+     137,
+     null,
+     0.29
+    ],
+    [
+     138,
+     null,
+     0.36
+    ],
+    [
+     139,
+     null,
+     16.0
+    ],
+    [
+     140,
+     null,
+     0.1
+    ],
+    [
+     141,
+     null,
+     0.1
+    ],
+    [
+     142,
+     null,
+     0.09
+    ],
+    [
+     143,
+     null,
+     0.1
+    ],
+    [
+     144,
+     null,
+     0.35
+    ],
+    [
+     145,
+     null,
+     0.35
+    ],
+    [
+     146,
+     null,
+     0.31
+    ],
+    [
+     147,
+     null,
+     0.4
+    ]
+   ],
+   "file": "Results\\Table_5_estimation_MC_results_table.csv (new)",
+   "decimals_in_output": 128,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 0,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 0,
+   "n_rerun": 88,
+   "n_compared": 0,
+   "n_mismatch": 88,
+   "count_equal": false,
+   "first_mismatches": [
+    [
+     0,
+     null,
+     -0.329
+    ],
+    [
+     1,
+     null,
+     1.305
+    ],
+    [
+     2,
+     null,
+     -0.154
+    ],
+    [
+     3,
+     null,
+     -2.661
+    ],
+    [
+     4,
+     null,
+     2.003
+    ],
+    [
+     5,
+     null,
+     0.269
+    ],
+    [
+     6,
+     null,
+     0.152
+    ],
+    [
+     7,
+     null,
+     0.305
+    ],
+    [
+     8,
+     null,
+     0.0
+    ],
+    [
+     9,
+     null,
+     0.548
+    ]
+   ],
+   "all_mismatches": [
+    [
+     0,
+     null,
+     -0.329
+    ],
+    [
+     1,
+     null,
+     1.305
+    ],
+    [
+     2,
+     null,
+     -0.154
+    ],
+    [
+     3,
+     null,
+     -2.661
+    ],
+    [
+     4,
+     null,
+     2.003
+    ],
+    [
+     5,
+     null,
+     0.269
+    ],
+    [
+     6,
+     null,
+     0.152
+    ],
+    [
+     7,
+     null,
+     0.305
+    ],
+    [
+     8,
+     null,
+     0.0
+    ],
+    [
+     9,
+     null,
+     0.548
+    ],
+    [
+     10,
+     null,
+     1.0
+    ],
+    [
+     11,
+     null,
+     -0.417
+    ],
+    [
+     12,
+     null,
+     1.314
+    ],
+    [
+     13,
+     null,
+     -0.278
+    ],
+    [
+     14,
+     null,
+     -2.597
+    ],
+    [
+     15,
+     null,
+     2.21
+    ],
+    [
+     16,
+     null,
+     0.288
+    ],
+    [
+     17,
+     null,
+     0.156
+    ],
+    [
+     18,
+     null,
+     0.337
+    ],
+    [
+     19,
+     null,
+     0.0
+    ],
+    [
+     20,
+     null,
+     0.532
+    ],
+    [
+     21,
+     null,
+     1.0
+    ],
+    [
+     22,
+     null,
+     -0.382
+    ],
+    [
+     23,
+     null,
+     1.196
+    ],
+    [
+     24,
+     null,
+     -0.22
+    ],
+    [
+     25,
+     null,
+     -2.686
+    ],
+    [
+     26,
+     null,
+     1.666
+    ],
+    [
+     27,
+     null,
+     0.289
+    ],
+    [
+     28,
+     null,
+     0.155
+    ],
+    [
+     29,
+     null,
+     0.305
+    ],
+    [
+     30,
+     null,
+     0.0
+    ],
+    [
+     31,
+     null,
+     0.557
+    ],
+    [
+     32,
+     null,
+     1.0
+    ],
+    [
+     33,
+     null,
+     -0.203
+    ],
+    [
+     34,
+     null,
+     1.253
+    ],
+    [
+     35,
+     null,
+     -0.029
+    ],
+    [
+     36,
+     null,
+     -2.356
+    ],
+    [
+     37,
+     null,
+     2.205
+    ],
+    [
+     38,
+     null,
+     0.2
+    ],
+    [
+     39,
+     null,
+     0.138
+    ],
+    [
+     40,
+     null,
+     0.178
+    ],
+    [
+     41,
+     null,
+     0.0
+    ],
+    [
+     42,
+     null,
+     0.548
+    ],
+    [
+     43,
+     null,
+     1.0
+    ],
+    [
+     44,
+     null,
+     -0.318
+    ],
+    [
+     45,
+     null,
+     1.218
+    ],
+    [
+     46,
+     null,
+     -0.25
+    ],
+    [
+     47,
+     null,
+     -2.763
+    ],
+    [
+     48,
+     null,
+     1.739
+    ],
+    [
+     49,
+     null,
+     0.271
+    ],
+    [
+     50,
+     null,
+     0.164
+    ],
+    [
+     51,
+     null,
+     0.271
+    ],
+    [
+     52,
+     null,
+     0.0
+    ],
+    [
+     53,
+     null,
+     0.627
+    ],
+    [
+     54,
+     null,
+     1.0
+    ],
+    [
+     55,
+     null,
+     -0.341
+    ],
+    [
+     56,
+     null,
+     1.174
+    ],
+    [
+     57,
+     null,
+     -0.17
+    ],
+    [
+     58,
+     null,
+     -2.355
+    ],
+    [
+     59,
+     null,
+     1.843
+    ],
+    [
+     60,
+     null,
+     0.213
+    ],
+    [
+     61,
+     null,
+     0.145
+    ],
+    [
+     62,
+     null,
+     0.179
+    ],
+    [
+     63,
+     null,
+     0.0
+    ],
+    [
+     64,
+     null,
+     0.456
+    ],
+    [
+     65,
+     null,
+     1.0
+    ],
+    [
+     66,
+     null,
+     -0.277
+    ],
+    [
+     67,
+     null,
+     1.267
+    ],
+    [
+     68,
+     null,
+     -0.333
+    ],
+    [
+     69,
+     null,
+     -2.138
+    ],
+    [
+     70,
+     null,
+     1.877
+    ],
+    [
+     71,
+     null,
+     0.252
+    ],
+    [
+     72,
+     null,
+     0.146
+    ],
+    [
+     73,
+     null,
+     0.26
+    ],
+    [
+     74,
+     null,
+     0.0
+    ],
+    [
+     75,
+     null,
+     0.522
+    ],
+    [
+     76,
+     null,
+     1.0
+    ],
+    [
+     77,
+     null,
+     -0.383
+    ],
+    [
+     78,
+     null,
+     1.116
+    ],
+    [
+     79,
+     null,
+     -0.255
+    ],
+    [
+     80,
+     null,
+     -2.561
+    ],
+    [
+     81,
+     null,
+     1.43
+    ],
+    [
+     82,
+     null,
+     0.231
+    ],
+    [
+     83,
+     null,
+     0.151
+    ],
+    [
+     84,
+     null,
+     0.24
+    ],
+    [
+     85,
+     null,
+     0.0
+    ],
+    [
+     86,
+     null,
+     0.536
+    ],
+    [
+     87,
+     null,
+     1.0
+    ]
+   ],
+   "file": "Results\\Table_equilibrium_uniqueness_test.csv (new)",
+   "decimals_in_output": 72,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 65,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  }
+ ],
+ "entry_rule": "readme",
+ "entry_cwd": "/work/repro/formal_eval_work_v2/work_7686525/Code",
+ "stata_only": false,
+ "pkg_install": {
+  "r_pkgs": [
+   "data.table",
+   "kSamples",
+   "lmtest",
+   "optimx",
+   "sandwich",
+   "stargazer",
+   "truncnorm"
+  ],
+  "py_pkgs": [],
+  "failed": []
+ },
+ "compat_shims": [
+  "setwd/chdir to a missing path is ignored"
+ ],
+ "hashseed": [
+  "0"
+ ],
+ "run_errors": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_7686525/Code && /work/repro/renv/bin/Rscript Main_estimation.R",
+   "pattern": "Error in",
+   "snippet": "Error in file(filename, \"r\", encoding = encoding) : "
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_7686525/Code && /work/repro/renv/bin/Rscript Main_estimation.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_7686525/Code && /work/repro/renv/bin/Rscript Main_BNE_uniqueness_test.R",
+   "pattern": "Error in",
+   "snippet": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_7686525/Code && /work/repro/renv/bin/Rscript Main_BNE_uniqueness_test.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_7686525/Code && /work/repro/renv/bin/Rscript Libor_common_cost_pre_BNP_plot.R",
+   "pattern": "Error:",
+   "snippet": "Error: object 'DATA' not found"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_7686525/Code && /work/repro/renv/bin/Rscript Libor_common_cost_pre_BNP_plot.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_7686525/Code && /work/repro/renv/bin/Rscript exposure_signal_tables.R",
+   "pattern": "Error:",
+   "snippet": "Error: object 'sub.smpls' not found"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_7686525/Code && /work/repro/renv/bin/Rscript exposure_signal_tables.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_7686525/Code && /work/repro/renv/bin/Rscript reg_signaling_cds_spreads.R",
+   "pattern": "Error:",
+   "snippet": "Error: object 'names0' not found"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_7686525/Code && /work/repro/renv/bin/Rscript reg_signaling_cds_spreads.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_7686525/Code && /work/repro/renv/bin/Rscript exposure_signal_table_robustness.R",
+   "pattern": "Error:",
+   "snippet": "Error: object 'sub.smpls' not found"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_7686525/Code && /work/repro/renv/bin/Rscript exposure_signal_table_robustness.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  }
+ ],
+ "not_regenerated": [
+  "Results/Table1_signaling_exposure.csv",
+  "Results/Table3_signal_exposure_robustness_means.csv",
+  "Results/Table4_Costs_sd.csv",
+  "Results/Table6_appendix_alpha_signal.csv",
+  "Results/Table7_appendix_signal_exposure_robustness.csv",
+  "Results/Table8_Costs_sd_all_banks.csv",
+  "Results/Table_5_estimation_MC_results_table.csv",
+  "Results/Table_equilibrium_uniqueness_test.csv",
+  "Results/table2_reg_signal_cds_spreads.tex"
+ ],
+ "numbers_not_regenerated": 1018,
+ "numbers_unstable": 0,
+ "unstable_indices": [],
+ "deterministic": true,
+ "numbers_compared": 0,
+ "mismatches": 0,
+ "verdict": "not-runnable",
+ "why": "runs failed and produced nothing comparable",
+ "wall_seconds": 897,
+ "hygiene": {
+  "issues": [
+   {
+    "kind": "no_master_script",
+    "where": null,
+    "detail": "no recognised master or entry script"
+   },
+   {
+    "kind": "no_lock_file",
+    "where": null,
+    "detail": "dependencies not declared (no renv.lock, requirements.txt, environment.yml, or Project.toml)"
+   },
+   {
+    "kind": "no_readme_versions",
+    "where": null,
+    "detail": "no README that names runtime or software versions"
+   }
+  ]
+ }
+}

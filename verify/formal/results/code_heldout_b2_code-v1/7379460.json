@@ -1,0 +1,20 @@
+{
+ "version": "code-v1",
+ "id": 7379460,
+ "title": "Left-Digit Bias at Lyft",
+ "paper_text": true,
+ "outcome": "partial",
+ "reason": "match share 1.0",
+ "evidence": {
+  "code_check_verdict": "partial",
+  "numbers_compared_to_shipped": 10,
+  "mismatches": 0,
+  "runs": 1,
+  "failed_runs": 1,
+  "paper_decimals_found": 0,
+  "paper_decimals_of": 10,
+  "paper_match_min_p": 1.0,
+  "matches_paper": false
+ },
+ "seconds": 175
+}

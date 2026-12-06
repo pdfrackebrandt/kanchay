@@ -1,0 +1,6 @@
+{
+ "written": "2026-11-23 ~15:25 GMT, before any b4 package is downloaded, run or scored",
+ "rule": "Batch 4 held-out (code, for frozen code-v4infra4 only): the first 25 records of the Zenodo community ej-replication-repository (API sort=newest, screening order in screen_ej-replication-repository.jsonl) whose per-record screen reason is 'pass' under the same screen as batches 2-3 (R and/or Python code, no Stata/Matlab-only, size <= 300 MB), excluding any record id used in dev, dev2, dev3, b1, b2, b3 or the es b4 leftovers. Public-data eligibility then decided by v4i3/eligibility_b3.py logic (README/metadata only: restricted/proprietary data and commercial solvers excluded) before any run. Paper-number targets frozen before any run. es-replication-repository exhausted (304 records).",
+ "community": "ej-replication-repository",
+ "n_target": 25
+}

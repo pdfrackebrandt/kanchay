@@ -1,0 +1,99 @@
+/* Design system: one font stack, one type scale, one spacing scale,
+   one palette, shared by every screen (ask, run, tree, feed, drawer, studies).
+   No CDN, nothing leaves the machine. Pages add layout on top; they never
+   redefine these tokens. */
+/* Carlito (SIL OFL, vendor/fonts/LICENSE-Carlito) has Calibri's metrics, for
+   phones and Macs, which lack Calibri. It is second in --sans, so where
+   Calibri is installed the browser never fetches these files. The extended
+   Latin file loads only for letters outside Latin-1 (authors' names). */
+@font-face { font-family:Carlito; font-style:normal; font-weight:400; font-display:swap;
+  src:url(vendor/fonts/carlito-latin.woff2) format("woff2");
+  unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family:Carlito; font-style:normal; font-weight:400; font-display:swap;
+  src:url(vendor/fonts/carlito-latin-ext.woff2) format("woff2");
+  unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+
+:root {
+  /* type */
+  --sans:Calibri,Carlito,"Segoe UI",Arial,sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+  --fs-3xs:10px; --fs-2xs:11px; --fs-xs:12px; --fs-sm:13px; --fs-md:14px; --fs-base:15px;
+  --fs-lg:17px; --fs-xl:20px; --fs-2xl:24px; --fs-3xl:32px; --fs-4xl:46px;
+  --lh-tight:1.25; --lh:1.5;
+  /* space (4px grid) */
+  --sp-1:4px; --sp-2:8px; --sp-3:12px; --sp-4:16px; --sp-5:24px; --sp-6:32px; --sp-7:48px;
+  --radius-sm:6px; --radius:9px; --radius-lg:14px; --pill:999px;
+  --dur-fast:.15s; --dur:.35s; --dur-slow:.7s; --ease:cubic-bezier(.2,.7,.2,1);
+  /* colour: light */
+  --paper:#ffffff; --card:#ffffff; --elev:#ffffff; --ink:#17181c; --soft:#5b6270; --ink-soft:#3b414c;
+  --muted:#8d95a3; --line:#e1e4e2; --line-strong:#ccd1d8; --hover:#f3f4f2;
+  --brandmark:#5b6270;
+  --accent:#0f766e; --accent-ink:#ffffff; --accent-wash:#e5f2ef; --accent-ring:#9ed7cc;
+  --ok:#3f7c4f; --info:#3b6ea5; --warn:#b07d1b; --danger:#b1433c; --none:#9aa0a8;
+  --graph:#0d9488; --graph-ink:#062521;
+  --q-fill:#f7f7f7; --q-line:rgba(5,5,5,.06); --q-arrow:#636363; --go-hover:rgba(5,5,5,.05);
+  --shadow:0 1px 2px rgba(23,24,29,.05), 0 12px 32px rgba(23,24,29,.06);
+  --shadow-lift:0 2px 4px rgba(23,24,29,.07), 0 16px 44px rgba(23,24,29,.12);
+  --st-prop:#5b6b84; --st-atk:#b07d1b; --st-ok:#2f7d4a; --st-out:#b1433c;
+  --ag-res:#3b6ea5; --ag-pro:#0f766e; --ag-cri:#b0611b; --ag-chk:#6b55c9; --ag-ref:#3d4552;
+  --st-prop-w:#eef1f6; --st-atk-w:#fbf3e2; --st-ok-w:#e8f4ec; --st-out-w:#f9ebea;
+  --xp:#6b55c9; --hp-hi:#3f7c4f; --hp-mid:#b07d1b; --hp-lo:#b1433c;
+}
+:root[data-theme="dark"] {
+  --paper:#101216; --card:#191c22; --elev:#1e222a; --ink:#e4e7ee; --ink-soft:#c0c6d2; --soft:#a9b1be;
+  --brandmark:#e4e7ee; --hover:#1e2229;
+  --muted:#7e8794; --line:#262b33; --line-strong:#333a45;
+  --accent:#2dd4bf; --accent-ink:#062b26; --accent-wash:#0e2c28; --accent-ring:#1f5b52;
+  --ok:#59a86b; --info:#6d9fe8; --warn:#e2ac4e; --danger:#e57064; --none:#6f7681;
+  --graph:#2dd4bf; --graph-line:#b9f0e6;
+  --q-fill:#191c22; --q-line:#333a45; --q-arrow:#aeb6c3; --go-hover:rgba(255,255,255,.08);
+  --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 28px rgba(0,0,0,.35);
+  --shadow-lift:0 3px 6px rgba(0,0,0,.45), 0 18px 48px rgba(0,0,0,.5);
+  --st-prop:#9aa9c2; --st-atk:#e2ac4e; --st-ok:#59a86b; --st-out:#e57064;
+  --ag-res:#6d9fe8; --ag-pro:#2dd4bf; --ag-cri:#e8964e; --ag-chk:#a993f5; --ag-ref:#b6becb;
+  --st-prop-w:#1d222b; --st-atk-w:#2b2416; --st-ok-w:#16281c; --st-out-w:#2d1a19;
+  --xp:#a993f5; --hp-hi:#59a86b; --hp-mid:#e2ac4e; --hp-lo:#e57064;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper:#101216; --card:#191c22; --elev:#1e222a; --ink:#e4e7ee; --ink-soft:#c0c6d2; --soft:#a9b1be;
+    --brandmark:#e4e7ee; --hover:#1e2229;
+    --muted:#7e8794; --line:#262b33; --line-strong:#333a45;
+    --accent:#2dd4bf; --accent-ink:#062b26; --accent-wash:#0e2c28; --accent-ring:#1f5b52;
+    --ok:#59a86b; --info:#6d9fe8; --warn:#e2ac4e; --danger:#e57064; --none:#6f7681;
+    --graph:#2dd4bf; --graph-line:#b9f0e6;
+    --q-fill:#191c22; --q-line:#333a45; --q-arrow:#aeb6c3; --go-hover:rgba(255,255,255,.08);
+    --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 28px rgba(0,0,0,.35);
+    --shadow-lift:0 3px 6px rgba(0,0,0,.45), 0 18px 48px rgba(0,0,0,.5);
+    --st-prop:#9aa9c2; --st-atk:#e2ac4e; --st-ok:#59a86b; --st-out:#e57064;
+    --ag-res:#6d9fe8; --ag-pro:#2dd4bf; --ag-cri:#e8964e; --ag-chk:#a993f5; --ag-ref:#b6becb;
+    --st-prop-w:#1d222b; --st-atk-w:#2b2416; --st-ok-w:#16281c; --st-out-w:#2d1a19;
+    --xp:#a993f5; --hp-hi:#59a86b; --hp-mid:#e2ac4e; --hp-lo:#e57064;
+  }
+}
+html { font-family:var(--sans); font-size:16px; }
+body { font-family:var(--sans); font-size:var(--fs-base); line-height:var(--lh);
+  font-feature-settings:"cv11","ss01"; -webkit-font-smoothing:antialiased; }
+code,kbd,pre,samp { font-family:var(--mono); }
+.num,.tnum { font-variant-numeric:tabular-nums; }
+
+/* shared components */
+.ds-chip { display:inline-flex; align-items:center; gap:var(--sp-1); border:1px solid var(--line);
+  background:var(--card); color:var(--soft); border-radius:var(--pill); padding:3px 10px;
+  font:inherit; font-size:var(--fs-xs); line-height:1.4; white-space:nowrap; }
+.ds-chip b { color:var(--ink); font-weight:400; font-variant-numeric:tabular-nums; }
+.ds-bar { position:relative; height:6px; border-radius:var(--pill); background:var(--line); overflow:hidden; }
+.ds-bar > i { position:absolute; inset:0 auto 0 0; border-radius:inherit; background:var(--c, var(--accent));
+  transition:width var(--dur) var(--ease); }
+
+/* math (KaTeX bundled; see math.js) */
+.katex { font-size:1.06em; }
+.katex-display { margin:.4em 0; overflow-x:auto; overflow-y:hidden; }
+.texErr { font-family:var(--mono); font-size:.92em; color:var(--warn); background:color-mix(in srgb, var(--warn) 10%, transparent);
+  border-radius:4px; padding:0 3px; }
+
+@media (prefers-reduced-motion: reduce) {
+  *,*::before,*::after { animation-duration:.001ms !important; animation-iteration-count:1 !important;
+    transition-duration:.001ms !important; scroll-behavior:auto !important; }
+}
+.katex { font-size:1.05em; }

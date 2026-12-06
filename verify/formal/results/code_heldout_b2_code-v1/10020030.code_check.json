@@ -1,0 +1,1062 @@
+{
+ "sandbox": "bwrap: no network, no /work or /home, rlimits",
+ "languages": {
+  "R": 15,
+  "Python": 40
+ },
+ "entry": "shell",
+ "readme_mentions_restricted_data": true,
+ "runs": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/pyenv/bin/python modal_district.py",
+   "rc": 1,
+   "tail": "Traceback (most recent call last):\n  File \"/work/repro/formal_eval_work/work_10020030/migration_networks_replication-main/modal_district.py\", line 197, in <module>\n    text = sc.textFile(\"data/\" + input_file, use_unicode=False)\n           ^^\nNameError: name 'sc' is not defined\n",
+   "run_errors": [
+    {
+     "pattern": "Traceback (most recent call last)",
+     "snippet": "Traceback (most recent call last):"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/pyenv/bin/python migration_type.py",
+   "rc": 1,
+   "tail": "Traceback (most recent call last):\n  File \"/work/repro/formal_eval_work/work_10020030/migration_networks_replication-main/migration_type.py\", line 37, in <module>\n    text_2 = sc.textFile(modal_district_dir + t1_str+'_modal_district.txt', use_unicode=False)\n             ^^\nNameError: name 'sc' is not defined\n",
+   "run_errors": [
+    {
+     "pattern": "Traceback (most recent call last)",
+     "snippet": "Traceback (most recent call last):"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/pyenv/bin/python network_structure.py",
+   "rc": 1,
+   "tail": "Traceback (most recent call last):\n  File \"/work/repro/formal_eval_work/work_10020030/migration_networks_replication-main/network_structure.py\", line 3, in <module>\n    from graphlab import SArray, SFrame, SGraph, Vertex, Edge, triangle_counting, aggregate as agg, degree_counting\nModuleNotFoundError: No module named 'graphlab'\n",
+   "run_errors": [
+    {
+     "pattern": "Traceback (most recent call last)",
+     "snippet": "Traceback (most recent call last):"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/pyenv/bin/python figures/figure_4_A2_A3.py",
+   "rc": 1,
+   "tail": "Traceback (most recent call last):\n  File \"/work/repro/formal_eval_work/work_10020030/migration_networks_replication-main/figures/figure_4_A2_A3.py\", line 24, in <module>\n    users_this = pd.read_csv(network_file, sep=',')\n  File \"/run/verify-ro/6f5a32349e0a/pandas/io/parsers/readers.py\", line 1866, in read_csv\n    return _read(filepath_or_buffer, kwds)\n  File \"/run/verify-ro/6f5a32349e0a/pandas/io/parsers/readers.py\", line 423, in _read\n    parser = TextFileReader(filepath_or_buffer, **kwds)\n  File \"/run/verify-ro/6f5a32349e0a/pandas/io/parsers/readers.py\", line 2721, in __init__\n    self._engine = self._make_engine(f, self.engine)\n                   ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^\n  File \"/run/verify-ro/6f5a32349e0a/pandas/io/parsers/readers.py\", line 2988, in _make_engine\n    self.handles = get_handle(\n                   ~~~~~~~~~~^\n        f,\n        ^^\n    ...<6 lines>...\n        storage_options=self.options.get(\"storage_options\", None),\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"/run/verify-ro/6f5a32349e0a/pandas/io/common.py\", line 954, in get_handle\n    handle = open(handle, ioargs.mode)\nFileNotFoundError: [Errno 2] No such file or directory: 'data/0602_user_result.csv'\n",
+   "run_errors": [
+    {
+     "pattern": "Traceback (most recent call last)",
+     "snippet": "Traceback (most recent call last):"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/pyenv/bin/python figures/figure_5_6ac_7ac.py",
+   "rc": 1,
+   "tail": "  File \"/run/verify-ro/6f5a32349e0a/matplotlib/style/__init__.py\", line 130, in use\n    style = rc_params_from_file(style, use_default_template=False)\n  File \"/run/verify-ro/6f5a32349e0a/matplotlib/__init__.py\", line 971, in rc_params_from_file\n    config_from_file = _rc_params_in_file(fname, fail_on_error=fail_on_error)\n  File \"/run/verify-ro/6f5a32349e0a/matplotlib/__init__.py\", line 903, in _rc_params_in_file\n    with _open_file_or_url(fname) as fd:\n         ~~~~~~~~~~~~~~~~~^^^^^^^\n  File \"/usr/lib/python3.13/contextlib.py\", line 141, in __enter__\n    return next(self.gen)\n  File \"/run/verify-ro/6f5a32349e0a/matplotlib/__init__.py\", line 880, in _open_file_or_url\n    with open(fname, encoding='utf-8') as f:\n         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'seaborn-paper'\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/work/repro/formal_eval_work/work_10020030/migration_networks_replication-main/figures/figure_5_6ac_7ac.py\", line 13, in <module>\n    plt.style.use('seaborn-paper')\n    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n  File \"/run/verify-ro/6f5a32349e0a/matplotlib/style/__init__.py\", line 132, in use\n    raise OSError(\n    ...<2 lines>...\n        f\"styles are listed in `style.available`)\") from err\nOSError: 'seaborn-paper' is not a valid package style, path of style file, URL of style file, or library style name (library styles are listed in `style.available`)\n",
+   "run_errors": [
+    {
+     "pattern": "Traceback (most recent call last)",
+     "snippet": "Traceback (most recent call last):"
+    },
+    {
+     "pattern": "Traceback (most recent call last)",
+     "snippet": "Traceback (most recent call last):"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/pyenv/bin/python figures/figure_6bd_7bd_A6bd_step1_generate_data_for_regression.py",
+   "rc": 1,
+   "tail": "Traceback (most recent call last):\n  File \"/work/repro/formal_eval_work/work_10020030/migration_networks_replication-main/figures/figure_6bd_7bd_A6bd_step1_generate_data_for_regression.py\", line 86, in <module>\n    users_2 = pd.read_csv(network_file_2, sep=',')\n  File \"/run/verify-ro/6f5a32349e0a/pandas/io/parsers/readers.py\", line 1866, in read_csv\n    return _read(filepath_or_buffer, kwds)\n  File \"/run/verify-ro/6f5a32349e0a/pandas/io/parsers/readers.py\", line 423, in _read\n    parser = TextFileReader(filepath_or_buffer, **kwds)\n  File \"/run/verify-ro/6f5a32349e0a/pandas/io/parsers/readers.py\", line 2721, in __init__\n    self._engine = self._make_engine(f, self.engine)\n                   ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^\n  File \"/run/verify-ro/6f5a32349e0a/pandas/io/parsers/readers.py\", line 2988, in _make_engine\n    self.handles = get_handle(\n                   ~~~~~~~~~~^\n        f,\n        ^^\n    ...<6 lines>...\n        storage_options=self.options.get(\"storage_options\", None),\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"/run/verify-ro/6f5a32349e0a/pandas/io/common.py\", line 954, in get_handle\n    handle = open(handle, ioargs.mode)\nFileNotFoundError: [Errno 2] No such file or directory: 'data/0607_user_result.csv'\n",
+   "run_errors": [
+    {
+     "pattern": "Traceback (most recent call last)",
+     "snippet": "Traceback (most recent call last):"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/pyenv/bin/python figures/figure_6bd_7bd_A6bd_step2_convert_data.py",
+   "rc": 1,
+   "tail": "Traceback (most recent call last):\n  File \"/work/repro/formal_eval_work/work_10020030/migration_networks_replication-main/figures/figure_6bd_7bd_A6bd_step2_convert_data.py\", line 3, in <module>\n    from turicreate import SFrame\nModuleNotFoundError: No module named 'turicreate'\n",
+   "run_errors": [
+    {
+     "pattern": "Traceback (most recent call last)",
+     "snippet": "Traceback (most recent call last):"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/pyenv/bin/python figures/figure_6bd_7bd_A6bd_step3_sampling.py",
+   "rc": 0,
+   "tail": ""
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/renv/bin/Rscript figures/figure_6bd_7bd_A6bd_step4_regression.R",
+   "rc": 1,
+   "tail": "Error in `$<-.data.frame`(`*tmp*`, dest_is_home, value = 1) : \n  replacement has 1 row, data has 0\nCalls: $<- -> $<-.data.frame\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in `$<-.data.frame`(`*tmp*`, dest_is_home, value = 1) : "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/pyenv/bin/python figures/figure_6bd_7bd_A6bd_step5_plot.py",
+   "rc": 1,
+   "tail": "erify-ro/6f5a32349e0a/matplotlib/style/__init__.py\", line 130, in use\n    style = rc_params_from_file(style, use_default_template=False)\n  File \"/run/verify-ro/6f5a32349e0a/matplotlib/__init__.py\", line 971, in rc_params_from_file\n    config_from_file = _rc_params_in_file(fname, fail_on_error=fail_on_error)\n  File \"/run/verify-ro/6f5a32349e0a/matplotlib/__init__.py\", line 903, in _rc_params_in_file\n    with _open_file_or_url(fname) as fd:\n         ~~~~~~~~~~~~~~~~~^^^^^^^\n  File \"/usr/lib/python3.13/contextlib.py\", line 141, in __enter__\n    return next(self.gen)\n  File \"/run/verify-ro/6f5a32349e0a/matplotlib/__init__.py\", line 880, in _open_file_or_url\n    with open(fname, encoding='utf-8') as f:\n         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'seaborn-paper'\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/work/repro/formal_eval_work/work_10020030/migration_networks_replication-main/figures/figure_6bd_7bd_A6bd_step5_plot.py\", line 10, in <module>\n    plt.style.use('seaborn-paper')\n    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n  File \"/run/verify-ro/6f5a32349e0a/matplotlib/style/__init__.py\", line 132, in use\n    raise OSError(\n    ...<2 lines>...\n        f\"styles are listed in `style.available`)\") from err\nOSError: 'seaborn-paper' is not a valid package style, path of style file, URL of style file, or library style name (library styles are listed in `style.available`)\n",
+   "run_errors": [
+    {
+     "pattern": "Traceback (most recent call last)",
+     "snippet": "Traceback (most recent call last):"
+    },
+    {
+     "pattern": "Traceback (most recent call last)",
+     "snippet": "Traceback (most recent call last):"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/pyenv/bin/python figures/figure_A1_A13_step1.py",
+   "rc": 1,
+   "tail": "Traceback (most recent call last):\n  File \"/work/repro/formal_eval_work/work_10020030/migration_networks_replication-main/figures/figure_A1_A13_step1.py\", line 14, in <module>\n    migration_result = pd.read_csv('data/' + network_date + '_migration.txt')\n  File \"/run/verify-ro/6f5a32349e0a/pandas/io/parsers/readers.py\", line 1866, in read_csv\n    return _read(filepath_or_buffer, kwds)\n  File \"/run/verify-ro/6f5a32349e0a/pandas/io/parsers/readers.py\", line 423, in _read\n    parser = TextFileReader(filepath_or_buffer, **kwds)\n  File \"/run/verify-ro/6f5a32349e0a/pandas/io/parsers/readers.py\", line 2721, in __init__\n    self._engine = self._make_engine(f, self.engine)\n                   ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^\n  File \"/run/verify-ro/6f5a32349e0a/pandas/io/parsers/readers.py\", line 2988, in _make_engine\n    self.handles = get_handle(\n                   ~~~~~~~~~~^\n        f,\n        ^^\n    ...<6 lines>...\n        storage_options=self.options.get(\"storage_options\", None),\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"/run/verify-ro/6f5a32349e0a/pandas/io/common.py\", line 954, in get_handle\n    handle = open(handle, ioargs.mode)\nFileNotFoundError: [Errno 2] No such file or directory: 'data/0607_migration.txt'\n",
+   "run_errors": [
+    {
+     "pattern": "Traceback (most recent call last)",
+     "snippet": "Traceback (most recent call last):"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/pyenv/bin/python figures/figure_A1_step2.py",
+   "rc": 1,
+   "tail": "Traceback (most recent call last):\n  File \"/work/repro/formal_eval_work/work_10020030/migration_networks_replication-main/figures/figure_A1_step2.py\", line 8, in <module>\n    census_dest = pd.read_csv('census_destination_simple.csv')\n  File \"/run/verify-ro/6f5a32349e0a/pandas/io/parsers/readers.py\", line 1866, in read_csv\n    return _read(filepath_or_buffer, kwds)\n  File \"/run/verify-ro/6f5a32349e0a/pandas/io/parsers/readers.py\", line 423, in _read\n    parser = TextFileReader(filepath_or_buffer, **kwds)\n  File \"/run/verify-ro/6f5a32349e0a/pandas/io/parsers/readers.py\", line 2721, in __init__\n    self._engine = self._make_engine(f, self.engine)\n                   ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^\n  File \"/run/verify-ro/6f5a32349e0a/pandas/io/parsers/readers.py\", line 2988, in _make_engine\n    self.handles = get_handle(\n                   ~~~~~~~~~~^\n        f,\n        ^^\n    ...<6 lines>...\n        storage_options=self.options.get(\"storage_options\", None),\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"/run/verify-ro/6f5a32349e0a/pandas/io/common.py\", line 954, in get_handle\n    handle = open(handle, ioargs.mode)\nFileNotFoundError: [Errno 2] No such file or directory: 'census_destination_simple.csv'\n",
+   "run_errors": [
+    {
+     "pattern": "Traceback (most recent call last)",
+     "snippet": "Traceback (most recent call last):"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/pyenv/bin/python figures/figure_A4_A5.py",
+   "rc": 1,
+   "tail": "Traceback (most recent call last):\n  File \"/work/repro/formal_eval_work/work_10020030/migration_networks_replication-main/figures/figure_A4_A5.py\", line 25, in <module>\n    users_this = pd.read_csv(network_file_2, sep=',')\n  File \"/run/verify-ro/6f5a32349e0a/pandas/io/parsers/readers.py\", line 1866, in read_csv\n    return _read(filepath_or_buffer, kwds)\n  File \"/run/verify-ro/6f5a32349e0a/pandas/io/parsers/readers.py\", line 423, in _read\n    parser = TextFileReader(filepath_or_buffer, **kwds)\n  File \"/run/verify-ro/6f5a32349e0a/pandas/io/parsers/readers.py\", line 2721, in __init__\n    self._engine = self._make_engine(f, self.engine)\n                   ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^\n  File \"/run/verify-ro/6f5a32349e0a/pandas/io/parsers/readers.py\", line 2988, in _make_engine\n    self.handles = get_handle(\n                   ~~~~~~~~~~^\n        f,\n        ^^\n    ...<6 lines>...\n        storage_options=self.options.get(\"storage_options\", None),\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"/run/verify-ro/6f5a32349e0a/pandas/io/common.py\", line 954, in get_handle\n    handle = open(handle, ioargs.mode)\nFileNotFoundError: [Errno 2] No such file or directory: 'data/0602_user_result.csv'\n",
+   "run_errors": [
+    {
+     "pattern": "Traceback (most recent call last)",
+     "snippet": "Traceback (most recent call last):"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/pyenv/bin/python figures/figure_A7.py",
+   "rc": 1,
+   "tail": "\n    result = print_method(\n        filename,\n    ...<3 lines>...\n        bbox_inches_restore=_bbox_inches_restore,\n        **kwargs)\n  File \"/run/verify-ro/6f5a32349e0a/matplotlib/backend_bases.py\", line 2146, in <lambda>\n    print_method = functools.wraps(meth)(lambda *args, **kwargs: meth(\n                                                                 ~~~~^\n        *args, **{k: v for k, v in kwargs.items() if k not in skip}))\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/run/verify-ro/6f5a32349e0a/matplotlib/backends/backend_agg.py\", line 537, in print_png\n    self._print_pil(filename_or_obj, \"png\", pil_kwargs, metadata)\n    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/run/verify-ro/6f5a32349e0a/matplotlib/backends/backend_agg.py\", line 486, in _print_pil\n    mpl.image.imsave(\n    ~~~~~~~~~~~~~~~~^\n        filename_or_obj, self.buffer_rgba(), format=fmt, origin=\"upper\",\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n        dpi=self.figure.dpi, metadata=metadata, pil_kwargs=pil_kwargs)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/run/verify-ro/6f5a32349e0a/matplotlib/image.py\", line 1729, in imsave\n    image.save(fname, **pil_kwargs)\n    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^\n  File \"/run/verify-ro/6f5a32349e0a/PIL/Image.py\", line 2707, in save\n    fp = builtins.open(filename, \"w+b\")\nFileNotFoundError: [Errno 2] No such file or directory: 'figure/infor_10.png'\n",
+   "run_errors": [
+    {
+     "pattern": "Traceback (most recent call last)",
+     "snippet": "Traceback (most recent call last):"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/pyenv/bin/python figures/figure_A8_A9.py",
+   "rc": 1,
+   "tail": "Traceback (most recent call last):\n  File \"/work/repro/formal_eval_work/work_10020030/migration_networks_replication-main/figures/figure_A8_A9.py\", line 11, in <module>\n    from pandarallel import pandarallel\n  File \"/run/verify-ro/6f5a32349e0a/pandarallel/__init__.py\", line 1, in <module>\n    from .core import pandarallel\n  File \"/run/verify-ro/6f5a32349e0a/pandarallel/core.py\", line 14, in <module>\n    from pandas.core.window.expanding import ExpandingGroupby as PandasExpandingGroupby\nImportError: cannot import name 'ExpandingGroupby' from 'pandas.core.window.expanding' (/run/verify-ro/6f5a32349e0a/pandas/core/window/expanding.py)\n",
+   "run_errors": [
+    {
+     "pattern": "Traceback (most recent call last)",
+     "snippet": "Traceback (most recent call last):"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/pyenv/bin/python figures/figure_A10_A11_A12_step1_calcualte_utility.py",
+   "rc": 1,
+   "tail": "Traceback (most recent call last):\n  File \"/work/repro/formal_eval_work/work_10020030/migration_networks_replication-main/figures/figure_A10_A11_A12_step1_calcualte_utility.py\", line 4, in <module>\n    from graphlab import SArray, SFrame, SGraph, Vertex, Edge, triangle_counting, aggregate as agg, degree_counting\nModuleNotFoundError: No module named 'graphlab'\n",
+   "run_errors": [
+    {
+     "pattern": "Traceback (most recent call last)",
+     "snippet": "Traceback (most recent call last):"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/pyenv/bin/python figures/figure_A10_step2_simulate.py",
+   "rc": 1,
+   "tail": "Traceback (most recent call last):\n  File \"/work/repro/formal_eval_work/work_10020030/migration_networks_replication-main/figures/figure_A10_step2_simulate.py\", line 101, in <module>\n    p_all = list(itertools.product(pi_i_home,\n                 ^^^^^^^^^\nNameError: name 'itertools' is not defined. Did you forget to import 'itertools'?\n",
+   "run_errors": [
+    {
+     "pattern": "Traceback (most recent call last)",
+     "snippet": "Traceback (most recent call last):"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/pyenv/bin/python figures/figure_A10_A12_step3_plot.py",
+   "rc": 1,
+   "tail": "Traceback (most recent call last):\n  File \"/work/repro/formal_eval_work/work_10020030/migration_networks_replication-main/figures/figure_A10_A12_step3_plot.py\", line 19, in <module>\n    mpl.rcParams.update(params)\n    ^^^\nNameError: name 'mpl' is not defined\n",
+   "run_errors": [
+    {
+     "pattern": "Traceback (most recent call last)",
+     "snippet": "Traceback (most recent call last):"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/pyenv/bin/python figures/figure_A11_step2_plot.py",
+   "rc": 1,
+   "tail": "Traceback (most recent call last):\n  File \"/work/repro/formal_eval_work/work_10020030/migration_networks_replication-main/figures/figure_A11_step2_plot.py\", line 19, in <module>\n    mpl.rcParams.update(params)\n    ^^^\nNameError: name 'mpl' is not defined\n",
+   "run_errors": [
+    {
+     "pattern": "Traceback (most recent call last)",
+     "snippet": "Traceback (most recent call last):"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/pyenv/bin/python figures/figure_A12_step2_simulate.py",
+   "rc": 1,
+   "tail": "Traceback (most recent call last):\n  File \"/work/repro/formal_eval_work/work_10020030/migration_networks_replication-main/figures/figure_A12_step2_simulate.py\", line 102, in <module>\n    p_all = list(itertools.product(pi_i_home,\n                 ^^^^^^^^^\nNameError: name 'itertools' is not defined. Did you forget to import 'itertools'?\n",
+   "run_errors": [
+    {
+     "pattern": "Traceback (most recent call last)",
+     "snippet": "Traceback (most recent call last):"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/pyenv/bin/python figures/figure_A13_step2.py",
+   "rc": 1,
+   "tail": "Traceback (most recent call last):\n  File \"/work/repro/formal_eval_work/work_10020030/migration_networks_replication-main/figures/figure_A13_step2.py\", line 8, in <module>\n    census_dest = pd.read_csv('census_destination_simple.csv')\n  File \"/run/verify-ro/6f5a32349e0a/pandas/io/parsers/readers.py\", line 1866, in read_csv\n    return _read(filepath_or_buffer, kwds)\n  File \"/run/verify-ro/6f5a32349e0a/pandas/io/parsers/readers.py\", line 423, in _read\n    parser = TextFileReader(filepath_or_buffer, **kwds)\n  File \"/run/verify-ro/6f5a32349e0a/pandas/io/parsers/readers.py\", line 2721, in __init__\n    self._engine = self._make_engine(f, self.engine)\n                   ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^\n  File \"/run/verify-ro/6f5a32349e0a/pandas/io/parsers/readers.py\", line 2988, in _make_engine\n    self.handles = get_handle(\n                   ~~~~~~~~~~^\n        f,\n        ^^\n    ...<6 lines>...\n        storage_options=self.options.get(\"storage_options\", None),\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"/run/verify-ro/6f5a32349e0a/pandas/io/common.py\", line 954, in get_handle\n    handle = open(handle, ioargs.mode)\nFileNotFoundError: [Errno 2] No such file or directory: 'census_destination_simple.csv'\n",
+   "run_errors": [
+    {
+     "pattern": "Traceback (most recent call last)",
+     "snippet": "Traceback (most recent call last):"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/renv/bin/Rscript tables/table_2_step2_regression.R",
+   "rc": 1,
+   "tail": "Error: in feglm.fit(env = env): \nAll variables, 'd_dest', 'dest_is_home' and 5 others, are collinear with the\nfixed effects. Without doubt, your model is misspecified.\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error:",
+     "snippet": "Error: in feglm.fit(env = env): "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/pyenv/bin/python tables/table_A1.py",
+   "rc": 1,
+   "tail": "Traceback (most recent call last):\n  File \"/work/repro/formal_eval_work/work_10020030/migration_networks_replication-main/tables/table_A1.py\", line 6, in <module>\n    from pandarallel import pandarallel\n  File \"/run/verify-ro/6f5a32349e0a/pandarallel/__init__.py\", line 1, in <module>\n    from .core import pandarallel\n  File \"/run/verify-ro/6f5a32349e0a/pandarallel/core.py\", line 14, in <module>\n    from pandas.core.window.expanding import ExpandingGroupby as PandasExpandingGroupby\nImportError: cannot import name 'ExpandingGroupby' from 'pandas.core.window.expanding' (/run/verify-ro/6f5a32349e0a/pandas/core/window/expanding.py)\n",
+   "run_errors": [
+    {
+     "pattern": "Traceback (most recent call last)",
+     "snippet": "Traceback (most recent call last):"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/renv/bin/Rscript tables/table_A2.R",
+   "rc": 1,
+   "tail": "Warning message:\nIn read.table(file = file, header = header, sep = sep, quote = quote,  :\n  incomplete final line found by readTableHeader on 'data/dest_home_d_s_l_migrants_only.csv'\nError: in feglm(if_move ~ d_dest + s_dest + l_dest | date_u...: \nThe data set contains 1 observation: the estimation cannot be done.\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error:",
+     "snippet": "Error: in feglm(if_move ~ d_dest + s_dest + l_dest | date_u...: "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/pyenv/bin/python tables/table_A3_step1_firsttime_repeat.py",
+   "rc": 1,
+   "tail": "Traceback (most recent call last):\n  File \"/work/repro/formal_eval_work/work_10020030/migration_networks_replication-main/tables/table_A3_step1_firsttime_repeat.py\", line 4, in <module>\n    from turicreate import SFrame\nModuleNotFoundError: No module named 'turicreate'\n",
+   "run_errors": [
+    {
+     "pattern": "Traceback (most recent call last)",
+     "snippet": "Traceback (most recent call last):"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/renv/bin/Rscript tables/table_A3_step2.R",
+   "rc": 1,
+   "tail": "Error in file(file, \"rt\") : cannot open the connection\nCalls: read.csv -> read.table -> file\nIn addition: Warning message:\nIn file(file, \"rt\") :\n  cannot open file 'dest_home_d_s_l_firsttime_repeat.csv': No such file or directory\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in file(file, \"rt\") : cannot open the connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/pyenv/bin/python tables/table_A4_step1_longterm_migrants.py",
+   "rc": 1,
+   "tail": "Traceback (most recent call last):\n  File \"/work/repro/formal_eval_work/work_10020030/migration_networks_replication-main/tables/table_A4_step1_longterm_migrants.py\", line 3, in <module>\n    from graphlab import SFrame\nModuleNotFoundError: No module named 'graphlab'\n",
+   "run_errors": [
+    {
+     "pattern": "Traceback (most recent call last)",
+     "snippet": "Traceback (most recent call last):"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/pyenv/bin/python tables/table_A4_step2_shorttime_longtime.py",
+   "rc": 1,
+   "tail": "Traceback (most recent call last):\n  File \"/work/repro/formal_eval_work/work_10020030/migration_networks_replication-main/tables/table_A4_step2_shorttime_longtime.py\", line 68, in <module>\n    users_2 = pd.read_csv(network_file_2, sep=',')\n  File \"/run/verify-ro/6f5a32349e0a/pandas/io/parsers/readers.py\", line 1866, in read_csv\n    return _read(filepath_or_buffer, kwds)\n  File \"/run/verify-ro/6f5a32349e0a/pandas/io/parsers/readers.py\", line 423, in _read\n    parser = TextFileReader(filepath_or_buffer, **kwds)\n  File \"/run/verify-ro/6f5a32349e0a/pandas/io/parsers/readers.py\", line 2721, in __init__\n    self._engine = self._make_engine(f, self.engine)\n                   ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^\n  File \"/run/verify-ro/6f5a32349e0a/pandas/io/parsers/readers.py\", line 2988, in _make_engine\n    self.handles = get_handle(\n                   ~~~~~~~~~~^\n        f,\n        ^^\n    ...<6 lines>...\n        storage_options=self.options.get(\"storage_options\", None),\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"/run/verify-ro/6f5a32349e0a/pandas/io/common.py\", line 954, in get_handle\n    handle = open(handle, ioargs.mode)\nFileNotFoundError: [Errno 2] No such file or directory: 'data/0607_user_result.csv'\n",
+   "run_errors": [
+    {
+     "pattern": "Traceback (most recent call last)",
+     "snippet": "Traceback (most recent call last):"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/renv/bin/Rscript tables/table_A4_step3.R",
+   "rc": 1,
+   "tail": "Warning message:\nIn read.table(file = file, header = header, sep = sep, quote = quote,  :\n  incomplete final line found by readTableHeader on 'data/dest_home_d_s_l_shorttime_longtime.csv'\nError: in feglm(if_move ~ s_dest + s_dest:dest_is_home + l_...: \nThe data set contains 0 observation: the estimation cannot be done.\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error:",
+     "snippet": "Error: in feglm(if_move ~ s_dest + s_dest:dest_is_home + l_...: "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/pyenv/bin/python tables/table_A5_step1_adjacent.py",
+   "rc": 1,
+   "tail": "Traceback (most recent call last):\n  File \"/work/repro/formal_eval_work/work_10020030/migration_networks_replication-main/tables/table_A5_step1_adjacent.py\", line 4, in <module>\n    df = SFrame.read_csv('data/dest_home_d_s_l.csv')\n         ^^^^^^\nNameError: name 'SFrame' is not defined\n",
+   "run_errors": [
+    {
+     "pattern": "Traceback (most recent call last)",
+     "snippet": "Traceback (most recent call last):"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/renv/bin/Rscript tables/table_A5_step2.R",
+   "rc": 1,
+   "tail": "Warning message:\nIn read.table(file = file, header = header, sep = sep, quote = quote,  :\n  incomplete final line found by readTableHeader on 'data/dest_home_d_s_l_adjacent.csv'\nError: in feglm(if_move ~ s_dest + s_dest:dest_is_home + l_...: \nThe data set contains 0 observation: the estimation cannot be done.\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error:",
+     "snippet": "Error: in feglm(if_move ~ s_dest + s_dest:dest_is_home + l_...: "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/pyenv/bin/python tables/table_A6_step1_network_feature_recent_migrant.py",
+   "rc": 1,
+   "tail": "Traceback (most recent call last):\n  File \"/work/repro/formal_eval_work/work_10020030/migration_networks_replication-main/tables/table_A6_step1_network_feature_recent_migrant.py\", line 10, in <module>\n    from pandarallel import pandarallel\n  File \"/run/verify-ro/6f5a32349e0a/pandarallel/__init__.py\", line 1, in <module>\n    from .core import pandarallel\n  File \"/run/verify-ro/6f5a32349e0a/pandarallel/core.py\", line 14, in <module>\n    from pandas.core.window.expanding import ExpandingGroupby as PandasExpandingGroupby\nImportError: cannot import name 'ExpandingGroupby' from 'pandas.core.window.expanding' (/run/verify-ro/6f5a32349e0a/pandas/core/window/expanding.py)\n",
+   "run_errors": [
+    {
+     "pattern": "Traceback (most recent call last)",
+     "snippet": "Traceback (most recent call last):"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/pyenv/bin/python tables/table_A6_step2_recent_migrant.py",
+   "rc": 1,
+   "tail": "Traceback (most recent call last):\n  File \"/work/repro/formal_eval_work/work_10020030/migration_networks_replication-main/tables/table_A6_step2_recent_migrant.py\", line 99, in <module>\n    users_2 = pd.read_csv(network_file_2, sep=',')\n  File \"/run/verify-ro/6f5a32349e0a/pandas/io/parsers/readers.py\", line 1866, in read_csv\n    return _read(filepath_or_buffer, kwds)\n  File \"/run/verify-ro/6f5a32349e0a/pandas/io/parsers/readers.py\", line 423, in _read\n    parser = TextFileReader(filepath_or_buffer, **kwds)\n  File \"/run/verify-ro/6f5a32349e0a/pandas/io/parsers/readers.py\", line 2721, in __init__\n    self._engine = self._make_engine(f, self.engine)\n                   ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^\n  File \"/run/verify-ro/6f5a32349e0a/pandas/io/parsers/readers.py\", line 2988, in _make_engine\n    self.handles = get_handle(\n                   ~~~~~~~~~~^\n        f,\n        ^^\n    ...<6 lines>...\n        storage_options=self.options.get(\"storage_options\", None),\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"/run/verify-ro/6f5a32349e0a/pandas/io/common.py\", line 954, in get_handle\n    handle = open(handle, ioargs.mode)\nFileNotFoundError: [Errno 2] No such file or directory: 'data/0607_user_result.csv'\n",
+   "run_errors": [
+    {
+     "pattern": "Traceback (most recent call last)",
+     "snippet": "Traceback (most recent call last):"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/renv/bin/Rscript tables/table_A6_step3.R",
+   "rc": 1,
+   "tail": "Error: in feglm(if_move ~ d_dest + d_dest:dest_is_home + s_...: \nThe data set contains 1 observation: the estimation cannot be done.\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error:",
+     "snippet": "Error: in feglm(if_move ~ d_dest + d_dest:dest_is_home + s_...: "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/pyenv/bin/python tables/table_A7_step1_migration_visit_before.py",
+   "rc": 1,
+   "tail": "Traceback (most recent call last):\n  File \"/work/repro/formal_eval_work/work_10020030/migration_networks_replication-main/tables/table_A7_step1_migration_visit_before.py\", line 3, in <module>\n    from graphlab import SArray, SFrame, aggregate as agg\nModuleNotFoundError: No module named 'graphlab'\n",
+   "run_errors": [
+    {
+     "pattern": "Traceback (most recent call last)",
+     "snippet": "Traceback (most recent call last):"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/pyenv/bin/python tables/table_A7_step2_visit_before.py",
+   "rc": 1,
+   "tail": "Traceback (most recent call last):\n  File \"/work/repro/formal_eval_work/work_10020030/migration_networks_replication-main/tables/table_A7_step2_visit_before.py\", line 97, in <module>\n    users_2 = pd.read_csv(network_file_2, sep=',')\n  File \"/run/verify-ro/6f5a32349e0a/pandas/io/parsers/readers.py\", line 1866, in read_csv\n    return _read(filepath_or_buffer, kwds)\n  File \"/run/verify-ro/6f5a32349e0a/pandas/io/parsers/readers.py\", line 423, in _read\n    parser = TextFileReader(filepath_or_buffer, **kwds)\n  File \"/run/verify-ro/6f5a32349e0a/pandas/io/parsers/readers.py\", line 2721, in __init__\n    self._engine = self._make_engine(f, self.engine)\n                   ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^\n  File \"/run/verify-ro/6f5a32349e0a/pandas/io/parsers/readers.py\", line 2988, in _make_engine\n    self.handles = get_handle(\n                   ~~~~~~~~~~^\n        f,\n        ^^\n    ...<6 lines>...\n        storage_options=self.options.get(\"storage_options\", None),\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"/run/verify-ro/6f5a32349e0a/pandas/io/common.py\", line 954, in get_handle\n    handle = open(handle, ioargs.mode)\nFileNotFoundError: [Errno 2] No such file or directory: 'data/0607_user_result.csv'\n",
+   "run_errors": [
+    {
+     "pattern": "Traceback (most recent call last)",
+     "snippet": "Traceback (most recent call last):"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/renv/bin/Rscript tables/table_A7_step3.R",
+   "rc": 1,
+   "tail": "Error: in feglm(if_move ~ d_dest + d_dest:dest_is_home + s_...: \nThe data set contains 1 observation: the estimation cannot be done.\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error:",
+     "snippet": "Error: in feglm(if_move ~ d_dest + d_dest:dest_is_home + s_...: "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/pyenv/bin/python tables/table_A8_step1_user_feature_strongtie.py",
+   "rc": 1,
+   "tail": "Traceback (most recent call last):\n  File \"/work/repro/formal_eval_work/work_10020030/migration_networks_replication-main/tables/table_A8_step1_user_feature_strongtie.py\", line 9, in <module>\n    from pandarallel import pandarallel\n  File \"/run/verify-ro/6f5a32349e0a/pandarallel/__init__.py\", line 1, in <module>\n    from .core import pandarallel\n  File \"/run/verify-ro/6f5a32349e0a/pandarallel/core.py\", line 14, in <module>\n    from pandas.core.window.expanding import ExpandingGroupby as PandasExpandingGroupby\nImportError: cannot import name 'ExpandingGroupby' from 'pandas.core.window.expanding' (/run/verify-ro/6f5a32349e0a/pandas/core/window/expanding.py)\n",
+   "run_errors": [
+    {
+     "pattern": "Traceback (most recent call last)",
+     "snippet": "Traceback (most recent call last):"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/pyenv/bin/python tables/table_A8_step2_strongtie.py",
+   "rc": 1,
+   "tail": "Traceback (most recent call last):\n  File \"/work/repro/formal_eval_work/work_10020030/migration_networks_replication-main/tables/table_A8_step2_strongtie.py\", line 98, in <module>\n    users_2 = pd.read_csv(network_file_2, sep=',')\n  File \"/run/verify-ro/6f5a32349e0a/pandas/io/parsers/readers.py\", line 1866, in read_csv\n    return _read(filepath_or_buffer, kwds)\n  File \"/run/verify-ro/6f5a32349e0a/pandas/io/parsers/readers.py\", line 423, in _read\n    parser = TextFileReader(filepath_or_buffer, **kwds)\n  File \"/run/verify-ro/6f5a32349e0a/pandas/io/parsers/readers.py\", line 2721, in __init__\n    self._engine = self._make_engine(f, self.engine)\n                   ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^\n  File \"/run/verify-ro/6f5a32349e0a/pandas/io/parsers/readers.py\", line 2988, in _make_engine\n    self.handles = get_handle(\n                   ~~~~~~~~~~^\n        f,\n        ^^\n    ...<6 lines>...\n        storage_options=self.options.get(\"storage_options\", None),\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"/run/verify-ro/6f5a32349e0a/pandas/io/common.py\", line 954, in get_handle\n    handle = open(handle, ioargs.mode)\nFileNotFoundError: [Errno 2] No such file or directory: 'data/0607_user_result.csv'\n",
+   "run_errors": [
+    {
+     "pattern": "Traceback (most recent call last)",
+     "snippet": "Traceback (most recent call last):"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/renv/bin/Rscript tables/table_A8_step3.R",
+   "rc": 1,
+   "tail": "Error: in feglm(if_move ~ strong5_dest + strong5_dest:dest_...: \nThe data set contains 1 observation: the estimation cannot be done.\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error:",
+     "snippet": "Error: in feglm(if_move ~ strong5_dest + strong5_dest:dest_...: "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/pyenv/bin/python tables/table_A9_A10_step1_strongweak.py",
+   "rc": 1,
+   "tail": "Traceback (most recent call last):\n  File \"/work/repro/formal_eval_work/work_10020030/migration_networks_replication-main/tables/table_A9_A10_step1_strongweak.py\", line 3, in <module>\n    from graphlab import SFrame, SGraph, aggregate as agg, degree_counting\nModuleNotFoundError: No module named 'graphlab'\n",
+   "run_errors": [
+    {
+     "pattern": "Traceback (most recent call last)",
+     "snippet": "Traceback (most recent call last):"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/pyenv/bin/python tables/table_A9_step2_infor_strong.py",
+   "rc": 1,
+   "tail": "migration read\n(1, 4)\nTraceback (most recent call last):\n  File \"/work/repro/formal_eval_work/work_10020030/migration_networks_replication-main/tables/table_A9_step2_infor_strong.py\", line 81, in <module>\n    users_2 = pd.read_csv(network_file_2, sep=',')\n  File \"/run/verify-ro/6f5a32349e0a/pandas/io/parsers/readers.py\", line 1866, in read_csv\n    return _read(filepath_or_buffer, kwds)\n  File \"/run/verify-ro/6f5a32349e0a/pandas/io/parsers/readers.py\", line 423, in _read\n    parser = TextFileReader(filepath_or_buffer, **kwds)\n  File \"/run/verify-ro/6f5a32349e0a/pandas/io/parsers/readers.py\", line 2721, in __init__\n    self._engine = self._make_engine(f, self.engine)\n                   ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^\n  File \"/run/verify-ro/6f5a32349e0a/pandas/io/parsers/readers.py\", line 2988, in _make_engine\n    self.handles = get_handle(\n                   ~~~~~~~~~~^\n        f,\n        ^^\n    ...<6 lines>...\n        storage_options=self.options.get(\"storage_options\", None),\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"/run/verify-ro/6f5a32349e0a/pandas/io/common.py\", line 954, in get_handle\n    handle = open(handle, ioargs.mode)\nFileNotFoundError: [Errno 2] No such file or directory: 'data/0607_user_result.csv'\n",
+   "run_errors": [
+    {
+     "pattern": "Traceback (most recent call last)",
+     "snippet": "Traceback (most recent call last):"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/renv/bin/Rscript tables/table_A9_step3.R",
+   "rc": 1,
+   "tail": "Error: in feglm(if_move ~ l + l:dest_is_home | date_user + ...: \nThe data set contains 1 observation: the estimation cannot be done.\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error:",
+     "snippet": "Error: in feglm(if_move ~ l + l:dest_is_home | date_user + ...: "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/pyenv/bin/python tables/table_A10_step2_support_strong.py",
+   "rc": 1,
+   "tail": "  File \"/work/repro/formal_eval_work/work_10020030/migration_networks_replication-main/tables/table_A10_step2_support_strong.py\", line 79\n    migration_file = 'data/0801_migration.txt'\nIndentationError: unexpected indent\n"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/renv/bin/Rscript tables/table_A10_step3.R",
+   "rc": 1,
+   "tail": "Error: in feglm(if_move ~ s_dest + s_dest:dest_is_home + st...: \nThe data set contains 1 observation: the estimation cannot be done.\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error:",
+     "snippet": "Error: in feglm(if_move ~ s_dest + s_dest:dest_is_home + st...: "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/pyenv/bin/python tables/table_A11_step1_information_overall.py",
+   "rc": 1,
+   "tail": "Traceback (most recent call last):\n  File \"/work/repro/formal_eval_work/work_10020030/migration_networks_replication-main/tables/table_A11_step1_information_overall.py\", line 3, in <module>\n    from graphlab import SArray, SFrame, SGraph, aggregate as agg, degree_counting\nModuleNotFoundError: No module named 'graphlab'\n",
+   "run_errors": [
+    {
+     "pattern": "Traceback (most recent call last)",
+     "snippet": "Traceback (most recent call last):"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/pyenv/bin/python tables/table_A11_step2_beyond_location.py",
+   "rc": 1,
+   "tail": "Traceback (most recent call last):\n  File \"/work/repro/formal_eval_work/work_10020030/migration_networks_replication-main/tables/table_A11_step2_beyond_location.py\", line 121, in <module>\n    users_2 = pd.read_csv(network_file_2, sep=',')\n  File \"/run/verify-ro/6f5a32349e0a/pandas/io/parsers/readers.py\", line 1866, in read_csv\n    return _read(filepath_or_buffer, kwds)\n  File \"/run/verify-ro/6f5a32349e0a/pandas/io/parsers/readers.py\", line 423, in _read\n    parser = TextFileReader(filepath_or_buffer, **kwds)\n  File \"/run/verify-ro/6f5a32349e0a/pandas/io/parsers/readers.py\", line 2721, in __init__\n    self._engine = self._make_engine(f, self.engine)\n                   ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^\n  File \"/run/verify-ro/6f5a32349e0a/pandas/io/parsers/readers.py\", line 2988, in _make_engine\n    self.handles = get_handle(\n                   ~~~~~~~~~~^\n        f,\n        ^^\n    ...<6 lines>...\n        storage_options=self.options.get(\"storage_options\", None),\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"/run/verify-ro/6f5a32349e0a/pandas/io/common.py\", line 954, in get_handle\n    handle = open(handle, ioargs.mode)\nFileNotFoundError: [Errno 2] No such file or directory: 'data/0607_user_result.csv'\n",
+   "run_errors": [
+    {
+     "pattern": "Traceback (most recent call last)",
+     "snippet": "Traceback (most recent call last):"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/renv/bin/Rscript tables/table_A11_step3.R",
+   "rc": 1,
+   "tail": "Error: in feglm(if_move ~ information_dest_case_1 + informa...: \nThe data set contains 1 observation: the estimation cannot be done.\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error:",
+     "snippet": "Error: in feglm(if_move ~ information_dest_case_1 + informa...: "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/renv/bin/Rscript tables/table_A12.R",
+   "rc": 1,
+   "tail": "Error in file(file, \"rt\") : cannot open the connection\nCalls: read.csv -> read.table -> file\nIn addition: Warning message:\nIn file(file, \"rt\") :\n  cannot open file 'data/dest_home_d_s_l_6month_lag.csv': No such file or directory\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in file(file, \"rt\") : cannot open the connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/pyenv/bin/python tables/table_A13_step1_network_feature.py",
+   "rc": 1,
+   "tail": "Traceback (most recent call last):\n  File \"/work/repro/formal_eval_work/work_10020030/migration_networks_replication-main/tables/table_A13_step1_network_feature.py\", line 3, in <module>\n    from graphlab import SArray, SFrame, SGraph, aggregate as agg, degree_counting\nModuleNotFoundError: No module named 'graphlab'\n",
+   "run_errors": [
+    {
+     "pattern": "Traceback (most recent call last)",
+     "snippet": "Traceback (most recent call last):"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/pyenv/bin/python tables/table_A13_step2_shift_share_data.py",
+   "rc": 1,
+   "tail": "Traceback (most recent call last):\n  File \"/work/repro/formal_eval_work/work_10020030/migration_networks_replication-main/tables/table_A13_step2_shift_share_data.py\", line 89, in <module>\n    freeze_month_n = int(sys.argv[1])\n                         ~~~~~~~~^^^\nIndexError: list index out of range\n",
+   "run_errors": [
+    {
+     "pattern": "Traceback (most recent call last)",
+     "snippet": "Traceback (most recent call last):"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/renv/bin/Rscript tables/table_A13_step3.R",
+   "rc": 1,
+   "tail": "Error in file(file, \"rt\") : cannot open the connection\nCalls: read.csv -> read.table -> file\nIn addition: Warning message:\nIn file(file, \"rt\") :\n  cannot open file 'data/dest_home_for_regression_information_support_diff_between_-6_to_-2_month.csv': No such file or directory\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in file(file, \"rt\") : cannot open the connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/renv/bin/Rscript tables/table_A14.R",
+   "rc": 1,
+   "tail": "Loading required package: Matrix\n\nPlease cite as: \n\n Hlavac, Marek (2022). stargazer: Well-Formatted Regression and Summary Statistics Tables.\n R package version 5.2.3. https://CRAN.R-project.org/package=stargazer \n\nError in chol.default(mat[ok, ok]) : 'a' must have dims > 0\nCalls: felm -> felm.mm -> newols -> cholx -> chol -> chol.default\nIn addition: Warning message:\nIn chol.default(mat, pivot = TRUE, tol = tol) :\n  the matrix is either rank-deficient or not positive definite\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in chol.default(mat[ok, ok]) : 'a' must have dims > 0"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  }
+ ],
+ "files": [],
+ "entry_rule": "readme",
+ "entry_cwd": "/work/repro/formal_eval_work/work_10020030/migration_networks_replication-main",
+ "stata_only": false,
+ "pkg_install": {
+  "r_pkgs": [
+   "fixest",
+   "lfe",
+   "stargazer"
+  ],
+  "py_pkgs": [
+   "dateutil",
+   "graphlab",
+   "matplotlib",
+   "numpy",
+   "pandarallel",
+   "pandas",
+   "seaborn",
+   "snap",
+   "statsmodels",
+   "turicreate"
+  ],
+  "failed": [
+   {
+    "package": "graphlab",
+    "lang": "python",
+    "tail": "ERROR: Could not find a version that satisfies the requirement graphlab (from versions: none)\nERROR: No matching distribution found for graphlab\n"
+   },
+   {
+    "package": "turicreate",
+    "lang": "python",
+    "tail": "  `pip install -U pip`\n      \n              ==================================================================================\n      \n      \n      \n      [end of output]\n  \n  note: This error originates from a subprocess, and is likely not a problem with pip.\n  ERROR: Failed building wheel for turicreate\nERROR: Failed to build installable wheels for some pyproject.toml based projects (turicreate)\n"
+   }
+  ]
+ },
+ "compat_shims": [
+  "setwd/chdir to a missing path is ignored"
+ ],
+ "hashseed": [
+  "0"
+ ],
+ "run_errors": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/pyenv/bin/python modal_district.py",
+   "pattern": "Traceback (most recent call last)",
+   "snippet": "Traceback (most recent call last):"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/pyenv/bin/python migration_type.py",
+   "pattern": "Traceback (most recent call last)",
+   "snippet": "Traceback (most recent call last):"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/pyenv/bin/python network_structure.py",
+   "pattern": "Traceback (most recent call last)",
+   "snippet": "Traceback (most recent call last):"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/pyenv/bin/python figures/figure_4_A2_A3.py",
+   "pattern": "Traceback (most recent call last)",
+   "snippet": "Traceback (most recent call last):"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/pyenv/bin/python figures/figure_5_6ac_7ac.py",
+   "pattern": "Traceback (most recent call last)",
+   "snippet": "Traceback (most recent call last):"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/pyenv/bin/python figures/figure_5_6ac_7ac.py",
+   "pattern": "Traceback (most recent call last)",
+   "snippet": "Traceback (most recent call last):"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/pyenv/bin/python figures/figure_6bd_7bd_A6bd_step1_generate_data_for_regression.py",
+   "pattern": "Traceback (most recent call last)",
+   "snippet": "Traceback (most recent call last):"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/pyenv/bin/python figures/figure_6bd_7bd_A6bd_step2_convert_data.py",
+   "pattern": "Traceback (most recent call last)",
+   "snippet": "Traceback (most recent call last):"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/renv/bin/Rscript figures/figure_6bd_7bd_A6bd_step4_regression.R",
+   "pattern": "Error in",
+   "snippet": "Error in `$<-.data.frame`(`*tmp*`, dest_is_home, value = 1) : "
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/renv/bin/Rscript figures/figure_6bd_7bd_A6bd_step4_regression.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/pyenv/bin/python figures/figure_6bd_7bd_A6bd_step5_plot.py",
+   "pattern": "Traceback (most recent call last)",
+   "snippet": "Traceback (most recent call last):"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/pyenv/bin/python figures/figure_6bd_7bd_A6bd_step5_plot.py",
+   "pattern": "Traceback (most recent call last)",
+   "snippet": "Traceback (most recent call last):"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/pyenv/bin/python figures/figure_A1_A13_step1.py",
+   "pattern": "Traceback (most recent call last)",
+   "snippet": "Traceback (most recent call last):"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/pyenv/bin/python figures/figure_A1_step2.py",
+   "pattern": "Traceback (most recent call last)",
+   "snippet": "Traceback (most recent call last):"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/pyenv/bin/python figures/figure_A4_A5.py",
+   "pattern": "Traceback (most recent call last)",
+   "snippet": "Traceback (most recent call last):"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/pyenv/bin/python figures/figure_A7.py",
+   "pattern": "Traceback (most recent call last)",
+   "snippet": "Traceback (most recent call last):"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/pyenv/bin/python figures/figure_A8_A9.py",
+   "pattern": "Traceback (most recent call last)",
+   "snippet": "Traceback (most recent call last):"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/pyenv/bin/python figures/figure_A10_A11_A12_step1_calcualte_utility.py",
+   "pattern": "Traceback (most recent call last)",
+   "snippet": "Traceback (most recent call last):"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/pyenv/bin/python figures/figure_A10_step2_simulate.py",
+   "pattern": "Traceback (most recent call last)",
+   "snippet": "Traceback (most recent call last):"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/pyenv/bin/python figures/figure_A10_A12_step3_plot.py",
+   "pattern": "Traceback (most recent call last)",
+   "snippet": "Traceback (most recent call last):"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/pyenv/bin/python figures/figure_A11_step2_plot.py",
+   "pattern": "Traceback (most recent call last)",
+   "snippet": "Traceback (most recent call last):"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/pyenv/bin/python figures/figure_A12_step2_simulate.py",
+   "pattern": "Traceback (most recent call last)",
+   "snippet": "Traceback (most recent call last):"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/pyenv/bin/python figures/figure_A13_step2.py",
+   "pattern": "Traceback (most recent call last)",
+   "snippet": "Traceback (most recent call last):"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/renv/bin/Rscript tables/table_2_step2_regression.R",
+   "pattern": "Error:",
+   "snippet": "Error: in feglm.fit(env = env): "
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/renv/bin/Rscript tables/table_2_step2_regression.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/pyenv/bin/python tables/table_A1.py",
+   "pattern": "Traceback (most recent call last)",
+   "snippet": "Traceback (most recent call last):"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/renv/bin/Rscript tables/table_A2.R",
+   "pattern": "Error:",
+   "snippet": "Error: in feglm(if_move ~ d_dest + s_dest + l_dest | date_u...: "
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/renv/bin/Rscript tables/table_A2.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/pyenv/bin/python tables/table_A3_step1_firsttime_repeat.py",
+   "pattern": "Traceback (most recent call last)",
+   "snippet": "Traceback (most recent call last):"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/renv/bin/Rscript tables/table_A3_step2.R",
+   "pattern": "Error in",
+   "snippet": "Error in file(file, \"rt\") : cannot open the connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/renv/bin/Rscript tables/table_A3_step2.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/pyenv/bin/python tables/table_A4_step1_longterm_migrants.py",
+   "pattern": "Traceback (most recent call last)",
+   "snippet": "Traceback (most recent call last):"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/pyenv/bin/python tables/table_A4_step2_shorttime_longtime.py",
+   "pattern": "Traceback (most recent call last)",
+   "snippet": "Traceback (most recent call last):"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/renv/bin/Rscript tables/table_A4_step3.R",
+   "pattern": "Error:",
+   "snippet": "Error: in feglm(if_move ~ s_dest + s_dest:dest_is_home + l_...: "
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/renv/bin/Rscript tables/table_A4_step3.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/pyenv/bin/python tables/table_A5_step1_adjacent.py",
+   "pattern": "Traceback (most recent call last)",
+   "snippet": "Traceback (most recent call last):"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/renv/bin/Rscript tables/table_A5_step2.R",
+   "pattern": "Error:",
+   "snippet": "Error: in feglm(if_move ~ s_dest + s_dest:dest_is_home + l_...: "
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/renv/bin/Rscript tables/table_A5_step2.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/pyenv/bin/python tables/table_A6_step1_network_feature_recent_migrant.py",
+   "pattern": "Traceback (most recent call last)",
+   "snippet": "Traceback (most recent call last):"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/pyenv/bin/python tables/table_A6_step2_recent_migrant.py",
+   "pattern": "Traceback (most recent call last)",
+   "snippet": "Traceback (most recent call last):"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/renv/bin/Rscript tables/table_A6_step3.R",
+   "pattern": "Error:",
+   "snippet": "Error: in feglm(if_move ~ d_dest + d_dest:dest_is_home + s_...: "
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/renv/bin/Rscript tables/table_A6_step3.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/pyenv/bin/python tables/table_A7_step1_migration_visit_before.py",
+   "pattern": "Traceback (most recent call last)",
+   "snippet": "Traceback (most recent call last):"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/pyenv/bin/python tables/table_A7_step2_visit_before.py",
+   "pattern": "Traceback (most recent call last)",
+   "snippet": "Traceback (most recent call last):"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/renv/bin/Rscript tables/table_A7_step3.R",
+   "pattern": "Error:",
+   "snippet": "Error: in feglm(if_move ~ d_dest + d_dest:dest_is_home + s_...: "
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/renv/bin/Rscript tables/table_A7_step3.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/pyenv/bin/python tables/table_A8_step1_user_feature_strongtie.py",
+   "pattern": "Traceback (most recent call last)",
+   "snippet": "Traceback (most recent call last):"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/pyenv/bin/python tables/table_A8_step2_strongtie.py",
+   "pattern": "Traceback (most recent call last)",
+   "snippet": "Traceback (most recent call last):"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/renv/bin/Rscript tables/table_A8_step3.R",
+   "pattern": "Error:",
+   "snippet": "Error: in feglm(if_move ~ strong5_dest + strong5_dest:dest_...: "
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/renv/bin/Rscript tables/table_A8_step3.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/pyenv/bin/python tables/table_A9_A10_step1_strongweak.py",
+   "pattern": "Traceback (most recent call last)",
+   "snippet": "Traceback (most recent call last):"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/pyenv/bin/python tables/table_A9_step2_infor_strong.py",
+   "pattern": "Traceback (most recent call last)",
+   "snippet": "Traceback (most recent call last):"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/renv/bin/Rscript tables/table_A9_step3.R",
+   "pattern": "Error:",
+   "snippet": "Error: in feglm(if_move ~ l + l:dest_is_home | date_user + ...: "
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/renv/bin/Rscript tables/table_A9_step3.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/renv/bin/Rscript tables/table_A10_step3.R",
+   "pattern": "Error:",
+   "snippet": "Error: in feglm(if_move ~ s_dest + s_dest:dest_is_home + st...: "
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/renv/bin/Rscript tables/table_A10_step3.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/pyenv/bin/python tables/table_A11_step1_information_overall.py",
+   "pattern": "Traceback (most recent call last)",
+   "snippet": "Traceback (most recent call last):"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/pyenv/bin/python tables/table_A11_step2_beyond_location.py",
+   "pattern": "Traceback (most recent call last)",
+   "snippet": "Traceback (most recent call last):"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/renv/bin/Rscript tables/table_A11_step3.R",
+   "pattern": "Error:",
+   "snippet": "Error: in feglm(if_move ~ information_dest_case_1 + informa...: "
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/renv/bin/Rscript tables/table_A11_step3.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/renv/bin/Rscript tables/table_A12.R",
+   "pattern": "Error in",
+   "snippet": "Error in file(file, \"rt\") : cannot open the connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/renv/bin/Rscript tables/table_A12.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/pyenv/bin/python tables/table_A13_step1_network_feature.py",
+   "pattern": "Traceback (most recent call last)",
+   "snippet": "Traceback (most recent call last):"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/pyenv/bin/python tables/table_A13_step2_shift_share_data.py",
+   "pattern": "Traceback (most recent call last)",
+   "snippet": "Traceback (most recent call last):"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/renv/bin/Rscript tables/table_A13_step3.R",
+   "pattern": "Error in",
+   "snippet": "Error in file(file, \"rt\") : cannot open the connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/renv/bin/Rscript tables/table_A13_step3.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/renv/bin/Rscript tables/table_A14.R",
+   "pattern": "Error in",
+   "snippet": "Error in chol.default(mat[ok, ok]) : 'a' must have dims > 0"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_10020030/migration_networks_replication-main && /work/repro/renv/bin/Rscript tables/table_A14.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  }
+ ],
+ "not_regenerated": [],
+ "numbers_not_regenerated": 0,
+ "numbers_unstable": 0,
+ "unstable_indices": [],
+ "deterministic": true,
+ "numbers_compared": 0,
+ "mismatches": 0,
+ "verdict": "not-runnable",
+ "why": "runs failed and produced nothing comparable",
+ "wall_seconds": 33,
+ "hygiene": {
+  "issues": [
+   {
+    "kind": "no_master_script",
+    "where": null,
+    "detail": "no recognised master or entry script"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "tables/table_2_step2_regression.R",
+    "detail": "s://stats.stackexchange.com/questions/237073/how-does-r-calculate-the-p-value-for-this-binomial-regression"
+   },
+   {
+    "kind": "no_lock_file",
+    "where": null,
+    "detail": "dependencies not declared (no renv.lock, requirements.txt, environment.yml, or Project.toml)"
+   }
+  ]
+ }
+}

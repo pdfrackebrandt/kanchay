@@ -1,0 +1,182 @@
+{
+ "sandbox": "bwrap: no network, no /work or /home, rlimits",
+ "languages": {
+  "Python": 13
+ },
+ "entry": "python",
+ "readme_mentions_restricted_data": false,
+ "runs": [
+  {
+   "cmd": "cd '/work/repro/formal_eval_work_v4i3_b3/work_10601297/Matched_Tuple_Replication copy' && /work/repro/pyenv/bin/python main.py",
+   "rc": 1,
+   "tail": "Error importing in API mode: ModuleNotFoundError(\"No module named '_rinterface_cffi_api'\")\nTrying to import in ABI mode.\nTraceback (most recent call last):\n  File \"/work/repro/formal_eval_work_v4i3_b3/work_10601297/Matched_Tuple_Replication copy/main.py\", line 2, in <module>\n    from sim2 import get_table5, get_table6, get_table10\n  File \"/work/repro/formal_eval_work_v4i3_b3/work_10601297/Matched_Tuple_Replication copy/sim2.py\", line 3, in <module>\n    from multiple_factor import DGP2, Inferece2\n  File \"/work/repro/formal_eval_work_v4i3_b3/work_10601297/Matched_Tuple_Replication copy/multiple_factor.py\", line 6, in <module>\n    from nbpmatching import match_tuple\n  File \"/work/repro/formal_eval_work_v4i3_b3/work_10601297/Matched_Tuple_Replication copy/nbpmatching.py\", line 5, in <module>\n    from rpy2 import robjects\n  File \"/run/verify-ro/6f5a32349e0a/rpy2/robjects/__init__.py\", line 17, in <module>\n    import rpy2.rinterface as rinterface\n  File \"/run/verify-ro/6f5a32349e0a/rpy2/rinterface/__init__.py\", line 25, in <module>\n    import rpy2.rinterface_lib._rinterface_capi as _rinterface\n  File \"/run/verify-ro/6f5a32349e0a/rpy2/rinterface_lib/_rinterface_capi.py\", line 288, in <module>\n    _getvar_wrap = openrlib.rlib.R_getVar\n                   ^^^^^^^^^^^^^^^^^^^^^^\nffi.error: symbol 'R_getVar' not found in library '/work/repro/renv/lib/R/lib/libR.so': /work/repro/renv/lib/R/lib/libR.so: undefined symbol: R_getVar\n",
+   "run_errors": [
+    {
+     "pattern": "Traceback (most recent call last)",
+     "snippet": "Traceback (most recent call last):"
+    }
+   ]
+  }
+ ],
+ "files": [],
+ "entry_rule": "classic_py",
+ "entry_cwd": "/work/repro/formal_eval_work_v4i3_b3/work_10601297/Matched_Tuple_Replication copy",
+ "stata_only": false,
+ "pkg_install": {
+  "r_pkgs": [],
+  "py_pkgs": [
+   "dgp",
+   "empirical",
+   "empirical_results",
+   "inference",
+   "joblib",
+   "multiple_factor",
+   "nbpmatching",
+   "numpy",
+   "pandas",
+   "rpy2",
+   "scipy",
+   "sim1",
+   "sim2",
+   "sim3",
+   "sim4",
+   "sim5",
+   "statsmodels"
+  ],
+  "failed": [
+   {
+    "package": "empirical_results",
+    "lang": "python",
+    "tail": "ERROR: Could not find a version that satisfies the requirement empirical_results (from versions: none)\nERROR: No matching distribution found for empirical_results\n"
+   },
+   {
+    "package": "inference",
+    "lang": "python",
+    "tail": "line 162, in __exit__\n    self.gen.throw(value)\n    ~~~~~~~~~~~~~~^^^^^^^\n  File \"/work/repro/pyenv/lib/python3.13/site-packages/pip/_vendor/urllib3/response.py\", line 455, in _error_catcher\n    raise ProtocolError(\"Connection broken: %r\" % e, e)\npip._vendor.urllib3.exceptions.ProtocolError: (\"Connection broken: OSError(28, 'No space left on device')\", OSError(28, 'No space left on device'))\n"
+   },
+   {
+    "package": "multiple_factor",
+    "lang": "python",
+    "tail": "ERROR: Could not find a version that satisfies the requirement multiple_factor (from versions: none)\nERROR: No matching distribution found for multiple_factor\n"
+   },
+   {
+    "package": "nbpmatching",
+    "lang": "python",
+    "tail": "ERROR: Could not find a version that satisfies the requirement nbpmatching (from versions: none)\nERROR: No matching distribution found for nbpmatching\n"
+   },
+   {
+    "package": "sim1",
+    "lang": "python",
+    "tail": "ERROR: Could not find a version that satisfies the requirement sim1 (from versions: none)\nERROR: No matching distribution found for sim1\n"
+   },
+   {
+    "package": "sim2",
+    "lang": "python",
+    "tail": "ERROR: Could not find a version that satisfies the requirement sim2 (from versions: none)\nERROR: No matching distribution found for sim2\n"
+   },
+   {
+    "package": "sim3",
+    "lang": "python",
+    "tail": "ERROR: Could not find a version that satisfies the requirement sim3 (from versions: none)\nERROR: No matching distribution found for sim3\n"
+   },
+   {
+    "package": "sim4",
+    "lang": "python",
+    "tail": "ERROR: Could not find a version that satisfies the requirement sim4 (from versions: none)\nERROR: No matching distribution found for sim4\n"
+   },
+   {
+    "package": "sim5",
+    "lang": "python",
+    "tail": "ERROR: Could not find a version that satisfies the requirement sim5 (from versions: none)\nERROR: No matching distribution found for sim5\n"
+   }
+  ]
+ },
+ "compat_shims": [
+  "random.sample(set) restored as in Python <= 3.10 (tuple(set)); set-order-dependent results may still differ",
+  "setwd/chdir to a missing path is ignored"
+ ],
+ "hashseed": [
+  "0"
+ ],
+ "run_errors": [
+  {
+   "cmd": "cd '/work/repro/formal_eval_work_v4i3_b3/work_10601297/Matched_Tuple_Replication copy' && /work/repro/pyenv/bin/python main.py",
+   "pattern": "Traceback (most recent call last)",
+   "snippet": "Traceback (most recent call last):"
+  }
+ ],
+ "not_regenerated": [
+  "FactorialData/educationData2008.csv",
+  "GHA_2008_MGFERE_v01_M_Stata8/r7tomerge.csv",
+  "Table10.txt",
+  "Table11.txt",
+  "Table3.txt",
+  "Table4_part1.txt",
+  "Table4_part2.txt",
+  "Table5.txt",
+  "Table6_part1.txt",
+  "Table6_part2.txt",
+  "Table7.txt",
+  "Table8_part1.csv",
+  "Table8_part2.csv",
+  "Table9.txt",
+  "small example for sec 4.3/Table5.txt",
+  "small example for sec 4.3/Table6_part1.txt",
+  "small example for sec 4.3/Table6_part2.txt"
+ ],
+ "numbers_not_regenerated": 70116,
+ "numbers_unstable": 0,
+ "unstable_indices": [],
+ "deterministic": true,
+ "numbers_compared": 0,
+ "mismatches": 0,
+ "verdict": "not-runnable",
+ "why": "runs failed and produced nothing comparable",
+ "wall_seconds": 213,
+ "hygiene": {
+  "issues": [
+   {
+    "kind": "no_lock_file",
+    "where": null,
+    "detail": "dependencies not declared (no renv.lock, requirements.txt, environment.yml, or Project.toml)"
+   },
+   {
+    "kind": "no_readme_versions",
+    "where": null,
+    "detail": "no README that names runtime or software versions"
+   }
+  ]
+ },
+ "env_repair": {
+  "rounds": 0,
+  "missing": {
+   "r": [],
+   "python": [
+    "_rinterface_cffi_api"
+   ]
+  },
+  "install_failed": [
+   "_rinterface_cffi_api"
+  ]
+ },
+ "infra_v4i": {
+  "mem_gb": "12",
+  "timeout": 7200,
+  "nproc_extra": 4000
+ },
+ "paper_target": {
+  "paper_source": "manifest",
+  "targets": 502,
+  "found": 5,
+  "coverage": 0.01,
+  "chance_rate": 0.0119,
+  "p_value": 0.71
+ },
+ "infra_v4i2": {},
+ "infra_v4i3": {
+  "x5_cwd": {},
+  "x4_args": {},
+  "x1_substitutions": [],
+  "x1_tool_versions": {}
+ }
+}

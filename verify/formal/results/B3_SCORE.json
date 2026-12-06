@@ -1,0 +1,278 @@
+{
+ "n_eligible": 21,
+ "scored": 20,
+ "pending": [
+  11392582
+ ],
+ "outcomes": {
+  "replicated": {
+   "n": 0,
+   "wilson95": [
+    0.0,
+    0.161
+   ]
+  },
+  "partial": {
+   "n": 3,
+   "wilson95": [
+    0.052,
+    0.36
+   ]
+  },
+  "failed": {
+   "n": 1,
+   "wilson95": [
+    0.009,
+    0.236
+   ]
+  },
+  "could-not-run": {
+   "n": 16,
+   "wilson95": [
+    0.584,
+    0.919
+   ]
+  }
+ },
+ "full_replications_hand_checked": {
+  "n": 0,
+  "of": 21,
+  "wilson95": [
+   0.0,
+   0.155
+  ]
+ },
+ "rows": [
+  {
+   "id": 15597345,
+   "outcome": "could-not-run",
+   "reason": "runs failed and produced nothing comparable",
+   "numbers_compared": 0,
+   "paper_targets": 2,
+   "paper_found": 0,
+   "paper_p": 1.0,
+   "nominated": false,
+   "hand_check": null
+  },
+  {
+   "id": 15171317,
+   "outcome": "could-not-run",
+   "reason": "runs failed and produced nothing comparable",
+   "numbers_compared": 0,
+   "paper_targets": 387,
+   "paper_found": 0,
+   "paper_p": 1.0,
+   "nominated": false,
+   "hand_check": null
+  },
+  {
+   "id": 15042114,
+   "outcome": "partial",
+   "reason": "ran, but 0 of 0 regenerated decimals found in the paper text (no shipped outputs)",
+   "numbers_compared": 0,
+   "paper_targets": 0,
+   "paper_found": 0,
+   "paper_p": 1.0,
+   "nominated": false,
+   "hand_check": null
+  },
+  {
+   "id": 14946864,
+   "outcome": "could-not-run",
+   "reason": "runs failed and produced nothing comparable",
+   "numbers_compared": 0,
+   "paper_targets": 0,
+   "paper_found": null,
+   "paper_p": null,
+   "nominated": false,
+   "hand_check": null
+  },
+  {
+   "id": 14040733,
+   "outcome": "could-not-run",
+   "reason": "runs failed and produced nothing comparable",
+   "numbers_compared": 0,
+   "paper_targets": 286,
+   "paper_found": 0,
+   "paper_p": 1.0,
+   "nominated": false,
+   "hand_check": null
+  },
+  {
+   "id": 14009344,
+   "outcome": "partial",
+   "reason": "ran, but 0 of 0 regenerated decimals found in the paper text (no shipped outputs)",
+   "numbers_compared": 0,
+   "paper_targets": 490,
+   "paper_found": 0,
+   "paper_p": 1.0,
+   "nominated": false,
+   "hand_check": null
+  },
+  {
+   "id": 13350919,
+   "outcome": "could-not-run",
+   "reason": "runs failed and produced nothing comparable",
+   "numbers_compared": 0,
+   "paper_targets": 0,
+   "paper_found": null,
+   "paper_p": null,
+   "nominated": false,
+   "hand_check": null
+  },
+  {
+   "id": 13323460,
+   "outcome": "could-not-run",
+   "reason": "runs failed and produced nothing comparable",
+   "numbers_compared": 0,
+   "paper_targets": 61,
+   "paper_found": 0,
+   "paper_p": 1.0,
+   "nominated": false,
+   "hand_check": null
+  },
+  {
+   "id": 12811612,
+   "outcome": "failed",
+   "reason": "match share 0.5193 against shipped outputs",
+   "numbers_compared": 181,
+   "paper_targets": 0,
+   "paper_found": 0,
+   "paper_p": 1.0,
+   "nominated": false,
+   "hand_check": null
+  },
+  {
+   "id": 12789158,
+   "outcome": "could-not-run",
+   "reason": "runs failed and produced nothing comparable",
+   "numbers_compared": 0,
+   "paper_targets": 0,
+   "paper_found": null,
+   "paper_p": null,
+   "nominated": false,
+   "hand_check": null
+  },
+  {
+   "id": 12674972,
+   "outcome": "could-not-run",
+   "reason": "runs failed and produced nothing comparable",
+   "numbers_compared": 0,
+   "paper_targets": 5,
+   "paper_found": 0,
+   "paper_p": 1.0,
+   "nominated": false,
+   "hand_check": null
+  },
+  {
+   "id": 12637091,
+   "outcome": "could-not-run",
+   "reason": "runs failed and produced nothing comparable",
+   "numbers_compared": 0,
+   "paper_targets": 17,
+   "paper_found": 1,
+   "paper_p": 0.398,
+   "nominated": false,
+   "hand_check": null
+  },
+  {
+   "id": 11392582,
+   "outcome": "pending",
+   "reason": null,
+   "numbers_compared": null,
+   "paper_targets": null,
+   "paper_found": null,
+   "paper_p": null,
+   "nominated": null,
+   "hand_check": null
+  },
+  {
+   "id": 10957107,
+   "outcome": "could-not-run",
+   "reason": "runs failed and produced nothing comparable",
+   "numbers_compared": 0,
+   "paper_targets": 175,
+   "paper_found": 56,
+   "paper_p": 2.19e-43,
+   "nominated": false,
+   "hand_check": null
+  },
+  {
+   "id": 10871241,
+   "outcome": "could-not-run",
+   "reason": "runs failed and produced nothing comparable",
+   "numbers_compared": 0,
+   "paper_targets": 490,
+   "paper_found": 62,
+   "paper_p": 2.84e-10,
+   "nominated": false,
+   "hand_check": null
+  },
+  {
+   "id": 10724847,
+   "outcome": "could-not-run",
+   "reason": "runs failed and produced nothing comparable",
+   "numbers_compared": 0,
+   "paper_targets": 75,
+   "paper_found": 2,
+   "paper_p": 0.814,
+   "nominated": false,
+   "hand_check": null
+  },
+  {
+   "id": 10601297,
+   "outcome": "could-not-run",
+   "reason": "runs failed and produced nothing comparable",
+   "numbers_compared": 0,
+   "paper_targets": 502,
+   "paper_found": 5,
+   "paper_p": 0.71,
+   "nominated": false,
+   "hand_check": null
+  },
+  {
+   "id": 8423395,
+   "outcome": "could-not-run",
+   "reason": "runs failed and produced nothing comparable",
+   "numbers_compared": 0,
+   "paper_targets": 0,
+   "paper_found": 0,
+   "paper_p": 1.0,
+   "nominated": false,
+   "hand_check": null
+  },
+  {
+   "id": 18967487,
+   "outcome": "could-not-run",
+   "reason": "runs failed and produced nothing comparable",
+   "numbers_compared": 0,
+   "paper_targets": 138,
+   "paper_found": 118,
+   "paper_p": 2.73e-21,
+   "nominated": false,
+   "hand_check": null
+  },
+  {
+   "id": 16963156,
+   "outcome": "could-not-run",
+   "reason": "runs failed and produced nothing comparable",
+   "numbers_compared": 0,
+   "paper_targets": 1,
+   "paper_found": 1,
+   "paper_p": 0.55,
+   "nominated": false,
+   "hand_check": null
+  },
+  {
+   "id": 15851727,
+   "outcome": "partial",
+   "reason": "ran, but 0 of 0 regenerated decimals found in the paper text (no shipped outputs)",
+   "numbers_compared": 0,
+   "paper_targets": 0,
+   "paper_found": null,
+   "paper_p": null,
+   "nominated": false,
+   "hand_check": null
+  }
+ ]
+}

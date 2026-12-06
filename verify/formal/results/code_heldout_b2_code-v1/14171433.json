@@ -1,0 +1,20 @@
+{
+ "version": "code-v1",
+ "id": 14171433,
+ "title": "Inference with a single treated cluster",
+ "paper_text": true,
+ "outcome": "could-not-run",
+ "reason": "no recognised entry point (v1.2: run_all/reproduce/Makefile/master/main/run_me/README-declared/numbered/single analysis script, notebooks)",
+ "evidence": {
+  "code_check_verdict": "not-runnable",
+  "numbers_compared_to_shipped": 0,
+  "mismatches": 0,
+  "runs": 0,
+  "failed_runs": 0,
+  "paper_decimals_found": 0,
+  "paper_decimals_of": 0,
+  "paper_match_min_p": null,
+  "could_not_run_cause": "no entry point or unsupported"
+ },
+ "seconds": 0
+}

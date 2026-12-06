@@ -1,0 +1,80 @@
+{
+ "sandbox": "bwrap: no network, no /work or /home, rlimits",
+ "languages": {
+  "R": 13
+ },
+ "entry": "R",
+ "readme_mentions_restricted_data": false,
+ "runs": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i/work_7379460/LyftReplication && /work/repro/renv/bin/Rscript run_all.R",
+   "rc": 137,
+   "tail": "_dollar_dat) %>% \n+     muta .... [TRUNCATED] \n\n> profit <- by_cents_dat %>% mutate(std_dollars = round(std_cents), \n+     sha_dollars = round(sha_cents)) %>% inner_join(by_dollar_dat) %>% \n+     mu .... [TRUNCATED] \n\nAttaching package: \u2018dplyr\u2019\n\nThe following objects are masked from \u2018package:stats\u2019:\n\n    filter, lag\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    intersect, setdiff, setequal, union\n\nSaving 7 x 7 in image\n`summarise()` has regrouped the output.\n\u2139 Summaries were computed grouped by p_std_cf and p_sha_cf.\n\u2139 Output is grouped by p_std_cf.\n\u2139 Use `summarise(.groups = \"drop_last\")` to silence this message.\n\u2139 Use `summarise(.by = c(p_std_cf, p_sha_cf))` for per-operation grouping\n  (`?dplyr::dplyr_by`) instead.\nSaving 7 x 7 in image\nSaving 7 x 7 in image\nSaving 7 x 7 in image\nSaving 7 x 7 in image\nSaving 7 x 7 in image\nJoining with `by = join_by(std_dollars, sha_dollars)`\nJoining with `by = join_by(std_dollars, sha_dollars)`\nJoining with `by = join_by(std_dollars, sha_dollars)`\nJoining with `by = join_by(std_dollars, sha_dollars)`\nJoining with `by = join_by(std_dollars, sha_dollars)`\nJoining with `by = join_by(std_dollars, sha_dollars)`\nJoining with `by = join_by(std_dollars, sha_dollars)`\nJoining with `by = join_by(std_dollars, sha_dollars)`\nJoining with `by = join_by(std_dollars, sha_dollars)`\nJoining with `by = join_by(std_dollars, sha_dollars)`\nJoining with `by = join_by(std_dollars, sha_dollars)`\nJoining with `by = join_by(std_dollars, sha_dollars)`\n"
+  }
+ ],
+ "files": [],
+ "entry_rule": "classic_R",
+ "entry_cwd": "/work/repro/formal_eval_work_v4i/work_7379460/LyftReplication",
+ "stata_only": false,
+ "pkg_install": {
+  "r_pkgs": [
+   "dplyr",
+   "ggplot2",
+   "lfe",
+   "nleqslv",
+   "numDeriv",
+   "purrr",
+   "readr",
+   "stringr",
+   "tidyr"
+  ],
+  "py_pkgs": [],
+  "failed": []
+ },
+ "compat_shims": [
+  "setwd/chdir to a missing path is ignored"
+ ],
+ "hashseed": [
+  "0"
+ ],
+ "not_regenerated": [
+  "Outputs/Tab5.csv",
+  "Outputs/Tab6.csv",
+  "Outputs/tab8_J_stats.csv",
+  "Outputs/tab8_both.csv",
+  "Outputs/tab8_std_only.csv",
+  "Outputs/theta_in_standard_only.csv",
+  "Outputs/theta_varying_shared_price.csv",
+  "Outputs/theta_varying_standard_price.csv"
+ ],
+ "numbers_not_regenerated": 100,
+ "numbers_unstable": 0,
+ "unstable_indices": [],
+ "deterministic": true,
+ "numbers_compared": 0,
+ "mismatches": 0,
+ "verdict": "not-runnable",
+ "why": "runs failed and produced nothing comparable",
+ "wall_seconds": 4200,
+ "hygiene": {
+  "issues": [
+   {
+    "kind": "no_lock_file",
+    "where": null,
+    "detail": "dependencies not declared (no renv.lock, requirements.txt, environment.yml, or Project.toml)"
+   }
+  ]
+ },
+ "env_repair": {
+  "rounds": 0,
+  "missing": {
+   "r": [],
+   "python": []
+  }
+ },
+ "infra_v4i": {
+  "mem_gb": "12",
+  "timeout": 7200,
+  "nproc_extra": 4000
+ }
+}

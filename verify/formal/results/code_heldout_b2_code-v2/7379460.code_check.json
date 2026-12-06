@@ -1,0 +1,108 @@
+{
+ "sandbox": "bwrap: no network, no /work or /home, rlimits",
+ "languages": {
+  "R": 13
+ },
+ "entry": "R",
+ "readme_mentions_restricted_data": false,
+ "runs": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_7379460/LyftReplication && /work/repro/renv/bin/Rscript run_all.R",
+   "rc": 1,
+   "tail": "png\")\n 7.   \u2514\u2500ggplot2:::validate_path(path, filename, create.dir)\n 8.     \u2514\u2500cli::cli_abort(...)\n 9.       \u2514\u2500rlang::abort(...)\nWarning messages:\n1: In grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :\n  conversion failure on '\u2193,\u2193' in 'mbcsToSbcs': for \u2193 (U+2193)\n2: In grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :\n  conversion failure on '\u2193,\u2193' in 'mbcsToSbcs': for \u2193 (U+2193)\n3: In grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :\n  conversion failure on '\u2193,\u2014' in 'mbcsToSbcs': for \u2193 (U+2193)\n4: In grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :\n  for '\u2193,\u2014' in 'mbcsToSbcs': - substituted for \u2014 (U+2014)\n5: In grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :\n  conversion failure on '\u2193,\u2191' in 'mbcsToSbcs': for \u2193 (U+2193)\n6: In grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :\n  conversion failure on '\u2193,\u2191' in 'mbcsToSbcs': for \u2191 (U+2191)\n7: In grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :\n  for '\u2014,\u2193' in 'mbcsToSbcs': - substituted for \u2014 (U+2014)\n8: In grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :\n  conversion failure on '\u2014,\u2193' in 'mbcsToSbcs': for \u2193 (U+2193)\n9: In grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :\n  for '\u2014,\u2191' in 'mbcsToSbcs': - substituted for \u2014 (U+2014)\n10: In grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :\n  conversion failure on '\u2014,\u2191' in 'mbcsToSbcs': for \u2191 (U+2191)\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in `ggsave()`:"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  }
+ ],
+ "files": [
+  {
+   "n_orig": 10,
+   "n_rerun": 10,
+   "n_compared": 10,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "Outputs/Tab5.csv",
+   "decimals_in_output": 10,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 10,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  }
+ ],
+ "entry_rule": "classic_R",
+ "entry_cwd": "/work/repro/formal_eval_work_v2/work_7379460/LyftReplication",
+ "stata_only": false,
+ "pkg_install": {
+  "r_pkgs": [
+   "dplyr",
+   "ggplot2",
+   "lfe",
+   "nleqslv",
+   "numDeriv",
+   "purrr",
+   "readr",
+   "stringr",
+   "tidyr"
+  ],
+  "py_pkgs": [],
+  "failed": []
+ },
+ "compat_shims": [
+  "setwd/chdir to a missing path is ignored"
+ ],
+ "hashseed": [
+  "0"
+ ],
+ "run_errors": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_7379460/LyftReplication && /work/repro/renv/bin/Rscript run_all.R",
+   "pattern": "Error in",
+   "snippet": "Error in `ggsave()`:"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_7379460/LyftReplication && /work/repro/renv/bin/Rscript run_all.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  }
+ ],
+ "not_regenerated": [
+  "Outputs/Tab6.csv",
+  "Outputs/tab8_J_stats.csv",
+  "Outputs/tab8_both.csv",
+  "Outputs/tab8_std_only.csv",
+  "Outputs/theta_in_standard_only.csv",
+  "Outputs/theta_varying_shared_price.csv",
+  "Outputs/theta_varying_standard_price.csv"
+ ],
+ "numbers_not_regenerated": 90,
+ "numbers_unstable": 0,
+ "unstable_indices": [],
+ "deterministic": true,
+ "numbers_compared": 10,
+ "mismatches": 0,
+ "match_share": 1.0,
+ "verdict": "partial",
+ "wall_seconds": 177,
+ "hygiene": {
+  "issues": [
+   {
+    "kind": "no_lock_file",
+    "where": null,
+    "detail": "dependencies not declared (no renv.lock, requirements.txt, environment.yml, or Project.toml)"
+   }
+  ]
+ }
+}

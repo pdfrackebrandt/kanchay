@@ -1,0 +1,26 @@
+Abstract
+
+We estimate effects with sample size N = 200. The mean outcome is 0.500.
+The coefficient on exposure is 0.40 (0.10), t = 4.00, p < 0.01.
+Degrees of freedom df = 198.
+
+1 Introduction
+
+Credit frictions matter.
+
+2 Data
+
+The final sample has N = 200 observations.
+
+3 Results
+
+Table 1 reports the estimate 0.40 (0.10).
+
+4 Conclusion
+
+Done.
+
+References
+
+Smith, A. (2015). Wage dispersion in the United States. Econometrica. doi:10.3982/ECTA12345
+Jones, B. (2018). Local bank lending. American Economic Review.

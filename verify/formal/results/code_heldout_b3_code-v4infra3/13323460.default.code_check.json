@@ -1,0 +1,125 @@
+{
+ "sandbox": "bwrap: no network, no /work or /home, rlimits",
+ "languages": {
+  "R": 27
+ },
+ "entry": "R",
+ "readme_mentions_restricted_data": false,
+ "runs": [
+  {
+   "cmd": "cd '/work/repro/formal_eval_work_v4i3_b3/work_13323460/Replication Package/Monte Carlo Simulations/Testing Parametric Models/Section 5.2' && /work/repro/renv/bin/Rscript test-par-JH.R",
+   "rc": 0,
+   "tail": "[1] 0\n[1] 0.3\n[1] 0.049 0.049 0.051 0.052 0.056 0.060 0.067 0.074 0.078\n[1] 0.5\n[1] 0.054 0.057 0.069 0.082 0.107 0.139 0.184 0.226 0.275\n[1] 0.7\n[1] 0.058 0.071 0.118 0.190 0.290 0.404 0.533 0.651 0.757\n[1] 0.05\n[1] 0.3\n[1] 0.049 0.049 0.051 0.053 0.056 0.060 0.067 0.072 0.079\n[1] 0.5\n[1] 0.054 0.057 0.068 0.082 0.106 0.139 0.180 0.225 0.270\n[1] 0.7\n[1] 0.058 0.072 0.117 0.191 0.288 0.405 0.528 0.649 0.751\n"
+  },
+  {
+   "cmd": "cd '/work/repro/formal_eval_work_v4i3_b3/work_13323460/Replication Package/Monte Carlo Simulations/Testing Parametric Models/Section 5.2' && /work/repro/renv/bin/Rscript test-par-t.R",
+   "rc": 0,
+   "tail": "[1] 0\n[1] 0.3\n [1] 0.001 0.001 0.001 0.002 0.004 0.007 0.011 0.015 0.020 0.029 0.037\n[1] 0.5\n [1] 0.027 0.028 0.036 0.054 0.079 0.111 0.155 0.201 0.257 0.317 0.382\n[1] 0.7\n [1] 0.045 0.058 0.101 0.186 0.295 0.419 0.548 0.677 0.783 0.856 0.913\n[1] 0.5\n[1] 0.3\n [1] 0.001 0.001 0.002 0.002 0.004 0.006 0.009 0.011 0.014 0.016 0.017\n[1] 0.5\n [1] 0.027 0.029 0.041 0.057 0.078 0.099 0.120 0.140 0.159 0.176 0.192\n[1] 0.7\n [1] 0.045 0.061 0.105 0.182 0.258 0.339 0.412 0.480 0.538 0.581 0.618\nLoading required package: sandwich\nLoading required package: Matrix\n\nAttaching package: \u2018expm\u2019\n\nThe following object is masked from \u2018package:Matrix\u2019:\n\n    expm\n\n"
+  },
+  {
+   "cmd": "space/repro/formal_eval_work_v4i3_b3/work_13323460/Replication Package/Monte Carlo Simulations/Testing Parametric Models/Online Supplement Appendix C.2' && /work/repro/renv/bin/Rscript test-par.R",
+   "rc": "timeout",
+   "tail": ""
+  }
+ ],
+ "files": [],
+ "entry_rule": "readme",
+ "entry_cwd": "/work/repro/formal_eval_work_v4i3_b3/work_13323460/Replication Package",
+ "stata_only": false,
+ "pkg_install": {
+  "r_pkgs": [
+   "MASS",
+   "Matrix",
+   "coneproj",
+   "expm",
+   "gdata",
+   "gmm",
+   "osqp",
+   "pracma",
+   "readxl",
+   "rngtools",
+   "splines2",
+   "splus2R"
+  ],
+  "py_pkgs": [],
+  "failed": []
+ },
+ "compat_shims": [
+  "setwd/chdir to a missing path is ignored"
+ ],
+ "hashseed": [
+  "0"
+ ],
+ "not_regenerated": [
+  "Applications/Demand for Differential Products/simulated_data.csv"
+ ],
+ "numbers_not_regenerated": 56000,
+ "numbers_unstable": 0,
+ "unstable_indices": [],
+ "deterministic": true,
+ "numbers_compared": 0,
+ "mismatches": 0,
+ "verdict": "not-runnable",
+ "why": "runs failed and produced nothing comparable",
+ "wall_seconds": 13234,
+ "hygiene": {
+  "issues": [
+   {
+    "kind": "no_master_script",
+    "where": null,
+    "detail": "no recognised master or entry script"
+   },
+   {
+    "kind": "no_lock_file",
+    "where": null,
+    "detail": "dependencies not declared (no renv.lock, requirements.txt, environment.yml, or Project.toml)"
+   },
+   {
+    "kind": "no_readme_versions",
+    "where": null,
+    "detail": "no README that names runtime or software versions"
+   }
+  ]
+ },
+ "env_repair": {
+  "rounds": 0,
+  "missing": {
+   "r": [],
+   "python": []
+  }
+ },
+ "infra_v4i": {
+  "mem_gb": "12",
+  "timeout": 7200,
+  "nproc_extra": 4000
+ },
+ "paper_target": {
+  "paper_source": "manifest",
+  "targets": 61,
+  "found": 0,
+  "coverage": 0.0,
+  "chance_rate": 0.0033,
+  "p_value": 1.0
+ },
+ "infra_v4i2": {},
+ "infra_v4i3": {
+  "x5_cwd": {
+   "Monte Carlo Simulations/Testing Parametric Models/Section 5.2/test-par-JH.R": "Monte Carlo Simulations/Testing Parametric Models/Section 5.2",
+   "Monte Carlo Simulations/Testing Parametric Models/Section 5.2/test-par-t.R": "Monte Carlo Simulations/Testing Parametric Models/Section 5.2",
+   "Monte Carlo Simulations/Testing Parametric Models/Online Supplement Appendix C.2/test-par.R": "Monte Carlo Simulations/Testing Parametric Models/Online Supplement Appendix C.2",
+   "Monte Carlo Simulations/Testing Parametric Models/Online Supplement Appendix C.2/test-par-mult.R": "Monte Carlo Simulations/Testing Parametric Models/Online Supplement Appendix C.2",
+   "Monte Carlo Simulations/Testing Parametric Models/Online Supplement Appendix C.2/test-par-im.R": "Monte Carlo Simulations/Testing Parametric Models/Online Supplement Appendix C.2",
+   "Monte Carlo Simulations/Testing Parametric Models/Online Supplement Appendix C.2/test-par-im-mult.R": "Monte Carlo Simulations/Testing Parametric Models/Online Supplement Appendix C.2",
+   "Applications/Demand for Differential Products/test-price-own.R": "Applications/Demand for Differential Products",
+   "Applications/Demand for Differential Products/test-share-own.R": "Applications/Demand for Differential Products",
+   "Applications/Demand for Differential Products/test-share-other.R": "Applications/Demand for Differential Products",
+   "Applications/Demand for Differential Products/test-diagonal.R": "Applications/Demand for Differential Products",
+   "Applications/Engel Curves/test-Engel-monotonicity.R": "Applications/Engel Curves",
+   "Applications/Engel Curves/test-Engel-convexity.R": "Applications/Engel Curves",
+   "Applications/Engel Curves/test-Engel-par.R": "Applications/Engel Curves"
+  },
+  "x4_args": {},
+  "x1_substitutions": [],
+  "x1_tool_versions": {}
+ }
+}

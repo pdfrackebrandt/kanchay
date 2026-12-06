@@ -1,0 +1,7 @@
+We use N = 100 observations. The mean score is 0.333.
+The key coefficient is 0.50 (0.10), t = 2.00, p = 0.05.
+df = 500.
+
+References
+
+Fake Author (1999). Something. Journal of Made-Up Results.

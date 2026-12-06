@@ -1,0 +1,1748 @@
+{
+ "sandbox": "bwrap: no network, no /work or /home, rlimits",
+ "languages": {
+  "R": 35
+ },
+ "entry": "R",
+ "readme_mentions_restricted_data": false,
+ "runs": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/000_run.R",
+   "rc": 1,
+   "tail": "bridate 1.9.5     \u2714 tidyr     1.3.2\n\u2714 purrr     1.2.2     \n\u2500\u2500 Conflicts \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 tidyverse_conflicts() \u2500\u2500\n\u2716 dplyr::filter() masks stats::filter()\n\u2716 dplyr::lag()    masks stats::lag()\n\u2139 Use the conflicted package (<http://conflicted.r-lib.org/>) to force all conflicts to become errors\nhere() starts at /work/repro/formal_eval_work_v2/work_21070344/replication_package\n\nAttaching package: \u2018janitor\u2019\n\nThe following objects are masked from \u2018package:stats\u2019:\n\n    chisq.test, fisher.test\n\nWelcome to emmeans.\nCaution: You lose important information if you filter this package's results.\nSee '? untidy'\n\nAttaching package: \u2018kableExtra\u2019\n\nThe following object is masked from \u2018package:dplyr\u2019:\n\n    group_rows\n\n\nAttaching package: \u2018rlang\u2019\n\nThe following objects are masked from \u2018package:purrr\u2019:\n\n    flatten, flatten_chr, flatten_dbl, flatten_int, flatten_lgl,\n    flatten_raw, invoke, splice\n\n\nAttaching package: \u2018scales\u2019\n\nThe following object is masked from \u2018package:fixest\u2019:\n\n    pvalue\n\nThe following object is masked from \u2018package:purrr\u2019:\n\n    discard\n\nThe following object is masked from \u2018package:readr\u2019:\n\n    col_factor\n\n[conflicted] Will prefer dplyr::select over any other package.\n[conflicted] Will prefer dplyr::filter over any other package.\nhere() starts at /work/repro/formal_eval_work_v2/work_21070344/replication_package\nError in source(here(\"code\", \"100_helpers.R\")) : \n  object '.verify_env' not found\nCalls: source -> <Anonymous>\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in source(here(\"code\", \"100_helpers.R\")) : "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/204_clean_w3.R",
+   "rc": 1,
+   "tail": "Error in read_source(\"givingviawork_employer_2024\") : \n  could not find function \"read_source\"\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in read_source(\"givingviawork_employer_2024\") : "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/500_main_stats.R",
+   "rc": 1,
+   "tail": "Error in here(\"data\", \"analysis\", \"data_tables.RData\") : \n  could not find function \"here\"\nCalls: load\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in here(\"data\", \"analysis\", \"data_tables.RData\") : "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/100_helpers.R",
+   "rc": 1,
+   "tail": "Error in here(\"data\", \"codebook.csv\") : could not find function \"here\"\nCalls: read.csv -> read.table\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in here(\"data\", \"codebook.csv\") : could not find function \"here\""
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript renv/activate.R",
+   "rc": 1,
+   "tail": "# Bootstrapping renv 1.1.8 ---------------------------------------------------\n- Downloading renv ... FAILED\nWarning: unable to access index for repository https://cloud.r-project.org/src/contrib:\n  cannot open URL 'https://cloud.r-project.org/src/contrib/PACKAGES'\nError in h(simpleError(msg, call)) : failed to download:\nAll download methods failed\nCalls: local ... bootstrap -> withCallingHandlers -> renv_bootstrap_download\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in h(simpleError(msg, call)) : failed to download:"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/200_data_prep.R",
+   "rc": 1,
+   "tail": "Error in here(\"code\", \"201_recodes.R\") : could not find function \"here\"\nCalls: source -> <Anonymous> -> <Anonymous>\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in here(\"code\", \"201_recodes.R\") : could not find function \"here\""
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/201_recodes.R",
+   "rc": 0,
+   "tail": ""
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/203_clean_w2.R",
+   "rc": 1,
+   "tail": "Error in read_source(\"givingviahiring_phone\") : \n  could not find function \"read_source\"\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in read_source(\"givingviahiring_phone\") : "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/205_prep_tables.R",
+   "rc": 1,
+   "tail": "Error in here(\"data\", \"analysis\", \"employer_w1_wide.RData\") : \n  could not find function \"here\"\nCalls: load\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in here(\"data\", \"analysis\", \"employer_w1_wide.RData\") : "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/300_main_figures.R",
+   "rc": 1,
+   "tail": "Error in here(\"data\", \"analysis\", \"employer_w1_wide.RData\") : \n  could not find function \"here\"\nCalls: load\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in here(\"data\", \"analysis\", \"employer_w1_wide.RData\") : "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/301_figure_1.R",
+   "rc": 1,
+   "tail": "Error in mutate(complete(ungroup(mutate(summarise(group_by(filter(bind_rows(mutate(select(employer_w1_wide,  : \n  could not find function \"mutate\"\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in mutate(complete(ungroup(mutate(summarise(group_by(filter(bind_rows(mutate(select(employer_w1_wide,  : "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/305_figure_5.R",
+   "rc": 1,
+   "tail": "Error: object 'emp_col' not found\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error:",
+     "snippet": "Error: object 'emp_col' not found"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/400_main_tables.R",
+   "rc": 1,
+   "tail": "Error in here(\"output\", \"tables\") : could not find function \"here\"\nCalls: dir.create\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in here(\"output\", \"tables\") : could not find function \"here\""
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/401_table_1.R",
+   "rc": 1,
+   "tail": "Error in left_join(employer_w1_wide, rename(select(employer_w3_wide, firm_id1,  : \n  could not find function \"left_join\"\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in left_join(employer_w1_wide, rename(select(employer_w3_wide, firm_id1,  : "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/403_table_3.R",
+   "rc": 1,
+   "tail": "Error: object 'df_table3_output' not found\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error:",
+     "snippet": "Error: object 'df_table3_output' not found"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/600_appendix_figures.R",
+   "rc": 1,
+   "tail": "Error in here(\"data\", \"analysis\", \"employer_w1_wide.RData\") : \n  could not find function \"here\"\nCalls: load\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in here(\"data\", \"analysis\", \"employer_w1_wide.RData\") : "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/601_figure_A1.R",
+   "rc": 1,
+   "tail": "Error in mutate(left_join(employer_w1_wide, select(phone_w2, firm_id1,  : \n  could not find function \"mutate\"\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in mutate(left_join(employer_w1_wide, select(phone_w2, firm_id1,  : "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/602_figure_G2.R",
+   "rc": 1,
+   "tail": "Error in rename(ungroup(mutate(summarise(group_by(employer_w1_wide, challenge1),  : \n  could not find function \"rename\"\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in rename(ungroup(mutate(summarise(group_by(employer_w1_wide, challenge1),  : "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/609_figure_G10.R",
+   "rc": 1,
+   "tail": "Error in mutate(simplify_df(employer_w1_long, c(\"type\", \"value\", \"role\"),  : \n  could not find function \"mutate\"\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in mutate(simplify_df(employer_w1_long, c(\"type\", \"value\", \"role\"),  : "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/700_appendix_tables.R",
+   "rc": 1,
+   "tail": "Error in here(\"output\", \"tables\") : could not find function \"here\"\nCalls: dir.create\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in here(\"output\", \"tables\") : could not find function \"here\""
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/701_table_H1.R",
+   "rc": 1,
+   "tail": "Error in feols(..., fixef.rm = \"none\") : could not find function \"feols\"\nCalls: feols_h1\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in feols(..., fixef.rm = \"none\") : could not find function \"feols\""
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/704_table_H4.R",
+   "rc": 1,
+   "tail": "Error in feols(hire ~ log(wage) + log(transfer) + dummy_spectator | firm_id1,  : \n  could not find function \"feols\"\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in feols(hire ~ log(wage) + log(transfer) + dummy_spectator | firm_id1,  : "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/402_table_2.R",
+   "rc": 1,
+   "tail": "Error in mutate(employer_w1_long_own, busywork = ifelse(task_simple ==  : \n  could not find function \"mutate\"\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in mutate(employer_w1_long_own, busywork = ifelse(task_simple ==  : "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/302_figure_2.R",
+   "rc": 1,
+   "tail": "Error in simplify_df(rbind(select(employer_w1_long, type, value, resp,  : \n  could not find function \"simplify_df\"\nCalls: filter -> as.ts\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in simplify_df(rbind(select(employer_w1_long, type, value, resp,  : "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/303_figure_3.R",
+   "rc": 1,
+   "tail": "Error in mutate(filter(employer_w1_long, role == \"own\" & type %in% c(\"w\",  : \n  could not find function \"mutate\"\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in mutate(filter(employer_w1_long, role == \"own\" & type %in% c(\"w\",  : "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/304_figure_4.R",
+   "rc": 1,
+   "tail": "Error in simplify_df(select(filter(employer_w3_long, scenario %in% c(\"Baseline\",  : \n  could not find function \"simplify_df\"\nCalls: filter -> as.ts\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in simplify_df(select(filter(employer_w3_long, scenario %in% c(\"Baseline\",  : "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/702_table_H2.R",
+   "rc": 1,
+   "tail": "Error in ungroup(summarize(group_by(filter(employer_w3_long, value >=  : \n  could not find function \"ungroup\"\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in ungroup(summarize(group_by(filter(employer_w3_long, value >=  : "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/703_table_H3.R",
+   "rc": 1,
+   "tail": "Error in mutate(mutate(select(bind_rows(effective_input_row(employer_giving,  : \n  could not find function \"mutate\"\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in mutate(mutate(select(bind_rows(effective_input_row(employer_giving,  : "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/603_figure_G3.R",
+   "rc": 1,
+   "tail": "Error in select(filter(mutate(simplify_df(select(employer_w3_long, type,  : \n  could not find function \"select\"\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in select(filter(mutate(simplify_df(select(employer_w3_long, type,  : "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/604_figure_G4.R",
+   "rc": 1,
+   "tail": "Error in mutate(pivot_longer(summarise(phone_w2, food_500_frac = mean(food_500 ==  : \n  could not find function \"mutate\"\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in mutate(pivot_longer(summarise(phone_w2, food_500_frac = mean(food_500 ==  : "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/605_figure_G5.R",
+   "rc": 1,
+   "tail": "Error in mutate(filter(simplify_df(employer_w1_long, c(\"respondent_role\",  : \n  could not find function \"mutate\"\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in mutate(filter(simplify_df(employer_w1_long, c(\"respondent_role\",  : "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/606_figure_G6.R",
+   "rc": 1,
+   "tail": "Error in mutate(filter(employer_w1_long, role == \"own\" & type %in% c(\"t\",  : \n  could not find function \"mutate\"\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in mutate(filter(employer_w1_long, role == \"own\" & type %in% c(\"t\",  : "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/607_figure_G7_G8.R",
+   "rc": 1,
+   "tail": "Error in simplify_df(employer_w1_long, c(\"type\", \"value\", \"resp\", \"role\"),  : \n  could not find function \"simplify_df\"\nCalls: filter -> as.ts\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in simplify_df(employer_w1_long, c(\"type\", \"value\", \"resp\", \"role\"),  : "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/608_figure_G9.R",
+   "rc": 1,
+   "tail": "Error in mutate(mutate(employer_w1_wide, amount = redistribution_amount),  : \n  could not find function \"mutate\"\nCalls: filter -> as.ts\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in mutate(mutate(employer_w1_wide, amount = redistribution_amount),  : "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  }
+ ],
+ "files": [],
+ "entry_rule": "readme",
+ "entry_cwd": "/work/repro/formal_eval_work_v2/work_21070344/replication_package",
+ "stata_only": false,
+ "pkg_install": {
+  "r_pkgs": [
+   "DBI",
+   "Formula",
+   "KernSmooth",
+   "MASS",
+   "R6",
+   "RColorBrewer",
+   "RENV_ACTIVATE_PROJECT",
+   "RENV_AUTOLOADER_ENABLED",
+   "RENV_CONFIG_AUTOLOADER_ENABLED",
+   "R_USER_CACHE_DIR",
+   "Rcpp",
+   "RcppEigen",
+   "S7",
+   "XDG_CACHE_HOME",
+   "age",
+   "askpass",
+   "average_hours",
+   "backports",
+   "base64enc",
+   "bayestestR",
+   "bit",
+   "bit64",
+   "blob",
+   "boot",
+   "broom",
+   "bslib",
+   "cachem",
+   "callr",
+   "cellranger",
+   "checkmate",
+   "class",
+   "classInt",
+   "cleaning",
+   "cli",
+   "clipr",
+   "conditioning",
+   "confintr",
+   "conflicted",
+   "contract",
+   "core_idletime",
+   "core_timefirm",
+   "core_timeworked",
+   "cpp11",
+   "crayon",
+   "curl",
+   "data.table",
+   "datawizard",
+   "days_worked",
+   "dbplyr",
+   "dehulling",
+   "destoning",
+   "digest",
+   "dplyr",
+   "dreamerr",
+   "drying",
+   "dtplyr",
+   "e1071",
+   "education",
+   "emmeans",
+   "employee_count",
+   "establishment",
+   "estimability",
+   "estimatr",
+   "evaluate",
+   "fansi",
+   "farver",
+   "fastmap",
+   "filehash",
+   "firm_capital_ugx",
+   "firm_profits_month",
+   "firm_profits_month_ugx",
+   "firm_profits_month_ugx_thousand",
+   "firm_profits_week",
+   "firm_rev_input",
+   "firm_revenues_month",
+   "firm_revenues_month_ugx",
+   "firm_revenues_month_ugx_thousand",
+   "firm_revenues_week",
+   "firm_selling",
+   "firm_selling_ms",
+   "firm_takehome_value_ugx",
+   "firm_wage_input",
+   "fixest",
+   "fontawesome",
+   "forcats",
+   "fs",
+   "gargle",
+   "gender",
+   "generics",
+   "ggpattern",
+   "ggplot2",
+   "ggsignif",
+   "giving_hours_month",
+   "giving_hours_month_needed",
+   "giving_value_month_ugx",
+   "giving_value_week_ugx",
+   "glue",
+   "googledrive",
+   "googlesheets4",
+   "gridpattern",
+   "gtable",
+   "haven",
+   "here",
+   "highr",
+   "hms",
+   "hours_worked",
+   "htmltools",
+   "httr",
+   "idle",
+   "idle_10",
+   "ids",
+   "income_ugx",
+   "insight",
+   "is_owner",
+   "is_permanent",
+   "isoband",
+   "janitor",
+   "jquerylib",
+   "jsonlite",
+   "kableExtra",
+   "knitr",
+   "labeling",
+   "large_machines",
+   "lattice",
+   "libpath",
+   "lifecycle",
+   "loading",
+   "lubridate",
+   "magrittr",
+   "management_score",
+   "management_score_updated",
+   "manager_pay",
+   "memoise",
+   "mending",
+   "milling",
+   "mime",
+   "mixing",
+   "modelr",
+   "modelsummary",
+   "mvtnorm",
+   "n_workers",
+   "n_workers_any_min",
+   "n_workers_lean",
+   "n_workers_lean_min",
+   "n_workers_month",
+   "n_workers_peak",
+   "n_workers_peak_min",
+   "n_workers_standard",
+   "n_workers_typical",
+   "n_workes_any",
+   "nlme",
+   "numDeriv",
+   "openssl",
+   "parameters",
+   "patchwork",
+   "pay_amount",
+   "pay_amount_monthly_ugx_thousand",
+   "pay_amount_ugx",
+   "pay_type_piece_rate",
+   "pay_type_piece_rate_and_salary",
+   "pbapply",
+   "performance",
+   "pillar",
+   "pkgconfig",
+   "png",
+   "prettyunits",
+   "processx",
+   "progress",
+   "project",
+   "proxy",
+   "ps",
+   "purrr",
+   "ragg",
+   "randomizr",
+   "rappdirs",
+   "readr",
+   "readxl",
+   "redistribution_amount",
+   "redistribution_yn",
+   "regular_workers",
+   "rematch",
+   "rematch2",
+   "renv",
+   "reprex",
+   "requests_n",
+   "ri2",
+   "rlang",
+   "rmarkdown",
+   "rprojroot",
+   "rstudioapi",
+   "rvest",
+   "s2",
+   "sandwich",
+   "sass",
+   "savings_ugx",
+   "scales",
+   "sealing",
+   "selectr",
+   "sf",
+   "share_mainproduct",
+   "share_mainproduct_ms",
+   "shelling",
+   "small_machines",
+   "snakecase",
+   "spectator_equal",
+   "spectator_t_1000",
+   "spectator_t_1500",
+   "spectator_t_2000",
+   "spectator_t_2500",
+   "spectator_t_3500",
+   "spectator_t_4500",
+   "spectator_t_500",
+   "spectator_t_6500",
+   "spectator_w_1000",
+   "spectator_w_10000",
+   "spectator_w_1500",
+   "spectator_w_2000",
+   "spectator_w_2500",
+   "spectator_w_3500",
+   "spectator_w_4500",
+   "spectator_w_500",
+   "spectator_w_5500",
+   "spectator_w_6500",
+   "spectator_w_7500",
+   "spectator_w_8500",
+   "spectator_w_9500",
+   "stringi",
+   "stringmagic",
+   "stringr",
+   "svglite",
+   "sweeping",
+   "sys",
+   "systemfonts",
+   "tables",
+   "textshaping",
+   "tibble",
+   "tidyr",
+   "tidyselect",
+   "tidyverse",
+   "tikzDevice",
+   "timechange",
+   "tinytable",
+   "tinytex",
+   "tzdb",
+   "units",
+   "utf8",
+   "uuid",
+   "vctrs",
+   "version",
+   "viridisLite",
+   "vroom",
+   "wage_week",
+   "weighing",
+   "withr",
+   "wk",
+   "worker_tenure_firm",
+   "workers_hours_any",
+   "workers_hours_casual",
+   "workers_hours_lean",
+   "workers_hours_peak",
+   "workers_hours_permanent",
+   "xfun",
+   "xml2",
+   "yaml",
+   "zoo"
+  ],
+  "py_pkgs": [],
+  "failed": [
+   {
+    "package": "RENV_ACTIVATE_PROJECT",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018RENV_ACTIVATE_PROJECT\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "RENV_AUTOLOADER_ENABLED",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018RENV_AUTOLOADER_ENABLED\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "RENV_CONFIG_AUTOLOADER_ENABLED",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018RENV_CONFIG_AUTOLOADER_ENABLED\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "R_USER_CACHE_DIR",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018R_USER_CACHE_DIR\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "XDG_CACHE_HOME",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018XDG_CACHE_HOME\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "age",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018age\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "average_hours",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018average_hours\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "cleaning",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018cleaning\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "conditioning",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018conditioning\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "contract",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018contract\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "core_idletime",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018core_idletime\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "core_timefirm",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018core_timefirm\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "core_timeworked",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018core_timeworked\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "days_worked",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018days_worked\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "dehulling",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018dehulling\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "destoning",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018destoning\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "drying",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018drying\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "education",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018education\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "employee_count",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018employee_count\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "establishment",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018establishment\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "firm_capital_ugx",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018firm_capital_ugx\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "firm_profits_month",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018firm_profits_month\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "firm_profits_month_ugx",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018firm_profits_month_ugx\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "firm_profits_month_ugx_thousand",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018firm_profits_month_ugx_thousand\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "firm_profits_week",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018firm_profits_week\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "firm_rev_input",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018firm_rev_input\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "firm_revenues_month",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018firm_revenues_month\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "firm_revenues_month_ugx",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018firm_revenues_month_ugx\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "firm_revenues_month_ugx_thousand",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018firm_revenues_month_ugx_thousand\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "firm_revenues_week",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018firm_revenues_week\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "firm_selling",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018firm_selling\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "firm_selling_ms",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018firm_selling_ms\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "firm_takehome_value_ugx",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018firm_takehome_value_ugx\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "firm_wage_input",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018firm_wage_input\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "giving_hours_month",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018giving_hours_month\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "giving_hours_month_needed",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018giving_hours_month_needed\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "giving_value_month_ugx",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018giving_value_month_ugx\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "giving_value_week_ugx",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018giving_value_week_ugx\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "gridpattern",
+    "lang": "R",
+    "tail": "onda-linux-gnu-cc\nchecking whether the compiler supports GNU C... yes\nchecking whether x86_64-conda-linux-gnu-cc accepts -g... yes\nchecking for x86_64-conda-linux-gnu-cc option to enable C11 features... none needed\nchecking for brew... no\nchecking for XML_ParserCreate in -lexpat... no\nchecking for udunits2.h... no\nchecking for udunits2/udunits2.h... no\nchecking for ut_read_xml in -ludunits2... no\n"
+   },
+   {
+    "package": "hours_worked",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018hours_worked\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "idle",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018idle\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "idle_10",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018idle_10\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "income_ugx",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018income_ugx\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "is_owner",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018is_owner\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "is_permanent",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018is_permanent\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "large_machines",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018large_machines\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "libpath",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018libpath\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "loading",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018loading\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "management_score",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018management_score\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "management_score_updated",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018management_score_updated\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "manager_pay",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018manager_pay\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "mending",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018mending\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "milling",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018milling\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "mixing",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018mixing\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "n_workers",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018n_workers\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "n_workers_any_min",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018n_workers_any_min\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "n_workers_lean",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018n_workers_lean\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "n_workers_lean_min",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018n_workers_lean_min\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "n_workers_month",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018n_workers_month\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "n_workers_peak",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018n_workers_peak\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "n_workers_peak_min",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018n_workers_peak_min\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "n_workers_standard",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018n_workers_standard\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "n_workers_typical",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018n_workers_typical\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "n_workes_any",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018n_workes_any\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "pay_amount",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018pay_amount\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "pay_amount_monthly_ugx_thousand",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018pay_amount_monthly_ugx_thousand\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "pay_amount_ugx",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018pay_amount_ugx\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "pay_type_piece_rate",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018pay_type_piece_rate\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "pay_type_piece_rate_and_salary",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018pay_type_piece_rate_and_salary\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "project",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018project\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "redistribution_amount",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018redistribution_amount\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "redistribution_yn",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018redistribution_yn\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "regular_workers",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018regular_workers\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "requests_n",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018requests_n\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "s2",
+    "lang": "R",
+    "tail": " and redistribute it.\nThere is NO WARRANTY, to the extent permitted by law.\nUsing MAKE=/work/repro/renv/bin/make \ncmake not found\n** CMake build of Abseil failed\n** Abseil can be installed with:\n** - apt-get install libabsl-dev\n** - dnf install abseil-cpp-devel\n** - brew install abseil\n** If a system install of Abseil is not possible, cmake is required to build\n** the internal vendored copy.\n"
+   },
+   {
+    "package": "savings_ugx",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018savings_ugx\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "sealing",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018sealing\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "sf",
+    "lang": "R",
+    "tail": "onda-linux-gnu-cc\nchecking whether the compiler supports GNU C... yes\nchecking whether x86_64-conda-linux-gnu-cc accepts -g... yes\nchecking for x86_64-conda-linux-gnu-cc option to enable C11 features... none needed\nchecking for brew... no\nchecking for XML_ParserCreate in -lexpat... no\nchecking for udunits2.h... no\nchecking for udunits2/udunits2.h... no\nchecking for ut_read_xml in -ludunits2... no\n"
+   },
+   {
+    "package": "share_mainproduct",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018share_mainproduct\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "share_mainproduct_ms",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018share_mainproduct_ms\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "shelling",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018shelling\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "small_machines",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018small_machines\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "spectator_equal",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018spectator_equal\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "spectator_t_1000",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018spectator_t_1000\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "spectator_t_1500",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018spectator_t_1500\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "spectator_t_2000",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018spectator_t_2000\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "spectator_t_2500",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018spectator_t_2500\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "spectator_t_3500",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018spectator_t_3500\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "spectator_t_4500",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018spectator_t_4500\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "spectator_t_500",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018spectator_t_500\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "spectator_t_6500",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018spectator_t_6500\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "spectator_w_1000",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018spectator_w_1000\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "spectator_w_10000",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018spectator_w_10000\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "spectator_w_1500",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018spectator_w_1500\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "spectator_w_2000",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018spectator_w_2000\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "spectator_w_2500",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018spectator_w_2500\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "spectator_w_3500",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018spectator_w_3500\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "spectator_w_4500",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018spectator_w_4500\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "spectator_w_500",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018spectator_w_500\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "spectator_w_5500",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018spectator_w_5500\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "spectator_w_6500",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018spectator_w_6500\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "spectator_w_7500",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018spectator_w_7500\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "spectator_w_8500",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018spectator_w_8500\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "spectator_w_9500",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018spectator_w_9500\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "sweeping",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018sweeping\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "units",
+    "lang": "R",
+    "tail": "onda-linux-gnu-cc\nchecking whether the compiler supports GNU C... yes\nchecking whether x86_64-conda-linux-gnu-cc accepts -g... yes\nchecking for x86_64-conda-linux-gnu-cc option to enable C11 features... none needed\nchecking for brew... no\nchecking for XML_ParserCreate in -lexpat... no\nchecking for udunits2.h... no\nchecking for udunits2/udunits2.h... no\nchecking for ut_read_xml in -ludunits2... no\n"
+   },
+   {
+    "package": "version",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018version\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "wage_week",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018wage_week\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "weighing",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018weighing\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "worker_tenure_firm",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018worker_tenure_firm\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "workers_hours_any",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018workers_hours_any\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "workers_hours_casual",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018workers_hours_casual\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "workers_hours_lean",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018workers_hours_lean\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "workers_hours_peak",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018workers_hours_peak\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "workers_hours_permanent",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018workers_hours_permanent\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   }
+  ]
+ },
+ "compat_shims": [
+  "setwd/chdir to a missing path is ignored"
+ ],
+ "hashseed": [
+  "0"
+ ],
+ "run_errors": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/000_run.R",
+   "pattern": "Error in",
+   "snippet": "Error in source(here(\"code\", \"100_helpers.R\")) : "
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/000_run.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/204_clean_w3.R",
+   "pattern": "Error in",
+   "snippet": "Error in read_source(\"givingviawork_employer_2024\") : "
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/204_clean_w3.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/500_main_stats.R",
+   "pattern": "Error in",
+   "snippet": "Error in here(\"data\", \"analysis\", \"data_tables.RData\") : "
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/500_main_stats.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/100_helpers.R",
+   "pattern": "Error in",
+   "snippet": "Error in here(\"data\", \"codebook.csv\") : could not find function \"here\""
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/100_helpers.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript renv/activate.R",
+   "pattern": "Error in",
+   "snippet": "Error in h(simpleError(msg, call)) : failed to download:"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript renv/activate.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/200_data_prep.R",
+   "pattern": "Error in",
+   "snippet": "Error in here(\"code\", \"201_recodes.R\") : could not find function \"here\""
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/200_data_prep.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/203_clean_w2.R",
+   "pattern": "Error in",
+   "snippet": "Error in read_source(\"givingviahiring_phone\") : "
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/203_clean_w2.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/205_prep_tables.R",
+   "pattern": "Error in",
+   "snippet": "Error in here(\"data\", \"analysis\", \"employer_w1_wide.RData\") : "
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/205_prep_tables.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/300_main_figures.R",
+   "pattern": "Error in",
+   "snippet": "Error in here(\"data\", \"analysis\", \"employer_w1_wide.RData\") : "
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/300_main_figures.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/301_figure_1.R",
+   "pattern": "Error in",
+   "snippet": "Error in mutate(complete(ungroup(mutate(summarise(group_by(filter(bind_rows(mutate(select(employer_w1_wide,  : "
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/301_figure_1.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/305_figure_5.R",
+   "pattern": "Error:",
+   "snippet": "Error: object 'emp_col' not found"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/305_figure_5.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/400_main_tables.R",
+   "pattern": "Error in",
+   "snippet": "Error in here(\"output\", \"tables\") : could not find function \"here\""
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/400_main_tables.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/401_table_1.R",
+   "pattern": "Error in",
+   "snippet": "Error in left_join(employer_w1_wide, rename(select(employer_w3_wide, firm_id1,  : "
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/401_table_1.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/403_table_3.R",
+   "pattern": "Error:",
+   "snippet": "Error: object 'df_table3_output' not found"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/403_table_3.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/600_appendix_figures.R",
+   "pattern": "Error in",
+   "snippet": "Error in here(\"data\", \"analysis\", \"employer_w1_wide.RData\") : "
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/600_appendix_figures.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/601_figure_A1.R",
+   "pattern": "Error in",
+   "snippet": "Error in mutate(left_join(employer_w1_wide, select(phone_w2, firm_id1,  : "
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/601_figure_A1.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/602_figure_G2.R",
+   "pattern": "Error in",
+   "snippet": "Error in rename(ungroup(mutate(summarise(group_by(employer_w1_wide, challenge1),  : "
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/602_figure_G2.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/609_figure_G10.R",
+   "pattern": "Error in",
+   "snippet": "Error in mutate(simplify_df(employer_w1_long, c(\"type\", \"value\", \"role\"),  : "
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/609_figure_G10.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/700_appendix_tables.R",
+   "pattern": "Error in",
+   "snippet": "Error in here(\"output\", \"tables\") : could not find function \"here\""
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/700_appendix_tables.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/701_table_H1.R",
+   "pattern": "Error in",
+   "snippet": "Error in feols(..., fixef.rm = \"none\") : could not find function \"feols\""
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/701_table_H1.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/704_table_H4.R",
+   "pattern": "Error in",
+   "snippet": "Error in feols(hire ~ log(wage) + log(transfer) + dummy_spectator | firm_id1,  : "
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/704_table_H4.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/402_table_2.R",
+   "pattern": "Error in",
+   "snippet": "Error in mutate(employer_w1_long_own, busywork = ifelse(task_simple ==  : "
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/402_table_2.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/302_figure_2.R",
+   "pattern": "Error in",
+   "snippet": "Error in simplify_df(rbind(select(employer_w1_long, type, value, resp,  : "
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/302_figure_2.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/303_figure_3.R",
+   "pattern": "Error in",
+   "snippet": "Error in mutate(filter(employer_w1_long, role == \"own\" & type %in% c(\"w\",  : "
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/303_figure_3.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/304_figure_4.R",
+   "pattern": "Error in",
+   "snippet": "Error in simplify_df(select(filter(employer_w3_long, scenario %in% c(\"Baseline\",  : "
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/304_figure_4.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/702_table_H2.R",
+   "pattern": "Error in",
+   "snippet": "Error in ungroup(summarize(group_by(filter(employer_w3_long, value >=  : "
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/702_table_H2.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/703_table_H3.R",
+   "pattern": "Error in",
+   "snippet": "Error in mutate(mutate(select(bind_rows(effective_input_row(employer_giving,  : "
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/703_table_H3.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/603_figure_G3.R",
+   "pattern": "Error in",
+   "snippet": "Error in select(filter(mutate(simplify_df(select(employer_w3_long, type,  : "
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/603_figure_G3.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/604_figure_G4.R",
+   "pattern": "Error in",
+   "snippet": "Error in mutate(pivot_longer(summarise(phone_w2, food_500_frac = mean(food_500 ==  : "
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/604_figure_G4.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/605_figure_G5.R",
+   "pattern": "Error in",
+   "snippet": "Error in mutate(filter(simplify_df(employer_w1_long, c(\"respondent_role\",  : "
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/605_figure_G5.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/606_figure_G6.R",
+   "pattern": "Error in",
+   "snippet": "Error in mutate(filter(employer_w1_long, role == \"own\" & type %in% c(\"t\",  : "
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/606_figure_G6.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/607_figure_G7_G8.R",
+   "pattern": "Error in",
+   "snippet": "Error in simplify_df(employer_w1_long, c(\"type\", \"value\", \"resp\", \"role\"),  : "
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/607_figure_G7_G8.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/608_figure_G9.R",
+   "pattern": "Error in",
+   "snippet": "Error in mutate(mutate(employer_w1_wide, amount = redistribution_amount),  : "
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/608_figure_G9.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  }
+ ],
+ "not_regenerated": [],
+ "numbers_not_regenerated": 0,
+ "numbers_unstable": 0,
+ "unstable_indices": [],
+ "deterministic": true,
+ "numbers_compared": 0,
+ "mismatches": 0,
+ "verdict": "not-runnable",
+ "why": "runs failed and produced nothing comparable",
+ "wall_seconds": 361,
+ "hygiene": {
+  "issues": [
+   {
+    "kind": "no_master_script",
+    "where": null,
+    "detail": "no recognised master or entry script"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "renv/activate.R",
+    "detail": "p:\\\\1\\a?\\\\1\\033]8;;\\a`\""
+   },
+   {
+    "kind": "backslash_path",
+    "where": "renv/activate.R",
+    "detail": "p:\\\\1\\a?\\\\1\\033]8;;\\a`\""
+   },
+   {
+    "kind": "absolute_path",
+    "where": "code/100_helpers.R",
+    "detail": "t:\\n\","
+   },
+   {
+    "kind": "backslash_path",
+    "where": "code/100_helpers.R",
+    "detail": "t:\\n\","
+   },
+   {
+    "kind": "absolute_path",
+    "where": "code/000_run.R",
+    "detail": "s://www.ubos.org/wp-content/uploads/publications/09_2021Uganda-National-Survey-Report-2019-2020.pdf)"
+   },
+   {
+    "kind": "no_readme_versions",
+    "where": null,
+    "detail": "no README that names runtime or software versions"
+   }
+  ]
+ }
+}

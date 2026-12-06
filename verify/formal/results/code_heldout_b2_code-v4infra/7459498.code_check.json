@@ -1,0 +1,200 @@
+{
+ "sandbox": "bwrap: no network, no /work or /home, rlimits",
+ "languages": {
+  "Python": 11
+ },
+ "entry": "python",
+ "readme_mentions_restricted_data": false,
+ "runs": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i/work_7459498 && /work/repro/pyenv/bin/python Code/fig1.py",
+   "rc": 1,
+   "tail": "ce keyword in DataFrame.sort_values is deprecated and will be removed in a future version (PDEP-8).\nSee https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.\n  df.sort_values(['Measure', 'Year', 'Sector'], inplace = True, ascending=[True, True, True])\n/work/repro/formal_eval_work_v4i/work_7459498/Code/fig1.py:68: Pandas4Warning: The inplace keyword in DataFrame.sort_values is deprecated and will be removed in a future version (PDEP-8).\nSee https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.\n  laborshare.sort_values(['Year', 'Sector'], inplace = True, ascending=[True, True])\nTraceback (most recent call last):\n  File \"/work/repro/formal_eval_work_v4i/work_7459498/Code/fig1.py\", line 98, in <module>\n    res['period'] = np.select(periods, pername)\n                    ~~~~~~~~~^^^^^^^^^^^^^^^^^^\n  File \"/run/verify-ro/6f5a32349e0a/numpy/lib/_function_base_impl.py\", line 899, in select\n    raise TypeError(msg) from None\nTypeError: Choicelist and default value do not have a common dtype: The DType <class 'numpy.dtypes._PyLongDType'> could not be promoted by <class 'numpy.dtypes.StrDType'>. This means that no common DType exists for the given inputs. For example they cannot be stored in a single array unless the dtype is `object`. The full list of DTypes is: (<class 'numpy.dtypes.StrDType'>, <class 'numpy.dtypes.StrDType'>, <class 'numpy.dtypes.StrDType'>, <class 'numpy.dtypes._PyLongDType'>)\n",
+   "run_errors": [
+    {
+     "pattern": "Traceback (most recent call last)",
+     "snippet": "Traceback (most recent call last):"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i/work_7459498 && /work/repro/pyenv/bin/python Code/figA1.py",
+   "rc": 1,
+   "tail": "work_v4i/work_7459498/Code/figA1.py:21: Pandas4Warning: The inplace keyword in DataFrame.sort_values is deprecated and will be removed in a future version (PDEP-8).\nSee https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.\n  df.sort_values(gby, inplace = True, ascending=[True])\n/work/repro/formal_eval_work_v4i/work_7459498/Code/figA1.py:21: Pandas4Warning: The inplace keyword in DataFrame.sort_values is deprecated and will be removed in a future version (PDEP-8).\nSee https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.\n  df.sort_values(gby, inplace = True, ascending=[True])\nTraceback (most recent call last):\n  File \"/work/repro/formal_eval_work_v4i/work_7459498/Code/figA1.py\", line 75, in <module>\n    res['period'] = np.select(periods, pername)\n                    ~~~~~~~~~^^^^^^^^^^^^^^^^^^\n  File \"/run/verify-ro/6f5a32349e0a/numpy/lib/_function_base_impl.py\", line 899, in select\n    raise TypeError(msg) from None\nTypeError: Choicelist and default value do not have a common dtype: The DType <class 'numpy.dtypes._PyLongDType'> could not be promoted by <class 'numpy.dtypes.StrDType'>. This means that no common DType exists for the given inputs. For example they cannot be stored in a single array unless the dtype is `object`. The full list of DTypes is: (<class 'numpy.dtypes.StrDType'>, <class 'numpy.dtypes.StrDType'>, <class 'numpy.dtypes.StrDType'>, <class 'numpy.dtypes._PyLongDType'>)\n",
+   "run_errors": [
+    {
+     "pattern": "Traceback (most recent call last)",
+     "snippet": "Traceback (most recent call last):"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i/work_7459498 && /work/repro/pyenv/bin/python Code/figA2.py",
+   "rc": 1,
+   "tail": "Traceback (most recent call last):\n  File \"/work/repro/formal_eval_work_v4i/work_7459498/Code/figA2.py\", line 63, in <module>\n    .sum(varname).reset_index()\n     ~~~^^^^^^^^^\n  File \"/run/verify-ro/6f5a32349e0a/pandas/core/groupby/groupby.py\", line 2858, in sum\n    return self._cython_agg_general(\n           ~~~~~~~~~~~~~~~~~~~~~~~~^\n        \"sum\",\n        ^^^^^^\n    ...<3 lines>...\n        skipna=skipna,\n        ^^^^^^^^^^^^^^\n    )\n    ^\n  File \"/run/verify-ro/6f5a32349e0a/pandas/core/groupby/groupby.py\", line 1543, in _cython_agg_general\n    raise ValueError(\"numeric_only accepts only Boolean values\")\nValueError: numeric_only accepts only Boolean values\n",
+   "run_errors": [
+    {
+     "pattern": "Traceback (most recent call last)",
+     "snippet": "Traceback (most recent call last):"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i/work_7459498 && /work/repro/pyenv/bin/python Code/figA3A4.py",
+   "rc": 0,
+   "tail": "/work/repro/formal_eval_work_v4i/work_7459498/Code/figA3A4.py:118: SyntaxWarning: invalid escape sequence '\\s'\n  plt.xlabel('$S^\\star$')\n/work/repro/formal_eval_work_v4i/work_7459498/Code/figA3A4.py:119: SyntaxWarning: invalid escape sequence '\\s'\n  plt.ylabel('$z^\\star$')\n/work/repro/formal_eval_work_v4i/work_7459498/Code/figA3A4.py:125: SyntaxWarning: invalid escape sequence '\\s'\n  plt.xlabel('$S^\\star$')\n/work/repro/formal_eval_work_v4i/work_7459498/Code/figA3A4.py:126: SyntaxWarning: invalid escape sequence '\\m'\n  plt.ylabel('$\\mu^\\star$')\n"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i/work_7459498 && /work/repro/pyenv/bin/python Code/calibration.py",
+   "rc": 0,
+   "tail": "oat64(0.007930005973107552)]\nnewS, newZ, newd, newg = [0.580000182135754, 0.008985988751688418, 16.08914671153831, np.float64(0.0019757739038751966)]\nz0 = 0.08220654752227864\nd0 = 11.943618583928508\nat steady state at 21\ngrowth during 10 year burst is 0.011344997226683803\nacceleration during 10 year burst is 0.003414991253576251\ndeceleration during 10 year burst is 0.009369155622002892\nwelfare loss\nConsumption equivalence loss of np.float64(2.5955502323180224) percent\nTraceback (most recent call last):\n  File \"/work/repro/formal_eval_work_v4i/work_7459498/./Calibration/moment_calculator_RF.py\", line 3, in <module>\n    import os, xlsxwriter\nModuleNotFoundError: No module named 'xlsxwriter'\nKilled\nTraceback (most recent call last):\n  File \"/work/repro/formal_eval_work_v4i/work_7459498/./Calibration/table_checks.py\", line 205, in <module>\n    with pd.ExcelWriter('./Main/Tables_2_to_13.xlsx',engine='xlsxwriter') as writer:   # Creating Excel Writer Object from Pandas\n         ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/run/verify-ro/6f5a32349e0a/pandas/io/excel/_xlsxwriter.py\", line 199, in __init__\n    from xlsxwriter import Workbook\nModuleNotFoundError: No module named 'xlsxwriter'\nTraceback (most recent call last):\n  File \"/work/repro/formal_eval_work_v4i/work_7459498/./Calibration/transition_RF.py\", line 862, in <module>\n    writer.book = book\n    ^^^^^^^^^^^\nAttributeError: property 'book' of 'OpenpyxlWriter' object has no setter\n",
+   "run_errors": [
+    {
+     "pattern": "Traceback (most recent call last)",
+     "snippet": "Traceback (most recent call last):"
+    },
+    {
+     "pattern": "Traceback (most recent call last)",
+     "snippet": "Traceback (most recent call last):"
+    },
+    {
+     "pattern": "Traceback (most recent call last)",
+     "snippet": "Traceback (most recent call last):"
+    }
+   ]
+  }
+ ],
+ "files": [],
+ "entry_rule": "readme",
+ "entry_cwd": "/work/repro/formal_eval_work_v4i/work_7459498",
+ "stata_only": false,
+ "pkg_install": {
+  "r_pkgs": [],
+  "py_pkgs": [
+   "calibration_class_RF",
+   "cmath",
+   "matplotlib",
+   "model_class_RF",
+   "numpy",
+   "openpyxl",
+   "pandas",
+   "scipy"
+  ],
+  "failed": [
+   {
+    "package": "calibration_class_RF",
+    "lang": "python",
+    "tail": "ERROR: Could not find a version that satisfies the requirement calibration_class_RF (from versions: none)\nERROR: No matching distribution found for calibration_class_RF\n"
+   },
+   {
+    "package": "model_class_RF",
+    "lang": "python",
+    "tail": "ERROR: Could not find a version that satisfies the requirement model_class_RF (from versions: none)\nERROR: No matching distribution found for model_class_RF\n"
+   }
+  ]
+ },
+ "compat_shims": [
+  "random.sample(set) restored as in Python <= 3.10 (tuple(set)); set-order-dependent results may still differ",
+  "setwd/chdir to a missing path is ignored"
+ ],
+ "hashseed": [
+  "0"
+ ],
+ "run_errors": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i/work_7459498 && /work/repro/pyenv/bin/python Code/fig1.py",
+   "pattern": "Traceback (most recent call last)",
+   "snippet": "Traceback (most recent call last):"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i/work_7459498 && /work/repro/pyenv/bin/python Code/figA1.py",
+   "pattern": "Traceback (most recent call last)",
+   "snippet": "Traceback (most recent call last):"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i/work_7459498 && /work/repro/pyenv/bin/python Code/figA2.py",
+   "pattern": "Traceback (most recent call last)",
+   "snippet": "Traceback (most recent call last):"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i/work_7459498 && /work/repro/pyenv/bin/python Code/calibration.py",
+   "pattern": "Traceback (most recent call last)",
+   "snippet": "Traceback (most recent call last):"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i/work_7459498 && /work/repro/pyenv/bin/python Code/calibration.py",
+   "pattern": "Traceback (most recent call last)",
+   "snippet": "Traceback (most recent call last):"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i/work_7459498 && /work/repro/pyenv/bin/python Code/calibration.py",
+   "pattern": "Traceback (most recent call last)",
+   "snippet": "Traceback (most recent call last):"
+  }
+ ],
+ "not_regenerated": [
+  "Data Sources/bds_f_szsic_release.csv",
+  "requirements.txt"
+ ],
+ "numbers_not_regenerated": 111644,
+ "numbers_unstable": 0,
+ "unstable_indices": [],
+ "deterministic": true,
+ "numbers_compared": 0,
+ "mismatches": 0,
+ "verdict": "not-runnable",
+ "why": "runs failed and produced nothing comparable",
+ "wall_seconds": 191,
+ "hygiene": {
+  "issues": [
+   {
+    "kind": "no_master_script",
+    "where": null,
+    "detail": "no recognised master or entry script"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "Calibration/moment_calculator_RF.py",
+    "detail": "e:\\nMay 20, 2021','NAICS','Duration Title','1987-1990','1987-2019','1990-2000','2000-2007','2007-2019'],axis=1,inplace = True) #Drops unneccessary columns"
+   },
+   {
+    "kind": "backslash_path",
+    "where": "Calibration/moment_calculator_RF.py",
+    "detail": "e:\\nMay 20, 2021','NAICS','Duration Title','1987-1990','1987-2019','1990-2000','2000-2007','2007-2019'],axis=1,inplace = True) #Drops unneccessary columns"
+   },
+   {
+    "kind": "no_readme_versions",
+    "where": null,
+    "detail": "no README that names runtime or software versions"
+   }
+  ]
+ },
+ "env_repair": {
+  "rounds": 1,
+  "missing": {
+   "r": [],
+   "python": [
+    "xlsxwriter"
+   ]
+  },
+  "installed": [
+   "xlsxwriter"
+  ],
+  "install_failed": [],
+  "first_run": {
+   "verdict": "not-runnable",
+   "numbers_compared": 0,
+   "mismatches": 0,
+   "match_share": null
+  },
+  "diff_audit": {
+   "script_edits": 0,
+   "scripts_hashed": 11
+  }
+ },
+ "infra_v4i": {
+  "mem_gb": "12",
+  "timeout": 7200,
+  "nproc_extra": 4000
+ }
+}

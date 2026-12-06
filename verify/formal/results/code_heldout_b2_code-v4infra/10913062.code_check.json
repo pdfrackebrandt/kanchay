@@ -1,0 +1,130 @@
+{
+ "sandbox": "bwrap: no network, no /work or /home, rlimits",
+ "languages": {
+  "Python": 2
+ },
+ "entry": "notebooks",
+ "readme_mentions_restricted_data": false,
+ "runs": [
+  {
+   "cmd": "nbconvert Competitive Equilibrium.ipynb",
+   "rc": 0,
+   "error_cells": 0,
+   "tail": "Starting kernel event loops.\n\u001b[0m\u001b[0m[NbConvertApp] Converting notebook /work/repro/formal_eval_work_v4i/work_10913062/Competitive Equilibrium.ipynb to notebook\n[NbConvertApp] Writing 1694359 bytes to /work/repro/formal_eval_work_v4i/work_10913062_executed/Competitive Equilibrium.ipynb\n"
+  },
+  {
+   "cmd": "nbconvert Welfare.ipynb",
+   "rc": 0,
+   "error_cells": 0,
+   "tail": "Starting kernel event loops.\n[NbConvertApp] Converting notebook /work/repro/formal_eval_work_v4i/work_10913062/Welfare.ipynb to notebook\n[NbConvertApp] Writing 980367 bytes to /work/repro/formal_eval_work_v4i/work_10913062_executed/Welfare.ipynb\n"
+  }
+ ],
+ "files": [
+  {
+   "file": "Competitive Equilibrium.ipynb (cell outputs)",
+   "n_orig": 23,
+   "n_rerun": 23,
+   "n_compared": 23,
+   "n_mismatch": 0,
+   "not_checked": 0,
+   "not_checked_why": {},
+   "cells": []
+  },
+  {
+   "file": "Welfare.ipynb (cell outputs)",
+   "n_orig": 0,
+   "n_rerun": 0,
+   "n_compared": 0,
+   "n_mismatch": 0,
+   "not_checked": 0,
+   "not_checked_why": {},
+   "cells": []
+  }
+ ],
+ "entry_rule": "notebooks",
+ "entry_cwd": "/work/repro/formal_eval_work_v4i/work_10913062",
+ "stata_only": false,
+ "pkg_install": {
+  "r_pkgs": [],
+  "py_pkgs": [],
+  "failed": []
+ },
+ "compat_shims": [
+  "random.sample(set) restored as in Python <= 3.10 (tuple(set)); set-order-dependent results may still differ",
+  "setwd/chdir to a missing path is ignored"
+ ],
+ "hashseed": [
+  "0"
+ ],
+ "not_regenerated": [],
+ "numbers_not_regenerated": 0,
+ "numbers_not_checked": 0,
+ "not_checked_why": {},
+ "numbers_unstable": 0,
+ "unstable_indices": [],
+ "deterministic": true,
+ "numbers_compared": 23,
+ "mismatches": 0,
+ "match_share": 1.0,
+ "verdict": "reproduced",
+ "wall_seconds": 1423,
+ "metamorphic": {
+  "status": "skipped",
+  "why": "first rerun exceeded VERIFY_META_MAX_SECONDS",
+  "tests": []
+ },
+ "tier": "reproduced",
+ "known_truth": {
+  "status": "skipped",
+  "why": "first rerun exceeded VERIFY_KT_MAX_SECONDS"
+ },
+ "hygiene": {
+  "issues": [
+   {
+    "kind": "absolute_path",
+    "where": "Competitive Equilibrium.ipynb",
+    "detail": "p://www.w3.org/2000/svg\\\" xmlns:xlink=\\\"http://www.w3.org/1999/xlink\\\" width=\\\"600\\\" height=\\\"400\\\" viewBox=\\\"0 0 2400 1600\\\">\\n\","
+   },
+   {
+    "kind": "absolute_path",
+    "where": "Welfare.ipynb",
+    "detail": "p://www.w3.org/2000/svg\\\" xmlns:xlink=\\\"http://www.w3.org/1999/xlink\\\" width=\\\"600\\\" height=\\\"400\\\" viewBox=\\\"0 0 2400 1600\\\">\\n\","
+   },
+   {
+    "kind": "no_lock_file",
+    "where": null,
+    "detail": "dependencies not declared (no renv.lock, requirements.txt, environment.yml, or Project.toml)"
+   },
+   {
+    "kind": "no_readme_versions",
+    "where": null,
+    "detail": "no README that names runtime or software versions"
+   }
+  ]
+ },
+ "env_repair": {
+  "rounds": 0,
+  "missing": {
+   "r": [],
+   "python": []
+  }
+ },
+ "infra_v4i": {
+  "mem_gb": "12",
+  "timeout": 7200,
+  "nproc_extra": 4000,
+  "julia_packages": [
+   "Distributed",
+   "Distributions",
+   "Expectations",
+   "Interpolations",
+   "LaTeXStrings",
+   "LinearAlgebra",
+   "NLsolve",
+   "Parameters",
+   "Plots",
+   "QuantEcon",
+   "Serialization"
+  ]
+ }
+}

@@ -1,0 +1,471 @@
+{
+ "sandbox": "bwrap: no network, no /work or /home, rlimits",
+ "languages": {
+  "R": 10
+ },
+ "entry": "R",
+ "readme_mentions_restricted_data": false,
+ "runs": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_22114729 && /work/repro/renv/bin/Rscript bid_dist_inf_30.R",
+   "rc": 0,
+   "tail": "[1] \"2026-11-22 11:50:23 GMT\"\n[1] \"No het:n=5,J=50,price=1: upper informative for tau in [0,0.977], lower for tau in [0.641,1]\"\n[1] \"No het:n=5,J=50,price=2: upper informative for tau in [0,0.882], lower for tau in [0.426,1]\"\n      n      J20       J50      J100\n[1,]  4  6.44170  6.346864  6.377763\n[2,]  7 14.72234 13.935423 13.610231\n[3,] 10 20.25746 19.180870 18.675126\n"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_22114729 && /work/repro/renv/bin/Rscript bid_dist_inf_barQ_ubarQ.R",
+   "rc": 0,
+   "tail": "[1] 0.8000125\nnull device \n          1 \nnull device \n          1 \nnull device \n          1 \n"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_22114729 && /work/repro/renv/bin/Rscript bid_dist_inf_ex.R",
+   "rc": 0,
+   "tail": "[1] \"2026-11-22 11:50:25 GMT\"\n\n  2   3   4   5   6   7   8   9  10  11 \n148 170 168 151 125 107  91  73  46  34 \nKS 1-sided critical value lambda/sqrt(n)=0.210429 vs. 1/J=0.0384615\nnull device \n          1 \nnull device \n          1 \n[1] \"Confidence bounds on optimal reserve price as premium over appraisal value, using Haile and Tamer (2003): [ 29.42, 100.20]\"\n[1]  32.45162 102.53338\n     NS    lower     upper\n[1,]  2 23.35133  31.50320\n[2,]  4 50.05411  70.53957\n[3,]  7 71.98266 105.36046\n[4,] 10 85.61177 128.54371\nTime difference of 7.606239 mins\n"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_22114729 && /work/repro/renv/bin/Rscript bid_dist_inf_sim_iid_BenefitVsRandom.R",
+   "rc": "timeout",
+   "tail": ""
+  }
+ ],
+ "files": [
+  {
+   "n_orig": 0,
+   "n_rerun": 51,
+   "n_compared": 0,
+   "n_mismatch": 51,
+   "count_equal": false,
+   "first_mismatches": [
+    [
+     0,
+     null,
+     10.0
+    ],
+    [
+     1,
+     null,
+     0.0619946
+    ],
+    [
+     2,
+     null,
+     90.0
+    ],
+    [
+     3,
+     null,
+     0.279425
+    ],
+    [
+     4,
+     null,
+     10.0
+    ],
+    [
+     5,
+     null,
+     90.0
+    ],
+    [
+     6,
+     null,
+     0.65858
+    ],
+    [
+     7,
+     null,
+     2003.0
+    ],
+    [
+     8,
+     null,
+     29.42
+    ],
+    [
+     9,
+     null,
+     100.2
+    ]
+   ],
+   "all_mismatches": [
+    [
+     0,
+     null,
+     10.0
+    ],
+    [
+     1,
+     null,
+     0.0619946
+    ],
+    [
+     2,
+     null,
+     90.0
+    ],
+    [
+     3,
+     null,
+     0.279425
+    ],
+    [
+     4,
+     null,
+     10.0
+    ],
+    [
+     5,
+     null,
+     90.0
+    ],
+    [
+     6,
+     null,
+     0.65858
+    ],
+    [
+     7,
+     null,
+     2003.0
+    ],
+    [
+     8,
+     null,
+     29.42
+    ],
+    [
+     9,
+     null,
+     100.2
+    ],
+    [
+     10,
+     null,
+     0.0
+    ],
+    [
+     11,
+     null,
+     10.0
+    ],
+    [
+     12,
+     null,
+     32.45
+    ],
+    [
+     13,
+     null,
+     102.53
+    ],
+    [
+     14,
+     null,
+     1.0
+    ],
+    [
+     15,
+     null,
+     2.0
+    ],
+    [
+     16,
+     null,
+     23.35133
+    ],
+    [
+     17,
+     null,
+     31.5032
+    ],
+    [
+     18,
+     null,
+     2.0
+    ],
+    [
+     19,
+     null,
+     4.0
+    ],
+    [
+     20,
+     null,
+     50.05411
+    ],
+    [
+     21,
+     null,
+     70.53957
+    ],
+    [
+     22,
+     null,
+     3.0
+    ],
+    [
+     23,
+     null,
+     7.0
+    ],
+    [
+     24,
+     null,
+     71.98266
+    ],
+    [
+     25,
+     null,
+     105.36046
+    ],
+    [
+     26,
+     null,
+     4.0
+    ],
+    [
+     27,
+     null,
+     10.0
+    ],
+    [
+     28,
+     null,
+     85.61177
+    ],
+    [
+     29,
+     null,
+     128.54371
+    ],
+    [
+     30,
+     null,
+     4.0
+    ],
+    [
+     31,
+     null,
+     2.0
+    ],
+    [
+     32,
+     null,
+     4.0
+    ],
+    [
+     33,
+     null,
+     7.0
+    ],
+    [
+     34,
+     null,
+     10.0
+    ],
+    [
+     35,
+     null,
+     95.0
+    ],
+    [
+     36,
+     null,
+     23.4
+    ],
+    [
+     37,
+     null,
+     31.5
+    ],
+    [
+     38,
+     null,
+     50.1
+    ],
+    [
+     39,
+     null,
+     70.5
+    ],
+    [
+     40,
+     null,
+     72.0
+    ],
+    [
+     41,
+     null,
+     105.4
+    ],
+    [
+     42,
+     null,
+     85.6
+    ],
+    [
+     43,
+     null,
+     128.5
+    ],
+    [
+     44,
+     null,
+     7.606257
+    ],
+    [
+     45,
+     null,
+     0.1251857
+    ],
+    [
+     46,
+     null,
+     5.765333
+    ],
+    [
+     47,
+     null,
+     0.179014
+    ],
+    [
+     48,
+     null,
+     0.1251857
+    ],
+    [
+     49,
+     null,
+     733.0
+    ],
+    [
+     50,
+     null,
+     27.75946
+    ]
+   ],
+   "file": "bid_dist_inf_ex.txt (new)",
+   "decimals_in_output": 29,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 29,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  }
+ ],
+ "entry_rule": "readme",
+ "entry_cwd": "/work/repro/formal_eval_work_v2/work_22114729",
+ "stata_only": false,
+ "pkg_install": {
+  "r_pkgs": [
+   "bayesm",
+   "doParallel",
+   "foreach"
+  ],
+  "py_pkgs": [],
+  "failed": []
+ },
+ "compat_shims": [
+  "setwd/chdir to a missing path is ignored"
+ ],
+ "hashseed": [
+  "0"
+ ],
+ "not_regenerated": [
+  "GK_dist_inf_2s_lookup.txt"
+ ],
+ "numbers_not_regenerated": 11172,
+ "numbers_unstable": 0,
+ "unstable_indices": [],
+ "deterministic": true,
+ "numbers_compared": 0,
+ "mismatches": 0,
+ "verdict": "not-runnable",
+ "why": "runs failed and produced nothing comparable",
+ "wall_seconds": 4059,
+ "hygiene": {
+  "issues": [
+   {
+    "kind": "no_master_script",
+    "where": null,
+    "detail": "no recognised master or entry script"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "quantile_inf.R",
+    "detail": "s://github.com/kaplandm/R/blob/main/quantile_inf_examples_qte.R"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "bid_dist_inf_sim_inid.R",
+    "detail": "s://kaplandm.github.io/"
+   },
+   {
+    "kind": "backslash_path",
+    "where": "bid_dist_inf_sim_inid.R",
+    "detail": "centering\\n\\\\begin{threeparttable}\\n\\\\begin{tabular}{S[table-format=%d.0,round-precision=0]S[table-format=%d.0,round-precision=0]S[table-format=%d.0,round-preci"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "bid_dist_inf_sim_iid.R",
+    "detail": "s://kaplandm.github.io/"
+   },
+   {
+    "kind": "backslash_path",
+    "where": "bid_dist_inf_sim_iid.R",
+    "detail": "bottomrule\\n\\\\end{tabular}\\n%%\\n\\\\begin{tablenotes}[para,flushleft]"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "bid_dist_inf_sim_iid_BenefitVsRandom.R",
+    "detail": "s://kaplandm.github.io/"
+   },
+   {
+    "kind": "backslash_path",
+    "where": "bid_dist_inf_sim_iid_BenefitVsRandom.R",
+    "detail": "bottomrule\\n\\\\end{tabular}\\n%%\\n\\\\begin{tablenotes}[para,flushleft]"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "bid_dist_inf_barQ_ubarQ.R",
+    "detail": "s://kaplandm.github.io/"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "GK_dist_inf.R",
+    "detail": "s://kaplandm.github.io/#distcomp"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "bid_dist_inf.R",
+    "detail": "s://kaplandm.github.io/"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "bid_dist_inf_ex.R",
+    "detail": "s://kaplandm.github.io/"
+   },
+   {
+    "kind": "backslash_path",
+    "where": "bid_dist_inf_ex.R",
+    "detail": "y:\\n')"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "bid_dist_inf_30.R",
+    "detail": "s://kaplandm.github.io/"
+   },
+   {
+    "kind": "no_lock_file",
+    "where": null,
+    "detail": "dependencies not declared (no renv.lock, requirements.txt, environment.yml, or Project.toml)"
+   },
+   {
+    "kind": "no_readme_versions",
+    "where": null,
+    "detail": "no README that names runtime or software versions"
+   }
+  ]
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "version": "code-v4infra3",
+ "id": 12811612,
+ "title": "Sparse network asymptotics for logistic regression under possible misspecification",
+ "paper_text": true,
+ "outcome": "failed",
+ "reason": "match share 0.5193 against shipped outputs",
+ "evidence": {
+  "code_check_verdict": "failed",
+  "numbers_compared_to_shipped": 181,
+  "mismatches": 87,
+  "runs": 2,
+  "failed_runs": 2,
+  "paper_decimals_found": 0,
+  "paper_decimals_of": 0,
+  "paper_match_min_p": null,
+  "matches_paper": false,
+  "paper_target": {
+   "paper_source": "manifest",
+   "targets": 0,
+   "found": 0,
+   "coverage": 0.0,
+   "chance_rate": 0.0,
+   "p_value": 1.0
+  },
+  "paper_target_pass": false
+ },
+ "seconds": 18
+}

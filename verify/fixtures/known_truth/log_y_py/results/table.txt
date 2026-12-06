@@ -1,0 +1,4 @@
+term estimate se
+Intercept 0.623048 0.027128
+x 0.261641 0.027935
+n 80

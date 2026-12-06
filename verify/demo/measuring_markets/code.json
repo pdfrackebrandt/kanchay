@@ -1,0 +1,251 @@
+{
+ "languages": {
+  "R": 20,
+  "Python": 1
+ },
+ "entry": "shell",
+ "readme_mentions_restricted_data": false,
+ "runs": [
+  {
+   "cmd": "cd '<work>/MS37335/1_tiktok_deactivation' && bash get_inputs.sh",
+   "rc": 0,
+   "tail": "\nAll input links were created!\n"
+  },
+  {
+   "cmd": "cd '<work>/MS37335/2_collective_time_limit' && bash get_inputs.sh",
+   "rc": 0,
+   "tail": "\nAll input links were created!\n"
+  },
+  {
+   "cmd": "cd '<work>/MS37335/3_polymarket_odds' && bash get_inputs.sh",
+   "rc": 0,
+   "tail": "\nAll input links were created!\n"
+  },
+  {
+   "cmd": "cd '<work>/MS37335/4_mechanism' && bash get_inputs.sh",
+   "rc": 0,
+   "tail": "\nAll input links were created!\n"
+  },
+  {
+   "cmd": "cd '<work>/MS37335' && SHELL=/bin/bash bash run_all.sh",
+   "rc": 0,
+   "tail": "input links were created!\n\nmake.sh started at 2026-11-04 16:33:55\n\nScript master.R in Rscript started at 2026-11-04 16:33:55\nScript master.R finished successfully at 2026-11-04 16:34:20\n\nmake.sh finished at 2026-11-04 16:34:20\nSetup check complete.\n\n\nMaking module \u001b[35m3_polymarket_odds\u001b[0m with shell /bin/bash\n\nAll input links were created!\n\nmake.sh started at 2026-11-04 16:34:20\n\nScript polymarket_figure.R in Rscript started at 2026-11-04 16:34:20\nScript polymarket_figure.R finished successfully at 2026-11-04 16:34:22\n\nmake.sh finished at 2026-11-04 16:34:22\nSetup check complete.\n\n\nMaking module \u001b[35m4_mechanism\u001b[0m with shell /bin/bash\n\nAll input links were created!\n\nmake.sh started at 2026-11-04 16:34:22\n\nScript scalars.R in Rscript started at 2026-11-04 16:34:22\nScript scalars.R finished successfully at 2026-11-04 16:34:24\n\nScript figures.R in Rscript started at 2026-11-04 16:34:24\nScript figures.R finished successfully at 2026-11-04 16:34:26\n\nmake.sh finished at 2026-11-04 16:34:26\nbasename: extra operand \u2018<work>/MS37335/1_tiktok_deactivation/output/tables/table_sample.tex\u2019\nTry 'basename --help' for more information.\nbasename: extra operand \u2018<work>/MS37335/2_collective_time_limit/output/unused/tables/communication_apps.tex\u2019\nTry 'basename --help' for more information.\nbasename: extra operand \u2018<work>/MS37335/4_mechanism/output/statistics/mechanism_scalars.tex\u2019\nTry 'basename --help' for more information.\n"
+  }
+ ],
+ "files": [
+  {
+   "n_orig": 94,
+   "n_rerun": 94,
+   "n_compared": 94,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "file": "1_tiktok_deactivation/output/statistics/scalar_statistics.tex",
+   "decimals_in_output": 60,
+   "decimals_found_in_paper": 53
+  },
+  {
+   "n_orig": 25,
+   "n_rerun": 25,
+   "n_compared": 25,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "file": "1_tiktok_deactivation/output/tables/table_a1.tex",
+   "decimals_in_output": 21,
+   "decimals_found_in_paper": 20
+  },
+  {
+   "n_orig": 34,
+   "n_rerun": 34,
+   "n_compared": 34,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "file": "1_tiktok_deactivation/output/tables/table_a2.tex",
+   "decimals_in_output": 28,
+   "decimals_found_in_paper": 28
+  },
+  {
+   "n_orig": 25,
+   "n_rerun": 25,
+   "n_compared": 25,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "file": "1_tiktok_deactivation/output/tables/table_a3.tex",
+   "decimals_in_output": 21,
+   "decimals_found_in_paper": 20
+  },
+  {
+   "n_orig": 17,
+   "n_rerun": 17,
+   "n_compared": 17,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "file": "1_tiktok_deactivation/output/tables/table_a4.tex",
+   "decimals_in_output": 14,
+   "decimals_found_in_paper": 14
+  },
+  {
+   "n_orig": 17,
+   "n_rerun": 17,
+   "n_compared": 17,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "file": "1_tiktok_deactivation/output/tables/table_a5.tex",
+   "decimals_in_output": 14,
+   "decimals_found_in_paper": 14
+  },
+  {
+   "n_orig": 17,
+   "n_rerun": 17,
+   "n_compared": 17,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "file": "1_tiktok_deactivation/output/tables/table_a6.tex",
+   "decimals_in_output": 14,
+   "decimals_found_in_paper": 13
+  },
+  {
+   "n_orig": 17,
+   "n_rerun": 17,
+   "n_compared": 17,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "file": "1_tiktok_deactivation/output/tables/table_a7.tex",
+   "decimals_in_output": 14,
+   "decimals_found_in_paper": 13
+  },
+  {
+   "n_orig": 47,
+   "n_rerun": 47,
+   "n_compared": 47,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "file": "1_tiktok_deactivation/output/tables/table_a8.tex",
+   "decimals_in_output": 36,
+   "decimals_found_in_paper": 36
+  },
+  {
+   "n_orig": 43,
+   "n_rerun": 43,
+   "n_compared": 43,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "file": "1_tiktok_deactivation/output/tables/table_sample.tex",
+   "decimals_in_output": 39,
+   "decimals_found_in_paper": 39
+  },
+  {
+   "n_orig": 78,
+   "n_rerun": 78,
+   "n_compared": 78,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "file": "2_collective_time_limit/output/nomo_scalars.tex",
+   "decimals_in_output": 38,
+   "decimals_found_in_paper": 31
+  },
+  {
+   "n_orig": 78,
+   "n_rerun": 78,
+   "n_compared": 78,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "file": "4_mechanism/output/statistics/mechanism_scalars.tex",
+   "decimals_in_output": 53,
+   "decimals_found_in_paper": 32
+  },
+  {
+   "n_orig": 0,
+   "n_rerun": 20,
+   "n_compared": 0,
+   "n_mismatch": 0,
+   "count_equal": false,
+   "first_mismatches": [],
+   "file": "2_collective_time_limit/output/unused/csv/all_apps_by_category.csv (new)",
+   "decimals_in_output": 0,
+   "decimals_found_in_paper": 0
+  },
+  {
+   "n_orig": 0,
+   "n_rerun": 6,
+   "n_compared": 0,
+   "n_mismatch": 0,
+   "count_equal": false,
+   "first_mismatches": [],
+   "file": "2_collective_time_limit/output/unused/csv/app_counts_by_category.csv (new)",
+   "decimals_in_output": 0,
+   "decimals_found_in_paper": 0
+  },
+  {
+   "n_orig": 0,
+   "n_rerun": 28,
+   "n_compared": 0,
+   "n_mismatch": 0,
+   "count_equal": false,
+   "first_mismatches": [],
+   "file": "2_collective_time_limit/output/unused/csv/first_differences.csv (new)",
+   "decimals_in_output": 28,
+   "decimals_found_in_paper": 0
+  },
+  {
+   "n_orig": 0,
+   "n_rerun": 50,
+   "n_compared": 0,
+   "n_mismatch": 0,
+   "count_equal": false,
+   "first_mismatches": [],
+   "file": "2_collective_time_limit/output/unused/tables/communication_apps.tex (new)",
+   "decimals_in_output": 32,
+   "decimals_found_in_paper": 23
+  },
+  {
+   "n_orig": 0,
+   "n_rerun": 18,
+   "n_compared": 0,
+   "n_mismatch": 0,
+   "count_equal": false,
+   "first_mismatches": [],
+   "file": "2_collective_time_limit/output/unused/tables/deactivated_apps.tex (new)",
+   "decimals_in_output": 8,
+   "decimals_found_in_paper": 1
+  },
+  {
+   "n_orig": 0,
+   "n_rerun": 50,
+   "n_compared": 0,
+   "n_mismatch": 0,
+   "count_equal": false,
+   "first_mismatches": [],
+   "file": "2_collective_time_limit/output/unused/tables/other_apps.tex (new)",
+   "decimals_in_output": 32,
+   "decimals_found_in_paper": 24
+  },
+  {
+   "n_orig": 0,
+   "n_rerun": 50,
+   "n_compared": 0,
+   "n_mismatch": 0,
+   "count_equal": false,
+   "first_mismatches": [],
+   "file": "2_collective_time_limit/output/unused/tables/social_apps.tex (new)",
+   "decimals_in_output": 32,
+   "decimals_found_in_paper": 19
+  }
+ ],
+ "numbers_compared": 492,
+ "mismatches": 0,
+ "match_share": 1.0,
+ "verdict": "reproduced",
+ "wall_seconds": 90
+}

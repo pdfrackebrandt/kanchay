@@ -1,0 +1,116 @@
+{
+ "sandbox": "bwrap: no network, no /work or /home, rlimits",
+ "languages": {
+  "R": 4
+ },
+ "entry": "R",
+ "readme_mentions_restricted_data": false,
+ "runs": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_22085713/Replication_Package/code && /work/repro/renv/bin/Rscript run_all.R",
+   "rc": 1,
+   "tail": "e: the figure hard-codes kUpper = 9.328247; the exact root is\n9.3282688. The difference (2e-5) affects only the position of one\naxis tick and the plot domain endpoint, and is not visible in print.\n    done in 0.0 seconds\n\n==> fig3_equil_types_fit.R \nConstants embedded in Sections/figs/equil_types.tex (Figure 3):\n\nFitted partial-run boundary (pgfplots expression in the figure:\n0.08746911157997792 +0.2070082077647637*x +0.0003410342068090368*exp(17.37540805898002*x)):\n  A = 0.08746911169326786\n  B = 0.207008205891738\n  C = 0.0003410342186908878\n  D = 17.37540797078277\n  residual standard error = 0.00173\n\n  TikZ: {0.08746911169326786 +0.207008205891738*x +0.0003410342186908878*exp(17.37540797078277*x)}\n\nAxis anchors:\n  phi_max (x-axis maximum; figure uses 0.3779329)          = 0.3779329\n  fitted curve reaches ymax 0.3 (figure domain end 0.34662) = 0.3466354\n  lambda_lower = rho/vL (y-axis minimum; figure uses 0.05/0.55) = 0.0909091\n\nNote: the fitted coefficients agree with those embedded in the figure to\nabout 8 significant digits; trailing digits depend on the optimizer's\nconvergence path (nlsLM tolerance ~1e-8) and may vary across platforms\nand package versions. The difference is far below visual resolution.\n    done in 0.0 seconds\n\n==> fig4_rhobar_welfare.R \nError in export_combined_rhobar_tikz(df, file.path(out_dir, \"rhobar_welfare_combined2.tex\")) : \n  tikzDevice is not installed.\nCalls: source ... withVisible -> eval -> eval -> export_combined_rhobar_tikz\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in export_combined_rhobar_tikz(df, file.path(out_dir, \"rhobar_welfare_combined2.tex\")) : "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  }
+ ],
+ "files": [
+  {
+   "n_orig": 26,
+   "n_rerun": 26,
+   "n_compared": 26,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "output/fig2_constants.txt",
+   "decimals_in_output": 15,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 13,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 24,
+   "n_rerun": 24,
+   "n_compared": 24,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "output/fig3_constants.txt",
+   "decimals_in_output": 21,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 18,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  }
+ ],
+ "entry_rule": "classic_R",
+ "entry_cwd": "/work/repro/formal_eval_work/work_22085713/Replication_Package/code",
+ "stata_only": false,
+ "pkg_install": {
+  "r_pkgs": [
+   "minpack.lm"
+  ],
+  "py_pkgs": [],
+  "failed": []
+ },
+ "compat_shims": [
+  "setwd/chdir to a missing path is ignored"
+ ],
+ "hashseed": [
+  "0"
+ ],
+ "run_errors": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_22085713/Replication_Package/code && /work/repro/renv/bin/Rscript run_all.R",
+   "pattern": "Error in",
+   "snippet": "Error in export_combined_rhobar_tikz(df, file.path(out_dir, \"rhobar_welfare_combined2.tex\")) : "
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_22085713/Replication_Package/code && /work/repro/renv/bin/Rscript run_all.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  }
+ ],
+ "not_regenerated": [
+  "output/rhobar_welfare_combined2.tex",
+  "reference/benchmark_equil.tex",
+  "reference/disruptionsubgame.tex",
+  "reference/equil_types.tex",
+  "reference/rhobar_welfare_combined2.tex"
+ ],
+ "numbers_not_regenerated": 3574,
+ "numbers_unstable": 0,
+ "unstable_indices": [],
+ "deterministic": true,
+ "numbers_compared": 50,
+ "mismatches": 0,
+ "match_share": 1.0,
+ "verdict": "partial",
+ "wall_seconds": 5,
+ "hygiene": {
+  "issues": [
+   {
+    "kind": "no_lock_file",
+    "where": null,
+    "detail": "dependencies not declared (no renv.lock, requirements.txt, environment.yml, or Project.toml)"
+   }
+  ]
+ }
+}

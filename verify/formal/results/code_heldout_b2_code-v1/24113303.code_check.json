@@ -1,0 +1,203 @@
+{
+ "sandbox": "bwrap: no network, no /work or /home, rlimits",
+ "languages": {
+  "Python": 53
+ },
+ "entry": "shell",
+ "readme_mentions_restricted_data": false,
+ "runs": [
+  {
+   "cmd": "cd '/work/repro/formal_eval_work/work_24113303' && SHELL=/bin/bash bash run_all.sh",
+   "rc": 127,
+   "tail": "\n=== 00:35:30  python -m unittest discover -s tests ===\nrun_all.sh: line 27: python: command not found\n"
+  }
+ ],
+ "files": [],
+ "entry_rule": "run_all.sh",
+ "entry_cwd": "/work/repro/formal_eval_work/work_24113303",
+ "stata_only": false,
+ "pkg_install": {
+  "r_pkgs": [],
+  "py_pkgs": [
+   "analytical_model",
+   "analytical_plots",
+   "estimating_hank_nn",
+   "estimation",
+   "hankmp_analysis",
+   "hankmp_model",
+   "hankmp_plots",
+   "hankquant_analysis",
+   "hankquant_model",
+   "hankquant_plots",
+   "hankzlb_analysis",
+   "hankzlb_model",
+   "hankzlb_plots",
+   "ipykernel",
+   "matplotlib",
+   "numba",
+   "numpy",
+   "pandas",
+   "pandas_datareader",
+   "rankzlb_model",
+   "rankzlb_ti_model",
+   "requests",
+   "resource",
+   "scipy",
+   "sequence-jacobian",
+   "sequence_jacobian",
+   "statsmodels",
+   "time_iteration",
+   "torch",
+   "torchvision",
+   "tqdm"
+  ],
+  "failed": [
+   {
+    "package": "analytical_model",
+    "lang": "python",
+    "tail": "ERROR: Could not find a version that satisfies the requirement analytical_model (from versions: none)\nERROR: No matching distribution found for analytical_model\n"
+   },
+   {
+    "package": "analytical_plots",
+    "lang": "python",
+    "tail": "ERROR: Could not find a version that satisfies the requirement analytical_plots (from versions: none)\nERROR: No matching distribution found for analytical_plots\n"
+   },
+   {
+    "package": "estimating_hank_nn",
+    "lang": "python",
+    "tail": "ERROR: Could not find a version that satisfies the requirement estimating_hank_nn (from versions: none)\nERROR: No matching distribution found for estimating_hank_nn\n"
+   },
+   {
+    "package": "estimation",
+    "lang": "python",
+    "tail": "ERROR: Could not find a version that satisfies the requirement estimation (from versions: none)\nERROR: No matching distribution found for estimation\n"
+   },
+   {
+    "package": "hankmp_analysis",
+    "lang": "python",
+    "tail": "ERROR: Could not find a version that satisfies the requirement hankmp_analysis (from versions: none)\nERROR: No matching distribution found for hankmp_analysis\n"
+   },
+   {
+    "package": "hankmp_model",
+    "lang": "python",
+    "tail": "ERROR: Could not find a version that satisfies the requirement hankmp_model (from versions: none)\nERROR: No matching distribution found for hankmp_model\n"
+   },
+   {
+    "package": "hankmp_plots",
+    "lang": "python",
+    "tail": "ERROR: Could not find a version that satisfies the requirement hankmp_plots (from versions: none)\nERROR: No matching distribution found for hankmp_plots\n"
+   },
+   {
+    "package": "hankquant_analysis",
+    "lang": "python",
+    "tail": "ERROR: Could not find a version that satisfies the requirement hankquant_analysis (from versions: none)\nERROR: No matching distribution found for hankquant_analysis\n"
+   },
+   {
+    "package": "hankquant_model",
+    "lang": "python",
+    "tail": "ERROR: Could not find a version that satisfies the requirement hankquant_model (from versions: none)\nERROR: No matching distribution found for hankquant_model\n"
+   },
+   {
+    "package": "hankquant_plots",
+    "lang": "python",
+    "tail": "ERROR: Could not find a version that satisfies the requirement hankquant_plots (from versions: none)\nERROR: No matching distribution found for hankquant_plots\n"
+   },
+   {
+    "package": "hankzlb_analysis",
+    "lang": "python",
+    "tail": "ERROR: Could not find a version that satisfies the requirement hankzlb_analysis (from versions: none)\nERROR: No matching distribution found for hankzlb_analysis\n"
+   },
+   {
+    "package": "hankzlb_model",
+    "lang": "python",
+    "tail": "ERROR: Could not find a version that satisfies the requirement hankzlb_model (from versions: none)\nERROR: No matching distribution found for hankzlb_model\n"
+   },
+   {
+    "package": "hankzlb_plots",
+    "lang": "python",
+    "tail": "ERROR: Could not find a version that satisfies the requirement hankzlb_plots (from versions: none)\nERROR: No matching distribution found for hankzlb_plots\n"
+   },
+   {
+    "package": "rankzlb_model",
+    "lang": "python",
+    "tail": "ERROR: Could not find a version that satisfies the requirement rankzlb_model (from versions: none)\nERROR: No matching distribution found for rankzlb_model\n"
+   },
+   {
+    "package": "rankzlb_ti_model",
+    "lang": "python",
+    "tail": "ERROR: Could not find a version that satisfies the requirement rankzlb_ti_model (from versions: none)\nERROR: No matching distribution found for rankzlb_ti_model\n"
+   },
+   {
+    "package": "time_iteration",
+    "lang": "python",
+    "tail": "ERROR: Could not find a version that satisfies the requirement time_iteration (from versions: none)\nERROR: No matching distribution found for time_iteration\n"
+   },
+   {
+    "package": "torchvision",
+    "lang": "python",
+    "tail": "ERROR: Could not install packages due to an OSError: [Errno 28] No space left on device\n\n"
+   }
+  ]
+ },
+ "compat_shims": [
+  "setwd/chdir to a missing path is ignored"
+ ],
+ "hashseed": [
+  "0"
+ ],
+ "not_regenerated": [
+  "analytical/outputs/pf/pf_points_all.csv",
+  "analytical/outputs/pf/pf_points_sigma.csv",
+  "analytical/outputs/pf/synthetic_data.csv",
+  "analytical/outputs/tables/parameters.csv",
+  "analytical/outputs/tables/parameters.tex",
+  "hankmp/outputs/baseline/results/dss_asset_distribution.csv",
+  "hankmp/outputs/baseline/results/dss_hh_policy.csv",
+  "hankmp/outputs/baseline/results/full_euler_errors.csv",
+  "hankmp/outputs/baseline/results/irf_mps.csv",
+  "hankmp/outputs/baseline/tables/TableHANKMP.csv",
+  "hankmp/outputs/baseline/tables/TableHANKMP.tex",
+  "hankmp/outputs/reference/ssj_asset_dist.csv",
+  "hankmp/outputs/reference/ssj_e_grid.csv",
+  "hankmp/outputs/reference/ssj_hh_policy_c.csv",
+  "hankmp/outputs/reference/ssj_hh_policy_n.csv",
+  "hankmp/outputs/reference/ssj_irf_linear_dev_0.0025.csv",
+  "hankmp/outputs/reference/ssj_irf_nonlinear_dev_0.0025.csv",
+  "hankmp/outputs/reference/ssj_steady_state.csv",
+  "hankquant/outputs/baseline/pf/synthetic_data.csv",
+  "hankquant/outputs/baseline/results/param_error_N100_hist.csv",
+  "hankquant/outputs/baseline/tables/TableHANKQUANT.csv",
+  "hankquant/outputs/baseline/tables/TableHANKQUANT.tex",
+  "hankquant/outputs/baseline/tables/posterior_summary.csv",
+  "hankquant/outputs/baseline/tables/posterior_summary.tex",
+  "hankzlb/outputs/baseline/results/moments_calibration.csv",
+  "hankzlb/outputs/baseline/results/volatility_zlb_frequency.csv",
+  "hankzlb/outputs/baseline/tables/TableHANKZLB.csv",
+  "hankzlb/outputs/baseline/tables/TableHANKZLB.tex",
+  "hankzlb/outputs/baseline/tables/moments_comparison.csv",
+  "hankzlb/outputs/baseline/tables/moments_comparison.tex",
+  "hankzlb/outputs/baseline/tables/posterior_summary.csv",
+  "hankzlb/outputs/baseline/tables/posterior_summary.tex",
+  "rankzlb/outputs/tables/TableRANK.csv",
+  "rankzlb/outputs/tables/TableRANK.tex",
+  "rankzlb_ti/outputs/reference/ti_posterior_phipi.csv",
+  "rankzlb_ti/outputs/reference/ti_posterior_phiy.csv",
+  "rankzlb_ti/outputs/reference/ti_posterior_rho_zeta.csv",
+  "rankzlb_ti/outputs/reference/ti_posterior_sigma_zeta.csv",
+  "rankzlb_ti/outputs/reference/ti_posterior_varphi.csv",
+  "requirements-data.txt",
+  "requirements.txt"
+ ],
+ "numbers_not_regenerated": 42217,
+ "numbers_unstable": 0,
+ "unstable_indices": [],
+ "deterministic": true,
+ "numbers_compared": 0,
+ "mismatches": 0,
+ "verdict": "not-runnable",
+ "why": "runs failed and produced nothing comparable",
+ "wall_seconds": 73,
+ "hygiene": {
+  "issues": []
+ }
+}

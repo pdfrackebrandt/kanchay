@@ -1,0 +1,209 @@
+{
+ "sandbox": "bwrap: no network, no /work or /home, rlimits",
+ "languages": {
+  "R": 2
+ },
+ "entry": "R",
+ "readme_mentions_restricted_data": false,
+ "runs": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i4_b4/work_18420142/3-replication-package_updated && /work/repro/renv/bin/Rscript Code/telementoring_comment_main.R",
+   "rc": 1,
+   "tail": "Error: package or namespace load failed for \u2018ggpubr\u2019 in loadNamespace(j <- i[[1L]], c(lib.loc, .libPaths()), versionCheck = vI[[j]]):\n namespace \u2018dplyr\u2019 1.1.4 is already loaded, but >= 1.2.0 is required\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error:",
+     "snippet": "Error: package or namespace load failed for \u2018ggpubr\u2019 in loadNamespace(j <- i[[1L]], c(lib.loc, .libPaths()), versionCheck = vI[[j]]):"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  }
+ ],
+ "files": [],
+ "entry_rule": "readme",
+ "entry_cwd": "/work/repro/formal_eval_work_v4i4_b4/work_18420142/3-replication-package_updated",
+ "stata_only": false,
+ "pkg_install": {
+  "r_pkgs": [
+   "data.table",
+   "dplyr",
+   "ggplot2",
+   "ggpubr",
+   "ggsci",
+   "haven",
+   "here",
+   "labelled",
+   "p",
+   "rstan",
+   "scales"
+  ],
+  "py_pkgs": [],
+  "failed": [
+   {
+    "package": "p",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018p\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "rstan",
+    "lang": "R",
+    "tail": "pace/jobs/rivendell_pkgcache/r\",  :\n  installation of package \u2018RcppParallel\u2019 had non-zero exit status\n2: In install.packages(\"rstan\", lib = \"/work/jobs/rivendell_pkgcache/r\",  :\n  installation of package \u2018StanHeaders\u2019 had non-zero exit status\n3: In install.packages(\"rstan\", lib = \"/work/jobs/rivendell_pkgcache/r\",  :\n  installation of package \u2018rstan\u2019 had non-zero exit status\n"
+   }
+  ]
+ },
+ "compat_shims": [
+  "setwd/chdir to a missing path is ignored"
+ ],
+ "hashseed": [
+  "0"
+ ],
+ "run_errors": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i4_b4/work_18420142/3-replication-package_updated && /work/repro/renv/bin/Rscript Code/telementoring_comment_main.R",
+   "pattern": "Error:",
+   "snippet": "Error: package or namespace load failed for \u2018ggpubr\u2019 in loadNamespace(j <- i[[1L]], c(lib.loc, .libPaths()), versionCheck = vI[[j]]):"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i4_b4/work_18420142/3-replication-package_updated && /work/repro/renv/bin/Rscript Code/telementoring_comment_main.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  }
+ ],
+ "not_regenerated": [],
+ "numbers_not_regenerated": 0,
+ "numbers_unstable": 0,
+ "unstable_indices": [],
+ "deterministic": true,
+ "numbers_compared": 0,
+ "mismatches": 0,
+ "verdict": "not-runnable",
+ "why": "runs failed and produced nothing comparable",
+ "wall_seconds": 34,
+ "hygiene": {
+  "issues": [
+   {
+    "kind": "no_master_script",
+    "where": null,
+    "detail": "no recognised master or entry script"
+   },
+   {
+    "kind": "backslash_path",
+    "where": "Code/sum score analysis replication code.R",
+    "detail": "minutes...\\n\\n\")"
+   },
+   {
+    "kind": "no_lock_file",
+    "where": null,
+    "detail": "dependencies not declared (no renv.lock, requirements.txt, environment.yml, or Project.toml)"
+   },
+   {
+    "kind": "no_readme_versions",
+    "where": null,
+    "detail": "no README that names runtime or software versions"
+   }
+  ]
+ },
+ "env_repair": {
+  "rounds": 0,
+  "missing": {
+   "r": [],
+   "python": []
+  }
+ },
+ "infra_v4i": {
+  "mem_gb": "12",
+  "timeout": 7200,
+  "nproc_extra": 4000
+ },
+ "paper_target": {
+  "paper_source": null,
+  "targets": 0
+ },
+ "infra_v4i2": {},
+ "infra_v4i3": {
+  "x5_cwd": {},
+  "x4_args": {},
+  "x1_substitutions": [],
+  "x1_tool_versions": {},
+  "x2": {
+   "trigger": "failed scripts: 1",
+   "pinned": "",
+   "r": {
+    "date": "2026-01-29",
+    "lib": "/work/repro/infra_v4i/x2/r/2026-01-29",
+    "repo": "https://packagemanager.posit.co/cran/2026-01-29",
+    "tail": "available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n2: In install.packages(c(\"data.table\", \"dplyr\", \"ggplot2\", \"ggpubr\",  :\n  installation of 8 packages failed:\n  \u2018nloptr\u2019, \u2018haven\u2019, \u2018labelled\u2019, \u2018lme4\u2019, \u2018pbkrtest\u2019, \u2018car\u2019, \u2018rstatix\u2019, \u2018ggpubr\u2019\n",
+    "installed": [
+     "BH",
+     "Deriv",
+     "Matrix",
+     "MatrixModels",
+     "QuickJSR",
+     "RcppArmadillo",
+     "RcppEigen",
+     "RcppParallel",
+     "SparseM",
+     "StanHeaders",
+     "TTR",
+     "abind",
+     "boot",
+     "carData",
+     "corrplot",
+     "cowplot",
+     "data.table",
+     "desc",
+     "distributional",
+     "doBy",
+     "dplyr",
+     "forecast",
+     "fracdiff",
+     "ggplot2",
+     "ggrepel",
+     "ggsci",
+     "ggsignif",
+     "gridExtra",
+     "here",
+     "inline",
+     "loo",
+     "matrixStats",
+     "mgcv",
+     "microbenchmark",
+     "minqa",
+     "nnet",
+     "pkgbuild",
+     "polynom",
+     "posterior",
+     "quadprog",
+     "quantmod",
+     "quantreg",
+     "reformulas",
+     "rprojroot",
+     "rstan",
+     "scales",
+     "survival",
+     "tensorA",
+     "timeDate",
+     "tseries",
+     "urca",
+     "xts"
+    ],
+    "missing": [
+     "p",
+     "labelled",
+     "haven",
+     "ggpubr"
+    ]
+   },
+   "date": "2026-01-29",
+   "applied": true,
+   "default_verdict": "not-runnable"
+  }
+ },
+ "infra_v4i4": {
+  "y1_y4_events": [],
+  "y3_rdata_files_compared": []
+ }
+}

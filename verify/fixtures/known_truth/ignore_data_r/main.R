@@ -1,0 +1,8 @@
+df <- read.csv("data/data.csv")
+invisible(nrow(df))
+dir.create("results", showWarnings=FALSE)
+con <- file("results/table.txt", "w")
+writeLines("estimate 0.500000", con)
+writeLines("se 0.100000", con)
+writeLines("n 80", con)
+close(con)

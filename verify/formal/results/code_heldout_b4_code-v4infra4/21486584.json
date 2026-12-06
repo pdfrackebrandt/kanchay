@@ -1,0 +1,29 @@
+{
+ "version": "code-v4infra4",
+ "id": 21486584,
+ "title": "Intergroup Contact, Empathy Education, and Refugee-Native Integration in Lebanon.",
+ "paper_text": false,
+ "outcome": "partial",
+ "reason": "match share 0.9741",
+ "evidence": {
+  "code_check_verdict": "partial",
+  "numbers_compared_to_shipped": 7181,
+  "mismatches": 186,
+  "runs": 3,
+  "failed_runs": 0,
+  "paper_decimals_found": 0,
+  "paper_decimals_of": 6431,
+  "paper_match_min_p": 1.0,
+  "matches_paper": false,
+  "paper_target": {
+   "paper_source": null,
+   "targets": 0,
+   "found": null,
+   "coverage": null,
+   "chance_rate": null,
+   "p_value": null
+  },
+  "paper_target_pass": false
+ },
+ "seconds": 772
+}

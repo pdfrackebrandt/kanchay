@@ -1,0 +1,769 @@
+{
+ "sandbox": "bwrap: no network, no /work or /home, rlimits",
+ "languages": {
+  "Python": 47
+ },
+ "entry": "notebooks",
+ "readme_mentions_restricted_data": true,
+ "runs": [
+  {
+   "cmd": "nbconvert figure_replication/Sec_4_5_Fernandes_Phelan/2D_run_simulation.ipynb",
+   "rc": 0,
+   "error_cells": 2,
+   "tail": "[NbConvertApp] Converting notebook /work/repro/formal_eval_work_infra/work_20442708/gp_dp-main/figure_replication/Sec_4_5_Fernandes_Phelan/2D_run_simulation.ipynb to notebook\n[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.\n[NbConvertApp] Writing 19213 bytes to /work/repro/formal_eval_work_infra/work_20442708_executed/figure_replication/Sec_4_5_Fernandes_Phelan/2D_run_simulation.ipynb\n",
+   "errors": [
+    "NameError: name 'm' is not defined",
+    "RuntimeError: cannot load MPI library\n/work/repro/pyenv/lib/libmpi.so: cannot open shared object file: No such file or directory\n/work/repro/pyenv/lib/libmpi.so.12:"
+   ]
+  },
+  {
+   "cmd": "nbconvert figure_replication/Sec_4_5_Fernandes_Phelan/Plots_Table_2D_fernandes_phelan.ipynb",
+   "rc": 0,
+   "error_cells": 7,
+   "tail": "[NbConvertApp] Converting notebook /work/repro/formal_eval_work_infra/work_20442708/gp_dp-main/figure_replication/Sec_4_5_Fernandes_Phelan/Plots_Table_2D_fernandes_phelan.ipynb to notebook\n[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.\n[NbConvertApp] Writing 39945 bytes to /work/repro/formal_eval_work_infra/work_20442708_executed/figure_replication/Sec_4_5_Fernandes_Phelan/Plots_Table_2D_fernandes_phelan.ipynb\n",
+   "errors": [
+    "Exception: Could not deserialize ATN with version 3 (expected 4).",
+    "NameError: name 'checkpoint_file' is not defined",
+    "NameError: name 'last_stored_checkpoint' is not defined",
+    "NameError: name 'm' is not defined",
+    "NameError: name 'n_types' is not defined"
+   ]
+  },
+  {
+   "cmd": "nbconvert figure_replication/Sec_4_5_Fernandes_Phelan/Table_10D_fernandes_phelan.ipynb",
+   "rc": 0,
+   "error_cells": 6,
+   "tail": "[NbConvertApp] Converting notebook /work/repro/formal_eval_work_infra/work_20442708/gp_dp-main/figure_replication/Sec_4_5_Fernandes_Phelan/Table_10D_fernandes_phelan.ipynb to notebook\n[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.\n[NbConvertApp] Writing 31418 bytes to /work/repro/formal_eval_work_infra/work_20442708_executed/figure_replication/Sec_4_5_Fernandes_Phelan/Table_10D_fernandes_phelan.ipynb\n",
+   "errors": [
+    "NameError: name 'm' is not defined",
+    "NameError: name 'n_pts' is not defined",
+    "NameError: name 'n_types' is not defined",
+    "RuntimeError: cannot load MPI library\n/work/repro/pyenv/lib/libmpi.so: cannot open shared object file: No such file or directory\n/work/repro/pyenv/lib/libmpi.so.12:"
+   ]
+  },
+  {
+   "cmd": "nbconvert figure_replication/Sec_5_overreporting/2D_simulation_and_error.ipynb",
+   "rc": 0,
+   "error_cells": 3,
+   "tail": "[NbConvertApp] Converting notebook /work/repro/formal_eval_work_infra/work_20442708/gp_dp-main/figure_replication/Sec_5_overreporting/2D_simulation_and_error.ipynb to notebook\n[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.\n[NbConvertApp] Writing 22877 bytes to /work/repro/formal_eval_work_infra/work_20442708_executed/figure_replication/Sec_5_overreporting/2D_simulation_and_error.ipynb\n",
+   "errors": [
+    "NameError: name 'm' is not defined",
+    "NameError: name 'm_prev' is not defined",
+    "RuntimeError: cannot load MPI library\n/work/repro/pyenv/lib/libmpi.so: cannot open shared object file: No such file or directory\n/work/repro/pyenv/lib/libmpi.so.12:"
+   ]
+  },
+  {
+   "cmd": "nbconvert figure_replication/Sec_5_overreporting/4D_simulation_and_error.ipynb",
+   "rc": 0,
+   "error_cells": 3,
+   "tail": "[NbConvertApp] Converting notebook /work/repro/formal_eval_work_infra/work_20442708/gp_dp-main/figure_replication/Sec_5_overreporting/4D_simulation_and_error.ipynb to notebook\n[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.\n[NbConvertApp] Writing 22877 bytes to /work/repro/formal_eval_work_infra/work_20442708_executed/figure_replication/Sec_5_overreporting/4D_simulation_and_error.ipynb\n",
+   "errors": [
+    "NameError: name 'm' is not defined",
+    "NameError: name 'm_prev' is not defined",
+    "RuntimeError: cannot load MPI library\n/work/repro/pyenv/lib/libmpi.so: cannot open shared object file: No such file or directory\n/work/repro/pyenv/lib/libmpi.so.12:"
+   ]
+  },
+  {
+   "cmd": "nbconvert figure_replication/Sec_5_overreporting/Plot_Table_2D_overreporting.ipynb",
+   "rc": 0,
+   "error_cells": 7,
+   "tail": "[NbConvertApp] Converting notebook /work/repro/formal_eval_work_infra/work_20442708/gp_dp-main/figure_replication/Sec_5_overreporting/Plot_Table_2D_overreporting.ipynb to notebook\n[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.\n[NbConvertApp] Writing 63267 bytes to /work/repro/formal_eval_work_infra/work_20442708_executed/figure_replication/Sec_5_overreporting/Plot_Table_2D_overreporting.ipynb\n",
+   "errors": [
+    "NameError: name 'm' is not defined",
+    "NameError: name 'm_or' is not defined",
+    "NameError: name 'run_in_time' is not defined",
+    "RuntimeError: cannot load MPI library\n/work/repro/pyenv/lib/libmpi.so: cannot open shared object file: No such file or directory\n/work/repro/pyenv/lib/libmpi.so.12:"
+   ]
+  },
+  {
+   "cmd": "nbconvert figure_replication/Sec_5_overreporting/Plot_Table_4D_overreporting.ipynb",
+   "rc": 0,
+   "error_cells": 13,
+   "tail": "[NbConvertApp] Converting notebook /work/repro/formal_eval_work_infra/work_20442708/gp_dp-main/figure_replication/Sec_5_overreporting/Plot_Table_4D_overreporting.ipynb to notebook\n[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.\n[NbConvertApp] Writing 51842 bytes to /work/repro/formal_eval_work_infra/work_20442708_executed/figure_replication/Sec_5_overreporting/Plot_Table_4D_overreporting.ipynb\n",
+   "errors": [
+    "Exception: Could not deserialize ATN with version 3 (expected 4).",
+    "NameError: name 'm_4d' is not defined",
+    "NameError: name 'm_4d_or' is not defined",
+    "NameError: name 'n_pts' is not defined",
+    "NameError: name 'n_types' is not defined",
+    "NameError: name 'np' is not defined",
+    "NameError: name 'os' is not defined",
+    "NameError: name 'plt' is not defined"
+   ]
+  }
+ ],
+ "files": [
+  {
+   "n_orig": 0,
+   "n_rerun": 28,
+   "n_compared": 0,
+   "n_mismatch": 28,
+   "count_equal": false,
+   "first_mismatches": [
+    [
+     0,
+     null,
+     2.0
+    ],
+    [
+     1,
+     null,
+     1.2
+    ],
+    [
+     2,
+     null,
+     10.0
+    ],
+    [
+     3,
+     null,
+     -6.0
+    ],
+    [
+     4,
+     null,
+     4.1
+    ],
+    [
+     5,
+     null,
+     10.0
+    ],
+    [
+     6,
+     null,
+     -6.0
+    ],
+    [
+     7,
+     null,
+     3.0
+    ],
+    [
+     8,
+     null,
+     5.3
+    ],
+    [
+     9,
+     null,
+     10.0
+    ]
+   ],
+   "all_mismatches": [
+    [
+     0,
+     null,
+     2.0
+    ],
+    [
+     1,
+     null,
+     1.2
+    ],
+    [
+     2,
+     null,
+     10.0
+    ],
+    [
+     3,
+     null,
+     -6.0
+    ],
+    [
+     4,
+     null,
+     4.1
+    ],
+    [
+     5,
+     null,
+     10.0
+    ],
+    [
+     6,
+     null,
+     -6.0
+    ],
+    [
+     7,
+     null,
+     3.0
+    ],
+    [
+     8,
+     null,
+     5.3
+    ],
+    [
+     9,
+     null,
+     10.0
+    ],
+    [
+     10,
+     null,
+     -6.0
+    ],
+    [
+     11,
+     null,
+     1.1
+    ],
+    [
+     12,
+     null,
+     10.0
+    ],
+    [
+     13,
+     null,
+     -5.0
+    ],
+    [
+     14,
+     null,
+     2.0
+    ],
+    [
+     15,
+     null,
+     1.6
+    ],
+    [
+     16,
+     null,
+     10.0
+    ],
+    [
+     17,
+     null,
+     -6.0
+    ],
+    [
+     18,
+     null,
+     8.7
+    ],
+    [
+     19,
+     null,
+     10.0
+    ],
+    [
+     20,
+     null,
+     -6.0
+    ],
+    [
+     21,
+     null,
+     3.0
+    ],
+    [
+     22,
+     null,
+     4.4
+    ],
+    [
+     23,
+     null,
+     10.0
+    ],
+    [
+     24,
+     null,
+     -6.0
+    ],
+    [
+     25,
+     null,
+     3.7
+    ],
+    [
+     26,
+     null,
+     10.0
+    ],
+    [
+     27,
+     null,
+     -5.0
+    ]
+   ],
+   "file": "figure_replication/Sec_5_overreporting/Table_7_error_table.tex (new)",
+   "decimals_in_output": 8,
+   "decimals_found_in_paper": 2,
+   "paper_match": {
+    "found": 0,
+    "of": 0,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "file": "figure_replication/Sec_4_5_Fernandes_Phelan/2D_run_simulation.ipynb (cell outputs)",
+   "n_orig": 0,
+   "n_rerun": 0,
+   "n_compared": 0,
+   "n_mismatch": 0,
+   "not_checked": 0,
+   "not_checked_why": {},
+   "cells": []
+  },
+  {
+   "file": "figure_replication/Sec_4_5_Fernandes_Phelan/Plots_Table_2D_fernandes_phelan.ipynb (cell outputs)",
+   "n_orig": 0,
+   "n_rerun": 0,
+   "n_compared": 0,
+   "n_mismatch": 0,
+   "not_checked": 0,
+   "not_checked_why": {},
+   "cells": []
+  },
+  {
+   "file": "figure_replication/Sec_4_5_Fernandes_Phelan/Table_10D_fernandes_phelan.ipynb (cell outputs)",
+   "n_orig": 0,
+   "n_rerun": 0,
+   "n_compared": 0,
+   "n_mismatch": 1,
+   "not_checked": 0,
+   "not_checked_why": {},
+   "cells": [
+    {
+     "cell": 6,
+     "compared": 0,
+     "mismatch": 1,
+     "first": [
+      [
+       0,
+       null,
+       0.0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "file": "figure_replication/Sec_5_overreporting/2D_simulation_and_error.ipynb (cell outputs)",
+   "n_orig": 0,
+   "n_rerun": 0,
+   "n_compared": 0,
+   "n_mismatch": 0,
+   "not_checked": 0,
+   "not_checked_why": {},
+   "cells": []
+  },
+  {
+   "file": "figure_replication/Sec_5_overreporting/4D_simulation_and_error.ipynb (cell outputs)",
+   "n_orig": 0,
+   "n_rerun": 0,
+   "n_compared": 0,
+   "n_mismatch": 0,
+   "not_checked": 0,
+   "not_checked_why": {},
+   "cells": []
+  },
+  {
+   "file": "figure_replication/Sec_5_overreporting/Plot_Table_2D_overreporting.ipynb (cell outputs)",
+   "n_orig": 0,
+   "n_rerun": 0,
+   "n_compared": 0,
+   "n_mismatch": 58,
+   "not_checked": 0,
+   "not_checked_why": {},
+   "cells": [
+    {
+     "cell": 6,
+     "compared": 0,
+     "mismatch": 1,
+     "first": [
+      [
+       0,
+       null,
+       0.0
+      ]
+     ]
+    },
+    {
+     "cell": 8,
+     "compared": 0,
+     "mismatch": 1,
+     "first": [
+      [
+       0,
+       null,
+       0.0
+      ]
+     ]
+    },
+    {
+     "cell": 9,
+     "compared": 0,
+     "mismatch": 56,
+     "first": [
+      [
+       0,
+       null,
+       2.0
+      ],
+      [
+       1,
+       null,
+       1.2
+      ],
+      [
+       2,
+       null,
+       10.0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "file": "figure_replication/Sec_5_overreporting/Plot_Table_4D_overreporting.ipynb (cell outputs)",
+   "n_orig": 0,
+   "n_rerun": 0,
+   "n_compared": 0,
+   "n_mismatch": 2,
+   "not_checked": 0,
+   "not_checked_why": {},
+   "cells": [
+    {
+     "cell": 10,
+     "compared": 0,
+     "mismatch": 1,
+     "first": [
+      [
+       0,
+       null,
+       0.0
+      ]
+     ]
+    },
+    {
+     "cell": 13,
+     "compared": 0,
+     "mismatch": 1,
+     "first": [
+      [
+       0,
+       null,
+       0.0
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "entry_rule": "notebooks",
+ "entry_cwd": "/work/repro/formal_eval_work_infra/work_20442708/gp_dp-main",
+ "stata_only": false,
+ "pkg_install": {
+  "r_pkgs": [],
+  "py_pkgs": [
+   "DPGPModel",
+   "DPGPScipyModel",
+   "Jinja2",
+   "MarkupSafe",
+   "PyYAML",
+   "Pygments",
+   "Send2Trash",
+   "Tasmanian",
+   "Utils",
+   "antlr4-python3-runtime",
+   "anyio",
+   "argon2-cffi",
+   "argon2-cffi-bindings",
+   "arrow",
+   "asttokens",
+   "astunparse",
+   "async-lru",
+   "attrs",
+   "babel",
+   "beautifulsoup4",
+   "bleach",
+   "certifi",
+   "cffi",
+   "charset-normalizer",
+   "comm",
+   "contourpy",
+   "cycler",
+   "cyipopt",
+   "debugpy",
+   "decorator",
+   "defusedxml",
+   "exceptiongroup",
+   "executing",
+   "expecttest",
+   "fastjsonschema",
+   "filelock",
+   "fonttools",
+   "fqdn",
+   "fsspec",
+   "gpytorch",
+   "h11",
+   "httpcore",
+   "httpx",
+   "hydra",
+   "hydra-core",
+   "hypothesis",
+   "idna",
+   "importlib_metadata",
+   "importlib_resources",
+   "ipykernel",
+   "ipython",
+   "ipywidgets",
+   "isoduration",
+   "jaxtyping",
+   "jedi",
+   "joblib",
+   "json5",
+   "jsonpointer",
+   "jsonschema",
+   "jsonschema-specifications",
+   "jupyter",
+   "jupyter-console",
+   "jupyter-events",
+   "jupyter-lsp",
+   "jupyter_client",
+   "jupyter_core",
+   "jupyter_server",
+   "jupyter_server_terminals",
+   "jupyterlab",
+   "jupyterlab_pygments",
+   "jupyterlab_server",
+   "jupyterlab_widgets",
+   "kiwisolver",
+   "lark",
+   "linear-operator",
+   "lintrunner",
+   "matplotlib",
+   "matplotlib-inline",
+   "mistune",
+   "mpi4py",
+   "mpi_dist",
+   "mpmath",
+   "nbclient",
+   "nbconvert",
+   "nbformat",
+   "nest-asyncio",
+   "networkx",
+   "ninja",
+   "notebook",
+   "notebook_shim",
+   "numpy",
+   "nvidia-cublas-cu12",
+   "nvidia-cuda-cupti-cu12",
+   "nvidia-cuda-nvrtc-cu12",
+   "nvidia-cuda-runtime-cu12",
+   "nvidia-cudnn-cu12",
+   "nvidia-cufft-cu12",
+   "nvidia-curand-cu12",
+   "nvidia-cusolver-cu12",
+   "nvidia-cusparse-cu12",
+   "nvidia-nccl-cu12",
+   "nvidia-nvjitlink-cu12",
+   "nvidia-nvtx-cu12",
+   "omegaconf",
+   "optree",
+   "overrides",
+   "packaging",
+   "pandocfilters",
+   "parso",
+   "pexpect",
+   "pillow",
+   "platformdirs",
+   "prometheus_client",
+   "prompt_toolkit",
+   "psutil",
+   "ptyprocess",
+   "pure_eval",
+   "pycparser",
+   "pyparsing",
+   "python-dateutil",
+   "python-json-logger",
+   "pyzmq",
+   "referencing",
+   "requests",
+   "rfc3339-validator",
+   "rfc3986-validator",
+   "rfc3987-syntax",
+   "rpds-py",
+   "scikit-learn",
+   "scipy",
+   "six",
+   "sklearn",
+   "sortedcontainers",
+   "soupsieve",
+   "stack-data",
+   "sympy",
+   "terminado",
+   "threadpoolctl",
+   "tinycss2",
+   "tomli",
+   "torch",
+   "tornado",
+   "tracemalloc",
+   "traitlets",
+   "triton",
+   "typeguard",
+   "types-dataclasses",
+   "typing_extensions",
+   "tzdata",
+   "uri-template",
+   "urllib3",
+   "wcwidth",
+   "webcolors",
+   "webencodings",
+   "websocket-client",
+   "widgetsnbextension",
+   "zipp"
+  ],
+  "failed": [
+   {
+    "package": "DPGPModel",
+    "lang": "python",
+    "tail": "ERROR: Could not find a version that satisfies the requirement DPGPModel (from versions: none)\nERROR: No matching distribution found for DPGPModel\n"
+   },
+   {
+    "package": "DPGPScipyModel",
+    "lang": "python",
+    "tail": "ERROR: Could not find a version that satisfies the requirement DPGPScipyModel (from versions: none)\nERROR: No matching distribution found for DPGPScipyModel\n"
+   },
+   {
+    "package": "Tasmanian",
+    "lang": "python",
+    "tail": "docs.io/en/latest/generators.html#linux\n      \n                      ********************************************************************************\n      [end of output]\n  \n  note: This error originates from a subprocess, and is likely not a problem with pip.\n  ERROR: Failed building wheel for Tasmanian\nERROR: Failed to build installable wheels for some pyproject.toml based projects (Tasmanian)\n"
+   },
+   {
+    "package": "cyipopt",
+    "lang": "python",
+    "tail": "undError: [Errno 2] No such file or directory: 'pkg-config'\n      [end of output]\n  \n  note: This error originates from a subprocess, and is likely not a problem with pip.\nerror: subprocess-exited-with-error\n\n\u00d7 Getting requirements to build wheel did not run successfully.\n\u2502 exit code: 1\n\u2570\u2500> See above for output.\n\nnote: This error originates from a subprocess, and is likely not a problem with pip.\n"
+   },
+   {
+    "package": "mpi_dist",
+    "lang": "python",
+    "tail": "ERROR: Could not find a version that satisfies the requirement mpi_dist (from versions: none)\nERROR: No matching distribution found for mpi_dist\n"
+   }
+  ]
+ },
+ "compat_shims": [
+  "random.sample(set) restored as in Python <= 3.10 (tuple(set)); set-order-dependent results may still differ",
+  "setwd/chdir to a missing path is ignored"
+ ],
+ "hashseed": [
+  "0"
+ ],
+ "not_regenerated": [
+  "dptorch/post_processing_commands.txt",
+  "figure_replication/figure_and_table_paper/Table_2_error_table.tex",
+  "figure_replication/figure_and_table_paper/Table_4_error_table_10D.tex",
+  "figure_replication/figure_and_table_paper/Table_5_max_value_table_10D.tex",
+  "figure_replication/figure_and_table_paper/Table_7_error_table.tex",
+  "figure_replication/figure_and_table_paper/Table_8_error_table.tex",
+  "reproducibility/REPRODUCIBILITY.md",
+  "reproducibility/SUMMARY.md",
+  "reproducibility/binary_reference.md",
+  "reproducibility/dependencies.md",
+  "requirements.txt"
+ ],
+ "numbers_not_regenerated": 6437,
+ "numbers_not_checked": 0,
+ "not_checked_why": {},
+ "numbers_unstable": 0,
+ "unstable_indices": [],
+ "deterministic": true,
+ "numbers_compared": 0,
+ "mismatches": 61,
+ "verdict": "not-runnable",
+ "why": "runs failed and produced nothing comparable",
+ "wall_seconds": 269,
+ "hygiene": {
+  "issues": [
+   {
+    "kind": "absolute_path",
+    "where": "figure_replication/Sec_5_overreporting/Plot_Table_2D_overreporting.ipynb",
+    "detail": "y:\\n\","
+   },
+   {
+    "kind": "backslash_path",
+    "where": "figure_replication/Sec_5_overreporting/Plot_Table_2D_overreporting.ipynb",
+    "detail": "y:\\n\","
+   },
+   {
+    "kind": "absolute_path",
+    "where": "figure_replication/Sec_5_overreporting/Plot_Table_4D_overreporting.ipynb",
+    "detail": "y:\\n\","
+   },
+   {
+    "kind": "backslash_path",
+    "where": "figure_replication/Sec_5_overreporting/Plot_Table_4D_overreporting.ipynb",
+    "detail": "y:\\n\","
+   },
+   {
+    "kind": "absolute_path",
+    "where": "figure_replication/Sec_5_overreporting/4D_simulation_and_error.ipynb",
+    "detail": "y:\\n\","
+   },
+   {
+    "kind": "backslash_path",
+    "where": "figure_replication/Sec_5_overreporting/4D_simulation_and_error.ipynb",
+    "detail": "y:\\n\","
+   },
+   {
+    "kind": "absolute_path",
+    "where": "figure_replication/Sec_5_overreporting/2D_simulation_and_error.ipynb",
+    "detail": "y:\\n\","
+   },
+   {
+    "kind": "backslash_path",
+    "where": "figure_replication/Sec_5_overreporting/2D_simulation_and_error.ipynb",
+    "detail": "y:\\n\","
+   },
+   {
+    "kind": "absolute_path",
+    "where": "figure_replication/Sec_4_5_Fernandes_Phelan/Table_10D_fernandes_phelan.ipynb",
+    "detail": "y:\\n\","
+   },
+   {
+    "kind": "backslash_path",
+    "where": "figure_replication/Sec_4_5_Fernandes_Phelan/Table_10D_fernandes_phelan.ipynb",
+    "detail": "y:\\n\","
+   },
+   {
+    "kind": "absolute_path",
+    "where": "figure_replication/Sec_4_5_Fernandes_Phelan/2D_run_simulation.ipynb",
+    "detail": "y:\\n\","
+   },
+   {
+    "kind": "backslash_path",
+    "where": "figure_replication/Sec_4_5_Fernandes_Phelan/2D_run_simulation.ipynb",
+    "detail": "y:\\n\","
+   },
+   {
+    "kind": "absolute_path",
+    "where": "figure_replication/Sec_4_5_Fernandes_Phelan/Plots_Table_2D_fernandes_phelan.ipynb",
+    "detail": "y:\\n\","
+   },
+   {
+    "kind": "backslash_path",
+    "where": "figure_replication/Sec_4_5_Fernandes_Phelan/Plots_Table_2D_fernandes_phelan.ipynb",
+    "detail": "y:\\n\","
+   },
+   {
+    "kind": "absolute_path",
+    "where": "dptorch/DPGPModel.py",
+    "detail": "d:\\n python post_process.py RUN_DIR={save_path}\""
+   },
+   {
+    "kind": "backslash_path",
+    "where": "dptorch/DPGPModel.py",
+    "detail": "d:\\n python post_process.py RUN_DIR={save_path}\""
+   }
+  ]
+ }
+}

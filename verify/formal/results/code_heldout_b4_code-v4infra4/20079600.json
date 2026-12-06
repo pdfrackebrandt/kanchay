@@ -1,0 +1,29 @@
+{
+ "version": "code-v4infra4",
+ "id": 20079600,
+ "title": "Extreme justifications fuel polarisation",
+ "paper_text": true,
+ "outcome": "failed",
+ "reason": "match share -0.9689 against shipped outputs",
+ "evidence": {
+  "code_check_verdict": "failed",
+  "numbers_compared_to_shipped": 386,
+  "mismatches": 760,
+  "runs": 3,
+  "failed_runs": 1,
+  "paper_decimals_found": 9,
+  "paper_decimals_of": 35,
+  "paper_match_min_p": 3.6e-23,
+  "matches_paper": false,
+  "paper_target": {
+   "paper_source": "manifest",
+   "targets": 27,
+   "found": 11,
+   "coverage": 0.4074,
+   "chance_rate": 0.2556,
+   "p_value": 0.0608
+  },
+  "paper_target_pass": false
+ },
+ "seconds": 116
+}

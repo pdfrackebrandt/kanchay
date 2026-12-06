@@ -1,0 +1,29 @@
+{
+ "version": "code-v4infra4",
+ "id": 17490923,
+ "title": "The Animal-Welfare Levy",
+ "paper_text": false,
+ "outcome": "partial",
+ "reason": "ran, but 0 of 0 regenerated decimals found in the paper text (no shipped outputs)",
+ "evidence": {
+  "code_check_verdict": "partial",
+  "numbers_compared_to_shipped": 0,
+  "mismatches": 0,
+  "runs": 3,
+  "failed_runs": 0,
+  "paper_decimals_found": 0,
+  "paper_decimals_of": 0,
+  "paper_match_min_p": null,
+  "matches_paper": false,
+  "paper_target": {
+   "paper_source": null,
+   "targets": 35,
+   "found": 11,
+   "coverage": 0.3143,
+   "chance_rate": 0.0229,
+   "p_value": 2.24e-10
+  },
+  "paper_target_pass": false
+ },
+ "seconds": 36
+}

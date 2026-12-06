@@ -1,0 +1,509 @@
+{
+ "version": "code-v1",
+ "selection": "heldout",
+ "data_dir": "/work/lean_eval/code/data_b3",
+ "records": [
+  {
+   "id": 15597345,
+   "doi": "10.5281/zenodo.15597345",
+   "title": "Testing Mean Stationarity of Intraday Volatility Curves",
+   "files": [
+    {
+     "name": "replicationpackage.zip",
+     "sha256": "b52a051e92ccc53fe7a4673f73ea297b53a25712342dcf75bf40b3504a04510b",
+     "bytes": 40865949
+    }
+   ],
+   "paper": {
+    "why": "openalex error HTTPError"
+   }
+  },
+  {
+   "id": 15171317,
+   "doi": "10.5281/zenodo.15171317",
+   "title": "Gaussian Transforms Modeling and the Estimation of Distributional Regression Functions\".",
+   "files": [
+    {
+     "name": "spadystouli_MS19153_replication.zip",
+     "sha256": "93c0b22f39a5ca6e34fcc9e22d1cc9161d3e1ff0bbb11e3b6a4335cccf7ffb15",
+     "bytes": 31640847
+    }
+   ],
+   "paper": {
+    "why": "openalex error HTTPError"
+   }
+  },
+  {
+   "id": 15042114,
+   "doi": "10.5281/zenodo.15042114",
+   "title": "Adaptive maximization of social welfare",
+   "files": [
+    {
+     "name": "replication_package_adaptive_welfare.zip",
+     "sha256": "e0de89247e01787cac97722cd46bc1c8be6d137d7495f92dddf81ebd5a9815e7",
+     "bytes": 980099
+    }
+   ],
+   "paper": {
+    "why": "openalex error HTTPError"
+   }
+  },
+  {
+   "id": 14946864,
+   "doi": "10.5281/zenodo.14946864",
+   "title": "Reply to: Comments on \"Fisher- Schultz Lecture: Generic Machine Learning Inference on Heterogenous Treatment Effects in Randomized Experiments, with an Application to Immunization in India",
+   "files": [
+    {
+     "name": "Archive.zip",
+     "sha256": "0a8e999e08ec595eec3f13ce3730a4de16f1a6aa7e5da7d279f1515b35267c57",
+     "bytes": 35240
+    }
+   ],
+   "paper": {
+    "why": "openalex error HTTPError"
+   }
+  },
+  {
+   "id": 14040733,
+   "doi": "10.5281/zenodo.14040733",
+   "title": "How much do we learn? Measuring symmetric and asymmetric deviations from Bayesian updating through choices",
+   "files": [
+    {
+     "name": "replication_ABKL24.zip",
+     "sha256": "045b4de74e43375c75903e84129649ecebbaba6905fcd80cde9c0abe20eea086",
+     "bytes": 116575846
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W4406766419",
+    "pdf_url": "https://hal.science/hal-04911749/document",
+    "sha256": "ef73d9816062f4a7252b6eda8ffc325b1a078569d31a378e91293076fd96f9bb"
+   }
+  },
+  {
+   "id": 14009344,
+   "doi": "10.5281/zenodo.14009344",
+   "title": "Replication for:  \"Comment on Fisher-Schultz Lecture: Generic Machine Learning Inference on Heterogenous Treatment Effects in Randomized Experiments, with an Application to Immunization in India",
+   "files": [
+    {
+     "name": "cate_eval_simu_fixed_nthread.R",
+     "sha256": "1d3495cb8d0e7821cc527e25e1d0a8f503791ba20e3ce4847cd3a4d872118675",
+     "bytes": 1937
+    },
+    {
+     "name": "README.txt",
+     "sha256": "a471692db25f46dee1d124eb372d694f19dbfc5013720fdb461725e58145f4ea",
+     "bytes": 1384
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W4299011259",
+    "pdf_url": "https://arxiv.org/pdf/1712.04802",
+    "sha256": "79a68e3044cefb8321fb67a82883ed41701044ff2510ab5c0385702b5d3ee38b"
+   }
+  },
+  {
+   "id": 13350919,
+   "doi": "10.5281/zenodo.13350919",
+   "title": "Fisher-Schultz Lecture: Contracting over Pharmaceutical Formularies and Rebates",
+   "files": [
+    {
+     "name": "ReplicationPackage.zip",
+     "sha256": "c08b77c4a28ca9f35e88f50e8733388f84c25f7051bd11b45fd03f7e08e0876b",
+     "bytes": 122175
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W7163237306",
+    "why": "no downloadable open-access PDF (0 candidate urls)"
+   }
+  },
+  {
+   "id": 13323460,
+   "doi": "10.5281/zenodo.13323460",
+   "title": "Adaptive, Rate-Optimal Hypothesis Testing in Nonparametric IV Models",
+   "files": [
+    {
+     "name": "Replication Package.zip",
+     "sha256": "4e5fcb4a1963ccacaea4d0662cd4ef029b62226409b819c755486d56bbaeeffa",
+     "bytes": 821034
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W4404527393",
+    "pdf_url": "https://www.econometricsociety.org/publications/econometrica/2024/11/01/Adaptive-Rate-Optimal-Hypothesis-Testing-in-Nonparametric-IV-Models/supp/ecta200734-sup-0001-onlineappendix.pdf",
+    "sha256": "f4262020ef2f3ddeb0e0460d2ca82c31cf89d27f6634f60d09e600a58160270c"
+   }
+  },
+  {
+   "id": 12811612,
+   "doi": "10.5281/zenodo.12811612",
+   "title": "Sparse network asymptotics for logistic regression under possible misspecification",
+   "files": [
+    {
+     "name": "Explanation of variables.xlsx",
+     "sha256": "c1f821c2915555e9607908691cb60cb7dde9685608d82e15000d10075cea489a",
+     "bytes": 10009
+    },
+    {
+     "name": "Sparse_Network_Asymptotics_Notebook_Monte_Carlo.ipynb",
+     "sha256": "53bd92154c028ea614bf2babe76643bfff865fcdb901d2abb4cfda644f7bd788",
+     "bytes": 44191
+    },
+    {
+     "name": "Explanation of variables.csv",
+     "sha256": "92401e81aba11a587848524ffafe1e5ffd5bf9f83ba081d0f8f5fea274c476b8",
+     "bytes": 1658
+    },
+    {
+     "name": "CoverLetter.docx",
+     "sha256": "3e886e18b42cf81440dffbaa3ff0653a56e8268b850c68af9ece1c6a85a36270",
+     "bytes": 13639
+    },
+    {
+     "name": "200306.xls",
+     "sha256": "14ec145d233ff7b6ae460ca9efdfe238f2810d161c0a450f85c61c123215226e",
+     "bytes": 198144
+    },
+    {
+     "name": "CoverLetter.pdf",
+     "sha256": "aab57c94a6a781fe9c6f25b1cc2b4ff6d3a66b8fccbf427c651cd43a1f6dae82",
+     "bytes": 15101
+    },
+    {
+     "name": "Checklist.pdf",
+     "sha256": "93e8cf8b36de0e0a221462623c5812dcaa3fe44d24a57fd6a1494a814e881477",
+     "bytes": 186543
+    },
+    {
+     "name": "200306.csv",
+     "sha256": "3495bbda5a507478f157195e905a8bd5b5c12b7e9468193ae6855362e2e52259",
+     "bytes": 81290
+    },
+    {
+     "name": "README.docx",
+     "sha256": "f027f6e3c69edd63d5038c9c3d0864a3345b49688bc6e884126adc63ca4ddfa0",
+     "bytes": 20434
+    },
+    {
+     "name": "README.pdf",
+     "sha256": "281f9887438b847b70e5302423d5082cd1a68ffab855b066218d11042f644e77",
+     "bytes": 102847
+    },
+    {
+     "name": "Sparse_Network_Asymptotics_Notebook_Empirical_Illustration.ipynb",
+     "sha256": "fc60b94d69a565d0be1c58fdb4491b1c482b3c1c1cadf3491e330d1fd4488018",
+     "bytes": 51130
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W4404527804",
+    "pdf_url": "https://www.econometricsociety.org/publications/econometrica/2024/11/01/Sparse-Network-Asymptotics-for-Logistic-Regression-under-Possible-Misspecification/supp/ecta200728-sup-0001-onlineappendix.pdf",
+    "sha256": "802ed9ff06a216fb812b94955ac80c3c9d2ce5e0226f4ebfa88776b3feee090c"
+   }
+  },
+  {
+   "id": 12789158,
+   "doi": "10.5281/zenodo.12789158",
+   "title": "Replication files for \"Comment on 'Generic machine learning inference on heterogeneous treatment effects in randomized experiments",
+   "files": [
+    {
+     "name": "main.R",
+     "sha256": "14ef1f3c0c3dd8cfaafe70388ff1e94bf012e1529854fcfd497f68f716f12f21",
+     "bytes": 21954
+    },
+    {
+     "name": "README.pdf",
+     "sha256": "3fbae9e0ca6f9aa3c9e6833ac778522855aad6a2bdd9523d03c6406b2c854050",
+     "bytes": 149046
+    }
+   ],
+   "paper": {
+    "why": "no OpenAlex work with a matching title"
+   }
+  },
+  {
+   "id": 12674972,
+   "doi": "10.5281/zenodo.12674972",
+   "title": "Covariate Adjustment in Stratified Experiments",
+   "files": [
+    {
+     "name": "replication.zip",
+     "sha256": "15421218e9e051a51a4d2586d88b9455466d6dcb0a8ad2243cd793058bdc16f7",
+     "bytes": 971514
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W4404419436",
+    "pdf_url": "https://www.econometricsociety.org/publications/quantitative-economics/2024/11/01/Covariate-Adjustment-in-Stratified-Experiments/supp/quan200348-sup-0001-onlineappendix.pdf",
+    "sha256": "2ecac1fc84910941f6c2ecdada6987d65eb80a3ad1d7c5e74d1c12f07e69a1e0"
+   }
+  },
+  {
+   "id": 12637091,
+   "doi": "10.5281/zenodo.12637091",
+   "title": "Design-Robust Two-Way-Fixed-Effects Regression For Panel Data",
+   "files": [
+    {
+     "name": "QE_updated_package 2.zip",
+     "sha256": "db55920e4d1ac127cad196d161c618ad77951514ff924785797fbafe390c1619",
+     "bytes": 426605
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W4404418981",
+    "pdf_url": "https://www.econometricsociety.org/publications/quantitative-economics/2024/11/01/Design-Robust-Two-Way-Fixed-Effects-Regression-For-Panel-Data/supp/quan200345-sup-0001-onlineappendix.pdf",
+    "sha256": "634a69ab9790e0e90d6ca3dc9a3efc42a71f902dfebad29f27a5602cce8d0862"
+   }
+  },
+  {
+   "id": 11392582,
+   "doi": "10.5281/zenodo.11392582",
+   "title": "Selecting the Most Effective Nudge: Evidence from a Large-Scale Experiment on Immunization",
+   "files": [
+    {
+     "name": "replication package.zip",
+     "sha256": "052d7705d50d87ffa22992532e76776ea2c48fa4988635b08a4abece5fc2fe7e",
+     "bytes": 12242784
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W3152795935",
+    "why": "no downloadable open-access PDF (1 candidate urls)"
+   }
+  },
+  {
+   "id": 10957107,
+   "doi": "10.5281/zenodo.10957107",
+   "title": "Efficient Bias Correction for Cross-section and Panel Data",
+   "files": [
+    {
+     "name": "Replication_package.zip",
+     "sha256": "bf508a32dbd277d9f93b6518b9fd1510ef2ded33b4ec3473603fa2620e3025d3",
+     "bytes": 1264046
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W4400989025",
+    "pdf_url": "https://arxiv.org/pdf/2207.09943",
+    "sha256": "baf384d04459071457356af867080fbc2463e0c8aae67ff6ef2d17ad1b50716e"
+   }
+  },
+  {
+   "id": 10871241,
+   "doi": "10.5281/zenodo.10871241",
+   "title": "Fisher-Schultz Lecture: Generic Machine Learning Inference on Heterogenous Treatment Effects in Randomized Experiments, with an Application to Immunization in India",
+   "files": [
+    {
+     "name": "replication_package.zip",
+     "sha256": "f992398b1343d77ce0b2cda9c2bcb91c3f5934baa1fc32b3654aa9ab1c7c9a99",
+     "bytes": 4195186
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W4299011259",
+    "pdf_url": "https://arxiv.org/pdf/1712.04802",
+    "sha256": "79a68e3044cefb8321fb67a82883ed41701044ff2510ab5c0385702b5d3ee38b"
+   }
+  },
+  {
+   "id": 10724847,
+   "doi": "10.5281/zenodo.10724847",
+   "title": "Bias-Aware Inference in Fuzzy Regression Discontinuity Designs",
+   "files": [
+    {
+     "name": "replication.zip",
+     "sha256": "fab747a45726a3dcf8c10eb521f2bf48d6d5e3b889e1ca32dfe75f8e1cb63c52",
+     "bytes": 77815854
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W2951425311",
+    "pdf_url": "https://www.econometricsociety.org/publications/econometrica/2024/05/01/Bias-Aware-Inference-in-Fuzzy-Regression-Discontinuity-Designs/supp/ecta200684-sup-0001-onlineappendix.pdf",
+    "sha256": "e56a796f47f9e3260e5fd4e0a5c5ab6997185cfb434eff9ac646795437e9a569"
+   }
+  },
+  {
+   "id": 10601297,
+   "doi": "10.5281/zenodo.10601297",
+   "title": "Inference for Matched Tuples and Fully Blocked Factorial Designs",
+   "files": [
+    {
+     "name": "Matched_Tuple_Replication copy.zip",
+     "sha256": "14d40eef3c0c0d651f5136a8af1380f568967d2a0ce6ef36f53997241a52d1f1",
+     "bytes": 3135938
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W4395452101",
+    "pdf_url": "https://www.econometricsociety.org/publications/quantitative-economics/2024/05/01/Inference-for-Matched-Tuples-and-Fully-Blocked-Factorial-Designs/supp/quan200325-sup-0001-onlineappendix.pdf",
+    "sha256": "98300eb6264ce334fb4dd2b8ec2a66535c724d9b6010b903515603f303912e32"
+   }
+  },
+  {
+   "id": 8423395,
+   "doi": "10.5281/zenodo.8423395",
+   "title": "Same Root Different Leaves: Time Series and Cross-Sectional Methods in Panel Data",
+   "files": [
+    {
+     "name": "Replication package.zip",
+     "sha256": "3f2d1fd4a62b44f90e8d724e95004ed10bed62616ab870dee4f4ece7538dd9b4",
+     "bytes": 3129898
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W4389384914",
+    "pdf_url": "https://www.econometricsociety.org/publications/econometrica/2023/11/01/Same-Root-Different-Leaves-Time-Series-and-Cross-Sectional-Methods-in-Panel-Data/supp/ecta200628-sup-0001-onlineappendix.pdf",
+    "sha256": "d3771b6d2c4297b5130eb49a2ebb3e50dd9a00bb71a80914b7216d65e536f81e"
+   }
+  },
+  {
+   "id": 8336416,
+   "doi": "10.5281/zenodo.8336416",
+   "title": "Randomization tests for peer effects in group formation experiments",
+   "files": [
+    {
+     "name": "Replication package.zip",
+     "sha256": "2f40d00e897981e3f3a2af77bbb69851d2818aa807b4f42f6f7d616790ca647a",
+     "bytes": 1105423
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W2932006314",
+    "pdf_url": "https://www.econometricsociety.org/publications/econometrica/2024/03/01/Randomization-tests-for-peer-effects-in-group-formation-experiments/supp/ecta200635-sup-0001-onlineappendix.pdf",
+    "sha256": "32d5f5388a860b92a987fa5bfc7fb0abcf188d27f5ee150740b448036639a856"
+   }
+  },
+  {
+   "id": 8322609,
+   "doi": "10.5281/zenodo.8322609",
+   "title": "Estimation based on nearest neighbor matching: from density ratio to average treatment effect",
+   "files": [
+    {
+     "name": "Archive.zip",
+     "sha256": "8cf66a2df1fd561cb97d2fd42c0184704c65b13cb3997750ed898813d09e4806",
+     "bytes": 49335052
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W4226393979",
+    "pdf_url": "https://www.econometricsociety.org/publications/econometrica/2023/11/01/Estimation-Based-on-Nearest-Neighbor-Matching-from-Density-Ratio-to-Average-Treatment-Effect/supp/ecta200616-sup-0001-onlineappendix.pdf",
+    "sha256": "3659d1f74fd304cfe94fdb7e3ec7dcf50f15cc2ee8ae360c6373d8491e61526f"
+   }
+  },
+  {
+   "id": 24359237,
+   "doi": "10.5281/zenodo.24359237",
+   "title": "A Dimension-Agnostic Bootstrap Anderson-Rubin Test For Instrumental Variable Regressions",
+   "files": [
+    {
+     "name": "Replication package.zip",
+     "sha256": "f8aabaa8759a2227aae1a67820287fc42f5a352a21c038f76711d07408b5f925",
+     "bytes": 1870887
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W4405034414",
+    "pdf_url": "https://arxiv.org/pdf/2412.01603",
+    "sha256": "985d99057010a3e2762c7a509a23efaaf53ae7e3cfafc7394119f369fb5c2a95"
+   }
+  },
+  {
+   "id": 22959748,
+   "doi": "10.5281/zenodo.22959748",
+   "title": "Clustering for Multi-Dimensional Heterogeneity with an Application to Production Function Estimation",
+   "files": [
+    {
+     "name": "Replication Package v2026-08-14 for QE Archive.zip",
+     "sha256": "ab6ca144474d76af7e47a86c1eb74c578a1e1befccf4ad184095a23bb02db67e",
+     "bytes": 3635709
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W7113378654",
+    "why": "no downloadable open-access PDF (1 candidate urls)"
+   }
+  },
+  {
+   "id": 21539794,
+   "doi": "10.5281/zenodo.21539794",
+   "title": "Improved Bayes Risk Can Yield Reduced Collective Accuracy Under Competition",
+   "files": [
+    {
+     "name": "qe-replication-package 2.zip",
+     "sha256": "a3bf9bd655824020f7e164c96edbd3bd3e7acb9cdb6187101a1dff7a97c5675f",
+     "bytes": 172108309
+    }
+   ],
+   "paper": {
+    "why": "no OpenAlex work with a matching title"
+   }
+  },
+  {
+   "id": 18967487,
+   "doi": "10.5281/zenodo.18967487",
+   "title": "Binary choice with asymmetric loss in a data-rich environment: theory and an application to algorithmic fairness",
+   "files": [
+    {
+     "name": "replication_package_R4.zip",
+     "sha256": "3e6218513d22ec58bf49b573d1e2059fa54ceb9fa447ec9f99210ea34faf9231",
+     "bytes": 6394307
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W7167244643",
+    "pdf_url": "https://arxiv.org/pdf/2010.08463",
+    "sha256": "a57c26aa6e7ffe5038fe2da13c832b349387ce692c69c60e8eabc91e8fa7b694"
+   }
+  },
+  {
+   "id": 17074824,
+   "doi": "10.5281/zenodo.17074824",
+   "title": "Choosing Who Chooses: Selection-Driven Targeting in Energy Rebate Programs",
+   "files": [
+    {
+     "name": "Replication_package.zip",
+     "sha256": "db72bf1384cf342ab8446f84149ec0387e3181d03fcb766ac42dac69f312cf3e",
+     "bytes": 3622915
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W7127140240",
+    "why": "no downloadable open-access PDF (0 candidate urls)"
+   }
+  },
+  {
+   "id": 16963156,
+   "doi": "10.5281/zenodo.16963156",
+   "title": "Dynamic Programming in Economics on a Quantum Annealer",
+   "files": [
+    {
+     "name": "replication.zip",
+     "sha256": "a96f305e4b687737f639cca49fe8ea937de882e6530d6038ba20a939e70707e7",
+     "bytes": 321610
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W7125893608",
+    "pdf_url": "https://www.econometricsociety.org/publications/quantitative-economics/2026/01/01/Dynamic-Programming-in-Economics-on-a-Quantum-Annealer/supp/QE2555SUPP.pdf",
+    "sha256": "4421a306587c00ff2d0dea7764309c55c1eed059ba1b6d9974b1ea5eafdf44ce"
+   }
+  },
+  {
+   "id": 15851727,
+   "doi": "10.5281/zenodo.15851727",
+   "title": "Extreme Value Theory with Heterogeneous Agents",
+   "files": [
+    {
+     "name": "Replication Package.zip",
+     "sha256": "58d9fe7b456351a65480208f0710b0716001d2809476bdb88027c1ad6e359a90",
+     "bytes": 85352
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W7236678744",
+    "why": "no downloadable open-access PDF (0 candidate urls)"
+   }
+  }
+ ]
+}

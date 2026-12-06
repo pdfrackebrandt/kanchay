@@ -1,0 +1,199 @@
+{
+ "14692294": {
+  "source": "manifest",
+  "note": "paper text already in the frozen manifest data"
+ },
+ "14792036": {
+  "source": "manifest",
+  "note": "paper text already in the frozen manifest data"
+ },
+ "14156677": {
+  "source": "manifest",
+  "note": "paper text already in the frozen manifest data"
+ },
+ "10913062": {
+  "source": "manifest",
+  "note": "paper text already in the frozen manifest data"
+ },
+ "10693520": {
+  "title": "Policy Targeting under Network Interference",
+  "tried": [
+   "https://arxiv.org/pdf/1906.10258"
+  ],
+  "source": "openalex:https://openalex.org/W3122262194",
+  "source_title": "Policy Targeting under Network Interference",
+  "pdf_url": "https://arxiv.org/pdf/1906.10258",
+  "sha256": "4cd3f468e865a07071d86221cace84ee61243dd857426445e83cb3259905e98f"
+ },
+ "10020030": {
+  "title": "Migration and the Value of Social Networks",
+  "tried": [
+   "https://academic.oup.com/restud/advance-article-pdf/doi/10.1093/restud/rdad113/54463019/rdad113.pdf",
+   "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3360078"
+  ]
+ },
+ "8226636": {
+  "source": "manifest",
+  "note": "paper text already in the frozen manifest data"
+ },
+ "8192998": {
+  "title": "Which Investors Matter for Equity Valuations and Expected Returns?",
+  "tried": [
+   "https://doi.org/10.2139/ssrn.3632629",
+   "https://doi.org/10.3386/w27402",
+   "http://www.nber.org/papers/w27402.pdf",
+   "https://www.nber.org/system/files/working_papers/w27402/w27402.pdf"
+  ],
+  "source": "openalex:https://openalex.org/W4256538833",
+  "source_title": "Which Investors Matter for Equity Valuations and Expected Returns?",
+  "pdf_url": "https://www.nber.org/system/files/working_papers/w27402/w27402.pdf",
+  "sha256": "82305eacb6ed2b6dcc7ee84c4851e6f4417634d0a0d692c5b3df08a43668f52f"
+ },
+ "7690023": {
+  "title": "Fair Matching under Constraints: Theory and Applications",
+  "tried": [
+   "https://academic.oup.com/restud/advance-article-pdf/doi/10.1093/restud/rdad046/50523020/rdad046.pdf"
+  ]
+ },
+ "7686525": {
+  "title": "Motives and Consequences of Libor Strategic Reporting: How Much Can We Learn from Banks' Self-Reported Borrowing Rates?",
+  "tried": [
+   "https://academic.oup.com/restud/advance-article-pdf/doi/10.1093/restud/rdae005/57890512/rdae005.pdf"
+  ]
+ },
+ "7379460": {
+  "source": "manifest",
+  "note": "paper text already in the frozen manifest data"
+ },
+ "7502048": {
+  "title": "Misspecified Moment Inequality Models: Inference and Diagnostics",
+  "tried": []
+ },
+ "7459498": {
+  "title": "A Theory of Falling Growth and Rising Rents",
+  "tried": [
+   "https://shs.hal.science/halshs-04330700",
+   "https://doi.org/10.2139/ssrn.3492939",
+   "https://www.frbsf.org/economic-research/files/wp2019-11.pdf"
+  ],
+  "source": "openalex:https://openalex.org/W3121136811",
+  "source_title": "A Theory of Falling Growth and Rising Rents",
+  "pdf_url": "https://www.frbsf.org/economic-research/files/wp2019-11.pdf",
+  "sha256": "85483dd1f210859fd542e218aa7e0eae0f908e40c93c533729fcaf6287de09c3"
+ },
+ "7075310": {
+  "title": "More than a Penny's Worth: Left-Digit Bias and Firm Pricing",
+  "tried": [
+   "https://doi.org/10.2139/ssrn.3413019"
+  ]
+ },
+ "6861907": {
+  "title": "A Risk-based Theory of Exchange Rate Stabilization",
+  "tried": [
+   "https://doi.org/10.3386/w22790",
+   "http://www.nber.org/papers/w22790.pdf",
+   "http://www.frbsf.org/economic-research/files/wp2016-15.pdf",
+   "https://doi.org/10.2139/ssrn.2819214"
+  ]
+ },
+ "5715212": {
+  "title": "Cupid's Invisible Hand",
+  "tried": []
+ },
+ "5529688": {
+  "title": "Informal Risk Sharing with Local Information",
+  "tried": [
+   "https://doi.org/10.2139/ssrn.3220524"
+  ]
+ },
+ "4266119": {
+  "source": "manifest",
+  "note": "paper text already in the frozen manifest data"
+ },
+ "22085713": {
+  "title": "Stockups, Stockouts, and the Role for Strategic Reserves",
+  "tried": [
+   "https://doi.org/10.2139/ssrn.4491921"
+  ]
+ },
+ "20598953": {
+  "title": "Foreign Exchange Intervention with UIP and CIP Deviations",
+  "tried": [
+   "https://academic.oup.com/restud/advance-article-pdf/doi/10.1093/restud/rdag085/70506127/rdag085.pdf"
+  ]
+ },
+ "13759561": {
+  "title": "Bad oil, worse oil and carbon misallocation",
+  "tried": [
+   "https://halshs.archives-ouvertes.fr/halshs-03244647/file/WP_202138_.pdf"
+  ]
+ },
+ "14171433": {
+  "source": "manifest",
+  "note": "paper text already in the frozen manifest data"
+ },
+ "24317267": {
+  "title": "Nonparametric Analysis of Reference-Dependent Preferences",
+  "tried": [
+   "https://doi.org/10.2139/ssrn.7139499"
+  ]
+ },
+ "24113303": {
+  "source": "manifest",
+  "note": "paper text already in the frozen manifest data"
+ },
+ "24111758": {
+  "source": "manifest",
+  "note": "paper text already in the frozen manifest data"
+ },
+ "24021488": {
+  "title": "Nonparametric identification, estimation, and inference with discrete instruments\".",
+  "tried": []
+ },
+ "23717327": {
+  "title": "Observational price variation in scanner data does not reproduce experimental price elasticities",
+  "tried": [
+   "http://dx.doi.org/10.2139/ssrn.4899765"
+  ]
+ },
+ "22788559": {
+  "source": "manifest",
+  "note": "paper text already in the frozen manifest data"
+ },
+ "22114729": {
+  "title": "Finite-Sample Auction Inference Using Transaction Prices",
+  "tried": [
+   "https://doi.org/10.3982/qe2777"
+  ]
+ },
+ "22108378": {
+  "title": "Testable Implications of Parametric Assumptions in Ordered Random Utility Models",
+  "tried": [
+   "https://doi.org/10.5281/zenodo.22108377"
+  ]
+ },
+ "21527658": {
+  "source": "manifest",
+  "note": "paper text already in the frozen manifest data"
+ },
+ "21522732": {
+  "title": "Taming the Curse of Dimensionality: Quantitative Economics with Deep Learning",
+  "tried": [
+   "https://doi.org/10.3386/w33117",
+   "https://doi.org/10.2139/ssrn.5043048",
+   "http://dx.doi.org/10.2139/ssrn.5008680",
+   "https://repositorio.bde.es/bitstream/123456789/38233/1/dt2444e.pdf",
+   "http://dx.doi.org/10.2139/ssrn.5030252"
+  ]
+ },
+ "21070344": {
+  "title": "Informal Redistribution Through Work [Replication Package]",
+  "tried": [
+   "https://doi.org/10.5281/zenodo.21070343"
+  ]
+ },
+ "21358842": {
+  "source": "manifest",
+  "note": "paper text already in the frozen manifest data"
+ }
+}

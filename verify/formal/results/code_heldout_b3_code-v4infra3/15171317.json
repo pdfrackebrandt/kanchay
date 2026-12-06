@@ -1,0 +1,29 @@
+{
+ "version": "code-v4infra3",
+ "id": 15171317,
+ "title": "Gaussian Transforms Modeling and the Estimation of Distributional Regression Functions\".",
+ "paper_text": false,
+ "outcome": "could-not-run",
+ "reason": "runs failed and produced nothing comparable",
+ "evidence": {
+  "code_check_verdict": "not-runnable",
+  "numbers_compared_to_shipped": 0,
+  "mismatches": 0,
+  "runs": 3,
+  "failed_runs": 2,
+  "paper_decimals_found": 0,
+  "paper_decimals_of": 0,
+  "paper_match_min_p": null,
+  "could_not_run_cause": "crash",
+  "paper_target": {
+   "paper_source": "paper_fetch:b3",
+   "targets": 387,
+   "found": 0,
+   "coverage": 0.0,
+   "chance_rate": 0.0003,
+   "p_value": 1.0
+  },
+  "paper_target_pass": false
+ },
+ "seconds": 1507
+}

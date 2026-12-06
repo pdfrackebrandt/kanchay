@@ -1,0 +1,435 @@
+{
+ "rule": "PROTOCOL addendum b5 (B5-1..B5-4)",
+ "OMIT": "not included|must be (downloaded|obtained|requested|purchased)|available (up)?on request|upon request|synthetic|simulated data|fake data|publicly shareable|excluded from (the|this) (replication )?package|cannot be (shared|redistributed|made public)|need(s)? to (download|obtain|request)|download (the )?(raw )?data from|confidential",
+ "packages": [
+  {
+   "id": 24358451,
+   "source": "screen_jeea_replication.jsonl",
+   "title": "Replication package for \"On the Decision-Relevance of Subjective Beliefs\"",
+   "access_right": "open",
+   "license": "cc-by-4.0",
+   "files": [
+    {
+     "name": "replication_package.zip",
+     "sha256": "9f6d4278c89fccfe9a877f3ca2e7d69597b50e7b128cd6866ce0f7b26cb2f609",
+     "bytes": 4947784
+    }
+   ],
+   "b5_1": true,
+   "b5_3_restricted": false,
+   "b5_3_solver": [],
+   "b5_4_omit_hits": [],
+   "has_readme": true,
+   "eligible_b5": true
+  },
+  {
+   "id": 18348137,
+   "source": "screen_jeea_replication.jsonl",
+   "title": "Replication package for \"Recursive Preferences, Correlation Aversion, and the Temporal Resolution of Uncertainty\".",
+   "access_right": "open",
+   "license": "cc-by-4.0",
+   "files": [
+    {
+     "name": "jeea_replication.zip",
+     "sha256": "ab89dfadaac11c7a78c9c7a5f9da78fe76f1b1213ae0003c3c9dc116c02cb398",
+     "bytes": 5458
+    }
+   ],
+   "b5_1": true,
+   "b5_3_restricted": false,
+   "b5_3_solver": [],
+   "b5_4_omit_hits": [],
+   "has_readme": true,
+   "eligible_b5": true
+  },
+  {
+   "id": 17490923,
+   "source": "screen_jeea_replication.jsonl",
+   "title": "The Animal-Welfare Levy",
+   "access_right": "open",
+   "license": "cc-by-4.0",
+   "files": [
+    {
+     "name": "AnimalWelfareLevy-main.zip",
+     "sha256": "64b253b352f2ee023345e269c33f8f33b55bc36bfbda733155408be9fc79011f",
+     "bytes": 34964742
+    }
+   ],
+   "b5_1": true,
+   "b5_3_restricted": false,
+   "b5_3_solver": [],
+   "b5_4_omit_hits": [],
+   "has_readme": true,
+   "eligible_b5": true
+  },
+  {
+   "id": 17342654,
+   "source": "screen_jeea_replication.jsonl",
+   "title": "Replication package for \" The Heterogeneous Effects of Entry on Prices\"",
+   "access_right": "open",
+   "license": "cc-by-4.0",
+   "files": [
+    {
+     "name": "fischer_martin_schmidtdengler_replication.zip",
+     "sha256": "67c54d000eeb985788234c3c71790606cac8de3d08cbcea68c619029a229f560",
+     "bytes": 118531450
+    }
+   ],
+   "b5_1": true,
+   "b5_3_restricted": true,
+   "b5_3_solver": [
+    "xpress"
+   ],
+   "b5_4_omit_hits": [
+    "cannot be made public",
+    "needs to download",
+    "simulated data",
+    "synthetic"
+   ],
+   "has_readme": true,
+   "eligible_b5": false
+  },
+  {
+   "id": 16270303,
+   "source": "screen_jeea_replication.jsonl",
+   "title": "Replication package for \"Prospect Theory for Intertemporal Choice\"",
+   "access_right": "open",
+   "license": "cc-by-4.0",
+   "files": [
+    {
+     "name": "PT_FOR_INTERTEMP_CHOICE.zip",
+     "sha256": "cf1bb64bec2dc01462e84ddcdc7c8482c809463ea89a1f69de5f131aa67f4b57",
+     "bytes": 29394608
+    }
+   ],
+   "b5_1": true,
+   "b5_3_restricted": false,
+   "b5_3_solver": [],
+   "b5_4_omit_hits": [],
+   "has_readme": true,
+   "eligible_b5": true
+  },
+  {
+   "id": 16924797,
+   "source": "screen_jeea_replication.jsonl",
+   "title": "Replication Package for \"On the Fragility of Mediation: Theory and Experimental Evidence\"",
+   "access_right": "open",
+   "license": "cc-by-4.0",
+   "files": [
+    {
+     "name": "Final package.zip",
+     "sha256": "e0522cff03b4e10b247e427aa6e4049209f638d53654ef1d89898f803b83cd74",
+     "bytes": 4636285
+    }
+   ],
+   "b5_1": true,
+   "b5_3_restricted": false,
+   "b5_3_solver": [],
+   "b5_4_omit_hits": [],
+   "has_readme": true,
+   "eligible_b5": true
+  },
+  {
+   "id": 16761115,
+   "source": "screen_jeea_replication.jsonl",
+   "title": "Replication package for \"Interest-based Negotiation over Natural Resources: Experimental Evidence from Liberia\"",
+   "access_right": "open",
+   "license": "cc-by-4.0",
+   "files": [
+    {
+     "name": "lbr-negotiation-JEEA.zip",
+     "sha256": "989648ddeac57ac5b0b422b18af9df21295de98483cf770a55305c5eebf03f0b",
+     "bytes": 4548369
+    }
+   ],
+   "b5_1": true,
+   "b5_3_restricted": false,
+   "b5_3_solver": [],
+   "b5_4_omit_hits": [],
+   "has_readme": true,
+   "eligible_b5": true
+  },
+  {
+   "id": 24076071,
+   "source": "screen_ectj-replication-repository.jsonl",
+   "title": "Replication package for Explosive Dynamics in Climate Time-Series: A Mixed Causal Non-Causal Model with Random-Walk Trend",
+   "access_right": "open",
+   "license": "cc-by-4.0",
+   "files": [
+    {
+     "name": "3-replication-package.zip",
+     "sha256": "30a0f435aff37a22d6f302c8c80dda90e3742bdbd0d4063f164bc4c86193987f",
+     "bytes": 2431553
+    }
+   ],
+   "b5_1": true,
+   "b5_3_restricted": true,
+   "b5_3_solver": [],
+   "b5_4_omit_hits": [
+    "cannot be made public",
+    "confidential"
+   ],
+   "has_readme": true,
+   "eligible_b5": false
+  },
+  {
+   "id": 23883156,
+   "source": "screen_ectj-replication-repository.jsonl",
+   "title": "Replication package for: \"A Dynamic Nonlinear Panel Decomposition Model for the Global Environmental Kuznets Curve\"",
+   "access_right": "open",
+   "license": "cc-by-4.0",
+   "files": [
+    {
+     "name": "3-replicationpackage.zip",
+     "sha256": "5f2d0e9d41a4f9b93a8709884136c050c67cff3bc9ecad9b38bb77c13b8227b8",
+     "bytes": 995688
+    }
+   ],
+   "b5_1": true,
+   "b5_3_restricted": true,
+   "b5_3_solver": [],
+   "b5_4_omit_hits": [
+    "cannot be made public",
+    "confidential"
+   ],
+   "has_readme": true,
+   "eligible_b5": false
+  },
+  {
+   "id": 22643167,
+   "source": "screen_ectj-replication-repository.jsonl",
+   "title": "Replication package for \"Bootstrapping likelihood-ratio-type tests based on convex M-estimation\"",
+   "access_right": "open",
+   "license": "cc-by-4.0",
+   "files": [
+    {
+     "name": "3-replication-package.zip",
+     "sha256": "6467989ef6573684400e06ac83323f39783fc5f881dc9ea10b9d3bdb8e9f85ae",
+     "bytes": 2342382
+    }
+   ],
+   "b5_1": true,
+   "b5_3_restricted": false,
+   "b5_3_solver": [],
+   "b5_4_omit_hits": [],
+   "has_readme": true,
+   "eligible_b5": true
+  },
+  {
+   "id": 21712473,
+   "source": "screen_ectj-replication-repository.jsonl",
+   "title": "Replication package for \"The exact variance of the average treatment effect estimator in cluster randomised controlled trials\"",
+   "access_right": "open",
+   "license": "cc-by-4.0",
+   "files": [
+    {
+     "name": "3-replication-package.zip",
+     "sha256": "f69bc226a6eb9d7e7a8f25017b158de82dfcaa3791263b7581b84fdacb77a0e2",
+     "bytes": 42727831
+    }
+   ],
+   "b5_1": true,
+   "b5_3_restricted": true,
+   "b5_3_solver": [],
+   "b5_4_omit_hits": [],
+   "has_readme": true,
+   "eligible_b5": false
+  },
+  {
+   "id": 21030557,
+   "source": "screen_ectj-replication-repository.jsonl",
+   "title": "Replication package for \"Double Machine Learning for Time Series\"",
+   "access_right": "open",
+   "license": "cc-by-4.0",
+   "files": [
+    {
+     "name": "3-replication-package.zip",
+     "sha256": "0f5a2145afcc9c3955f9544e8a937bf7447e90d13b9f8ea3922b44f81257cdd0",
+     "bytes": 9799894
+    }
+   ],
+   "b5_1": true,
+   "b5_3_restricted": true,
+   "b5_3_solver": [],
+   "b5_4_omit_hits": [
+    "synthetic"
+   ],
+   "has_readme": true,
+   "eligible_b5": false
+  },
+  {
+   "id": 19751269,
+   "source": "screen_ectj-replication-repository.jsonl",
+   "title": "Replication package for: \"Robust specification testing for rank-based linear regression\"",
+   "access_right": "open",
+   "license": "cc-by-4.0",
+   "files": [
+    {
+     "name": "3-replication-package.zip",
+     "sha256": "7884b7dab61917c18249725cd2500cc796099118101d5dfeb6fb0d64df149bf2",
+     "bytes": 177658
+    }
+   ],
+   "b5_1": true,
+   "b5_3_restricted": false,
+   "b5_3_solver": [],
+   "b5_4_omit_hits": [
+    "cannot be made public"
+   ],
+   "has_readme": true,
+   "eligible_b5": false
+  },
+  {
+   "id": 19712368,
+   "source": "screen_ectj-replication-repository.jsonl",
+   "title": "Replication package for: \"Causal Inference in High-dimensional Generalized Linear Models with Binary Outcomes\"",
+   "access_right": "open",
+   "license": "cc-by-4.0",
+   "files": [
+    {
+     "name": "3-replication-package.zip",
+     "sha256": "625f4f6a97e7dc88633b2dddde641ca4e22c8c64187afeaf99972cf188d70573",
+     "bytes": 111749
+    }
+   ],
+   "b5_1": true,
+   "b5_3_restricted": false,
+   "b5_3_solver": [],
+   "b5_4_omit_hits": [
+    "cannot be made public",
+    "simulated data"
+   ],
+   "has_readme": true,
+   "eligible_b5": false
+  },
+  {
+   "id": 19066186,
+   "source": "screen_ectj-replication-repository.jsonl",
+   "title": "Replication Package for: \"Identification and Bayesian Inference for Synthetic Control Methods with Spillover Effects\"",
+   "access_right": "open",
+   "license": "cc-by-4.0",
+   "files": [
+    {
+     "name": "03-replication-package.zip",
+     "sha256": "228093b540e5952725898a4ce24b3b803c220472f10605e527d33141ae2aaf60",
+     "bytes": 22322393
+    }
+   ],
+   "b5_1": true,
+   "b5_3_restricted": true,
+   "b5_3_solver": [],
+   "b5_4_omit_hits": [
+    "synthetic"
+   ],
+   "has_readme": true,
+   "eligible_b5": false
+  },
+  {
+   "id": 18931234,
+   "source": "screen_ectj-replication-repository.jsonl",
+   "title": "Replication Package for: \"Synthetic Controls with Multiple Outcomes\"",
+   "access_right": "open",
+   "license": "cc-by-4.0",
+   "files": [
+    {
+     "name": "3-replication-package.zip",
+     "sha256": "4d5b53d84f277c1e4768877bc77dc5027d3b79958dc288eb825b73c97391ee93",
+     "bytes": 8857370
+    }
+   ],
+   "b5_1": true,
+   "b5_3_restricted": false,
+   "b5_3_solver": [],
+   "b5_4_omit_hits": [
+    "synthetic"
+   ],
+   "has_readme": true,
+   "eligible_b5": false
+  },
+  {
+   "id": 18890696,
+   "source": "screen_ectj-replication-repository.jsonl",
+   "title": "Replication package for: Economic vulnerability is state dependent",
+   "access_right": "open",
+   "license": "cc-by-4.0",
+   "files": [
+    {
+     "name": "Replication_package_CataniaLuatiVallarino.zip",
+     "sha256": "2e3e2f68ba8d6ee7633af6803e54f0f3fc3ef8f713f2d8dbf5fc15bd86b7c053",
+     "bytes": 10732606
+    }
+   ],
+   "b5_1": true,
+   "b5_3_restricted": false,
+   "b5_3_solver": [],
+   "b5_4_omit_hits": [],
+   "has_readme": true,
+   "eligible_b5": true
+  },
+  {
+   "id": 23976450,
+   "source": "screen_ectj-replication-repository.jsonl",
+   "title": "Replication package for: \"Building Macroeconomically Relevant Climate Indices via the Assemblage VAR\"",
+   "access_right": "open",
+   "license": "cc-by-4.0",
+   "files": [
+    {
+     "name": "3-replication-package.zip",
+     "sha256": "6e0ad532893d18ef75ee91890cdd06073cd06aa5983706366ca665cc8bce6432",
+     "bytes": 171896898
+    }
+   ],
+   "b5_1": true,
+   "b5_3_restricted": true,
+   "b5_3_solver": [],
+   "b5_4_omit_hits": [
+    "cannot be made public",
+    "confidential",
+    "not included"
+   ],
+   "has_readme": true,
+   "eligible_b5": false
+  },
+  {
+   "id": 21632822,
+   "source": "screen_ectj-replication-repository.jsonl",
+   "title": "Replication package for: \"Carbon Pricing and Inflation Expectations\"",
+   "access_right": "open",
+   "license": "cc-by-4.0",
+   "files": [
+    {
+     "name": "3-replication_package.zip",
+     "sha256": "02b0beaf22f30a852770d145d9cb5f3ad818d7f120f79243c2c55f87b11ed913",
+     "bytes": 27332744
+    }
+   ],
+   "b5_1": true,
+   "b5_3_restricted": true,
+   "b5_3_solver": [],
+   "b5_4_omit_hits": [],
+   "has_readme": true,
+   "eligible_b5": false
+  },
+  {
+   "id": 20821606,
+   "source": "screen_ectj-replication-repository.jsonl",
+   "title": "Replication package for: \"A Copula-Based Panel Data Model for Pricing Insurance Contracts with Endogenous Deductibles\"",
+   "access_right": "open",
+   "license": "cc-by-4.0",
+   "files": [
+    {
+     "name": "3-replication-package.zip",
+     "sha256": "df76aef95af1cea4000d602aadd6683af03cdc6d71e6025f9783b73ad1b849ba",
+     "bytes": 1562185
+    }
+   ],
+   "b5_1": true,
+   "b5_3_restricted": false,
+   "b5_3_solver": [],
+   "b5_4_omit_hits": [],
+   "has_readme": true,
+   "eligible_b5": true
+  }
+ ],
+ "n_eligible": 9
+}

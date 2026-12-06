@@ -1,0 +1,260 @@
+{
+ "sandbox": "bwrap: no network, no /work or /home, rlimits",
+ "languages": {
+  "Python": 15
+ },
+ "entry": "shell",
+ "readme_mentions_restricted_data": false,
+ "runs": [
+  {
+   "cmd": "cd '/work/repro/formal_eval_work_v4i2/work_24021488/Replication package' && SHELL=/bin/bash bash run_all.sh",
+   "rc": "timeout",
+   "tail": ""
+  }
+ ],
+ "files": [],
+ "entry_rule": "run_all.sh",
+ "entry_cwd": "/work/repro/formal_eval_work_v4i2/work_24021488/Replication package",
+ "stata_only": false,
+ "pkg_install": {
+  "r_pkgs": [],
+  "py_pkgs": [
+   "matplotlib",
+   "numpy",
+   "pandas",
+   "scipy",
+   "statsmodels",
+   "torch"
+  ],
+  "failed": []
+ },
+ "compat_shims": [
+  "setwd/chdir to a missing path is ignored"
+ ],
+ "hashseed": [
+  "0"
+ ],
+ "not_regenerated": [
+  "Application/CI_files/ken_dur_0.0.csv",
+  "Application/CI_files/ken_dur_0.1.csv",
+  "Application/CI_files/ken_dur_0.2.csv",
+  "Application/CI_files/ken_dur_0.3.csv",
+  "Application/CI_files/ken_dur_0.4.csv",
+  "Application/CI_files/ken_dur_0.5.csv",
+  "Application/CI_files/ken_dur_0.6.csv",
+  "Application/CI_files/ken_dur_0.7.csv",
+  "Application/CI_files/ken_dur_0.8.csv",
+  "Application/CI_files/ken_dur_0.9.csv",
+  "Application/CI_files/ken_dur_1.0.csv",
+  "Application/CI_files/ken_dur_directional_0.0.csv",
+  "Application/CI_files/ken_dur_directional_0.1.csv",
+  "Application/CI_files/ken_dur_directional_0.2.csv",
+  "Application/CI_files/ken_dur_directional_0.3.csv",
+  "Application/CI_files/ken_dur_directional_0.4.csv",
+  "Application/CI_files/ken_dur_directional_0.5.csv",
+  "Application/CI_files/ken_dur_directional_0.6.csv",
+  "Application/CI_files/ken_dur_directional_0.7.csv",
+  "Application/CI_files/ken_dur_directional_0.8.csv",
+  "Application/CI_files/ken_dur_directional_0.9.csv",
+  "Application/CI_files/ken_dur_directional_1.0.csv",
+  "Application/CI_files/ken_food_0.0.csv",
+  "Application/CI_files/ken_food_0.1.csv",
+  "Application/CI_files/ken_food_0.2.csv",
+  "Application/CI_files/ken_food_0.3.csv",
+  "Application/CI_files/ken_food_0.4.csv",
+  "Application/CI_files/ken_food_0.5.csv",
+  "Application/CI_files/ken_food_0.6.csv",
+  "Application/CI_files/ken_food_0.7.csv",
+  "Application/CI_files/ken_food_0.8.csv",
+  "Application/CI_files/ken_food_0.9.csv",
+  "Application/CI_files/ken_food_1.0.csv",
+  "Application/CI_files/ken_food_directional_0.0.csv",
+  "Application/CI_files/ken_food_directional_0.1.csv",
+  "Application/CI_files/ken_food_directional_0.2.csv",
+  "Application/CI_files/ken_food_directional_0.3.csv",
+  "Application/CI_files/ken_food_directional_0.4.csv",
+  "Application/CI_files/ken_food_directional_0.5.csv",
+  "Application/CI_files/ken_food_directional_0.6.csv",
+  "Application/CI_files/ken_food_directional_0.7.csv",
+  "Application/CI_files/ken_food_directional_0.8.csv",
+  "Application/CI_files/ken_food_directional_0.9.csv",
+  "Application/CI_files/ken_food_directional_1.0.csv",
+  "Application/CI_files/ken_ndur_0.0.csv",
+  "Application/CI_files/ken_ndur_0.1.csv",
+  "Application/CI_files/ken_ndur_0.2.csv",
+  "Application/CI_files/ken_ndur_0.3.csv",
+  "Application/CI_files/ken_ndur_0.4.csv",
+  "Application/CI_files/ken_ndur_0.5.csv",
+  "Application/CI_files/ken_ndur_0.6.csv",
+  "Application/CI_files/ken_ndur_0.7.csv",
+  "Application/CI_files/ken_ndur_0.8.csv",
+  "Application/CI_files/ken_ndur_0.9.csv",
+  "Application/CI_files/ken_ndur_1.0.csv",
+  "Application/CI_files/ken_ndur_directional_0.0.csv",
+  "Application/CI_files/ken_ndur_directional_0.1.csv",
+  "Application/CI_files/ken_ndur_directional_0.2.csv",
+  "Application/CI_files/ken_ndur_directional_0.3.csv",
+  "Application/CI_files/ken_ndur_directional_0.4.csv",
+  "Application/CI_files/ken_ndur_directional_0.5.csv",
+  "Application/CI_files/ken_ndur_directional_0.6.csv",
+  "Application/CI_files/ken_ndur_directional_0.7.csv",
+  "Application/CI_files/ken_ndur_directional_0.8.csv",
+  "Application/CI_files/ken_ndur_directional_0.9.csv",
+  "Application/CI_files/ken_ndur_directional_1.0.csv",
+  "Application/kenya.csv",
+  "expected_output/Application/application_table.csv",
+  "expected_output/Application/inf_results.csv",
+  "expected_output/Application/robustness/CI_files/ken_dur_0.0.csv",
+  "expected_output/Application/robustness/CI_files/ken_dur_0.1.csv",
+  "expected_output/Application/robustness/CI_files/ken_dur_0.2.csv",
+  "expected_output/Application/robustness/CI_files/ken_dur_0.3.csv",
+  "expected_output/Application/robustness/CI_files/ken_dur_0.4.csv",
+  "expected_output/Application/robustness/CI_files/ken_dur_0.5.csv",
+  "expected_output/Application/robustness/CI_files/ken_dur_0.6.csv",
+  "expected_output/Application/robustness/CI_files/ken_dur_0.7.csv",
+  "expected_output/Application/robustness/CI_files/ken_dur_0.8.csv",
+  "expected_output/Application/robustness/CI_files/ken_dur_0.9.csv",
+  "expected_output/Application/robustness/CI_files/ken_dur_1.0.csv",
+  "expected_output/Application/robustness/CI_files/ken_food_0.0.csv",
+  "expected_output/Application/robustness/CI_files/ken_food_0.1.csv",
+  "expected_output/Application/robustness/CI_files/ken_food_0.2.csv",
+  "expected_output/Application/robustness/CI_files/ken_food_0.3.csv",
+  "expected_output/Application/robustness/CI_files/ken_food_0.4.csv",
+  "expected_output/Application/robustness/CI_files/ken_food_0.5.csv",
+  "expected_output/Application/robustness/CI_files/ken_food_0.6.csv",
+  "expected_output/Application/robustness/CI_files/ken_food_0.7.csv",
+  "expected_output/Application/robustness/CI_files/ken_food_0.8.csv",
+  "expected_output/Application/robustness/CI_files/ken_food_0.9.csv",
+  "expected_output/Application/robustness/CI_files/ken_food_1.0.csv",
+  "expected_output/Application/robustness/CI_files/ken_ndur_0.0.csv",
+  "expected_output/Application/robustness/CI_files/ken_ndur_0.1.csv",
+  "expected_output/Application/robustness/CI_files/ken_ndur_0.2.csv",
+  "expected_output/Application/robustness/CI_files/ken_ndur_0.3.csv",
+  "expected_output/Application/robustness/CI_files/ken_ndur_0.4.csv",
+  "expected_output/Application/robustness/CI_files/ken_ndur_0.5.csv",
+  "expected_output/Application/robustness/CI_files/ken_ndur_0.6.csv",
+  "expected_output/Application/robustness/CI_files/ken_ndur_0.7.csv",
+  "expected_output/Application/robustness/CI_files/ken_ndur_0.8.csv",
+  "expected_output/Application/robustness/CI_files/ken_ndur_0.9.csv",
+  "expected_output/Application/robustness/CI_files/ken_ndur_1.0.csv",
+  "expected_output/Application/robustness/inf_results_5_10.csv",
+  "expected_output/Simulations/acceptance_prob_table.tex",
+  "expected_output/Simulations/combined_hyp_summary.csv",
+  "expected_output/Simulations/rej_prob_table.tex",
+  "expected_output/Simulations/rmse_table.tex",
+  "expected_output/Simulations/robustness/hyp_summary_B10_Bg20.csv",
+  "expected_output/Simulations/robustness/hyp_summary_B4_Bg8.csv",
+  "expected_output/Simulations/robustness/mc_summary_B10_Bg20.csv",
+  "expected_output/Simulations/robustness/mc_summary_B2_Bg4.csv",
+  "requirements.txt",
+  "simulation_design.csv"
+ ],
+ "numbers_not_regenerated": 135461,
+ "numbers_unstable": 0,
+ "unstable_indices": [],
+ "deterministic": true,
+ "numbers_compared": 0,
+ "mismatches": 0,
+ "verdict": "not-runnable",
+ "why": "runs failed and produced nothing comparable",
+ "wall_seconds": 7216,
+ "hygiene": {
+  "issues": [
+   {
+    "kind": "absolute_path",
+    "where": "verify_tables.py",
+    "detail": "/usr/bin/env python3"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "run_all.sh",
+    "detail": "/usr/bin/env bash"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "Application/estimation_ken.py",
+    "detail": "/usr/bin/env python3"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "Application/build_application_table.py",
+    "detail": "/usr/bin/env python3"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "Application/graph_ken.py",
+    "detail": "/usr/bin/env python3"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "Application/inf_ken.py",
+    "detail": "/usr/bin/env python3"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "Simulations/inf_mc_init.py",
+    "detail": "/usr/bin/env python3"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "Simulations/inf_mc.py",
+    "detail": "/usr/bin/env python3"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "Simulations/grad_mc.py",
+    "detail": "/usr/bin/env python3"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "Simulations/build_rmse_table.py",
+    "detail": "/usr/bin/env python3"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "Simulations/process_mc_hist.py",
+    "detail": "/usr/bin/env python3"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "Simulations/pool_grid.py",
+    "detail": "/usr/bin/env python3"
+   }
+  ]
+ },
+ "env_repair": {
+  "rounds": 0,
+  "missing": {
+   "r": [],
+   "python": []
+  }
+ },
+ "infra_v4i": {
+  "mem_gb": "12",
+  "timeout": 7200,
+  "nproc_extra": 4000,
+  "pins": {
+   "pinned": {
+    "numpy": "2.0.1",
+    "pandas": "2.3.3",
+    "scipy": "1.15.3",
+    "matplotlib": "3.10.6",
+    "statsmodels": "0.14.5"
+   },
+   "differs": {
+    "numpy": "2.0.1",
+    "pandas": "2.3.3",
+    "scipy": "1.15.3",
+    "matplotlib": "3.10.6",
+    "statsmodels": "0.14.5"
+   },
+   "dir": "/work/repro/infra_v4i/pins/baf8d29dd5094806",
+   "failed": "2862036395894e9a94884d087689971d/.mesonpy-9jvkuhmm/meson-logs/meson-log.txt\n      [end of output]\n  \n  note: This error originates from a subprocess, and is likely not a problem with pip.\nerror: metadata-generation-failed\n\n\u00d7 Encountered error while generating package metadata.\n\u2570\u2500> See above for output.\n\nnote: This is an issue with the package mentioned above, not pip.\nhint: See above for details.\n"
+  }
+ },
+ "paper_target": {
+  "paper_source": null,
+  "targets": 0
+ },
+ "infra_v4i2": {}
+}

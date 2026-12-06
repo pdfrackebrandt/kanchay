@@ -1,0 +1,263 @@
+{
+ "sandbox": "bwrap: no network, no /work or /home, rlimits",
+ "languages": {
+  "R": 23
+ },
+ "entry": "R",
+ "readme_mentions_restricted_data": false,
+ "runs": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_15171317/spadystouli_MS19153_replication && /work/repro/renv/bin/Rscript data/dataset_replication.R",
+   "rc": 0,
+   "tail": "019.dat\"\n[1] \"Converting to CSV and saving to /work/repro/formal_eval_work_v4i3_b3/work_15171317/spadystouli_MS19153_replication/data/raw_acs_2019.csv\"\n[1] \"Conversion completed. File saved as /work/repro/formal_eval_work_v4i3_b3/work_15171317/spadystouli_MS19153_replication/data/raw_acs_2019.csv\"\n[1] \"Starting cleaning process\"\n[1] \"Data preparation completed successfully\"\n\nAttaching package: \u2018dplyr\u2019\n\nThe following objects are masked from \u2018package:data.table\u2019:\n\n    between, first, last\n\nThe following objects are masked from \u2018package:stats\u2019:\n\n    filter, lag\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    intersect, setdiff, setequal, union\n\nLoading required package: R.oo\nLoading required package: R.methodsS3\nR.methodsS3 v1.8.2 (2022-06-13 22:00:14 UTC) successfully loaded. See ?R.methodsS3 for help.\nR.oo v1.27.0 (2024-11-01 18:00:02 UTC) successfully loaded. See ?R.oo for help.\n\nAttaching package: \u2018R.oo\u2019\n\nThe following object is masked from \u2018package:R.methodsS3\u2019:\n\n    throw\n\nThe following objects are masked from \u2018package:methods\u2019:\n\n    getClasses, getMethods\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    attach, detach, load, save\n\nR.utils v2.13.0 (2025-02-24 21:20:02 UTC) successfully loaded. See ?R.utils for help.\n\nAttaching package: \u2018R.utils\u2019\n\nThe following object is masked from \u2018package:utils\u2019:\n\n    timestamp\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    cat, commandArgs, getOption, isOpen, nullfile, parse, use, warnings\n\n"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_15171317/spadystouli_MS19153_replication && /work/repro/renv/bin/Rscript empiricalapplication/empiricalapplication_replication.R",
+   "rc": 1,
+   "tail": "[1] \"Directory already exists: /work/repro/formal_eval_work_v4i3_b3/work_15171317/spadystouli_MS19153_replication/empiricalapplication/Rdata\"\n[1] \"Directory already exists: /work/repro/formal_eval_work_v4i3_b3/work_15171317/spadystouli_MS19153_replication/empiricalapplication/figures\"\nverify: not installed in the sandbox (no network): CVXR\nError in library(pkg, character.only = TRUE) : \n  there is no package called \u2018CVXR\u2019\nCalls: sapply -> lapply -> FUN -> library\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in library(pkg, character.only = TRUE) : "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_15171317/spadystouli_MS19153_replication && /work/repro/renv/bin/Rscript numericalsimulations/numericalsimulations_replication.R",
+   "rc": 1,
+   "tail": "[1] \"Directory already exists: /work/repro/formal_eval_work_v4i3_b3/work_15171317/spadystouli_MS19153_replication/numericalsimulations/Rdata\"\n[1] \"Directory already exists: /work/repro/formal_eval_work_v4i3_b3/work_15171317/spadystouli_MS19153_replication/numericalsimulations/tables\"\n\nAttaching package: \u2018orthogonalsplinebasis\u2019\n\nThe following object is masked from \u2018package:stats\u2019:\n\n    integrate\n\nLoading required package: SparseM\nverify: not installed in the sandbox (no network): CVXR\nError in library(pkg, character.only = TRUE) : \n  there is no package called \u2018CVXR\u2019\nCalls: sapply -> lapply -> FUN -> library\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in library(pkg, character.only = TRUE) : "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  }
+ ],
+ "files": [],
+ "entry_rule": "llm_readme",
+ "entry_cwd": ".",
+ "stata_only": false,
+ "pkg_install": {
+  "r_pkgs": [
+   "CVXR",
+   "ECOSolveR",
+   "Hmisc",
+   "KScorrect",
+   "MASS",
+   "R.utils",
+   "data.table",
+   "doParallel",
+   "doRNG",
+   "dplyr",
+   "foreach",
+   "ggplot2",
+   "gridExtra",
+   "gtools",
+   "np",
+   "orthogonalsplinebasis",
+   "outliers",
+   "pkg",
+   "plyr",
+   "quantreg",
+   "robustHD",
+   "scs",
+   "speedglm",
+   "xtable"
+  ],
+  "py_pkgs": [],
+  "failed": [
+   {
+    "package": "CVXR",
+    "lang": "R",
+    "tail": "wnloaded_packages\u2019\nWarning messages:\n1: In install.packages(\"CVXR\", lib = \"/work/jobs/rivendell_pkgcache/r\",  :\n  installation of package \u2018highs\u2019 had non-zero exit status\n2: In install.packages(\"CVXR\", lib = \"/work/jobs/rivendell_pkgcache/r\",  :\n  installation of package \u2018CVXR\u2019 had non-zero exit status\nUse 'configure'\nCould not find 'cmake'!\n'HiGHS' libraries could not be found!\n"
+   },
+   {
+    "package": "KScorrect",
+    "lang": "R",
+    "tail": "essage:\npackage \u2018KScorrect\u2019 is not available for this version of R\n\u2018KScorrect\u2019 version 1.4.2 is in the repositories but depends on R (>= 4.5.0)\n\u2018KScorrect\u2019 version 1.4.2 is in the repositories but depends on R (>= 4.5.0)\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "pkg",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018pkg\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   }
+  ]
+ },
+ "compat_shims": [
+  "setwd/chdir to a missing path is ignored"
+ ],
+ "hashseed": [
+  "0"
+ ],
+ "run_errors": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_15171317/spadystouli_MS19153_replication && /work/repro/renv/bin/Rscript empiricalapplication/empiricalapplication_replication.R",
+   "pattern": "Error in",
+   "snippet": "Error in library(pkg, character.only = TRUE) : "
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_15171317/spadystouli_MS19153_replication && /work/repro/renv/bin/Rscript empiricalapplication/empiricalapplication_replication.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_15171317/spadystouli_MS19153_replication && /work/repro/renv/bin/Rscript numericalsimulations/numericalsimulations_replication.R",
+   "pattern": "Error in",
+   "snippet": "Error in library(pkg, character.only = TRUE) : "
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_15171317/spadystouli_MS19153_replication && /work/repro/renv/bin/Rscript numericalsimulations/numericalsimulations_replication.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  }
+ ],
+ "not_regenerated": [],
+ "numbers_not_regenerated": 0,
+ "numbers_unstable": 0,
+ "unstable_indices": [],
+ "deterministic": true,
+ "numbers_compared": 0,
+ "mismatches": 0,
+ "verdict": "not-runnable",
+ "why": "runs failed and produced nothing comparable",
+ "wall_seconds": 131,
+ "hygiene": {
+  "issues": [
+   {
+    "kind": "no_master_script",
+    "where": null,
+    "detail": "no recognised master or entry script"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "master_replication.R",
+    "detail": "t:\\n\")"
+   },
+   {
+    "kind": "backslash_path",
+    "where": "master_replication.R",
+    "detail": "created.\\n\\n\")"
+   },
+   {
+    "kind": "no_lock_file",
+    "where": null,
+    "detail": "dependencies not declared (no renv.lock, requirements.txt, environment.yml, or Project.toml)"
+   },
+   {
+    "kind": "no_readme_versions",
+    "where": null,
+    "detail": "no README that names runtime or software versions"
+   }
+  ]
+ },
+ "env_repair": {
+  "rounds": 0,
+  "missing": {
+   "r": [
+    "CVXR"
+   ],
+   "python": []
+  },
+  "install_failed": [
+   "CVXR"
+  ]
+ },
+ "infra_v4i": {
+  "mem_gb": "12",
+  "timeout": 7200,
+  "nproc_extra": 4000
+ },
+ "paper_target": {
+  "paper_source": "paper_fetch:b3",
+  "targets": 387,
+  "found": 0,
+  "coverage": 0.0,
+  "chance_rate": 0.0003,
+  "p_value": 1.0
+ },
+ "infra_v4i2": {},
+ "infra_v4i3": {
+  "x5_cwd": {},
+  "x4_args": {},
+  "x1_substitutions": [],
+  "x1_tool_versions": {},
+  "x2": {
+   "trigger": "failed scripts: 2",
+   "pinned": "",
+   "r": {
+    "date": "2025-04-08",
+    "lib": "/work/repro/infra_v4i/x2/r/2025-04-08",
+    "repo": "https://packagemanager.posit.co/cran/2025-04-08",
+    "tail": "llo\u2019, \u2018biglm\u2019\n\nWarning messages:\n1: package \u2018pkg\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n2: In install.packages(c(\"CVXR\", \"ECOSolveR\", \"Hmisc\", \"KScorrect\",  :\n  installation of 3 packages failed:  \u2018gmp\u2019, \u2018Rmpfr\u2019, \u2018CVXR\u2019\n",
+    "installed": [
+     "DEoptimR",
+     "ECOSolveR",
+     "Hmisc",
+     "KScorrect",
+     "MASS",
+     "Matrix",
+     "MatrixModels",
+     "R.methodsS3",
+     "R.oo",
+     "R.utils",
+     "RcppArmadillo",
+     "RcppEigen",
+     "SparseM",
+     "biglm",
+     "boot",
+     "cluster",
+     "codetools",
+     "cubature",
+     "data.table",
+     "doParallel",
+     "doRNG",
+     "dplyr",
+     "foreach",
+     "foreign",
+     "ggplot2",
+     "gridExtra",
+     "gtools",
+     "htmlTable",
+     "htmlwidgets",
+     "iterators",
+     "mclust",
+     "mgcv",
+     "nnet",
+     "np",
+     "orthogonalsplinebasis",
+     "osqp",
+     "outliers",
+     "perry",
+     "plyr",
+     "quadprog",
+     "quantreg",
+     "rngtools",
+     "robustHD",
+     "robustbase",
+     "rpart",
+     "scs",
+     "speedglm",
+     "survival",
+     "viridis",
+     "xtable"
+    ],
+    "missing": [
+     "pkg",
+     "CVXR"
+    ]
+   },
+   "date": "2025-04-08",
+   "applied": true,
+   "default_verdict": "not-runnable"
+  }
+ }
+}

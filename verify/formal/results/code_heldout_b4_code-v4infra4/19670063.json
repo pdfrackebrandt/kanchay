@@ -1,0 +1,29 @@
+{
+ "version": "code-v4infra4",
+ "id": 19670063,
+ "title": "Animosity is for the audience: How social context shapes expressions of political hostility.",
+ "paper_text": false,
+ "outcome": "partial",
+ "reason": "match share 0.9223",
+ "evidence": {
+  "code_check_verdict": "partial",
+  "numbers_compared_to_shipped": 940,
+  "mismatches": 73,
+  "runs": 1,
+  "failed_runs": 0,
+  "paper_decimals_found": 0,
+  "paper_decimals_of": 139,
+  "paper_match_min_p": 1.0,
+  "matches_paper": false,
+  "paper_target": {
+   "paper_source": null,
+   "targets": 0,
+   "found": null,
+   "coverage": null,
+   "chance_rate": null,
+   "p_value": null
+  },
+  "paper_target_pass": false
+ },
+ "seconds": 501
+}

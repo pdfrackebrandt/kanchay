@@ -1,0 +1,157 @@
+{
+ "sandbox": "bwrap: no network, no /work or /home, rlimits",
+ "languages": {
+  "R": 14
+ },
+ "entry": "R",
+ "readme_mentions_restricted_data": false,
+ "runs": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i4_b5/work_22643167/3-replication-package && /work/repro/renv/bin/Rscript Simulations/MasterSim.R",
+   "rc": 137,
+   "tail": "elapsed time is 639.291000 seconds \nelapsed time is 665.286000 seconds \nelapsed time is 1427.319000 seconds \nelapsed time is 1469.346000 seconds \nelapsed time is 1534.786000 seconds \nLoading required package: lmtest\nLoading required package: zoo\n\nAttaching package: \u2018zoo\u2019\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    as.Date, as.Date.numeric\n\nLoading required package: sandwich\nLoading required package: pracma\nLoading required package: parallel\nLoading required package: foreach\nLoading required package: doParallel\nLoading required package: iterators\nLoading required package: doRNG\nLoading required package: rngtools\nLoading required package: MASS\n"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i4_b5/work_22643167/3-replication-package && /work/repro/renv/bin/Rscript -e 'rmarkdown::render(\"Simulations/graphs.Rmd\")'",
+   "rc": 1,
+   "tail": "1/43                       \n2/43 [Knitr_Global_Options]\n3/43                       \n4/43 [unnamed-chunk-1]     \n5/43                       \n6/43 [unnamed-chunk-2]     \n7/43                       \n8/43 [unnamed-chunk-3]     \n9/43                       \n10/43 [unnamed-chunk-4]     \n11/43                       \n12/43 [unnamed-chunk-5]     \n13/43                       \n14/43 [unnamed-chunk-6]     \n15/43                       \n16/43 [unnamed-chunk-7]     \n\n\nprocessing file: graphs.Rmd\nError in `readChar()`:\n! cannot open the connection\nBacktrace:\n    x\n 1. \\-base::load(\"Poisson6n200\")\n 2.   \\-base::readChar(con, 5L, useBytes = TRUE)\n\nQuitting from graphs.Rmd:83-86 [unnamed-chunk-7]\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in `readChar()`:"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i4_b5/work_22643167/3-replication-package && /work/repro/renv/bin/Rscript Application/Natappli.R",
+   "rc": 137,
+   "tail": "Loading required package: lmtest\nLoading required package: zoo\n\nAttaching package: \u2018zoo\u2019\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    as.Date, as.Date.numeric\n\nLoading required package: sandwich\nLoading required package: pracma\nLoading required package: parallel\nLoading required package: foreach\nLoading required package: doParallel\nLoading required package: iterators\nLoading required package: doRNG\nLoading required package: rngtools\nLoading required package: MASS\nLoading required package: Matrix\n\nAttaching package: \u2018Matrix\u2019\n\nThe following objects are masked from \u2018package:pracma\u2019:\n\n    expm, lu, tril, triu\n\nLoading required package: plyr\nLoading required package: dplyr\n\nAttaching package: \u2018dplyr\u2019\n\nThe following objects are masked from \u2018package:plyr\u2019:\n\n    arrange, count, desc, failwith, id, mutate, rename, summarise,\n    summarize\n\nThe following object is masked from \u2018package:MASS\u2019:\n\n    select\n\nThe following objects are masked from \u2018package:stats\u2019:\n\n    filter, lag\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    intersect, setdiff, setequal, union\n\n"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i4_b5/work_22643167/3-replication-package && /work/repro/renv/bin/Rscript -e 'rmarkdown::render(\"Application/CI_table.Rmd\")'",
+   "rc": 1,
+   "tail": "1/7                  \n2/7 [setup]          \n3/7                  \n4/7 [unnamed-chunk-1]\n\n\nprocessing file: CI_table.Rmd\nError in `readChar()`:\n! cannot open the connection\nBacktrace:\n    x\n 1. \\-base::load(\"Natapplires\")\n 2.   \\-base::readChar(con, 5L, useBytes = TRUE)\n\nQuitting from CI_table.Rmd:17-32 [unnamed-chunk-1]\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in `readChar()`:"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  }
+ ],
+ "files": [],
+ "entry_rule": "readme",
+ "entry_cwd": "/work/repro/formal_eval_work_v4i4_b5/work_22643167/3-replication-package",
+ "stata_only": false,
+ "pkg_install": {
+  "r_pkgs": [
+   "MASS",
+   "Matrix",
+   "abind",
+   "doParallel",
+   "doRNG",
+   "dplyr",
+   "foreach",
+   "kableExtra",
+   "knitr",
+   "lmtest",
+   "plyr",
+   "pracma",
+   "rngtools",
+   "sandwich",
+   "xtable"
+  ],
+  "py_pkgs": [],
+  "failed": []
+ },
+ "compat_shims": [
+  "setwd/chdir to a missing path is ignored"
+ ],
+ "hashseed": [
+  "0"
+ ],
+ "run_errors": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i4_b5/work_22643167/3-replication-package && /work/repro/renv/bin/Rscript -e 'rmarkdown::render(\"Simulations/graphs.Rmd\")'",
+   "pattern": "Error in",
+   "snippet": "Error in `readChar()`:"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i4_b5/work_22643167/3-replication-package && /work/repro/renv/bin/Rscript -e 'rmarkdown::render(\"Simulations/graphs.Rmd\")'",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i4_b5/work_22643167/3-replication-package && /work/repro/renv/bin/Rscript -e 'rmarkdown::render(\"Application/CI_table.Rmd\")'",
+   "pattern": "Error in",
+   "snippet": "Error in `readChar()`:"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i4_b5/work_22643167/3-replication-package && /work/repro/renv/bin/Rscript -e 'rmarkdown::render(\"Application/CI_table.Rmd\")'",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  }
+ ],
+ "not_regenerated": [
+  "Application/natality.Rda"
+ ],
+ "numbers_not_regenerated": 0,
+ "numbers_unstable": 0,
+ "unstable_indices": [],
+ "deterministic": true,
+ "numbers_compared": 0,
+ "mismatches": 0,
+ "verdict": "not-runnable",
+ "why": "runs failed and produced nothing comparable",
+ "wall_seconds": 7192,
+ "hygiene": {
+  "issues": [
+   {
+    "kind": "no_master_script",
+    "where": null,
+    "detail": "no recognised master or entry script"
+   },
+   {
+    "kind": "no_lock_file",
+    "where": null,
+    "detail": "dependencies not declared (no renv.lock, requirements.txt, environment.yml, or Project.toml)"
+   },
+   {
+    "kind": "no_readme_versions",
+    "where": null,
+    "detail": "no README that names runtime or software versions"
+   }
+  ]
+ },
+ "env_repair": {
+  "rounds": 0,
+  "missing": {
+   "r": [],
+   "python": []
+  }
+ },
+ "infra_v4i": {
+  "mem_gb": "12",
+  "timeout": 7200,
+  "nproc_extra": 4000
+ },
+ "paper_target": {
+  "paper_source": null,
+  "targets": 0
+ },
+ "infra_v4i2": {},
+ "infra_v4i3": {
+  "x5_cwd": {},
+  "x4_args": {},
+  "x1_substitutions": [],
+  "x1_tool_versions": {}
+ }
+}

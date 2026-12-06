@@ -1,0 +1,177 @@
+{
+ "sandbox": "bwrap: no network, no /work or /home, rlimits",
+ "languages": {
+  "R": 2
+ },
+ "entry": "R",
+ "readme_mentions_restricted_data": false,
+ "runs": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_14946864/code && /work/repro/renv/bin/Rscript table1.R",
+   "rc": "timeout",
+   "tail": ""
+  }
+ ],
+ "files": [],
+ "entry_rule": "readme",
+ "entry_cwd": "/work/repro/formal_eval_work_v4i3_b3/work_14946864/code",
+ "stata_only": false,
+ "pkg_install": {
+  "r_pkgs": [
+   "evalITR",
+   "grf",
+   "sandwich",
+   "xtable"
+  ],
+  "py_pkgs": [],
+  "failed": []
+ },
+ "compat_shims": [
+  "setwd/chdir to a missing path is ignored"
+ ],
+ "hashseed": [
+  "0"
+ ],
+ "not_regenerated": [],
+ "numbers_not_regenerated": 0,
+ "numbers_unstable": 0,
+ "unstable_indices": [],
+ "deterministic": true,
+ "numbers_compared": 0,
+ "mismatches": 0,
+ "verdict": "not-runnable",
+ "why": "runs failed and produced nothing comparable",
+ "wall_seconds": 7201,
+ "hygiene": {
+  "issues": [
+   {
+    "kind": "no_master_script",
+    "where": null,
+    "detail": "no recognised master or entry script"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "code/table2.R",
+    "detail": "s://zenodo.org/records/14009344>"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "code/table1.R",
+    "detail": "s://zenodo.org/records/14009344>"
+   },
+   {
+    "kind": "no_lock_file",
+    "where": null,
+    "detail": "dependencies not declared (no renv.lock, requirements.txt, environment.yml, or Project.toml)"
+   },
+   {
+    "kind": "no_readme_versions",
+    "where": null,
+    "detail": "no README that names runtime or software versions"
+   }
+  ]
+ },
+ "env_repair": {
+  "rounds": 0,
+  "missing": {
+   "r": [],
+   "python": []
+  }
+ },
+ "infra_v4i": {
+  "mem_gb": "12",
+  "timeout": 7200,
+  "nproc_extra": 4000
+ },
+ "paper_target": {
+  "paper_source": null,
+  "targets": 0
+ },
+ "infra_v4i2": {},
+ "infra_v4i3": {
+  "x5_cwd": {},
+  "x4_args": {},
+  "x1_substitutions": [],
+  "x1_tool_versions": {},
+  "x2": {
+   "trigger": "failed scripts: 1",
+   "pinned": "",
+   "r": {
+    "date": "2025-02-28",
+    "lib": "/work/repro/infra_v4i/x2/r/2025-02-28",
+    "repo": "https://packagemanager.posit.co/cran/2025-02-28",
+    "tail": "te\u2019, \u2018SparseM\u2019, \u2018MatrixModels\u2019, \u2018ROCR\u2019, \u2018foreach\u2019, \u2018ModelMetrics\u2019, \u2018plyr\u2019, \u2018pROC\u2019, \u2018recipes\u2019, \u2018reshape2\u2019, \u2018class\u2019, \u2018proxy\u2019, \u2018survival\u2019, \u2018distributional\u2019, \u2018shape\u2019, \u2018quantreg\u2019, \u2018hqreg\u2019, \u2018hrqglas\u2019, \u2018RcppArmadillo\u2019, \u2018dbarts\u2019, \u2018nnls\u2019, \u2018gam\u2019, \u2018cvAUC\u2019, \u2018Matrix\u2019, \u2018quadprog\u2019, \u2018caret\u2019, \u2018e1071\u2019, \u2018gbm\u2019, \u2018ggdist\u2019, \u2018ggthemes\u2019, \u2018glmnet\u2019, \u2018rpart\u2019, \u2018rqPen\u2019, \u2018bartCause\u2019, \u2018SuperLearner\u2019, \u2018DiceKriging\u2019, \u2018RcppEigen\u2019\n\n",
+    "installed": [
+     "DiceKriging",
+     "KernSmooth",
+     "Matrix",
+     "MatrixModels",
+     "ModelMetrics",
+     "ROCR",
+     "RcppArmadillo",
+     "RcppEigen",
+     "SQUAREM",
+     "SparseM",
+     "SuperLearner",
+     "bartCause",
+     "bitops",
+     "caTools",
+     "caret",
+     "class",
+     "clock",
+     "codetools",
+     "cvAUC",
+     "dbarts",
+     "diagram",
+     "distributional",
+     "e1071",
+     "evalITR",
+     "foreach",
+     "future",
+     "future.apply",
+     "gam",
+     "gbm",
+     "ggdist",
+     "ggthemes",
+     "glmnet",
+     "globals",
+     "gower",
+     "gplots",
+     "grf",
+     "gtools",
+     "hardhat",
+     "hqreg",
+     "hrqglas",
+     "ipred",
+     "iterators",
+     "lava",
+     "listenv",
+     "nnet",
+     "nnls",
+     "pROC",
+     "parallelly",
+     "plyr",
+     "prodlim",
+     "progressr",
+     "proxy",
+     "quadprog",
+     "quantreg",
+     "recipes",
+     "reshape2",
+     "rpart",
+     "rqPen",
+     "sandwich",
+     "shape",
+     "sparsevctrs",
+     "survival",
+     "timeDate",
+     "xtable"
+    ],
+    "missing": []
+   },
+   "date": "2025-02-28",
+   "applied": true,
+   "default_verdict": "not-runnable"
+  }
+ }
+}

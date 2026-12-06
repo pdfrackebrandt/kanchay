@@ -1,0 +1,212 @@
+{
+ "rule": "Public-data eligibility for the code track, decided from package READMEs only (never from run outputs).\nA package is excluded (private or proprietary data) when any README file in it matches RESTRICTED.\nUsage: eligibility.py MANIFEST.json [MANIFEST.json ...] > OUT.json",
+ "regex": "confidential|restricted[- ]access|cannot be (shared|redistributed)|not (publicly )?available|proprietary|\\bWRDS\\b|\\bCRSP\\b|Compustat|Bloomberg|Datastream|data use agreement|licen[cs]e agreement|must (be )?(purchased|requested|obtained) from",
+ "packages": [
+  {
+   "id": 15597345,
+   "manifest": "code_heldout_b3.json",
+   "readmes": 0,
+   "eligible_public_data": true,
+   "matched_terms": []
+  },
+  {
+   "id": 15171317,
+   "manifest": "code_heldout_b3.json",
+   "readmes": 1,
+   "eligible_public_data": true,
+   "matched_terms": []
+  },
+  {
+   "id": 15042114,
+   "manifest": "code_heldout_b3.json",
+   "readmes": 2,
+   "eligible_public_data": true,
+   "matched_terms": []
+  },
+  {
+   "id": 14946864,
+   "manifest": "code_heldout_b3.json",
+   "readmes": 1,
+   "eligible_public_data": true,
+   "matched_terms": []
+  },
+  {
+   "id": 14040733,
+   "manifest": "code_heldout_b3.json",
+   "readmes": 2,
+   "eligible_public_data": true,
+   "matched_terms": []
+  },
+  {
+   "id": 14009344,
+   "manifest": "code_heldout_b3.json",
+   "readmes": 1,
+   "eligible_public_data": true,
+   "matched_terms": []
+  },
+  {
+   "id": 13350919,
+   "manifest": "code_heldout_b3.json",
+   "readmes": 1,
+   "eligible_public_data": true,
+   "matched_terms": []
+  },
+  {
+   "id": 13323460,
+   "manifest": "code_heldout_b3.json",
+   "readmes": 1,
+   "eligible_public_data": true,
+   "matched_terms": []
+  },
+  {
+   "id": 12811612,
+   "manifest": "code_heldout_b3.json",
+   "readmes": 1,
+   "eligible_public_data": true,
+   "matched_terms": []
+  },
+  {
+   "id": 12789158,
+   "manifest": "code_heldout_b3.json",
+   "readmes": 1,
+   "eligible_public_data": true,
+   "matched_terms": []
+  },
+  {
+   "id": 12674972,
+   "manifest": "code_heldout_b3.json",
+   "readmes": 1,
+   "eligible_public_data": true,
+   "matched_terms": []
+  },
+  {
+   "id": 12637091,
+   "manifest": "code_heldout_b3.json",
+   "readmes": 1,
+   "eligible_public_data": true,
+   "matched_terms": []
+  },
+  {
+   "id": 11392582,
+   "manifest": "code_heldout_b3.json",
+   "readmes": 1,
+   "eligible_public_data": true,
+   "matched_terms": []
+  },
+  {
+   "id": 10957107,
+   "manifest": "code_heldout_b3.json",
+   "readmes": 1,
+   "eligible_public_data": true,
+   "matched_terms": []
+  },
+  {
+   "id": 10871241,
+   "manifest": "code_heldout_b3.json",
+   "readmes": 1,
+   "eligible_public_data": true,
+   "matched_terms": []
+  },
+  {
+   "id": 10724847,
+   "manifest": "code_heldout_b3.json",
+   "readmes": 1,
+   "eligible_public_data": true,
+   "matched_terms": []
+  },
+  {
+   "id": 10601297,
+   "manifest": "code_heldout_b3.json",
+   "readmes": 1,
+   "eligible_public_data": true,
+   "matched_terms": []
+  },
+  {
+   "id": 8423395,
+   "manifest": "code_heldout_b3.json",
+   "readmes": 2,
+   "eligible_public_data": true,
+   "matched_terms": []
+  },
+  {
+   "id": 8336416,
+   "manifest": "code_heldout_b3.json",
+   "readmes": 1,
+   "eligible_public_data": false,
+   "matched_terms": [
+    "confidential",
+    "data use agreement"
+   ]
+  },
+  {
+   "id": 8322609,
+   "manifest": "code_heldout_b3.json",
+   "readmes": 2,
+   "eligible_public_data": false,
+   "matched_terms": [
+    "confidential"
+   ]
+  },
+  {
+   "id": 24359237,
+   "manifest": "code_heldout_b3.json",
+   "readmes": 1,
+   "eligible_public_data": false,
+   "matched_terms": [
+    "proprietary"
+   ]
+  },
+  {
+   "id": 22959748,
+   "manifest": "code_heldout_b3.json",
+   "readmes": 8,
+   "eligible_public_data": false,
+   "matched_terms": [
+    "compustat",
+    "confidential",
+    "proprietary",
+    "wrds"
+   ]
+  },
+  {
+   "id": 21539794,
+   "manifest": "code_heldout_b3.json",
+   "readmes": 2,
+   "eligible_public_data": false,
+   "matched_terms": [
+    "confidential",
+    "proprietary"
+   ]
+  },
+  {
+   "id": 18967487,
+   "manifest": "code_heldout_b3.json",
+   "readmes": 2,
+   "eligible_public_data": true,
+   "matched_terms": []
+  },
+  {
+   "id": 17074824,
+   "manifest": "code_heldout_b3.json",
+   "readmes": 1,
+   "eligible_public_data": false,
+   "matched_terms": [
+    "confidential"
+   ]
+  },
+  {
+   "id": 16963156,
+   "manifest": "code_heldout_b3.json",
+   "readmes": 2,
+   "eligible_public_data": true,
+   "matched_terms": []
+  },
+  {
+   "id": 15851727,
+   "manifest": "code_heldout_b3.json",
+   "readmes": 1,
+   "eligible_public_data": true,
+   "matched_terms": []
+  }
+ ]
+}

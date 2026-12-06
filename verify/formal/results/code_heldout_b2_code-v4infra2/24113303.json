@@ -1,0 +1,29 @@
+{
+ "version": "code-v4infra2",
+ "id": 24113303,
+ "title": "Estimating Nonlinear Heterogeneous Agent Models with Neural Networks",
+ "paper_text": true,
+ "outcome": "partial",
+ "reason": "match share 1.0",
+ "evidence": {
+  "code_check_verdict": "partial",
+  "numbers_compared_to_shipped": 8703,
+  "mismatches": 0,
+  "runs": 1,
+  "failed_runs": 1,
+  "paper_decimals_found": 6,
+  "paper_decimals_of": 8481,
+  "paper_match_min_p": 7.8e-23,
+  "matches_paper": false,
+  "paper_target": {
+   "paper_source": "manifest",
+   "targets": 36,
+   "found": 32,
+   "coverage": 0.8889,
+   "chance_rate": 0.8694,
+   "p_value": 0.486
+  },
+  "paper_target_pass": false
+ },
+ "seconds": 512
+}

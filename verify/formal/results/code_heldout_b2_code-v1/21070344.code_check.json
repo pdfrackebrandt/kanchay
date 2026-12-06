@@ -1,0 +1,1210 @@
+{
+ "sandbox": "bwrap: no network, no /work or /home, rlimits",
+ "languages": {
+  "R": 35
+ },
+ "entry": "R",
+ "readme_mentions_restricted_data": false,
+ "runs": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/000_run.R",
+   "rc": 1,
+   "tail": "ckage.\nhere() starts at /work/repro/formal_eval_work/work_21070344/replication_package\n`summarise()` has regrouped the output.\n\u2139 Summaries were computed grouped by scenario and firm_id1.\n\u2139 Output is grouped by scenario.\n\u2139 Use `summarise(.groups = \"drop_last\")` to silence this message.\n\u2139 Use `summarise(.by = c(scenario, firm_id1))` for per-operation grouping\n  (`?dplyr::dplyr_by`) instead.\n`summarise()` has regrouped the output.\n\u2139 Summaries were computed grouped by scenario and worker_id.\n\u2139 Output is grouped by scenario.\n\u2139 Use `summarise(.groups = \"drop_last\")` to silence this message.\n\u2139 Use `summarise(.by = c(scenario, worker_id))` for per-operation grouping\n  (`?dplyr::dplyr_by`) instead.\nError in getMetricsFromLatex(TeXMetrics, verbose = verbose) : \nTeX was unable to calculate metrics for:\n\n\t\\char77\n\nRun the following commands for diagnosis:\n\n\ttikzTest()\n\ttikzTest(\"\\\\char77\")\n\nCommon reasons for failure include:\n  * The string contains a character which is special to LaTeX unless\n    escaped properly, such as % or $.\n  * The string makes use of LaTeX commands provided by a package and\n    the tikzDevice was not told to load the package.\n\nThe TeX and log files used for the calculation can help diagnose the\nproblem. If these files are missing, rerun the plot and make sure to\nkeep the R session open.\nTeX file: tikzStringWidthCalc.tex\nLog file: tikzStringWidthCalc.log\nCalls: source ... descentDetails.text -> grid.Call -> <Anonymous> -> getMetricsFromLatex\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in getMetricsFromLatex(TeXMetrics, verbose = verbose) : "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/204_clean_w3.R",
+   "rc": 1,
+   "tail": "Error in read_source(\"givingviawork_employer_2024\") : \n  could not find function \"read_source\"\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in read_source(\"givingviawork_employer_2024\") : "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/500_main_stats.R",
+   "rc": 1,
+   "tail": "Error in here(\"data\", \"analysis\", \"data_tables.RData\") : \n  could not find function \"here\"\nCalls: load\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in here(\"data\", \"analysis\", \"data_tables.RData\") : "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/100_helpers.R",
+   "rc": 1,
+   "tail": "Error in here(\"data\", \"codebook.csv\") : could not find function \"here\"\nCalls: read.csv -> read.table\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in here(\"data\", \"codebook.csv\") : could not find function \"here\""
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript renv/activate.R",
+   "rc": 1,
+   "tail": "# Bootstrapping renv 1.1.8 ---------------------------------------------------\n- Downloading renv ... FAILED\nWarning: unable to access index for repository https://cloud.r-project.org/src/contrib:\n  cannot open URL 'https://cloud.r-project.org/src/contrib/PACKAGES'\nError in h(simpleError(msg, call)) : failed to download:\nAll download methods failed\nCalls: local ... bootstrap -> withCallingHandlers -> renv_bootstrap_download\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in h(simpleError(msg, call)) : failed to download:"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/200_data_prep.R",
+   "rc": 1,
+   "tail": "Error in here(\"code\", \"201_recodes.R\") : could not find function \"here\"\nCalls: source\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in here(\"code\", \"201_recodes.R\") : could not find function \"here\""
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/201_recodes.R",
+   "rc": 0,
+   "tail": ""
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/203_clean_w2.R",
+   "rc": 1,
+   "tail": "Error in read_source(\"givingviahiring_phone\") : \n  could not find function \"read_source\"\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in read_source(\"givingviahiring_phone\") : "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/205_prep_tables.R",
+   "rc": 1,
+   "tail": "Error in here(\"data\", \"analysis\", \"employer_w1_wide.RData\") : \n  could not find function \"here\"\nCalls: load\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in here(\"data\", \"analysis\", \"employer_w1_wide.RData\") : "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/300_main_figures.R",
+   "rc": 1,
+   "tail": "Error in here(\"data\", \"analysis\", \"employer_w1_wide.RData\") : \n  could not find function \"here\"\nCalls: load\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in here(\"data\", \"analysis\", \"employer_w1_wide.RData\") : "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/301_figure_1.R",
+   "rc": 1,
+   "tail": "Error in mutate(complete(ungroup(mutate(summarise(group_by(filter(bind_rows(mutate(select(employer_w1_wide,  : \n  could not find function \"mutate\"\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in mutate(complete(ungroup(mutate(summarise(group_by(filter(bind_rows(mutate(select(employer_w1_wide,  : "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/305_figure_5.R",
+   "rc": 1,
+   "tail": "Error: object 'emp_col' not found\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error:",
+     "snippet": "Error: object 'emp_col' not found"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/400_main_tables.R",
+   "rc": 1,
+   "tail": "Error in here(\"output\", \"tables\") : could not find function \"here\"\nCalls: dir.create\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in here(\"output\", \"tables\") : could not find function \"here\""
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/401_table_1.R",
+   "rc": 1,
+   "tail": "Error in left_join(employer_w1_wide, rename(select(employer_w3_wide, firm_id1,  : \n  could not find function \"left_join\"\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in left_join(employer_w1_wide, rename(select(employer_w3_wide, firm_id1,  : "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/403_table_3.R",
+   "rc": 1,
+   "tail": "Error: object 'df_table3_output' not found\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error:",
+     "snippet": "Error: object 'df_table3_output' not found"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/600_appendix_figures.R",
+   "rc": 1,
+   "tail": "Error in here(\"data\", \"analysis\", \"employer_w1_wide.RData\") : \n  could not find function \"here\"\nCalls: load\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in here(\"data\", \"analysis\", \"employer_w1_wide.RData\") : "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/601_figure_A1.R",
+   "rc": 1,
+   "tail": "Error in mutate(left_join(employer_w1_wide, select(phone_w2, firm_id1,  : \n  could not find function \"mutate\"\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in mutate(left_join(employer_w1_wide, select(phone_w2, firm_id1,  : "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/602_figure_G2.R",
+   "rc": 1,
+   "tail": "Error in rename(ungroup(mutate(summarise(group_by(employer_w1_wide, challenge1),  : \n  could not find function \"rename\"\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in rename(ungroup(mutate(summarise(group_by(employer_w1_wide, challenge1),  : "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/609_figure_G10.R",
+   "rc": 1,
+   "tail": "Error in mutate(simplify_df(employer_w1_long, c(\"type\", \"value\", \"role\"),  : \n  could not find function \"mutate\"\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in mutate(simplify_df(employer_w1_long, c(\"type\", \"value\", \"role\"),  : "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/700_appendix_tables.R",
+   "rc": 1,
+   "tail": "Error in here(\"output\", \"tables\") : could not find function \"here\"\nCalls: dir.create\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in here(\"output\", \"tables\") : could not find function \"here\""
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/701_table_H1.R",
+   "rc": 1,
+   "tail": "Error in feols(..., fixef.rm = \"none\") : could not find function \"feols\"\nCalls: feols_h1\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in feols(..., fixef.rm = \"none\") : could not find function \"feols\""
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/704_table_H4.R",
+   "rc": 1,
+   "tail": "Error in feols(hire ~ log(wage) + log(transfer) + dummy_spectator | firm_id1,  : \n  could not find function \"feols\"\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in feols(hire ~ log(wage) + log(transfer) + dummy_spectator | firm_id1,  : "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/402_table_2.R",
+   "rc": 1,
+   "tail": "Error in mutate(employer_w1_long_own, busywork = ifelse(task_simple ==  : \n  could not find function \"mutate\"\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in mutate(employer_w1_long_own, busywork = ifelse(task_simple ==  : "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/302_figure_2.R",
+   "rc": 1,
+   "tail": "Error in simplify_df(rbind(select(employer_w1_long, type, value, resp,  : \n  could not find function \"simplify_df\"\nCalls: filter -> as.ts\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in simplify_df(rbind(select(employer_w1_long, type, value, resp,  : "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/303_figure_3.R",
+   "rc": 1,
+   "tail": "Error in mutate(filter(employer_w1_long, role == \"own\" & type %in% c(\"w\",  : \n  could not find function \"mutate\"\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in mutate(filter(employer_w1_long, role == \"own\" & type %in% c(\"w\",  : "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/304_figure_4.R",
+   "rc": 1,
+   "tail": "Error in simplify_df(select(filter(employer_w3_long, scenario %in% c(\"Baseline\",  : \n  could not find function \"simplify_df\"\nCalls: filter -> as.ts\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in simplify_df(select(filter(employer_w3_long, scenario %in% c(\"Baseline\",  : "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/702_table_H2.R",
+   "rc": 1,
+   "tail": "Error in ungroup(summarize(group_by(filter(employer_w3_long, value >=  : \n  could not find function \"ungroup\"\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in ungroup(summarize(group_by(filter(employer_w3_long, value >=  : "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/703_table_H3.R",
+   "rc": 1,
+   "tail": "Error in mutate(mutate(select(bind_rows(effective_input_row(employer_giving,  : \n  could not find function \"mutate\"\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in mutate(mutate(select(bind_rows(effective_input_row(employer_giving,  : "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/603_figure_G3.R",
+   "rc": 1,
+   "tail": "Error in select(filter(mutate(simplify_df(select(employer_w3_long, type,  : \n  could not find function \"select\"\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in select(filter(mutate(simplify_df(select(employer_w3_long, type,  : "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/604_figure_G4.R",
+   "rc": 1,
+   "tail": "Error in mutate(pivot_longer(summarise(phone_w2, food_500_frac = mean(food_500 ==  : \n  could not find function \"mutate\"\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in mutate(pivot_longer(summarise(phone_w2, food_500_frac = mean(food_500 ==  : "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/605_figure_G5.R",
+   "rc": 1,
+   "tail": "Error in mutate(filter(simplify_df(employer_w1_long, c(\"respondent_role\",  : \n  could not find function \"mutate\"\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in mutate(filter(simplify_df(employer_w1_long, c(\"respondent_role\",  : "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/606_figure_G6.R",
+   "rc": 1,
+   "tail": "Error in mutate(filter(employer_w1_long, role == \"own\" & type %in% c(\"t\",  : \n  could not find function \"mutate\"\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in mutate(filter(employer_w1_long, role == \"own\" & type %in% c(\"t\",  : "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/607_figure_G7_G8.R",
+   "rc": 1,
+   "tail": "Error in simplify_df(employer_w1_long, c(\"type\", \"value\", \"resp\", \"role\"),  : \n  could not find function \"simplify_df\"\nCalls: filter -> as.ts\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in simplify_df(employer_w1_long, c(\"type\", \"value\", \"resp\", \"role\"),  : "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/608_figure_G9.R",
+   "rc": 1,
+   "tail": "Error in mutate(mutate(employer_w1_wide, amount = redistribution_amount),  : \n  could not find function \"mutate\"\nCalls: filter -> as.ts\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in mutate(mutate(employer_w1_wide, amount = redistribution_amount),  : "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  }
+ ],
+ "files": [
+  {
+   "n_orig": 0,
+   "n_rerun": 9,
+   "n_compared": 0,
+   "n_mismatch": 9,
+   "count_equal": false,
+   "first_mismatches": [
+    [
+     0,
+     null,
+     0.12
+    ],
+    [
+     1,
+     null,
+     6.0
+    ],
+    [
+     2,
+     null,
+     2026.0
+    ],
+    [
+     3,
+     null,
+     -11.0
+    ],
+    [
+     4,
+     null,
+     -22.0
+    ],
+    [
+     5,
+     null,
+     12.0
+    ],
+    [
+     6,
+     null,
+     41.0
+    ],
+    [
+     7,
+     null,
+     48.0
+    ],
+    [
+     8,
+     null,
+     8.0
+    ]
+   ],
+   "all_mismatches": [
+    [
+     0,
+     null,
+     0.12
+    ],
+    [
+     1,
+     null,
+     6.0
+    ],
+    [
+     2,
+     null,
+     2026.0
+    ],
+    [
+     3,
+     null,
+     -11.0
+    ],
+    [
+     4,
+     null,
+     -22.0
+    ],
+    [
+     5,
+     null,
+     12.0
+    ],
+    [
+     6,
+     null,
+     41.0
+    ],
+    [
+     7,
+     null,
+     48.0
+    ],
+    [
+     8,
+     null,
+     8.0
+    ]
+   ],
+   "file": "output/figures/tex/figure_1_panel_a.tex (new)",
+   "decimals_in_output": 1,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 0,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  }
+ ],
+ "entry_rule": "readme",
+ "entry_cwd": "/work/repro/formal_eval_work/work_21070344/replication_package",
+ "stata_only": false,
+ "pkg_install": {
+  "r_pkgs": [
+   "DBI",
+   "Formula",
+   "KernSmooth",
+   "MASS",
+   "R6",
+   "RColorBrewer",
+   "Rcpp",
+   "RcppEigen",
+   "S7",
+   "askpass",
+   "backports",
+   "base64enc",
+   "bayestestR",
+   "bit",
+   "bit64",
+   "blob",
+   "boot",
+   "broom",
+   "bslib",
+   "cachem",
+   "callr",
+   "cellranger",
+   "checkmate",
+   "class",
+   "classInt",
+   "cli",
+   "clipr",
+   "confintr",
+   "conflicted",
+   "cpp11",
+   "crayon",
+   "curl",
+   "data.table",
+   "datawizard",
+   "dbplyr",
+   "digest",
+   "dplyr",
+   "dreamerr",
+   "dtplyr",
+   "e1071",
+   "emmeans",
+   "estimability",
+   "estimatr",
+   "evaluate",
+   "fansi",
+   "farver",
+   "fastmap",
+   "filehash",
+   "fixest",
+   "fontawesome",
+   "forcats",
+   "fs",
+   "gargle",
+   "generics",
+   "ggpattern",
+   "ggplot2",
+   "ggsignif",
+   "glue",
+   "googledrive",
+   "googlesheets4",
+   "gridpattern",
+   "gtable",
+   "haven",
+   "here",
+   "highr",
+   "hms",
+   "htmltools",
+   "httr",
+   "ids",
+   "insight",
+   "isoband",
+   "janitor",
+   "jquerylib",
+   "jsonlite",
+   "kableExtra",
+   "knitr",
+   "labeling",
+   "lattice",
+   "libpath",
+   "lifecycle",
+   "lubridate",
+   "magrittr",
+   "memoise",
+   "mime",
+   "modelr",
+   "modelsummary",
+   "mvtnorm",
+   "nlme",
+   "numDeriv",
+   "openssl",
+   "parameters",
+   "patchwork",
+   "pbapply",
+   "performance",
+   "pillar",
+   "pkgconfig",
+   "png",
+   "prettyunits",
+   "processx",
+   "progress",
+   "project",
+   "proxy",
+   "ps",
+   "purrr",
+   "ragg",
+   "randomizr",
+   "rappdirs",
+   "readr",
+   "readxl",
+   "rematch",
+   "rematch2",
+   "renv",
+   "reprex",
+   "ri2",
+   "rlang",
+   "rmarkdown",
+   "rprojroot",
+   "rstudioapi",
+   "rvest",
+   "s2",
+   "sandwich",
+   "sass",
+   "scales",
+   "selectr",
+   "sf",
+   "snakecase",
+   "stringi",
+   "stringmagic",
+   "stringr",
+   "svglite",
+   "sys",
+   "systemfonts",
+   "tables",
+   "textshaping",
+   "tibble",
+   "tidyr",
+   "tidyselect",
+   "tidyverse",
+   "tikzDevice",
+   "timechange",
+   "tinytable",
+   "tinytex",
+   "tzdb",
+   "units",
+   "utf8",
+   "uuid",
+   "vctrs",
+   "version",
+   "viridisLite",
+   "vroom",
+   "withr",
+   "wk",
+   "xfun",
+   "xml2",
+   "yaml",
+   "zoo"
+  ],
+  "py_pkgs": [],
+  "failed": [
+   {
+    "package": "gridpattern",
+    "lang": "R",
+    "tail": "onda-linux-gnu-cc\nchecking whether the compiler supports GNU C... yes\nchecking whether x86_64-conda-linux-gnu-cc accepts -g... yes\nchecking for x86_64-conda-linux-gnu-cc option to enable C11 features... none needed\nchecking for brew... no\nchecking for XML_ParserCreate in -lexpat... no\nchecking for udunits2.h... no\nchecking for udunits2/udunits2.h... no\nchecking for ut_read_xml in -ludunits2... no\n"
+   },
+   {
+    "package": "libpath",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018libpath\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "project",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018project\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "s2",
+    "lang": "R",
+    "tail": " and redistribute it.\nThere is NO WARRANTY, to the extent permitted by law.\nUsing MAKE=/work/repro/renv/bin/make \ncmake not found\n** CMake build of Abseil failed\n** Abseil can be installed with:\n** - apt-get install libabsl-dev\n** - dnf install abseil-cpp-devel\n** - brew install abseil\n** If a system install of Abseil is not possible, cmake is required to build\n** the internal vendored copy.\n"
+   },
+   {
+    "package": "sf",
+    "lang": "R",
+    "tail": "onda-linux-gnu-cc\nchecking whether the compiler supports GNU C... yes\nchecking whether x86_64-conda-linux-gnu-cc accepts -g... yes\nchecking for x86_64-conda-linux-gnu-cc option to enable C11 features... none needed\nchecking for brew... no\nchecking for XML_ParserCreate in -lexpat... no\nchecking for udunits2.h... no\nchecking for udunits2/udunits2.h... no\nchecking for ut_read_xml in -ludunits2... no\n"
+   },
+   {
+    "package": "units",
+    "lang": "R",
+    "tail": "onda-linux-gnu-cc\nchecking whether the compiler supports GNU C... yes\nchecking whether x86_64-conda-linux-gnu-cc accepts -g... yes\nchecking for x86_64-conda-linux-gnu-cc option to enable C11 features... none needed\nchecking for brew... no\nchecking for XML_ParserCreate in -lexpat... no\nchecking for udunits2.h... no\nchecking for udunits2/udunits2.h... no\nchecking for ut_read_xml in -ludunits2... no\n"
+   },
+   {
+    "package": "version",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018version\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   }
+  ]
+ },
+ "compat_shims": [
+  "setwd/chdir to a missing path is ignored"
+ ],
+ "hashseed": [
+  "0"
+ ],
+ "run_errors": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/000_run.R",
+   "pattern": "Error in",
+   "snippet": "Error in getMetricsFromLatex(TeXMetrics, verbose = verbose) : "
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/000_run.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/204_clean_w3.R",
+   "pattern": "Error in",
+   "snippet": "Error in read_source(\"givingviawork_employer_2024\") : "
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/204_clean_w3.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/500_main_stats.R",
+   "pattern": "Error in",
+   "snippet": "Error in here(\"data\", \"analysis\", \"data_tables.RData\") : "
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/500_main_stats.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/100_helpers.R",
+   "pattern": "Error in",
+   "snippet": "Error in here(\"data\", \"codebook.csv\") : could not find function \"here\""
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/100_helpers.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript renv/activate.R",
+   "pattern": "Error in",
+   "snippet": "Error in h(simpleError(msg, call)) : failed to download:"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript renv/activate.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/200_data_prep.R",
+   "pattern": "Error in",
+   "snippet": "Error in here(\"code\", \"201_recodes.R\") : could not find function \"here\""
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/200_data_prep.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/203_clean_w2.R",
+   "pattern": "Error in",
+   "snippet": "Error in read_source(\"givingviahiring_phone\") : "
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/203_clean_w2.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/205_prep_tables.R",
+   "pattern": "Error in",
+   "snippet": "Error in here(\"data\", \"analysis\", \"employer_w1_wide.RData\") : "
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/205_prep_tables.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/300_main_figures.R",
+   "pattern": "Error in",
+   "snippet": "Error in here(\"data\", \"analysis\", \"employer_w1_wide.RData\") : "
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/300_main_figures.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/301_figure_1.R",
+   "pattern": "Error in",
+   "snippet": "Error in mutate(complete(ungroup(mutate(summarise(group_by(filter(bind_rows(mutate(select(employer_w1_wide,  : "
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/301_figure_1.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/305_figure_5.R",
+   "pattern": "Error:",
+   "snippet": "Error: object 'emp_col' not found"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/305_figure_5.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/400_main_tables.R",
+   "pattern": "Error in",
+   "snippet": "Error in here(\"output\", \"tables\") : could not find function \"here\""
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/400_main_tables.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/401_table_1.R",
+   "pattern": "Error in",
+   "snippet": "Error in left_join(employer_w1_wide, rename(select(employer_w3_wide, firm_id1,  : "
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/401_table_1.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/403_table_3.R",
+   "pattern": "Error:",
+   "snippet": "Error: object 'df_table3_output' not found"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/403_table_3.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/600_appendix_figures.R",
+   "pattern": "Error in",
+   "snippet": "Error in here(\"data\", \"analysis\", \"employer_w1_wide.RData\") : "
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/600_appendix_figures.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/601_figure_A1.R",
+   "pattern": "Error in",
+   "snippet": "Error in mutate(left_join(employer_w1_wide, select(phone_w2, firm_id1,  : "
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/601_figure_A1.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/602_figure_G2.R",
+   "pattern": "Error in",
+   "snippet": "Error in rename(ungroup(mutate(summarise(group_by(employer_w1_wide, challenge1),  : "
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/602_figure_G2.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/609_figure_G10.R",
+   "pattern": "Error in",
+   "snippet": "Error in mutate(simplify_df(employer_w1_long, c(\"type\", \"value\", \"role\"),  : "
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/609_figure_G10.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/700_appendix_tables.R",
+   "pattern": "Error in",
+   "snippet": "Error in here(\"output\", \"tables\") : could not find function \"here\""
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/700_appendix_tables.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/701_table_H1.R",
+   "pattern": "Error in",
+   "snippet": "Error in feols(..., fixef.rm = \"none\") : could not find function \"feols\""
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/701_table_H1.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/704_table_H4.R",
+   "pattern": "Error in",
+   "snippet": "Error in feols(hire ~ log(wage) + log(transfer) + dummy_spectator | firm_id1,  : "
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/704_table_H4.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/402_table_2.R",
+   "pattern": "Error in",
+   "snippet": "Error in mutate(employer_w1_long_own, busywork = ifelse(task_simple ==  : "
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/402_table_2.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/302_figure_2.R",
+   "pattern": "Error in",
+   "snippet": "Error in simplify_df(rbind(select(employer_w1_long, type, value, resp,  : "
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/302_figure_2.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/303_figure_3.R",
+   "pattern": "Error in",
+   "snippet": "Error in mutate(filter(employer_w1_long, role == \"own\" & type %in% c(\"w\",  : "
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/303_figure_3.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/304_figure_4.R",
+   "pattern": "Error in",
+   "snippet": "Error in simplify_df(select(filter(employer_w3_long, scenario %in% c(\"Baseline\",  : "
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/304_figure_4.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/702_table_H2.R",
+   "pattern": "Error in",
+   "snippet": "Error in ungroup(summarize(group_by(filter(employer_w3_long, value >=  : "
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/702_table_H2.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/703_table_H3.R",
+   "pattern": "Error in",
+   "snippet": "Error in mutate(mutate(select(bind_rows(effective_input_row(employer_giving,  : "
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/703_table_H3.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/603_figure_G3.R",
+   "pattern": "Error in",
+   "snippet": "Error in select(filter(mutate(simplify_df(select(employer_w3_long, type,  : "
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/603_figure_G3.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/604_figure_G4.R",
+   "pattern": "Error in",
+   "snippet": "Error in mutate(pivot_longer(summarise(phone_w2, food_500_frac = mean(food_500 ==  : "
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/604_figure_G4.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/605_figure_G5.R",
+   "pattern": "Error in",
+   "snippet": "Error in mutate(filter(simplify_df(employer_w1_long, c(\"respondent_role\",  : "
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/605_figure_G5.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/606_figure_G6.R",
+   "pattern": "Error in",
+   "snippet": "Error in mutate(filter(employer_w1_long, role == \"own\" & type %in% c(\"t\",  : "
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/606_figure_G6.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/607_figure_G7_G8.R",
+   "pattern": "Error in",
+   "snippet": "Error in simplify_df(employer_w1_long, c(\"type\", \"value\", \"resp\", \"role\"),  : "
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/607_figure_G7_G8.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/608_figure_G9.R",
+   "pattern": "Error in",
+   "snippet": "Error in mutate(mutate(employer_w1_wide, amount = redistribution_amount),  : "
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_21070344/replication_package && /work/repro/renv/bin/Rscript code/608_figure_G9.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  }
+ ],
+ "not_regenerated": [],
+ "numbers_not_regenerated": 0,
+ "numbers_unstable": 0,
+ "unstable_indices": [],
+ "deterministic": true,
+ "numbers_compared": 0,
+ "mismatches": 0,
+ "verdict": "not-runnable",
+ "why": "runs failed and produced nothing comparable",
+ "wall_seconds": 101,
+ "hygiene": {
+  "issues": [
+   {
+    "kind": "no_master_script",
+    "where": null,
+    "detail": "no recognised master or entry script"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "renv/activate.R",
+    "detail": "p:\\\\1\\a?\\\\1\\033]8;;\\a`\""
+   },
+   {
+    "kind": "backslash_path",
+    "where": "renv/activate.R",
+    "detail": "p:\\\\1\\a?\\\\1\\033]8;;\\a`\""
+   },
+   {
+    "kind": "absolute_path",
+    "where": "code/100_helpers.R",
+    "detail": "t:\\n\","
+   },
+   {
+    "kind": "backslash_path",
+    "where": "code/100_helpers.R",
+    "detail": "t:\\n\","
+   },
+   {
+    "kind": "absolute_path",
+    "where": "code/000_run.R",
+    "detail": "s://www.ubos.org/wp-content/uploads/publications/09_2021Uganda-National-Survey-Report-2019-2020.pdf)"
+   },
+   {
+    "kind": "no_readme_versions",
+    "where": null,
+    "detail": "no README that names runtime or software versions"
+   }
+  ]
+ }
+}

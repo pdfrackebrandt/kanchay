@@ -1,0 +1,228 @@
+{
+ "sandbox": "bwrap: no network, no /work or /home, rlimits",
+ "languages": {
+  "Python": 9
+ },
+ "entry": "python",
+ "readme_mentions_restricted_data": false,
+ "runs": [
+  {
+   "cmd": "cd '/work/repro/formal_eval_work_v4i3_b3/work_8423395/Replication package' && /work/repro/infra_v4i/x2/py/3aa2232f0f58/bin/python programs/data_prep.py",
+   "rc": 1,
+   "tail": "Traceback (most recent call last):\n  File \"/work/repro/formal_eval_work_v4i3_b3/work_8423395/Replication package/programs/data_prep.py\", line 9, in <module>\n    import pyreadr\nModuleNotFoundError: No module named 'pyreadr'\n",
+   "run_errors": [
+    {
+     "pattern": "Traceback (most recent call last)",
+     "snippet": "Traceback (most recent call last):"
+    }
+   ]
+  },
+  {
+   "cmd": "cd '/work/repro/formal_eval_work_v4i3_b3/work_8423395/Replication package' && /work/repro/infra_v4i/x2/py/3aa2232f0f58/bin/python programs/teasers.py",
+   "rc": 0,
+   "tail": "**********************************\nLoading basque data...\n\ndata configuration: (16, 15)\nols rank: 15\n\nComputing...\nComputing completed!\n\nPlotting estimation results...\nPlotting confidence intervals...\nDone!\n\n"
+  },
+  {
+   "cmd": "cd '/work/repro/formal_eval_work_v4i3_b3/work_8423395/Replication package' && /work/repro/infra_v4i/x2/py/3aa2232f0f58/bin/python programs/simulations.py",
+   "rc": 0,
+   "tail": "**********************************\nLoading basque data...\n\nspectral rank: 2\ndata configuration: (16, 15)\nComputing...\nComputing completed!\n\nPrinting coverage results...\nDone!\n\n**********************************\nLoading california data...\n\nspectral rank: 3\ndata configuration: (38, 18)\nComputing...\nComputing completed!\n\nPrinting coverage results...\nDone!\n\n**********************************\nLoading germany data...\n\nspectral rank: 2\ndata configuration: (16, 30)\nComputing...\nComputing completed!\n\nPrinting coverage results...\nDone!\n\n"
+  },
+  {
+   "cmd": "cd '/work/repro/formal_eval_work_v4i3_b3/work_8423395/Replication package' && /work/repro/infra_v4i/x2/py/3aa2232f0f58/bin/python programs/empirics.py",
+   "rc": 0,
+   "tail": "**********************************\nLoading basque data...\n\ndata configuration: (16, 15)\nols rank: 15\n\nComputing...\nComputing completed!\n\nPlotting estimation results...\nPlotting confidence intervals...\nDone!\n\n**********************************\nLoading california data...\n\ndata configuration: (38, 18)\nols rank: 18\n\nComputing...\nComputing completed!\n\nPlotting estimation results...\nPlotting confidence intervals...\nDone!\n\n**********************************\nLoading germany data...\n\ndata configuration: (16, 30)\nols rank: 16\n\nComputing...\nComputing completed!\n\nPlotting estimation results...\nPlotting confidence intervals...\nDone!\n\n"
+  },
+  {
+   "cmd": "cd '/work/repro/formal_eval_work_v4i3_b3/work_8423395/Replication package' && /work/repro/infra_v4i/x2/py/3aa2232f0f58/bin/python programs/appendixA.py",
+   "rc": 0,
+   "tail": "**********************************\nLoading basque data...\n\ndata configuration: (16, 15)\nols rank: 15\n\nComputing...\nComputing completed!\n\nPlotting confidence intervals...\nDone!\n\n**********************************\nLoading california data...\n\ndata configuration: (38, 18)\nols rank: 18\n\nComputing...\nComputing completed!\n\nPlotting confidence intervals...\nDone!\n\n**********************************\nLoading germany data...\n\ndata configuration: (16, 30)\nols rank: 16\n\nComputing...\nComputing completed!\n\nPlotting confidence intervals...\nDone!\n\n"
+  },
+  {
+   "cmd": "cd '/work/repro/formal_eval_work_v4i3_b3/work_8423395/Replication package' && /work/repro/infra_v4i/x2/py/3aa2232f0f58/bin/python programs/appendixB.py",
+   "rc": 0,
+   "tail": "**********************************\nLoading basque data...\n\ndata configuration: (16, 15)\npcr rank: 2\n\nComputing...\nComputing completed!\n\nPlotting confidence intervals...\nDone!\n\n**********************************\nLoading california data...\n\ndata configuration: (38, 18)\npcr rank: 3\n\nComputing...\nComputing completed!\n\nPlotting confidence intervals...\nDone!\n\n**********************************\nLoading germany data...\n\ndata configuration: (16, 30)\npcr rank: 2\n\nComputing...\nComputing completed!\n\nPlotting confidence intervals...\nDone!\n\n"
+  }
+ ],
+ "files": [],
+ "entry_rule": "readme",
+ "entry_cwd": "/work/repro/formal_eval_work_v4i3_b3/work_8423395/Replication package",
+ "stata_only": false,
+ "pkg_install": {
+  "r_pkgs": [],
+  "py_pkgs": [
+   "matplotlib",
+   "numpy",
+   "pandas",
+   "pyreadr",
+   "rank",
+   "regr",
+   "scikit-learn",
+   "scipy",
+   "seaborn",
+   "sklearn",
+   "toolz",
+   "var"
+  ],
+  "failed": [
+   {
+    "package": "regr",
+    "lang": "python",
+    "tail": "ERROR: Could not find a version that satisfies the requirement regr (from versions: none)\nERROR: No matching distribution found for regr\n"
+   }
+  ]
+ },
+ "compat_shims": [
+  "random.sample(set) restored as in Python <= 3.10 (tuple(set)); set-order-dependent results may still differ",
+  "setwd/chdir to a missing path is ignored"
+ ],
+ "hashseed": [
+  "0"
+ ],
+ "run_errors": [
+  {
+   "cmd": "cd '/work/repro/formal_eval_work_v4i3_b3/work_8423395/Replication package' && /work/repro/infra_v4i/x2/py/3aa2232f0f58/bin/python programs/data_prep.py",
+   "pattern": "Traceback (most recent call last)",
+   "snippet": "Traceback (most recent call last):"
+  }
+ ],
+ "not_regenerated": [
+  "output/simulations/basque_coverage.txt",
+  "output/simulations/california_coverage.txt",
+  "output/simulations/germany_coverage.txt",
+  "requirements.txt"
+ ],
+ "numbers_not_regenerated": 54,
+ "numbers_unstable": 0,
+ "unstable_indices": [],
+ "deterministic": true,
+ "numbers_compared": 0,
+ "mismatches": 0,
+ "verdict": "not-runnable",
+ "why": "runs failed and produced nothing comparable",
+ "wall_seconds": 51,
+ "hygiene": {
+  "issues": [
+   {
+    "kind": "no_master_script",
+    "where": null,
+    "detail": "no recognised master or entry script"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "programs/rank.py",
+    "detail": "s://arxiv.org/pdf/1305.5870.pdf"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "programs/regr.py",
+    "detail": "s://matheusfacure.github.io/python-causality-handbook/15-Synthetic-Control.html"
+   }
+  ]
+ },
+ "env_repair": {
+  "rounds": 1,
+  "missing": {
+   "r": [],
+   "python": [
+    "pyreadr"
+   ]
+  },
+  "installed": [
+   "pyreadr"
+  ],
+  "install_failed": [],
+  "first_run": {
+   "verdict": "not-runnable",
+   "numbers_compared": 0,
+   "mismatches": 0,
+   "match_share": null
+  },
+  "diff_audit": {
+   "script_edits": 0,
+   "scripts_hashed": 9
+  }
+ },
+ "infra_v4i": {
+  "mem_gb": "12",
+  "timeout": 7200,
+  "nproc_extra": 4000
+ },
+ "paper_target": {
+  "paper_source": "manifest",
+  "targets": 0,
+  "found": 0,
+  "coverage": 0.0,
+  "chance_rate": 0.0,
+  "p_value": 1.0
+ },
+ "infra_v4i2": {},
+ "infra_v4i3": {
+  "x5_cwd": {},
+  "x4_args": {},
+  "x1_substitutions": [],
+  "x1_tool_versions": {},
+  "x2": {
+   "trigger": "failed scripts: 1",
+   "pinned": "",
+   "py": {
+    "date": "2023-10-09",
+    "python": "3.12",
+    "venv": "/work/repro/infra_v4i/x2/py/3aa2232f0f58",
+    "installed": [
+     "pip",
+     "setuptools<70",
+     "wheel",
+     "matplotlib",
+     "numpy",
+     "pandas",
+     "rank",
+     "scikit-learn",
+     "scipy",
+     "seaborn",
+     "toolz",
+     "var"
+    ],
+    "failed": [
+     {
+      "package": "pyreadr",
+      "tail": "compilation terminated.\n         error: command '/usr/bin/cc' failed with exit code 1\n\nhint: This error likely indicates that you need to install a library that provides `bzlib.h` for `pyreadr@0.4.9`\n"
+     },
+     {
+      "package": "regr",
+      "tail": "error: No solution found when resolving dependencies\n  cause: Because regr was not found in the package registry and you require regr, we can conclude that your requirements are unsatisfiable.\n"
+     }
+    ],
+    "freeze": [
+     "contourpy==1.1.1",
+     "cycler==0.12.1",
+     "fonttools==4.43.1",
+     "joblib==1.3.2",
+     "kiwisolver==1.4.5",
+     "matplotlib==3.8.0",
+     "numpy==1.26.0",
+     "packaging==23.2",
+     "pandas==2.1.1",
+     "pillow==10.0.1",
+     "pip==23.2.1",
+     "pyparsing==3.1.1",
+     "python-dateutil==2.8.2",
+     "pytz==2023.3.post1",
+     "rank==1.0.0",
+     "scikit-learn==1.3.1",
+     "scipy==1.11.3",
+     "seaborn==0.13.0",
+     "setuptools==68.2.2",
+     "six==1.16.0",
+     "threadpoolctl==3.2.0",
+     "toolz==0.12.0",
+     "tzdata==2023.3",
+     "var==2023.6.2",
+     "wheel==0.41.2"
+    ]
+   },
+   "date": "2023-10-09",
+   "applied": true,
+   "default_verdict": "not-runnable"
+  }
+ }
+}

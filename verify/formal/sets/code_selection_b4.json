@@ -1,0 +1,258 @@
+{
+ "rule": "Batch 4 held-out (code, for frozen code-v4infra4 only): the first 25 records of the Zenodo community ej-replication-repository (API sort=newest, screening order in screen_ej-replication-repository.jsonl) whose per-record screen reason is 'pass' under the same screen as batches 2-3 (R and/or Python code, no Stata/Matlab-only, size <= 300 MB), excluding any record id used in dev, dev2, dev3, b1, b2, b3 or the es b4 leftovers. Public-data eligibility then decided by v4i3/eligibility_b3.py logic (README/metadata only: restricted/proprietary data and commercial solvers excluded) before any run. Paper-number targets frozen before any run. es-replication-repository exhausted (304 records). Screen of the whole community (605 records) found only 23 passes, so b4 = all of them (fewer than the 25 targeted).",
+ "heldout": [
+  {
+   "id": 22862790,
+   "date": "2026-09-20",
+   "title": "Replication package for: \"Do Water Audits Work?\"",
+   "size_mb": 27.7,
+   "doi": "10.5281/zenodo.22862790",
+   "langs": {
+    "R": 91
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 21486584,
+   "date": "2026-07-22",
+   "title": "Replication package for: Intergroup Contact, Empathy Education, and Refugee-Native Integration in Lebanon.",
+   "size_mb": 25.4,
+   "doi": "10.5281/zenodo.21486584",
+   "langs": {
+    "R": 3
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 20703811,
+   "date": "2026-06-15",
+   "title": "Replication Package for \"The Emergence of the Child Quantity-Quality Tradeoff - insights from early modern academics\"",
+   "size_mb": 46.8,
+   "doi": "10.5281/zenodo.20703811",
+   "langs": {
+    "R": 13
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 20079600,
+   "date": "2026-05-08",
+   "title": "Replication package for: \"Extreme justifications fuel polarisation\"",
+   "size_mb": 5.9,
+   "doi": "10.5281/zenodo.20079600",
+   "langs": {
+    "py": 3
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 20079094,
+   "date": "2026-05-08",
+   "title": "Does Unfairness Hurt Women? The Effects of Losing Unfair Competitions",
+   "size_mb": 5.1,
+   "doi": "10.5281/zenodo.20079094",
+   "langs": {
+    "R": 6
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 19676520,
+   "date": "2026-04-21",
+   "title": "Replication package for: \"The Bright Side of Tax Evasion\"",
+   "size_mb": 241.4,
+   "doi": "10.5281/zenodo.19676520",
+   "langs": {
+    "R": 1013
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 19672997,
+   "date": "2026-04-21",
+   "title": "Replication package for: \"Bounds, Benefits, and Bad Air: Net Benefits of Pollution Alerts\"",
+   "size_mb": 132.8,
+   "doi": "10.5281/zenodo.19672997",
+   "langs": {
+    "R": 65
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 19670063,
+   "date": "2026-04-20",
+   "title": "Animosity is for the audience: How social context shapes expressions of political hostility.",
+   "size_mb": 1.3,
+   "doi": "10.5281/zenodo.19670063",
+   "langs": {
+    "R": 11
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 19553884,
+   "date": "2026-04-13",
+   "title": "Replication package for: \"Exposure to diversity, social proximity and ingroup bias\"",
+   "size_mb": 1.6,
+   "doi": "10.5281/zenodo.19553884",
+   "langs": {
+    "R": 5
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 19367168,
+   "date": "2026-04-01",
+   "title": "Replication package for: \"From Gridlock to Polarisation?\".",
+   "size_mb": 11.9,
+   "doi": "10.5281/zenodo.19367168",
+   "langs": {
+    "R": 8
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 18420142,
+   "date": "2026-01-29",
+   "title": "Replication package for: \"'Comment on Telementoring and Homeschooling during School Closures: A Randomized Experiment in Rural Bangladesh by Hassan et al.\"",
+   "size_mb": 0.4,
+   "doi": "10.5281/zenodo.18420142",
+   "langs": {
+    "R": 2
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 15698351,
+   "date": "2025-06-19",
+   "title": "Replication package for: \"International Sanctions and Dollar Dominance\"",
+   "size_mb": 0.1,
+   "doi": "10.5281/zenodo.15698351",
+   "langs": {
+    "R": 1
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 15349753,
+   "date": "2025-05-06",
+   "title": "Replication package for \"Counteracting Narratives: Evidence from An Online Experiment\"",
+   "size_mb": 2.2,
+   "doi": "10.5281/zenodo.15349753",
+   "langs": {
+    "R": 31
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 13742789,
+   "date": "2024-09-10",
+   "title": "Replication package for: \"Strategic conformity or anticonformity to avoid punishment and attract reward\".",
+   "size_mb": 34.7,
+   "doi": "10.5281/zenodo.13742789",
+   "langs": {
+    "R": 6
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 10185000,
+   "date": "2023-11-22",
+   "title": "Replication package for: \"The Welfare Effects of Mobile Internet Access - Evidence from Roam-Like-At-Home\"",
+   "size_mb": 13.9,
+   "doi": "10.5281/zenodo.10185000",
+   "langs": {
+    "R": 3
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 8372384,
+   "date": "2023-09-23",
+   "title": "Replication package for: \"Taste-Based Gender Favouritism in High Stakes Decisions: Evidence from The Price Is Right\"",
+   "size_mb": 106.8,
+   "doi": "10.5281/zenodo.8372384",
+   "langs": {
+    "R": 2
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 8170197,
+   "date": "2023-07-20",
+   "title": "Replication package for: Decision Times Reveal Private Information in Strategic Settings: Evidence from Bargaining Experiments",
+   "size_mb": 3.2,
+   "doi": "10.5281/zenodo.8170197",
+   "langs": {
+    "R": 3
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 8170048,
+   "date": "2023-07-20",
+   "title": "Replication package for: \"Corrupted by Algorithms? How AI-generated and Human-written Advice Shape (Dis)honesty\"",
+   "size_mb": 1.0,
+   "doi": "10.5281/zenodo.8170048",
+   "langs": {
+    "R": 2
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 8095574,
+   "date": "2023-06-29",
+   "title": "Replication package for: \"Catholic Censorship and the Demise of Knowledge Production in Early Modern Italy\"",
+   "size_mb": 87.1,
+   "doi": "10.5281/zenodo.8095574",
+   "langs": {
+    "R": 17
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 5855357,
+   "date": "2022-01-16",
+   "title": "Replication package for: \"Discrimination between Religious and Non-Religious Groups: Evidence from Marking High-Stakes Exams\"",
+   "size_mb": 6.5,
+   "doi": "10.5281/zenodo.5855357",
+   "langs": {
+    "R": 2
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 5634269,
+   "date": "2021-10-31",
+   "title": "Replication Package for: \"Heterogeneous Dynasties and Long-Run Mobility\"",
+   "size_mb": 0.1,
+   "doi": "10.5281/zenodo.5634269",
+   "langs": {
+    "R": 5
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 22718495,
+   "date": "2026-09-12",
+   "title": "Replication package for: \"Knowledge diffusion, rising inequality, and the dynamics of a pulled front\"",
+   "size_mb": 0.5,
+   "doi": "10.5281/zenodo.22718495",
+   "langs": {
+    "py": 14
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 15183049,
+   "date": "2025-04-09",
+   "title": "Replication package for: \"Information Aggregation in Stratified Societies\"",
+   "size_mb": 1.8,
+   "doi": "10.5281/zenodo.15183049",
+   "langs": {
+    "py": 2
+   },
+   "reason": "pass"
+  }
+ ]
+}

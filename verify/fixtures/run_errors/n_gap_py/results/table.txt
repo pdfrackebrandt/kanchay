@@ -1,0 +1,3 @@
+Table 1
+N = 480
+estimate 0.500

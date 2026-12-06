@@ -1,0 +1,29 @@
+{
+ "version": "code-v4infra3",
+ "id": 10957107,
+ "title": "Efficient Bias Correction for Cross-section and Panel Data",
+ "paper_text": true,
+ "outcome": "could-not-run",
+ "reason": "runs failed and produced nothing comparable",
+ "evidence": {
+  "code_check_verdict": "not-runnable",
+  "numbers_compared_to_shipped": 0,
+  "mismatches": 0,
+  "runs": 2,
+  "failed_runs": 1,
+  "paper_decimals_found": 0,
+  "paper_decimals_of": 0,
+  "paper_match_min_p": null,
+  "could_not_run_cause": "crash",
+  "paper_target": {
+   "paper_source": "manifest",
+   "targets": 175,
+   "found": 56,
+   "coverage": 0.32,
+   "chance_rate": 0.0271,
+   "p_value": 2.19e-43
+  },
+  "paper_target_pass": false
+ },
+ "seconds": 8575
+}

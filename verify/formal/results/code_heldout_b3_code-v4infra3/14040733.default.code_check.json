@@ -1,0 +1,632 @@
+{
+ "sandbox": "bwrap: no network, no /work or /home, rlimits",
+ "languages": {
+  "R": 26
+ },
+ "entry": "R",
+ "readme_mentions_restricted_data": false,
+ "runs": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_14040733/replication_v3 && /work/repro/renv/bin/Rscript data/data_management.r",
+   "rc": 0,
+   "tail": ""
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_14040733/replication_v3 && /work/repro/renv/bin/Rscript master_script.R",
+   "rc": 1,
+   "tail": "verify: not installed in the sandbox (no network): RSGHB\n\nPlease cite as: \n\n Hlavac, Marek (2022). stargazer: Well-Formatted Regression and Summary Statistics Tables.\n R package version 5.2.3. https://CRAN.R-project.org/package=stargazer \n\nLoading required package: rngWELL\nThis is randtoolbox. For an overview, type 'help(\"randtoolbox\")'.\nLoading required package: miscTools\n\nPlease cite the 'maxLik' package as:\nHenningsen, Arne and Toomet, Ott (2011). maxLik: A package for maximum likelihood estimation in R. Computational Statistics 26(3), 443-458. DOI 10.1007/s00180-010-0217-1.\n\nIf you have questions, suggestions, or comments regarding the 'maxLik' package, please use a forum or 'tracker' at maxLik's R-Forge site:\nhttps://r-forge.r-project.org/projects/maxlik/\n\nAttaching package: \u2018maxLik\u2019\n\nThe following object is masked from \u2018package:numDeriv\u2019:\n\n    hessian\n\nError in FUN(X[[i]], ...) : there is no package called \u2018RSGHB\u2019\nCalls: lapply -> FUN\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in FUN(X[[i]], ...) : there is no package called \u2018RSGHB\u2019"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_14040733/replication_v3 && /work/repro/renv/bin/Rscript regression_scripts/HB-model0.R",
+   "rc": 1,
+   "tail": "Loading required package: miscTools\n\nPlease cite the 'maxLik' package as:\nHenningsen, Arne and Toomet, Ott (2011). maxLik: A package for maximum likelihood estimation in R. Computational Statistics 26(3), 443-458. DOI 10.1007/s00180-010-0217-1.\n\nIf you have questions, suggestions, or comments regarding the 'maxLik' package, please use a forum or 'tracker' at maxLik's R-Forge site:\nhttps://r-forge.r-project.org/projects/maxlik/\nLoading required package: rngWELL\nThis is randtoolbox. For an overview, type 'help(\"randtoolbox\")'.\n\nAttaching package: \u2018numDeriv\u2019\n\nThe following object is masked from \u2018package:maxLik\u2019:\n\n    hessian\n\nError in library(RSGHB) : there is no package called \u2018RSGHB\u2019\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in library(RSGHB) : there is no package called \u2018RSGHB\u2019"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_14040733/replication_v3 && /work/repro/renv/bin/Rscript regression_scripts/HB-model1.R",
+   "rc": 1,
+   "tail": "\nPlease cite the 'maxLik' package as:\nHenningsen, Arne and Toomet, Ott (2011). maxLik: A package for maximum likelihood estimation in R. Computational Statistics 26(3), 443-458. DOI 10.1007/s00180-010-0217-1.\n\nIf you have questions, suggestions, or comments regarding the 'maxLik' package, please use a forum or 'tracker' at maxLik's R-Forge site:\nhttps://r-forge.r-project.org/projects/maxlik/\nThis is randtoolbox. For an overview, type 'help(\"randtoolbox\")'.\nError in library(RSGHB) : there is no package called \u2018RSGHB\u2019\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in library(RSGHB) : there is no package called \u2018RSGHB\u2019"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_14040733/replication_v3 && /work/repro/renv/bin/Rscript regression_scripts/HB-model2.R",
+   "rc": 1,
+   "tail": "\nPlease cite the 'maxLik' package as:\nHenningsen, Arne and Toomet, Ott (2011). maxLik: A package for maximum likelihood estimation in R. Computational Statistics 26(3), 443-458. DOI 10.1007/s00180-010-0217-1.\n\nIf you have questions, suggestions, or comments regarding the 'maxLik' package, please use a forum or 'tracker' at maxLik's R-Forge site:\nhttps://r-forge.r-project.org/projects/maxlik/\nThis is randtoolbox. For an overview, type 'help(\"randtoolbox\")'.\nError in library(RSGHB) : there is no package called \u2018RSGHB\u2019\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in library(RSGHB) : there is no package called \u2018RSGHB\u2019"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_14040733/replication_v3 && /work/repro/renv/bin/Rscript regression_scripts/HB-model3.R",
+   "rc": 1,
+   "tail": "\nPlease cite the 'maxLik' package as:\nHenningsen, Arne and Toomet, Ott (2011). maxLik: A package for maximum likelihood estimation in R. Computational Statistics 26(3), 443-458. DOI 10.1007/s00180-010-0217-1.\n\nIf you have questions, suggestions, or comments regarding the 'maxLik' package, please use a forum or 'tracker' at maxLik's R-Forge site:\nhttps://r-forge.r-project.org/projects/maxlik/\nThis is randtoolbox. For an overview, type 'help(\"randtoolbox\")'.\nError in library(RSGHB) : there is no package called \u2018RSGHB\u2019\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in library(RSGHB) : there is no package called \u2018RSGHB\u2019"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_14040733/replication_v3 && /work/repro/renv/bin/Rscript regression_scripts/HB-model1_difftype.R",
+   "rc": 1,
+   "tail": "\nPlease cite the 'maxLik' package as:\nHenningsen, Arne and Toomet, Ott (2011). maxLik: A package for maximum likelihood estimation in R. Computational Statistics 26(3), 443-458. DOI 10.1007/s00180-010-0217-1.\n\nIf you have questions, suggestions, or comments regarding the 'maxLik' package, please use a forum or 'tracker' at maxLik's R-Forge site:\nhttps://r-forge.r-project.org/projects/maxlik/\nThis is randtoolbox. For an overview, type 'help(\"randtoolbox\")'.\nError in library(RSGHB) : there is no package called \u2018RSGHB\u2019\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in library(RSGHB) : there is no package called \u2018RSGHB\u2019"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_14040733/replication_v3 && /work/repro/renv/bin/Rscript regression_scripts/HB-model3_difftype.R",
+   "rc": 1,
+   "tail": "\nPlease cite the 'maxLik' package as:\nHenningsen, Arne and Toomet, Ott (2011). maxLik: A package for maximum likelihood estimation in R. Computational Statistics 26(3), 443-458. DOI 10.1007/s00180-010-0217-1.\n\nIf you have questions, suggestions, or comments regarding the 'maxLik' package, please use a forum or 'tracker' at maxLik's R-Forge site:\nhttps://r-forge.r-project.org/projects/maxlik/\nThis is randtoolbox. For an overview, type 'help(\"randtoolbox\")'.\nError in library(RSGHB) : there is no package called \u2018RSGHB\u2019\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in library(RSGHB) : there is no package called \u2018RSGHB\u2019"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_14040733/replication_v3 && /work/repro/renv/bin/Rscript regression_scripts/HB-model1_difftype_separate_A.R",
+   "rc": 1,
+   "tail": "\nPlease cite the 'maxLik' package as:\nHenningsen, Arne and Toomet, Ott (2011). maxLik: A package for maximum likelihood estimation in R. Computational Statistics 26(3), 443-458. DOI 10.1007/s00180-010-0217-1.\n\nIf you have questions, suggestions, or comments regarding the 'maxLik' package, please use a forum or 'tracker' at maxLik's R-Forge site:\nhttps://r-forge.r-project.org/projects/maxlik/\nThis is randtoolbox. For an overview, type 'help(\"randtoolbox\")'.\nError in library(RSGHB) : there is no package called \u2018RSGHB\u2019\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in library(RSGHB) : there is no package called \u2018RSGHB\u2019"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_14040733/replication_v3 && /work/repro/renv/bin/Rscript regression_scripts/HB-model1_difftype_separate_B.R",
+   "rc": 1,
+   "tail": "\nPlease cite the 'maxLik' package as:\nHenningsen, Arne and Toomet, Ott (2011). maxLik: A package for maximum likelihood estimation in R. Computational Statistics 26(3), 443-458. DOI 10.1007/s00180-010-0217-1.\n\nIf you have questions, suggestions, or comments regarding the 'maxLik' package, please use a forum or 'tracker' at maxLik's R-Forge site:\nhttps://r-forge.r-project.org/projects/maxlik/\nThis is randtoolbox. For an overview, type 'help(\"randtoolbox\")'.\nError in library(RSGHB) : there is no package called \u2018RSGHB\u2019\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in library(RSGHB) : there is no package called \u2018RSGHB\u2019"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_14040733/replication_v3 && /work/repro/renv/bin/Rscript regression_scripts/HB-model3_difftype_separate_A.R",
+   "rc": 1,
+   "tail": "\nPlease cite the 'maxLik' package as:\nHenningsen, Arne and Toomet, Ott (2011). maxLik: A package for maximum likelihood estimation in R. Computational Statistics 26(3), 443-458. DOI 10.1007/s00180-010-0217-1.\n\nIf you have questions, suggestions, or comments regarding the 'maxLik' package, please use a forum or 'tracker' at maxLik's R-Forge site:\nhttps://r-forge.r-project.org/projects/maxlik/\nThis is randtoolbox. For an overview, type 'help(\"randtoolbox\")'.\nError in library(RSGHB) : there is no package called \u2018RSGHB\u2019\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in library(RSGHB) : there is no package called \u2018RSGHB\u2019"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_14040733/replication_v3 && /work/repro/renv/bin/Rscript regression_scripts/HB-model3_difftype_separate_B.R",
+   "rc": 1,
+   "tail": "\nPlease cite the 'maxLik' package as:\nHenningsen, Arne and Toomet, Ott (2011). maxLik: A package for maximum likelihood estimation in R. Computational Statistics 26(3), 443-458. DOI 10.1007/s00180-010-0217-1.\n\nIf you have questions, suggestions, or comments regarding the 'maxLik' package, please use a forum or 'tracker' at maxLik's R-Forge site:\nhttps://r-forge.r-project.org/projects/maxlik/\nThis is randtoolbox. For an overview, type 'help(\"randtoolbox\")'.\nError in library(RSGHB) : there is no package called \u2018RSGHB\u2019\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in library(RSGHB) : there is no package called \u2018RSGHB\u2019"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_14040733/replication_v3 && /work/repro/renv/bin/Rscript regression_scripts/HB-model1_noout.R",
+   "rc": 1,
+   "tail": "\nPlease cite the 'maxLik' package as:\nHenningsen, Arne and Toomet, Ott (2011). maxLik: A package for maximum likelihood estimation in R. Computational Statistics 26(3), 443-458. DOI 10.1007/s00180-010-0217-1.\n\nIf you have questions, suggestions, or comments regarding the 'maxLik' package, please use a forum or 'tracker' at maxLik's R-Forge site:\nhttps://r-forge.r-project.org/projects/maxlik/\nThis is randtoolbox. For an overview, type 'help(\"randtoolbox\")'.\nError in library(RSGHB) : there is no package called \u2018RSGHB\u2019\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in library(RSGHB) : there is no package called \u2018RSGHB\u2019"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_14040733/replication_v3 && /work/repro/renv/bin/Rscript regression_scripts/HB-model3_noout.R",
+   "rc": 1,
+   "tail": "\nPlease cite the 'maxLik' package as:\nHenningsen, Arne and Toomet, Ott (2011). maxLik: A package for maximum likelihood estimation in R. Computational Statistics 26(3), 443-458. DOI 10.1007/s00180-010-0217-1.\n\nIf you have questions, suggestions, or comments regarding the 'maxLik' package, please use a forum or 'tracker' at maxLik's R-Forge site:\nhttps://r-forge.r-project.org/projects/maxlik/\nThis is randtoolbox. For an overview, type 'help(\"randtoolbox\")'.\nError in library(RSGHB) : there is no package called \u2018RSGHB\u2019\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in library(RSGHB) : there is no package called \u2018RSGHB\u2019"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_14040733/replication_v3 && /work/repro/renv/bin/Rscript regression_scripts/MSL-model0.R",
+   "rc": 137,
+   "tail": "\nPlease cite the 'maxLik' package as:\nHenningsen, Arne and Toomet, Ott (2011). maxLik: A package for maximum likelihood estimation in R. Computational Statistics 26(3), 443-458. DOI 10.1007/s00180-010-0217-1.\n\nIf you have questions, suggestions, or comments regarding the 'maxLik' package, please use a forum or 'tracker' at maxLik's R-Forge site:\nhttps://r-forge.r-project.org/projects/maxlik/\nThis is randtoolbox. For an overview, type 'help(\"randtoolbox\")'.\n"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_14040733/replication_v3 && /work/repro/renv/bin/Rscript regression_scripts/MSL-model1.R",
+   "rc": 1,
+   "tail": "\nPlease cite the 'maxLik' package as:\nHenningsen, Arne and Toomet, Ott (2011). maxLik: A package for maximum likelihood estimation in R. Computational Statistics 26(3), 443-458. DOI 10.1007/s00180-010-0217-1.\n\nIf you have questions, suggestions, or comments regarding the 'maxLik' package, please use a forum or 'tracker' at maxLik's R-Forge site:\nhttps://r-forge.r-project.org/projects/maxlik/\nThis is randtoolbox. For an overview, type 'help(\"randtoolbox\")'.\nError in readChar(con, 5L, useBytes = TRUE) : cannot open the connection\nCalls: get -> load -> readChar\nIn addition: Warning message:\nIn readChar(con, 5L, useBytes = TRUE) :\n  cannot open compressed file 'regression_results/MSL_model0.rda', probable reason 'No such file or directory'\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_14040733/replication_v3 && /work/repro/renv/bin/Rscript regression_scripts/MSL-model2.R",
+   "rc": 137,
+   "tail": "\nPlease cite the 'maxLik' package as:\nHenningsen, Arne and Toomet, Ott (2011). maxLik: A package for maximum likelihood estimation in R. Computational Statistics 26(3), 443-458. DOI 10.1007/s00180-010-0217-1.\n\nIf you have questions, suggestions, or comments regarding the 'maxLik' package, please use a forum or 'tracker' at maxLik's R-Forge site:\nhttps://r-forge.r-project.org/projects/maxlik/\nThis is randtoolbox. For an overview, type 'help(\"randtoolbox\")'.\n"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_14040733/replication_v3 && /work/repro/renv/bin/Rscript regression_scripts/MSL-model3.R",
+   "rc": 137,
+   "tail": "\nPlease cite the 'maxLik' package as:\nHenningsen, Arne and Toomet, Ott (2011). maxLik: A package for maximum likelihood estimation in R. Computational Statistics 26(3), 443-458. DOI 10.1007/s00180-010-0217-1.\n\nIf you have questions, suggestions, or comments regarding the 'maxLik' package, please use a forum or 'tracker' at maxLik's R-Forge site:\nhttps://r-forge.r-project.org/projects/maxlik/\nThis is randtoolbox. For an overview, type 'help(\"randtoolbox\")'.\n"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_14040733/replication_v3 && /work/repro/renv/bin/Rscript regression_scripts/HB-model1bis.R",
+   "rc": 1,
+   "tail": "\nPlease cite the 'maxLik' package as:\nHenningsen, Arne and Toomet, Ott (2011). maxLik: A package for maximum likelihood estimation in R. Computational Statistics 26(3), 443-458. DOI 10.1007/s00180-010-0217-1.\n\nIf you have questions, suggestions, or comments regarding the 'maxLik' package, please use a forum or 'tracker' at maxLik's R-Forge site:\nhttps://r-forge.r-project.org/projects/maxlik/\nThis is randtoolbox. For an overview, type 'help(\"randtoolbox\")'.\nError in library(RSGHB) : there is no package called \u2018RSGHB\u2019\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in library(RSGHB) : there is no package called \u2018RSGHB\u2019"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_14040733/replication_v3 && /work/repro/renv/bin/Rscript regression_scripts/HB-model2bis.R",
+   "rc": 1,
+   "tail": "\nPlease cite the 'maxLik' package as:\nHenningsen, Arne and Toomet, Ott (2011). maxLik: A package for maximum likelihood estimation in R. Computational Statistics 26(3), 443-458. DOI 10.1007/s00180-010-0217-1.\n\nIf you have questions, suggestions, or comments regarding the 'maxLik' package, please use a forum or 'tracker' at maxLik's R-Forge site:\nhttps://r-forge.r-project.org/projects/maxlik/\nThis is randtoolbox. For an overview, type 'help(\"randtoolbox\")'.\nError in library(RSGHB) : there is no package called \u2018RSGHB\u2019\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in library(RSGHB) : there is no package called \u2018RSGHB\u2019"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_14040733/replication_v3 && /work/repro/renv/bin/Rscript regression_scripts/HB-model3bis.R",
+   "rc": 1,
+   "tail": "\nPlease cite the 'maxLik' package as:\nHenningsen, Arne and Toomet, Ott (2011). maxLik: A package for maximum likelihood estimation in R. Computational Statistics 26(3), 443-458. DOI 10.1007/s00180-010-0217-1.\n\nIf you have questions, suggestions, or comments regarding the 'maxLik' package, please use a forum or 'tracker' at maxLik's R-Forge site:\nhttps://r-forge.r-project.org/projects/maxlik/\nThis is randtoolbox. For an overview, type 'help(\"randtoolbox\")'.\nError in library(RSGHB) : there is no package called \u2018RSGHB\u2019\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in library(RSGHB) : there is no package called \u2018RSGHB\u2019"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_14040733/replication_v3 && /work/repro/renv/bin/Rscript regression_scripts/MSL-model1bis.R",
+   "rc": 1,
+   "tail": "\nPlease cite the 'maxLik' package as:\nHenningsen, Arne and Toomet, Ott (2011). maxLik: A package for maximum likelihood estimation in R. Computational Statistics 26(3), 443-458. DOI 10.1007/s00180-010-0217-1.\n\nIf you have questions, suggestions, or comments regarding the 'maxLik' package, please use a forum or 'tracker' at maxLik's R-Forge site:\nhttps://r-forge.r-project.org/projects/maxlik/\nThis is randtoolbox. For an overview, type 'help(\"randtoolbox\")'.\nError in readChar(con, 5L, useBytes = TRUE) : cannot open the connection\nCalls: get -> load -> readChar\nIn addition: Warning message:\nIn readChar(con, 5L, useBytes = TRUE) :\n  cannot open compressed file 'regression_results/MSL_model1.rda', probable reason 'No such file or directory'\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_14040733/replication_v3 && /work/repro/renv/bin/Rscript regression_scripts/MSL-model3bis.R",
+   "rc": 137,
+   "tail": "\nPlease cite the 'maxLik' package as:\nHenningsen, Arne and Toomet, Ott (2011). maxLik: A package for maximum likelihood estimation in R. Computational Statistics 26(3), 443-458. DOI 10.1007/s00180-010-0217-1.\n\nIf you have questions, suggestions, or comments regarding the 'maxLik' package, please use a forum or 'tracker' at maxLik's R-Forge site:\nhttps://r-forge.r-project.org/projects/maxlik/\nThis is randtoolbox. For an overview, type 'help(\"randtoolbox\")'.\n"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_14040733/replication_v3 && /work/repro/renv/bin/Rscript regression_scripts/HB-model1_nonext.R",
+   "rc": 1,
+   "tail": "\nPlease cite the 'maxLik' package as:\nHenningsen, Arne and Toomet, Ott (2011). maxLik: A package for maximum likelihood estimation in R. Computational Statistics 26(3), 443-458. DOI 10.1007/s00180-010-0217-1.\n\nIf you have questions, suggestions, or comments regarding the 'maxLik' package, please use a forum or 'tracker' at maxLik's R-Forge site:\nhttps://r-forge.r-project.org/projects/maxlik/\nThis is randtoolbox. For an overview, type 'help(\"randtoolbox\")'.\nError in library(RSGHB) : there is no package called \u2018RSGHB\u2019\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in library(RSGHB) : there is no package called \u2018RSGHB\u2019"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_14040733/replication_v3 && /work/repro/renv/bin/Rscript regression_scripts/HB-model3_nonext.R",
+   "rc": 1,
+   "tail": "\nPlease cite the 'maxLik' package as:\nHenningsen, Arne and Toomet, Ott (2011). maxLik: A package for maximum likelihood estimation in R. Computational Statistics 26(3), 443-458. DOI 10.1007/s00180-010-0217-1.\n\nIf you have questions, suggestions, or comments regarding the 'maxLik' package, please use a forum or 'tracker' at maxLik's R-Forge site:\nhttps://r-forge.r-project.org/projects/maxlik/\nThis is randtoolbox. For an overview, type 'help(\"randtoolbox\")'.\nError in library(RSGHB) : there is no package called \u2018RSGHB\u2019\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in library(RSGHB) : there is no package called \u2018RSGHB\u2019"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  }
+ ],
+ "files": [],
+ "entry_rule": "readme",
+ "entry_cwd": "/work/repro/formal_eval_work_v4i3_b3/work_14040733/replication_v3",
+ "stata_only": false,
+ "pkg_install": {
+  "r_pkgs": [
+   "RSGHB",
+   "ggplot2",
+   "maxLik",
+   "numDeriv",
+   "plyr",
+   "randtoolbox",
+   "rstudioapi",
+   "sandwich",
+   "stargazer",
+   "xtable"
+  ],
+  "py_pkgs": [],
+  "failed": [
+   {
+    "package": "RSGHB",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018RSGHB\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   }
+  ]
+ },
+ "compat_shims": [
+  "setwd/chdir to a missing path is ignored"
+ ],
+ "hashseed": [
+  "0"
+ ],
+ "run_errors": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_14040733/replication_v3 && /work/repro/renv/bin/Rscript master_script.R",
+   "pattern": "Error in",
+   "snippet": "Error in FUN(X[[i]], ...) : there is no package called \u2018RSGHB\u2019"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_14040733/replication_v3 && /work/repro/renv/bin/Rscript master_script.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_14040733/replication_v3 && /work/repro/renv/bin/Rscript regression_scripts/HB-model0.R",
+   "pattern": "Error in",
+   "snippet": "Error in library(RSGHB) : there is no package called \u2018RSGHB\u2019"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_14040733/replication_v3 && /work/repro/renv/bin/Rscript regression_scripts/HB-model0.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_14040733/replication_v3 && /work/repro/renv/bin/Rscript regression_scripts/HB-model1.R",
+   "pattern": "Error in",
+   "snippet": "Error in library(RSGHB) : there is no package called \u2018RSGHB\u2019"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_14040733/replication_v3 && /work/repro/renv/bin/Rscript regression_scripts/HB-model1.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_14040733/replication_v3 && /work/repro/renv/bin/Rscript regression_scripts/HB-model2.R",
+   "pattern": "Error in",
+   "snippet": "Error in library(RSGHB) : there is no package called \u2018RSGHB\u2019"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_14040733/replication_v3 && /work/repro/renv/bin/Rscript regression_scripts/HB-model2.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_14040733/replication_v3 && /work/repro/renv/bin/Rscript regression_scripts/HB-model3.R",
+   "pattern": "Error in",
+   "snippet": "Error in library(RSGHB) : there is no package called \u2018RSGHB\u2019"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_14040733/replication_v3 && /work/repro/renv/bin/Rscript regression_scripts/HB-model3.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_14040733/replication_v3 && /work/repro/renv/bin/Rscript regression_scripts/HB-model1_difftype.R",
+   "pattern": "Error in",
+   "snippet": "Error in library(RSGHB) : there is no package called \u2018RSGHB\u2019"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_14040733/replication_v3 && /work/repro/renv/bin/Rscript regression_scripts/HB-model1_difftype.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_14040733/replication_v3 && /work/repro/renv/bin/Rscript regression_scripts/HB-model3_difftype.R",
+   "pattern": "Error in",
+   "snippet": "Error in library(RSGHB) : there is no package called \u2018RSGHB\u2019"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_14040733/replication_v3 && /work/repro/renv/bin/Rscript regression_scripts/HB-model3_difftype.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_14040733/replication_v3 && /work/repro/renv/bin/Rscript regression_scripts/HB-model1_difftype_separate_A.R",
+   "pattern": "Error in",
+   "snippet": "Error in library(RSGHB) : there is no package called \u2018RSGHB\u2019"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_14040733/replication_v3 && /work/repro/renv/bin/Rscript regression_scripts/HB-model1_difftype_separate_A.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_14040733/replication_v3 && /work/repro/renv/bin/Rscript regression_scripts/HB-model1_difftype_separate_B.R",
+   "pattern": "Error in",
+   "snippet": "Error in library(RSGHB) : there is no package called \u2018RSGHB\u2019"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_14040733/replication_v3 && /work/repro/renv/bin/Rscript regression_scripts/HB-model1_difftype_separate_B.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_14040733/replication_v3 && /work/repro/renv/bin/Rscript regression_scripts/HB-model3_difftype_separate_A.R",
+   "pattern": "Error in",
+   "snippet": "Error in library(RSGHB) : there is no package called \u2018RSGHB\u2019"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_14040733/replication_v3 && /work/repro/renv/bin/Rscript regression_scripts/HB-model3_difftype_separate_A.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_14040733/replication_v3 && /work/repro/renv/bin/Rscript regression_scripts/HB-model3_difftype_separate_B.R",
+   "pattern": "Error in",
+   "snippet": "Error in library(RSGHB) : there is no package called \u2018RSGHB\u2019"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_14040733/replication_v3 && /work/repro/renv/bin/Rscript regression_scripts/HB-model3_difftype_separate_B.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_14040733/replication_v3 && /work/repro/renv/bin/Rscript regression_scripts/HB-model1_noout.R",
+   "pattern": "Error in",
+   "snippet": "Error in library(RSGHB) : there is no package called \u2018RSGHB\u2019"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_14040733/replication_v3 && /work/repro/renv/bin/Rscript regression_scripts/HB-model1_noout.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_14040733/replication_v3 && /work/repro/renv/bin/Rscript regression_scripts/HB-model3_noout.R",
+   "pattern": "Error in",
+   "snippet": "Error in library(RSGHB) : there is no package called \u2018RSGHB\u2019"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_14040733/replication_v3 && /work/repro/renv/bin/Rscript regression_scripts/HB-model3_noout.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_14040733/replication_v3 && /work/repro/renv/bin/Rscript regression_scripts/MSL-model1.R",
+   "pattern": "Error in",
+   "snippet": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_14040733/replication_v3 && /work/repro/renv/bin/Rscript regression_scripts/MSL-model1.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_14040733/replication_v3 && /work/repro/renv/bin/Rscript regression_scripts/HB-model1bis.R",
+   "pattern": "Error in",
+   "snippet": "Error in library(RSGHB) : there is no package called \u2018RSGHB\u2019"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_14040733/replication_v3 && /work/repro/renv/bin/Rscript regression_scripts/HB-model1bis.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_14040733/replication_v3 && /work/repro/renv/bin/Rscript regression_scripts/HB-model2bis.R",
+   "pattern": "Error in",
+   "snippet": "Error in library(RSGHB) : there is no package called \u2018RSGHB\u2019"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_14040733/replication_v3 && /work/repro/renv/bin/Rscript regression_scripts/HB-model2bis.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_14040733/replication_v3 && /work/repro/renv/bin/Rscript regression_scripts/HB-model3bis.R",
+   "pattern": "Error in",
+   "snippet": "Error in library(RSGHB) : there is no package called \u2018RSGHB\u2019"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_14040733/replication_v3 && /work/repro/renv/bin/Rscript regression_scripts/HB-model3bis.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_14040733/replication_v3 && /work/repro/renv/bin/Rscript regression_scripts/MSL-model1bis.R",
+   "pattern": "Error in",
+   "snippet": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_14040733/replication_v3 && /work/repro/renv/bin/Rscript regression_scripts/MSL-model1bis.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_14040733/replication_v3 && /work/repro/renv/bin/Rscript regression_scripts/HB-model1_nonext.R",
+   "pattern": "Error in",
+   "snippet": "Error in library(RSGHB) : there is no package called \u2018RSGHB\u2019"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_14040733/replication_v3 && /work/repro/renv/bin/Rscript regression_scripts/HB-model1_nonext.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_14040733/replication_v3 && /work/repro/renv/bin/Rscript regression_scripts/HB-model3_nonext.R",
+   "pattern": "Error in",
+   "snippet": "Error in library(RSGHB) : there is no package called \u2018RSGHB\u2019"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_14040733/replication_v3 && /work/repro/renv/bin/Rscript regression_scripts/HB-model3_nonext.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  }
+ ],
+ "not_regenerated": [
+  "figures/plot_ind_p_and_q_bayes-1.tex"
+ ],
+ "numbers_not_regenerated": 1127,
+ "numbers_unstable": 0,
+ "unstable_indices": [],
+ "deterministic": true,
+ "numbers_compared": 0,
+ "mismatches": 0,
+ "verdict": "not-runnable",
+ "why": "runs failed and produced nothing comparable",
+ "wall_seconds": 1853,
+ "hygiene": {
+  "issues": [
+   {
+    "kind": "no_master_script",
+    "where": null,
+    "detail": "no recognised master or entry script"
+   },
+   {
+    "kind": "no_lock_file",
+    "where": null,
+    "detail": "dependencies not declared (no renv.lock, requirements.txt, environment.yml, or Project.toml)"
+   },
+   {
+    "kind": "no_readme_versions",
+    "where": "instructions_and_questionnaires/readme.txt",
+    "detail": "README does not name a runtime or software version"
+   }
+  ]
+ },
+ "env_repair": {
+  "rounds": 0,
+  "missing": {
+   "r": [
+    "RSGHB"
+   ],
+   "python": []
+  },
+  "install_failed": [
+   "RSGHB"
+  ]
+ },
+ "infra_v4i": {
+  "mem_gb": "12",
+  "timeout": 7200,
+  "nproc_extra": 4000
+ },
+ "paper_target": {
+  "paper_source": "manifest",
+  "targets": 286,
+  "found": 0,
+  "coverage": 0.0,
+  "chance_rate": 0.0012,
+  "p_value": 1.0
+ },
+ "infra_v4i2": {},
+ "infra_v4i3": {
+  "x5_cwd": {},
+  "x4_args": {},
+  "x1_substitutions": [],
+  "x1_tool_versions": {}
+ }
+}

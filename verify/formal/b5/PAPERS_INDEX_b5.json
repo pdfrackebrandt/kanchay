@@ -1,0 +1,142 @@
+{
+ "24358451": {
+  "title": "On the Decision-Relevance of Subjective Beliefs",
+  "tried": [
+   "https://doi.org/10.2139/ssrn.4425080"
+  ]
+ },
+ "18348137": {
+  "title": "Recursive Preferences, Correlation Aversion, and the Temporal Resolution of Uncertainty\".",
+  "tried": [
+   "https://doi.org/10.2139/ssrn.4405329",
+   "http://arxiv.org/pdf/2304.04599",
+   "https://arxiv.org/pdf/2304.04599"
+  ],
+  "source": "openalex:https://openalex.org/W7135153770",
+  "source_title": "Recursive Preferences, Correlation Aversion, and the Temporal Resolution of Uncertainty",
+  "pdf_url": "https://arxiv.org/pdf/2304.04599",
+  "sha256": "1507260c7ff8ad119aac7831db6da1304007286fe09059ba88daddfc019ece7a"
+ },
+ "17490923": {
+  "title": "The Animal-Welfare Levy",
+  "tried": [
+   "https://publications.ut-capitole.fr/id/eprint/48572/1/wp_tse_1503.pdf"
+  ],
+  "source": "openalex:https://openalex.org/W4417463758",
+  "source_title": "The Animal-Welfare Levy",
+  "pdf_url": "https://publications.ut-capitole.fr/id/eprint/48572/1/wp_tse_1503.pdf",
+  "sha256": "d91f6db79ba51375f24fc3d9971b2b60f15f63133baac3ffb5f0c426a5302c48"
+ },
+ "17342654": {
+  "title": "The Heterogeneous Effects of Entry on Prices",
+  "tried": []
+ },
+ "16270303": {
+  "title": "Prospect Theory for Intertemporal Choice",
+  "tried": []
+ },
+ "16924797": {
+  "title": "On the Fragility of Mediation: Theory and Experimental Evidence",
+  "tried": []
+ },
+ "16761115": {
+  "title": "Interest-based Negotiation over Natural Resources: Experimental Evidence from Liberia",
+  "tried": [
+   "https://doi.org/10.1093/jeea/jvaf047"
+  ]
+ },
+ "24076071": {
+  "title": "Explosive Dynamics in Climate Time-Series: A Mixed Causal Non-Causal Model with Random-Walk Trend",
+  "tried": []
+ },
+ "23883156": {
+  "title": "A Dynamic Nonlinear Panel Decomposition Model for the Global Environmental Kuznets Curve",
+  "tried": [
+   "https://papers.tinbergen.nl/26057.pdf"
+  ],
+  "source": "openalex:https://openalex.org/W7224975344",
+  "source_title": "A Dynamic Nonlinear Panel Decomposition Model for the Global Environmental Kuznets Curve",
+  "pdf_url": "https://papers.tinbergen.nl/26057.pdf",
+  "sha256": "19680de2656f0e2cea898250ceea1468a3ade7d56e4d9ba5c7ea386d20e84763"
+ },
+ "22643167": {
+  "title": "Bootstrapping likelihood-ratio-type tests based on convex M-estimation",
+  "tried": []
+ },
+ "21712473": {
+  "title": "The exact variance of the average treatment effect estimator in cluster randomised controlled trials",
+  "tried": []
+ },
+ "21030557": {
+  "title": "Double Machine Learning for Time Series",
+  "tried": [
+   "https://arxiv.org/pdf/2603.10999"
+  ],
+  "source": "openalex:https://openalex.org/W7135027451",
+  "source_title": "Double machine learning for time series",
+  "pdf_url": "https://arxiv.org/pdf/2603.10999",
+  "sha256": "71ced91c9d7ca9d2072e0957de4b521517003f675f94467392925eb23b787bf4"
+ },
+ "19751269": {
+  "title": "Robust specification testing for rank-based linear regression",
+  "tried": []
+ },
+ "19712368": {
+  "title": "Causal Inference in High-dimensional Generalized Linear Models with Binary Outcomes",
+  "tried": [
+   "https://arxiv.org/pdf/2510.16669"
+  ],
+  "source": "openalex:https://openalex.org/W4415955518",
+  "source_title": "Causal inference in high-dimensional generalized linear models with binary outcomes",
+  "pdf_url": "https://arxiv.org/pdf/2510.16669",
+  "sha256": "4e6b701f1ac8c093fed2e4831bbb99607321792292d75da3ff3a92896d79cf26"
+ },
+ "19066186": {
+  "title": "Identification and Bayesian Inference for Synthetic Control Methods with Spillover Effects",
+  "tried": [
+   "https://arxiv.org/pdf/2408.00291"
+  ],
+  "source": "openalex:https://openalex.org/W4401307517",
+  "source_title": "Identification and Bayesian inference for synthetic control methods with spillover effects",
+  "pdf_url": "https://arxiv.org/pdf/2408.00291",
+  "sha256": "a511d02bb8774c68a5e52a34d904fd455a9a5cdfc211fdaa147b7f33c2b7327f"
+ },
+ "18931234": {
+  "title": "Synthetic Controls with Multiple Outcomes",
+  "tried": [
+   "https://arxiv.org/pdf/2304.02272"
+  ],
+  "source": "openalex:https://openalex.org/W4362679289",
+  "source_title": "Synthetic Controls with Multiple Outcomes",
+  "pdf_url": "https://arxiv.org/pdf/2304.02272",
+  "sha256": "a915f169955e7aa4146bb55fe1080d3a8c7d1318f98405a72ad4b11aa0a1f078"
+ },
+ "18890696": {
+  "title": "Economic vulnerability is state dependent",
+  "tried": [
+   "https://repec.econ.au.dk/repec/creates/rp/21/rp21_09.pdf"
+  ],
+  "source": "openalex:https://openalex.org/W3173377597",
+  "source_title": "Economic Vulnerability Is State Dependent",
+  "pdf_url": "https://repec.econ.au.dk/repec/creates/rp/21/rp21_09.pdf",
+  "sha256": "c814e3f39c50515b09d3f5d2d7416d0482cd8b6634890f2ecd9fa4acefbb97ac"
+ },
+ "23976450": {
+  "title": "Building Macroeconomically Relevant Climate Indices via the Assemblage VAR",
+  "tried": [
+   "https://arxiv.org/pdf/2610.10043"
+  ],
+  "source": "openalex:https://openalex.org/W7214121182",
+  "source_title": "Building Macroeconomically Relevant Climate Indices via the Assemblage VAR",
+  "pdf_url": "https://arxiv.org/pdf/2610.10043",
+  "sha256": "6d007f50b037fa63347eb13ce6428618144f6f10f9cd2ca26498a41a9111e0e7"
+ },
+ "21632822": {
+  "title": "Carbon Pricing and Inflation Expectations",
+  "tried": []
+ },
+ "20821606": {
+  "title": "A Copula-Based Panel Data Model for Pricing Insurance Contracts with Endogenous Deductibles",
+  "tried": []
+ }
+}

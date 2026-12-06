@@ -1,0 +1,516 @@
+{
+ "sandbox": "bwrap: no network, no /work or /home, rlimits",
+ "languages": {
+  "Python": 53
+ },
+ "entry": "shell",
+ "readme_mentions_restricted_data": false,
+ "runs": [
+  {
+   "cmd": "cd '/work/repro/formal_eval_work_v4i2/work_24113303' && SHELL=/bin/bash bash run_all.sh",
+   "rc": 1,
+   "tail": "CAPABILITY_AVX512 -O3 -DNDEBUG -fno-trapping-math -funsafe-math-optimizations -ffinite-math-only -fno-signed-zeros -fno-math-errno -fno-finite-math-only -fno-unsafe-math-optimizations -ffp-contract=off -fexcess-precision=fast -fno-tree-loop-vectorize -march=native -shared -fPIC -Wall -std=c++17 -Wno-unused-variable -Wno-unknown-pragmas -pedantic -fopenmp -include /work/repro/formal_eval_work_v4i2/torchinductor_box/precompiled_headers/chmmyss74ql5driztfnpobxv2y75yuo3ne5vf3t2toiu2qxptvg3.h -I/usr/include/python3.13 -I/work/repro/infra_v4i/pins/69426fd01ebb3257/torch/include -I/work/repro/infra_v4i/pins/69426fd01ebb3257/torch/include/torch/csrc/api/include -mavx512f -mavx512dq -mavx512vl -mavx512bw -mfma -mavx512vnni -mavx512vl -mamx-tile -mamx-bf16 -mamx-int8 -mavx512bf16 -o /work/repro/formal_eval_work_v4i2/torchinductor_box/g6/cg6r7vseceritrohkxahuj4ywuqoxv6xqik6yo4k5yxbf4tmgdb7.main.so -ltorch -ltorch_cpu -ltorch_python -lgomp -L/usr/lib/x86_64-linux-gnu -L/work/repro/infra_v4i/pins/69426fd01ebb3257/torch/lib\n\nOutput:\n/work/repro/formal_eval_work_v4i2/torchinductor_box/g6/cg6r7vseceritrohkxahuj4ywuqoxv6xqik6yo4k5yxbf4tmgdb7.main.cpp:51:10: fatal error: Python.h: No such file or directory\n   51 | #include <Python.h>\n      |          ^~~~~~~~~~\ncompilation terminated.\n\n\nSet TORCHDYNAMO_VERBOSE=1 for the internal stack trace (please do this especially if you're reporting a bug to PyTorch). For even more developer context, set TORCH_LOGS=\"+dynamo\"\n\n",
+   "run_errors": [
+    {
+     "pattern": "Traceback (most recent call last)",
+     "snippet": "Traceback (most recent call last):"
+    }
+   ]
+  }
+ ],
+ "files": [
+  {
+   "n_orig": 16,
+   "n_rerun": 16,
+   "n_compared": 16,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "analytical/outputs/tables/parameters.csv",
+   "decimals_in_output": 16,
+   "decimals_found_in_paper": 8,
+   "paper_match": {
+    "found": 1,
+    "of": 8,
+    "chance_rate": 0.0063,
+    "p_value": 0.0489
+   }
+  },
+  {
+   "n_orig": 16,
+   "n_rerun": 16,
+   "n_compared": 16,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "analytical/outputs/tables/parameters.tex",
+   "decimals_in_output": 12,
+   "decimals_found_in_paper": 12,
+   "paper_match": {
+    "found": 1,
+    "of": 1,
+    "chance_rate": 0.1,
+    "p_value": 0.1
+   }
+  },
+  {
+   "n_orig": 14,
+   "n_rerun": 14,
+   "n_compared": 14,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "hankmp/outputs/baseline/tables/TableHANKMP.csv",
+   "decimals_in_output": 8,
+   "decimals_found_in_paper": 2,
+   "paper_match": {
+    "found": 0,
+    "of": 4,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 14,
+   "n_rerun": 14,
+   "n_compared": 14,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "hankmp/outputs/baseline/tables/TableHANKMP.tex",
+   "decimals_in_output": 8,
+   "decimals_found_in_paper": 2,
+   "paper_match": {
+    "found": 0,
+    "of": 4,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 1000,
+   "n_rerun": 1000,
+   "n_compared": 1000,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "hankmp/outputs/reference/ssj_asset_dist.csv",
+   "decimals_in_output": 1000,
+   "decimals_found_in_paper": 1,
+   "paper_match": {
+    "found": 0,
+    "of": 999,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 14,
+   "n_rerun": 14,
+   "n_compared": 14,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "hankmp/outputs/reference/ssj_e_grid.csv",
+   "decimals_in_output": 14,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 14,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 3312,
+   "n_rerun": 3312,
+   "n_compared": 3312,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "hankmp/outputs/reference/ssj_hh_policy_c.csv",
+   "decimals_in_output": 3312,
+   "decimals_found_in_paper": 1,
+   "paper_match": {
+    "found": 0,
+    "of": 3311,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 3312,
+   "n_rerun": 3312,
+   "n_compared": 3312,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "hankmp/outputs/reference/ssj_hh_policy_n.csv",
+   "decimals_in_output": 3312,
+   "decimals_found_in_paper": 1,
+   "paper_match": {
+    "found": 0,
+    "of": 3311,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 410,
+   "n_rerun": 410,
+   "n_compared": 410,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "hankmp/outputs/reference/ssj_irf_linear_dev_0.0025.csv",
+   "decimals_in_output": 369,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 366,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 410,
+   "n_rerun": 410,
+   "n_compared": 410,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "hankmp/outputs/reference/ssj_irf_nonlinear_dev_0.0025.csv",
+   "decimals_in_output": 369,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 366,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 20,
+   "n_rerun": 20,
+   "n_compared": 20,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "hankmp/outputs/reference/ssj_steady_state.csv",
+   "decimals_in_output": 20,
+   "decimals_found_in_paper": 5,
+   "paper_match": {
+    "found": 2,
+    "of": 13,
+    "chance_rate": 0.0,
+    "p_value": 7.8e-23
+   }
+  },
+  {
+   "n_orig": 24,
+   "n_rerun": 24,
+   "n_compared": 24,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "hankzlb/outputs/baseline/tables/TableHANKZLB.csv",
+   "decimals_in_output": 16,
+   "decimals_found_in_paper": 8,
+   "paper_match": {
+    "found": 1,
+    "of": 5,
+    "chance_rate": 0.0,
+    "p_value": 5e-12
+   }
+  },
+  {
+   "n_orig": 24,
+   "n_rerun": 24,
+   "n_compared": 24,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "hankzlb/outputs/baseline/tables/TableHANKZLB.tex",
+   "decimals_in_output": 16,
+   "decimals_found_in_paper": 8,
+   "paper_match": {
+    "found": 1,
+    "of": 5,
+    "chance_rate": 0.0,
+    "p_value": 5e-12
+   }
+  },
+  {
+   "n_orig": 57,
+   "n_rerun": 57,
+   "n_compared": 57,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "rankzlb/outputs/tables/TableRANK.csv",
+   "decimals_in_output": 55,
+   "decimals_found_in_paper": 9,
+   "paper_match": {
+    "found": 0,
+    "of": 46,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 60,
+   "n_rerun": 60,
+   "n_compared": 60,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "rankzlb/outputs/tables/TableRANK.tex",
+   "decimals_in_output": 46,
+   "decimals_found_in_paper": 17,
+   "paper_match": {
+    "found": 0,
+    "of": 28,
+    "chance_rate": 0.0018,
+    "p_value": 1.0
+   }
+  }
+ ],
+ "entry_rule": "run_all.sh",
+ "entry_cwd": "/work/repro/formal_eval_work_v4i2/work_24113303",
+ "stata_only": false,
+ "pkg_install": {
+  "r_pkgs": [],
+  "py_pkgs": [
+   "analytical_model",
+   "analytical_plots",
+   "estimating_hank_nn",
+   "estimation",
+   "hankmp_analysis",
+   "hankmp_model",
+   "hankmp_plots",
+   "hankquant_analysis",
+   "hankquant_model",
+   "hankquant_plots",
+   "hankzlb_analysis",
+   "hankzlb_model",
+   "hankzlb_plots",
+   "ipykernel",
+   "matplotlib",
+   "numba",
+   "numpy",
+   "pandas",
+   "pandas_datareader",
+   "rankzlb_model",
+   "rankzlb_ti_model",
+   "requests",
+   "resource",
+   "scipy",
+   "sequence-jacobian",
+   "sequence_jacobian",
+   "statsmodels",
+   "time_iteration",
+   "torch",
+   "torchvision",
+   "tqdm"
+  ],
+  "failed": [
+   {
+    "package": "analytical_model",
+    "lang": "python",
+    "tail": "ERROR: Could not find a version that satisfies the requirement analytical_model (from versions: none)\nERROR: No matching distribution found for analytical_model\n"
+   },
+   {
+    "package": "analytical_plots",
+    "lang": "python",
+    "tail": "ERROR: Could not find a version that satisfies the requirement analytical_plots (from versions: none)\nERROR: No matching distribution found for analytical_plots\n"
+   },
+   {
+    "package": "estimating_hank_nn",
+    "lang": "python",
+    "tail": "ERROR: Could not find a version that satisfies the requirement estimating_hank_nn (from versions: none)\nERROR: No matching distribution found for estimating_hank_nn\n"
+   },
+   {
+    "package": "estimation",
+    "lang": "python",
+    "tail": "ERROR: Could not find a version that satisfies the requirement estimation (from versions: none)\nERROR: No matching distribution found for estimation\n"
+   },
+   {
+    "package": "hankmp_analysis",
+    "lang": "python",
+    "tail": "ERROR: Could not find a version that satisfies the requirement hankmp_analysis (from versions: none)\nERROR: No matching distribution found for hankmp_analysis\n"
+   },
+   {
+    "package": "hankmp_model",
+    "lang": "python",
+    "tail": "ERROR: Could not find a version that satisfies the requirement hankmp_model (from versions: none)\nERROR: No matching distribution found for hankmp_model\n"
+   },
+   {
+    "package": "hankmp_plots",
+    "lang": "python",
+    "tail": "ERROR: Could not find a version that satisfies the requirement hankmp_plots (from versions: none)\nERROR: No matching distribution found for hankmp_plots\n"
+   },
+   {
+    "package": "hankquant_analysis",
+    "lang": "python",
+    "tail": "ERROR: Could not find a version that satisfies the requirement hankquant_analysis (from versions: none)\nERROR: No matching distribution found for hankquant_analysis\n"
+   },
+   {
+    "package": "hankquant_model",
+    "lang": "python",
+    "tail": "ERROR: Could not find a version that satisfies the requirement hankquant_model (from versions: none)\nERROR: No matching distribution found for hankquant_model\n"
+   },
+   {
+    "package": "hankquant_plots",
+    "lang": "python",
+    "tail": "ERROR: Could not find a version that satisfies the requirement hankquant_plots (from versions: none)\nERROR: No matching distribution found for hankquant_plots\n"
+   },
+   {
+    "package": "hankzlb_analysis",
+    "lang": "python",
+    "tail": "ERROR: Could not find a version that satisfies the requirement hankzlb_analysis (from versions: none)\nERROR: No matching distribution found for hankzlb_analysis\n"
+   },
+   {
+    "package": "hankzlb_model",
+    "lang": "python",
+    "tail": "ERROR: Could not find a version that satisfies the requirement hankzlb_model (from versions: none)\nERROR: No matching distribution found for hankzlb_model\n"
+   },
+   {
+    "package": "hankzlb_plots",
+    "lang": "python",
+    "tail": "ERROR: Could not find a version that satisfies the requirement hankzlb_plots (from versions: none)\nERROR: No matching distribution found for hankzlb_plots\n"
+   },
+   {
+    "package": "rankzlb_model",
+    "lang": "python",
+    "tail": "ERROR: Could not find a version that satisfies the requirement rankzlb_model (from versions: none)\nERROR: No matching distribution found for rankzlb_model\n"
+   },
+   {
+    "package": "rankzlb_ti_model",
+    "lang": "python",
+    "tail": "ERROR: Could not find a version that satisfies the requirement rankzlb_ti_model (from versions: none)\nERROR: No matching distribution found for rankzlb_ti_model\n"
+   },
+   {
+    "package": "time_iteration",
+    "lang": "python",
+    "tail": "ERROR: Could not find a version that satisfies the requirement time_iteration (from versions: none)\nERROR: No matching distribution found for time_iteration\n"
+   },
+   {
+    "package": "torchvision",
+    "lang": "python",
+    "tail": "ERROR: Could not install packages due to an OSError: [Errno 28] No space left on device\n\n"
+   }
+  ]
+ },
+ "compat_shims": [
+  "setwd/chdir to a missing path is ignored"
+ ],
+ "hashseed": [
+  "0"
+ ],
+ "run_errors": [
+  {
+   "cmd": "cd '/work/repro/formal_eval_work_v4i2/work_24113303' && SHELL=/bin/bash bash run_all.sh",
+   "pattern": "Traceback (most recent call last)",
+   "snippet": "Traceback (most recent call last):"
+  }
+ ],
+ "not_regenerated": [
+  "analytical/outputs/pf/pf_points_all.csv",
+  "analytical/outputs/pf/pf_points_sigma.csv",
+  "analytical/outputs/pf/synthetic_data.csv",
+  "hankmp/outputs/baseline/results/dss_asset_distribution.csv",
+  "hankmp/outputs/baseline/results/dss_hh_policy.csv",
+  "hankmp/outputs/baseline/results/full_euler_errors.csv",
+  "hankmp/outputs/baseline/results/irf_mps.csv",
+  "hankquant/outputs/baseline/pf/synthetic_data.csv",
+  "hankquant/outputs/baseline/results/param_error_N100_hist.csv",
+  "hankquant/outputs/baseline/tables/TableHANKQUANT.csv",
+  "hankquant/outputs/baseline/tables/TableHANKQUANT.tex",
+  "hankquant/outputs/baseline/tables/posterior_summary.csv",
+  "hankquant/outputs/baseline/tables/posterior_summary.tex",
+  "hankzlb/outputs/baseline/results/moments_calibration.csv",
+  "hankzlb/outputs/baseline/results/volatility_zlb_frequency.csv",
+  "hankzlb/outputs/baseline/tables/moments_comparison.csv",
+  "hankzlb/outputs/baseline/tables/moments_comparison.tex",
+  "hankzlb/outputs/baseline/tables/posterior_summary.csv",
+  "hankzlb/outputs/baseline/tables/posterior_summary.tex",
+  "rankzlb_ti/outputs/reference/ti_posterior_phipi.csv",
+  "rankzlb_ti/outputs/reference/ti_posterior_phiy.csv",
+  "rankzlb_ti/outputs/reference/ti_posterior_rho_zeta.csv",
+  "rankzlb_ti/outputs/reference/ti_posterior_sigma_zeta.csv",
+  "rankzlb_ti/outputs/reference/ti_posterior_varphi.csv",
+  "requirements-data.txt",
+  "requirements.txt"
+ ],
+ "numbers_not_regenerated": 33514,
+ "numbers_unstable": 0,
+ "unstable_indices": [],
+ "deterministic": true,
+ "numbers_compared": 8703,
+ "mismatches": 0,
+ "match_share": 1.0,
+ "verdict": "partial",
+ "wall_seconds": 511,
+ "hygiene": {
+  "issues": []
+ },
+ "env_repair": {
+  "rounds": 0,
+  "missing": {
+   "r": [],
+   "python": []
+  }
+ },
+ "infra_v4i": {
+  "mem_gb": "12",
+  "timeout": 7200,
+  "nproc_extra": 4000,
+  "pins": {
+   "pinned": {
+    "torch": "2.11.0",
+    "torchvision": "0.26.0",
+    "tqdm": "4.67.3",
+    "numpy": "2.4.4",
+    "scipy": "1.17.1",
+    "numba": "0.65.1",
+    "matplotlib": "3.10.8",
+    "pandas": "3.0.2",
+    "sequence-jacobian": "1.0.0",
+    "ipykernel": "7.2.0"
+   },
+   "differs": {
+    "torch": "2.11.0",
+    "tqdm": "4.67.3",
+    "numpy": "2.4.4",
+    "numba": "0.65.1",
+    "matplotlib": "3.10.8",
+    "pandas": "3.0.2"
+   },
+   "dir": "/work/repro/infra_v4i/pins/69426fd01ebb3257"
+  }
+ },
+ "paper_target": {
+  "paper_source": "manifest",
+  "targets": 36,
+  "found": 32,
+  "coverage": 0.8889,
+  "chance_rate": 0.8694,
+  "p_value": 0.486
+ },
+ "infra_v4i2": {}
+}

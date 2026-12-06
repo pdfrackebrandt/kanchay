@@ -1,0 +1,29 @@
+{
+ "version": "code-v4infra3",
+ "id": 12674972,
+ "title": "Covariate Adjustment in Stratified Experiments",
+ "paper_text": true,
+ "outcome": "could-not-run",
+ "reason": "runs failed and produced nothing comparable",
+ "evidence": {
+  "code_check_verdict": "not-runnable",
+  "numbers_compared_to_shipped": 0,
+  "mismatches": 0,
+  "runs": 2,
+  "failed_runs": 2,
+  "paper_decimals_found": 0,
+  "paper_decimals_of": 0,
+  "paper_match_min_p": null,
+  "could_not_run_cause": "crash",
+  "paper_target": {
+   "paper_source": "manifest",
+   "targets": 5,
+   "found": 0,
+   "coverage": 0.0,
+   "chance_rate": 0.0,
+   "p_value": 1.0
+  },
+  "paper_target_pass": false
+ },
+ "seconds": 33
+}

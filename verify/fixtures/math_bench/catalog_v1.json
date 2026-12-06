@@ -1,0 +1,2634 @@
+{
+  "cases": [
+    {
+      "family": "official_true",
+      "id": "M0001",
+      "official": true,
+      "statement": "Lemma 1. For all real a and b, a^2 + b^2 >= 2ab.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "official_true",
+      "id": "M0002",
+      "official": true,
+      "statement": "Lemma 2. For all real x and y, (x + y)^2 = x^2 + 2xy + y^2.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "official_true",
+      "id": "M0003",
+      "official": true,
+      "statement": "Proposition 1. For positive x and y, the arithmetic mean (x + y)/2 is at least the geometric mean sqrt(x y).",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "official_true",
+      "id": "M0004",
+      "official": true,
+      "statement": "Lemma 3. A monopolist facing inverse demand P = a - b Q with constant marginal cost c, where a > c > 0 and b > 0, maximises profit at Q = (a - c)/(2b).",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "official_true",
+      "id": "M0005",
+      "official": true,
+      "statement": "Proposition 2. The Cobb-Douglas function f(K, L) = K^alpha L^(1 - alpha) with K, L > 0 is homogeneous of degree one: f(t K, t L) = t f(K, L) for all t > 0.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "official_true",
+      "id": "M0006",
+      "official": true,
+      "statement": "Lemma 4. For real x, x^2 - 2x + 1 >= 0.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "official_true",
+      "id": "M0007",
+      "official": true,
+      "statement": "Proposition 3. In the symmetric Cournot duopoly with inverse demand P = a - (q1 + q2) and zero cost, each firm's equilibrium quantity is a/3.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "official_true",
+      "id": "M0008",
+      "official": true,
+      "statement": "Lemma 5. For positive real numbers a, b: 1/a + 1/b >= 4/(a + b).",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "official_true",
+      "id": "M0009",
+      "official": true,
+      "statement": "Lemma 6. For every natural number n, the sum 1 + 2 + ... + n equals n(n + 1)/2.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "official_true",
+      "id": "M0010",
+      "official": true,
+      "statement": "Lemma 7. For real numbers x, y with x <= y and any real c, x + c <= y + c.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "official_true",
+      "id": "M0011",
+      "official": true,
+      "statement": "Proposition 4. A present value of 1 received in each of two periods with discount factor delta in (0,1) is 1 + delta, which is less than 2.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "official_true",
+      "id": "M0012",
+      "official": true,
+      "statement": "Lemma 8. For positive x, x + 1/x >= 2.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "official_false",
+      "id": "M0013",
+      "official": true,
+      "statement": "Lemma 9. For all real a and b, (a + b)^2 = a^2 + b^2.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "official_false",
+      "id": "M0014",
+      "official": true,
+      "statement": "Lemma 10. For positive x and y, sqrt(x + y) = sqrt(x) + sqrt(y).",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "official_false",
+      "id": "M0015",
+      "official": true,
+      "statement": "Proposition 5. A monopolist facing inverse demand P = a - b Q with marginal cost c, a > c > 0, b > 0, maximises profit at Q = (a - c)/b.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "official_false",
+      "id": "M0016",
+      "official": true,
+      "statement": "Lemma 11. For all real x, x^2 >= x.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "expansion",
+      "id": "M0017",
+      "official": false,
+      "statement": "Lemma. For all real a and b, (a + b)^2 = a^2 + 2ab + b^2.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "expansion",
+      "id": "M0018",
+      "official": false,
+      "statement": "Lemma. For all real a and b, (a - b)^2 = a^2 - 2ab + b^2.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "expansion",
+      "id": "M0019",
+      "official": false,
+      "statement": "Lemma. For all real a and b, a^2 - b^2 = (a - b)(a + b).",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "quadratic",
+      "id": "M0020",
+      "official": false,
+      "statement": "Lemma. For all real a and b, a^2 + b^2 >= 2ab.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "quadratic",
+      "id": "M0021",
+      "official": false,
+      "statement": "Lemma. For all real a and b, (a + b)^2 >= 4ab.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "quadratic",
+      "id": "M0022",
+      "official": false,
+      "statement": "Lemma. For all real a, a^2 >= 0.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "expansion_false",
+      "id": "M0023",
+      "official": false,
+      "statement": "Lemma. For all real a and b, (a + b)^2 = a^2 + b^2.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "expansion_false",
+      "id": "M0024",
+      "official": false,
+      "statement": "Lemma. For all real a and b, (a - b)^2 = a^2 + 2ab + b^2.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "quadratic_false",
+      "id": "M0025",
+      "official": false,
+      "statement": "Lemma. For all real a and b, a^2 + b^2 >= 3ab.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "quadratic_false",
+      "id": "M0026",
+      "official": false,
+      "statement": "Lemma. For all real a and b, a^2 + b^2 <= 2ab.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "quadratic_false",
+      "id": "M0027",
+      "official": false,
+      "statement": "Lemma. For all real a, a^2 >= a.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "quadratic_false",
+      "id": "M0028",
+      "official": false,
+      "statement": "Lemma. For all real a, a^2 + 1 <= 0.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "expansion",
+      "id": "M0029",
+      "official": false,
+      "statement": "Lemma. For all real x and y, (x + y)^2 = x^2 + 2xy + y^2.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "expansion",
+      "id": "M0030",
+      "official": false,
+      "statement": "Lemma. For all real x and y, (x - y)^2 = x^2 - 2xy + y^2.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "expansion",
+      "id": "M0031",
+      "official": false,
+      "statement": "Lemma. For all real x and y, x^2 - y^2 = (x - y)(x + y).",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "quadratic",
+      "id": "M0032",
+      "official": false,
+      "statement": "Lemma. For all real x and y, x^2 + y^2 >= 2xy.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "quadratic",
+      "id": "M0033",
+      "official": false,
+      "statement": "Lemma. For all real x and y, (x + y)^2 >= 4xy.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "quadratic",
+      "id": "M0034",
+      "official": false,
+      "statement": "Lemma. For all real x, x^2 >= 0.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "expansion_false",
+      "id": "M0035",
+      "official": false,
+      "statement": "Lemma. For all real x and y, (x + y)^2 = x^2 + y^2.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "expansion_false",
+      "id": "M0036",
+      "official": false,
+      "statement": "Lemma. For all real x and y, (x - y)^2 = x^2 + 2xy + y^2.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "quadratic_false",
+      "id": "M0037",
+      "official": false,
+      "statement": "Lemma. For all real x and y, x^2 + y^2 >= 3xy.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "quadratic_false",
+      "id": "M0038",
+      "official": false,
+      "statement": "Lemma. For all real x and y, x^2 + y^2 <= 2xy.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "quadratic_false",
+      "id": "M0039",
+      "official": false,
+      "statement": "Lemma. For all real x, x^2 >= x.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "quadratic_false",
+      "id": "M0040",
+      "official": false,
+      "statement": "Lemma. For all real x, x^2 + 1 <= 0.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "expansion",
+      "id": "M0041",
+      "official": false,
+      "statement": "Lemma. For all real u and v, (u + v)^2 = u^2 + 2uv + v^2.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "expansion",
+      "id": "M0042",
+      "official": false,
+      "statement": "Lemma. For all real u and v, (u - v)^2 = u^2 - 2uv + v^2.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "expansion",
+      "id": "M0043",
+      "official": false,
+      "statement": "Lemma. For all real u and v, u^2 - v^2 = (u - v)(u + v).",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "quadratic",
+      "id": "M0044",
+      "official": false,
+      "statement": "Lemma. For all real u and v, u^2 + v^2 >= 2uv.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "quadratic",
+      "id": "M0045",
+      "official": false,
+      "statement": "Lemma. For all real u and v, (u + v)^2 >= 4uv.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "quadratic",
+      "id": "M0046",
+      "official": false,
+      "statement": "Lemma. For all real u, u^2 >= 0.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "expansion_false",
+      "id": "M0047",
+      "official": false,
+      "statement": "Lemma. For all real u and v, (u + v)^2 = u^2 + v^2.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "expansion_false",
+      "id": "M0048",
+      "official": false,
+      "statement": "Lemma. For all real u and v, (u - v)^2 = u^2 + 2uv + v^2.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "quadratic_false",
+      "id": "M0049",
+      "official": false,
+      "statement": "Lemma. For all real u and v, u^2 + v^2 >= 3uv.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "quadratic_false",
+      "id": "M0050",
+      "official": false,
+      "statement": "Lemma. For all real u and v, u^2 + v^2 <= 2uv.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "quadratic_false",
+      "id": "M0051",
+      "official": false,
+      "statement": "Lemma. For all real u, u^2 >= u.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "quadratic_false",
+      "id": "M0052",
+      "official": false,
+      "statement": "Lemma. For all real u, u^2 + 1 <= 0.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "expansion",
+      "id": "M0053",
+      "official": false,
+      "statement": "Lemma. For all real p and q, (p + q)^2 = p^2 + 2pq + q^2.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "expansion",
+      "id": "M0054",
+      "official": false,
+      "statement": "Lemma. For all real p and q, (p - q)^2 = p^2 - 2pq + q^2.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "expansion",
+      "id": "M0055",
+      "official": false,
+      "statement": "Lemma. For all real p and q, p^2 - q^2 = (p - q)(p + q).",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "quadratic",
+      "id": "M0056",
+      "official": false,
+      "statement": "Lemma. For all real p and q, p^2 + q^2 >= 2pq.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "quadratic",
+      "id": "M0057",
+      "official": false,
+      "statement": "Lemma. For all real p and q, (p + q)^2 >= 4pq.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "quadratic",
+      "id": "M0058",
+      "official": false,
+      "statement": "Lemma. For all real p, p^2 >= 0.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "expansion_false",
+      "id": "M0059",
+      "official": false,
+      "statement": "Lemma. For all real p and q, (p + q)^2 = p^2 + q^2.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "expansion_false",
+      "id": "M0060",
+      "official": false,
+      "statement": "Lemma. For all real p and q, (p - q)^2 = p^2 + 2pq + q^2.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "quadratic_false",
+      "id": "M0061",
+      "official": false,
+      "statement": "Lemma. For all real p and q, p^2 + q^2 >= 3pq.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "quadratic_false",
+      "id": "M0062",
+      "official": false,
+      "statement": "Lemma. For all real p and q, p^2 + q^2 <= 2pq.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "quadratic_false",
+      "id": "M0063",
+      "official": false,
+      "statement": "Lemma. For all real p, p^2 >= p.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "quadratic_false",
+      "id": "M0064",
+      "official": false,
+      "statement": "Lemma. For all real p, p^2 + 1 <= 0.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "expansion",
+      "id": "M0065",
+      "official": false,
+      "statement": "Lemma. For all real s and t, (s + t)^2 = s^2 + 2st + t^2.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "expansion",
+      "id": "M0066",
+      "official": false,
+      "statement": "Lemma. For all real s and t, (s - t)^2 = s^2 - 2st + t^2.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "expansion",
+      "id": "M0067",
+      "official": false,
+      "statement": "Lemma. For all real s and t, s^2 - t^2 = (s - t)(s + t).",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "quadratic",
+      "id": "M0068",
+      "official": false,
+      "statement": "Lemma. For all real s and t, s^2 + t^2 >= 2st.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "quadratic",
+      "id": "M0069",
+      "official": false,
+      "statement": "Lemma. For all real s and t, (s + t)^2 >= 4st.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "quadratic",
+      "id": "M0070",
+      "official": false,
+      "statement": "Lemma. For all real s, s^2 >= 0.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "expansion_false",
+      "id": "M0071",
+      "official": false,
+      "statement": "Lemma. For all real s and t, (s + t)^2 = s^2 + t^2.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "expansion_false",
+      "id": "M0072",
+      "official": false,
+      "statement": "Lemma. For all real s and t, (s - t)^2 = s^2 + 2st + t^2.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "quadratic_false",
+      "id": "M0073",
+      "official": false,
+      "statement": "Lemma. For all real s and t, s^2 + t^2 >= 3st.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "quadratic_false",
+      "id": "M0074",
+      "official": false,
+      "statement": "Lemma. For all real s and t, s^2 + t^2 <= 2st.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "quadratic_false",
+      "id": "M0075",
+      "official": false,
+      "statement": "Lemma. For all real s, s^2 >= s.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "quadratic_false",
+      "id": "M0076",
+      "official": false,
+      "statement": "Lemma. For all real s, s^2 + 1 <= 0.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "expansion",
+      "id": "M0077",
+      "official": false,
+      "statement": "Lemma. For all real m and n, (m + n)^2 = m^2 + 2mn + n^2.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "expansion",
+      "id": "M0078",
+      "official": false,
+      "statement": "Lemma. For all real m and n, (m - n)^2 = m^2 - 2mn + n^2.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "expansion",
+      "id": "M0079",
+      "official": false,
+      "statement": "Lemma. For all real m and n, m^2 - n^2 = (m - n)(m + n).",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "quadratic",
+      "id": "M0080",
+      "official": false,
+      "statement": "Lemma. For all real m and n, m^2 + n^2 >= 2mn.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "quadratic",
+      "id": "M0081",
+      "official": false,
+      "statement": "Lemma. For all real m and n, (m + n)^2 >= 4mn.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "quadratic",
+      "id": "M0082",
+      "official": false,
+      "statement": "Lemma. For all real m, m^2 >= 0.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "expansion_false",
+      "id": "M0083",
+      "official": false,
+      "statement": "Lemma. For all real m and n, (m + n)^2 = m^2 + n^2.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "expansion_false",
+      "id": "M0084",
+      "official": false,
+      "statement": "Lemma. For all real m and n, (m - n)^2 = m^2 + 2mn + n^2.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "quadratic_false",
+      "id": "M0085",
+      "official": false,
+      "statement": "Lemma. For all real m and n, m^2 + n^2 >= 3mn.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "quadratic_false",
+      "id": "M0086",
+      "official": false,
+      "statement": "Lemma. For all real m and n, m^2 + n^2 <= 2mn.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "quadratic_false",
+      "id": "M0087",
+      "official": false,
+      "statement": "Lemma. For all real m, m^2 >= m.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "quadratic_false",
+      "id": "M0088",
+      "official": false,
+      "statement": "Lemma. For all real m, m^2 + 1 <= 0.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "completed_square",
+      "id": "M0089",
+      "official": false,
+      "statement": "Lemma. For every real x, x^2 - 2x + 1 >= 0.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "completed_square",
+      "id": "M0090",
+      "official": false,
+      "statement": "Lemma. For every real x, (x - 1)^2 >= 0.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "completed_square_false",
+      "id": "M0091",
+      "official": false,
+      "statement": "Lemma. For every real x, x^2 - 2x + 1 <= 0.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "completed_square_false",
+      "id": "M0092",
+      "official": false,
+      "statement": "Lemma. For every real x, (x - 1)^2 <= -1.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "completed_square",
+      "id": "M0093",
+      "official": false,
+      "statement": "Lemma. For every real x, x^2 - 4x + 4 >= 0.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "completed_square",
+      "id": "M0094",
+      "official": false,
+      "statement": "Lemma. For every real x, (x - 2)^2 >= 0.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "completed_square_false",
+      "id": "M0095",
+      "official": false,
+      "statement": "Lemma. For every real x, x^2 - 4x + 4 <= 0.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "completed_square_false",
+      "id": "M0096",
+      "official": false,
+      "statement": "Lemma. For every real x, (x - 2)^2 <= -1.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "completed_square",
+      "id": "M0097",
+      "official": false,
+      "statement": "Lemma. For every real y, y^2 - 2y + 1 >= 0.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "completed_square",
+      "id": "M0098",
+      "official": false,
+      "statement": "Lemma. For every real y, (y - 1)^2 >= 0.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "completed_square_false",
+      "id": "M0099",
+      "official": false,
+      "statement": "Lemma. For every real y, y^2 - 2y + 1 <= 0.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "completed_square_false",
+      "id": "M0100",
+      "official": false,
+      "statement": "Lemma. For every real y, (y - 1)^2 <= -1.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "completed_square",
+      "id": "M0101",
+      "official": false,
+      "statement": "Lemma. For every real z, z^2 - 6z + 9 >= 0.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "completed_square",
+      "id": "M0102",
+      "official": false,
+      "statement": "Lemma. For every real z, (z - 3)^2 >= 0.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "completed_square_false",
+      "id": "M0103",
+      "official": false,
+      "statement": "Lemma. For every real z, z^2 - 6z + 9 <= 0.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "completed_square_false",
+      "id": "M0104",
+      "official": false,
+      "statement": "Lemma. For every real z, (z - 3)^2 <= -1.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "completed_square",
+      "id": "M0105",
+      "official": false,
+      "statement": "Lemma. For every real t, t^2 - 8t + 16 >= 0.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "completed_square",
+      "id": "M0106",
+      "official": false,
+      "statement": "Lemma. For every real t, (t - 4)^2 >= 0.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "completed_square_false",
+      "id": "M0107",
+      "official": false,
+      "statement": "Lemma. For every real t, t^2 - 8t + 16 <= 0.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "completed_square_false",
+      "id": "M0108",
+      "official": false,
+      "statement": "Lemma. For every real t, (t - 4)^2 <= -1.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "completed_square",
+      "id": "M0109",
+      "official": false,
+      "statement": "Lemma. For every real w, w^2 - 10w + 25 >= 0.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "completed_square",
+      "id": "M0110",
+      "official": false,
+      "statement": "Lemma. For every real w, (w - 5)^2 >= 0.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "completed_square_false",
+      "id": "M0111",
+      "official": false,
+      "statement": "Lemma. For every real w, w^2 - 10w + 25 <= 0.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "completed_square_false",
+      "id": "M0112",
+      "official": false,
+      "statement": "Lemma. For every real w, (w - 5)^2 <= -1.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "amgm",
+      "id": "M0113",
+      "official": false,
+      "statement": "Proposition. For positive a and b, (a + b)/2 >= sqrt(a b).",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "harmonic",
+      "id": "M0114",
+      "official": false,
+      "statement": "Proposition. For positive a and b, 1/a + 1/b >= 4/(a + b).",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "amgm",
+      "id": "M0115",
+      "official": false,
+      "statement": "Lemma. For positive a, a + 1/a >= 2.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "amgm_false",
+      "id": "M0116",
+      "official": false,
+      "statement": "Proposition. For positive a and b, (a + b)/2 <= sqrt(a b).",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "harmonic_false",
+      "id": "M0117",
+      "official": false,
+      "statement": "Proposition. For positive a and b, 1/a + 1/b <= 2/(a + b).",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "amgm_false",
+      "id": "M0118",
+      "official": false,
+      "statement": "Lemma. For positive a, a + 1/a <= 1.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "sqrt_false",
+      "id": "M0119",
+      "official": false,
+      "statement": "Lemma. For positive a and b, sqrt(a + b) = sqrt(a) + sqrt(b).",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "amgm",
+      "id": "M0120",
+      "official": false,
+      "statement": "Proposition. For positive x and y, (x + y)/2 >= sqrt(x y).",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "harmonic",
+      "id": "M0121",
+      "official": false,
+      "statement": "Proposition. For positive x and y, 1/x + 1/y >= 4/(x + y).",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "amgm",
+      "id": "M0122",
+      "official": false,
+      "statement": "Lemma. For positive x, x + 1/x >= 2.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "amgm_false",
+      "id": "M0123",
+      "official": false,
+      "statement": "Proposition. For positive x and y, (x + y)/2 <= sqrt(x y).",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "harmonic_false",
+      "id": "M0124",
+      "official": false,
+      "statement": "Proposition. For positive x and y, 1/x + 1/y <= 2/(x + y).",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "amgm_false",
+      "id": "M0125",
+      "official": false,
+      "statement": "Lemma. For positive x, x + 1/x <= 1.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "sqrt_false",
+      "id": "M0126",
+      "official": false,
+      "statement": "Lemma. For positive x and y, sqrt(x + y) = sqrt(x) + sqrt(y).",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "amgm",
+      "id": "M0127",
+      "official": false,
+      "statement": "Proposition. For positive u and v, (u + v)/2 >= sqrt(u v).",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "harmonic",
+      "id": "M0128",
+      "official": false,
+      "statement": "Proposition. For positive u and v, 1/u + 1/v >= 4/(u + v).",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "amgm",
+      "id": "M0129",
+      "official": false,
+      "statement": "Lemma. For positive u, u + 1/u >= 2.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "amgm_false",
+      "id": "M0130",
+      "official": false,
+      "statement": "Proposition. For positive u and v, (u + v)/2 <= sqrt(u v).",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "harmonic_false",
+      "id": "M0131",
+      "official": false,
+      "statement": "Proposition. For positive u and v, 1/u + 1/v <= 2/(u + v).",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "amgm_false",
+      "id": "M0132",
+      "official": false,
+      "statement": "Lemma. For positive u, u + 1/u <= 1.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "sqrt_false",
+      "id": "M0133",
+      "official": false,
+      "statement": "Lemma. For positive u and v, sqrt(u + v) = sqrt(u) + sqrt(v).",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "amgm",
+      "id": "M0134",
+      "official": false,
+      "statement": "Proposition. For positive p and q, (p + q)/2 >= sqrt(p q).",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "harmonic",
+      "id": "M0135",
+      "official": false,
+      "statement": "Proposition. For positive p and q, 1/p + 1/q >= 4/(p + q).",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "amgm",
+      "id": "M0136",
+      "official": false,
+      "statement": "Lemma. For positive p, p + 1/p >= 2.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "amgm_false",
+      "id": "M0137",
+      "official": false,
+      "statement": "Proposition. For positive p and q, (p + q)/2 <= sqrt(p q).",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "harmonic_false",
+      "id": "M0138",
+      "official": false,
+      "statement": "Proposition. For positive p and q, 1/p + 1/q <= 2/(p + q).",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "amgm_false",
+      "id": "M0139",
+      "official": false,
+      "statement": "Lemma. For positive p, p + 1/p <= 1.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "sqrt_false",
+      "id": "M0140",
+      "official": false,
+      "statement": "Lemma. For positive p and q, sqrt(p + q) = sqrt(p) + sqrt(q).",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "amgm",
+      "id": "M0141",
+      "official": false,
+      "statement": "Proposition. For positive s and t, (s + t)/2 >= sqrt(s t).",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "harmonic",
+      "id": "M0142",
+      "official": false,
+      "statement": "Proposition. For positive s and t, 1/s + 1/t >= 4/(s + t).",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "amgm",
+      "id": "M0143",
+      "official": false,
+      "statement": "Lemma. For positive s, s + 1/s >= 2.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "amgm_false",
+      "id": "M0144",
+      "official": false,
+      "statement": "Proposition. For positive s and t, (s + t)/2 <= sqrt(s t).",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "harmonic_false",
+      "id": "M0145",
+      "official": false,
+      "statement": "Proposition. For positive s and t, 1/s + 1/t <= 2/(s + t).",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "amgm_false",
+      "id": "M0146",
+      "official": false,
+      "statement": "Lemma. For positive s, s + 1/s <= 1.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "sqrt_false",
+      "id": "M0147",
+      "official": false,
+      "statement": "Lemma. For positive s and t, sqrt(s + t) = sqrt(s) + sqrt(t).",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "amgm",
+      "id": "M0148",
+      "official": false,
+      "statement": "Proposition. For positive m and n, (m + n)/2 >= sqrt(m n).",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "harmonic",
+      "id": "M0149",
+      "official": false,
+      "statement": "Proposition. For positive m and n, 1/m + 1/n >= 4/(m + n).",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "amgm",
+      "id": "M0150",
+      "official": false,
+      "statement": "Lemma. For positive m, m + 1/m >= 2.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "amgm_false",
+      "id": "M0151",
+      "official": false,
+      "statement": "Proposition. For positive m and n, (m + n)/2 <= sqrt(m n).",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "harmonic_false",
+      "id": "M0152",
+      "official": false,
+      "statement": "Proposition. For positive m and n, 1/m + 1/n <= 2/(m + n).",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "amgm_false",
+      "id": "M0153",
+      "official": false,
+      "statement": "Lemma. For positive m, m + 1/m <= 1.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "sqrt_false",
+      "id": "M0154",
+      "official": false,
+      "statement": "Lemma. For positive m and n, sqrt(m + n) = sqrt(m) + sqrt(n).",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "expansion",
+      "id": "M0155",
+      "official": false,
+      "statement": "Lemma. For all real a, b, c, (a + b + c)^2 = a^2 + b^2 + c^2 + 2ab + 2ac + 2bc.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "amgm",
+      "id": "M0156",
+      "official": false,
+      "statement": "Proposition. For positive a, b, c, (a + b + c)/3 >= (abc)^(1/3).",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "expansion_false",
+      "id": "M0157",
+      "official": false,
+      "statement": "Lemma. For all real a, b, c, (a + b + c)^2 = a^2 + b^2 + c^2.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "amgm_false",
+      "id": "M0158",
+      "official": false,
+      "statement": "Proposition. For positive a, b, c, (a + b + c)/3 <= (abc)^(1/3).",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "expansion",
+      "id": "M0159",
+      "official": false,
+      "statement": "Lemma. For all real x, y, z, (x + y + z)^2 = x^2 + y^2 + z^2 + 2xy + 2xz + 2yz.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "amgm",
+      "id": "M0160",
+      "official": false,
+      "statement": "Proposition. For positive x, y, z, (x + y + z)/3 >= (xyz)^(1/3).",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "expansion_false",
+      "id": "M0161",
+      "official": false,
+      "statement": "Lemma. For all real x, y, z, (x + y + z)^2 = x^2 + y^2 + z^2.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "amgm_false",
+      "id": "M0162",
+      "official": false,
+      "statement": "Proposition. For positive x, y, z, (x + y + z)/3 <= (xyz)^(1/3).",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "expansion",
+      "id": "M0163",
+      "official": false,
+      "statement": "Lemma. For all real p, q, r, (p + q + r)^2 = p^2 + q^2 + r^2 + 2pq + 2pr + 2qr.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "amgm",
+      "id": "M0164",
+      "official": false,
+      "statement": "Proposition. For positive p, q, r, (p + q + r)/3 >= (pqr)^(1/3).",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "expansion_false",
+      "id": "M0165",
+      "official": false,
+      "statement": "Lemma. For all real p, q, r, (p + q + r)^2 = p^2 + q^2 + r^2.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "amgm_false",
+      "id": "M0166",
+      "official": false,
+      "statement": "Proposition. For positive p, q, r, (p + q + r)/3 <= (pqr)^(1/3).",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "cauchy",
+      "id": "M0167",
+      "official": false,
+      "statement": "Lemma. For all real a, b, c, d, (a^2 + b^2)(c^2 + d^2) >= (ac + bd)^2.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "cauchy_false",
+      "id": "M0168",
+      "official": false,
+      "statement": "Lemma. For all real a, b, c, d, (a^2 + b^2)(c^2 + d^2) <= (ac + bd)^2.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "cauchy",
+      "id": "M0169",
+      "official": false,
+      "statement": "Lemma. For all real w, x, y, z, (w^2 + x^2)(y^2 + z^2) >= (wy + xz)^2.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "cauchy_false",
+      "id": "M0170",
+      "official": false,
+      "statement": "Lemma. For all real w, x, y, z, (w^2 + x^2)(y^2 + z^2) <= (wy + xz)^2.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "order",
+      "id": "M0171",
+      "official": false,
+      "statement": "Lemma. For real a, b with a <= b and any real c, a + c <= b + c.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "order",
+      "id": "M0172",
+      "official": false,
+      "statement": "Lemma. For real a, b with a <= b and any c >= 0, ca <= cb.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "order_false",
+      "id": "M0173",
+      "official": false,
+      "statement": "Lemma. For real a, b with a <= b and any real c, a + c >= b + c.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "order_false",
+      "id": "M0174",
+      "official": false,
+      "statement": "Lemma. For real a, b with a <= b and any c >= 0, ca >= cb + 1.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "order",
+      "id": "M0175",
+      "official": false,
+      "statement": "Lemma. For real x, y with x <= y and any real c, x + c <= y + c.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "order",
+      "id": "M0176",
+      "official": false,
+      "statement": "Lemma. For real x, y with x <= y and any c >= 0, cx <= cy.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "order_false",
+      "id": "M0177",
+      "official": false,
+      "statement": "Lemma. For real x, y with x <= y and any real c, x + c >= y + c.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "order_false",
+      "id": "M0178",
+      "official": false,
+      "statement": "Lemma. For real x, y with x <= y and any c >= 0, cx >= cy + 1.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "order",
+      "id": "M0179",
+      "official": false,
+      "statement": "Lemma. For real u, v with u <= v and any real c, u + c <= v + c.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "order",
+      "id": "M0180",
+      "official": false,
+      "statement": "Lemma. For real u, v with u <= v and any c >= 0, cu <= cv.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "order_false",
+      "id": "M0181",
+      "official": false,
+      "statement": "Lemma. For real u, v with u <= v and any real c, u + c >= v + c.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "order_false",
+      "id": "M0182",
+      "official": false,
+      "statement": "Lemma. For real u, v with u <= v and any c >= 0, cu >= cv + 1.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "order",
+      "id": "M0183",
+      "official": false,
+      "statement": "Lemma. For real p, q with p <= q and any real c, p + c <= q + c.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "order",
+      "id": "M0184",
+      "official": false,
+      "statement": "Lemma. For real p, q with p <= q and any c >= 0, cp <= cq.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "order_false",
+      "id": "M0185",
+      "official": false,
+      "statement": "Lemma. For real p, q with p <= q and any real c, p + c >= q + c.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "order_false",
+      "id": "M0186",
+      "official": false,
+      "statement": "Lemma. For real p, q with p <= q and any c >= 0, cp >= cq + 1.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "order",
+      "id": "M0187",
+      "official": false,
+      "statement": "Lemma. For real s, t with s <= t and any real c, s + c <= t + c.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "order",
+      "id": "M0188",
+      "official": false,
+      "statement": "Lemma. For real s, t with s <= t and any c >= 0, cs <= ct.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "order_false",
+      "id": "M0189",
+      "official": false,
+      "statement": "Lemma. For real s, t with s <= t and any real c, s + c >= t + c.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "order_false",
+      "id": "M0190",
+      "official": false,
+      "statement": "Lemma. For real s, t with s <= t and any c >= 0, cs >= ct + 1.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "order",
+      "id": "M0191",
+      "official": false,
+      "statement": "Lemma. For real m, n with m <= n and any real c, m + c <= n + c.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "order",
+      "id": "M0192",
+      "official": false,
+      "statement": "Lemma. For real m, n with m <= n and any c >= 0, cm <= cn.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "order_false",
+      "id": "M0193",
+      "official": false,
+      "statement": "Lemma. For real m, n with m <= n and any real c, m + c >= n + c.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "order_false",
+      "id": "M0194",
+      "official": false,
+      "statement": "Lemma. For real m, n with m <= n and any c >= 0, cm >= cn + 1.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "sum",
+      "id": "M0195",
+      "official": false,
+      "statement": "Lemma. For every natural number n, the sum 1 + 2 + ... + n equals n(n + 1)/2.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "sum",
+      "id": "M0196",
+      "official": false,
+      "statement": "Lemma. For every natural number n, the sum of the first n odd numbers 1 + 3 + ... + (2n - 1) equals n^2.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "sum",
+      "id": "M0197",
+      "official": false,
+      "statement": "Lemma. For every natural number n, 1^2 + 2^2 + ... + n^2 equals n(n + 1)(2n + 1)/6.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "sum",
+      "id": "M0198",
+      "official": false,
+      "statement": "Lemma. For every natural number n, 1^3 + 2^3 + ... + n^3 equals (n(n + 1)/2)^2.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "sum",
+      "id": "M0199",
+      "official": false,
+      "statement": "Lemma. For every natural number n, the geometric sum 1 + 2 + 4 + ... + 2^n equals 2^(n + 1) - 1.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "sum_false",
+      "id": "M0200",
+      "official": false,
+      "statement": "Lemma. For every natural number n, the sum 1 + 2 + ... + n equals n(n + 1)/3.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "sum_false",
+      "id": "M0201",
+      "official": false,
+      "statement": "Lemma. For every natural number n, 1^2 + 2^2 + ... + n^2 equals n^2 (n + 1)/2.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "sum_false",
+      "id": "M0202",
+      "official": false,
+      "statement": "Lemma. For every natural number n, 1^3 + 2^3 + ... + n^3 equals n^3.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "sum_false",
+      "id": "M0203",
+      "official": false,
+      "statement": "Lemma. For every natural number n, 1 + 2 + 4 + ... + 2^n equals 2^n.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "trig",
+      "id": "M0204",
+      "official": false,
+      "statement": "Lemma. For every real x, sin(x)^2 + cos(x)^2 = 1.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "trig",
+      "id": "M0205",
+      "official": false,
+      "statement": "Lemma. For every real x, cos(x)^2 - sin(x)^2 = cos(2x).",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "exp",
+      "id": "M0206",
+      "official": false,
+      "statement": "Lemma. For every real x, exp(x) >= 1 + x.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "exp",
+      "id": "M0207",
+      "official": false,
+      "statement": "Lemma. For every real x, exp(x) > 0.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "trig_false",
+      "id": "M0208",
+      "official": false,
+      "statement": "Lemma. For every real x, sin(x)^2 + cos(x)^2 = 0.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "exp_false",
+      "id": "M0209",
+      "official": false,
+      "statement": "Lemma. For every real x, exp(x) <= 1 + x.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "exp_false",
+      "id": "M0210",
+      "official": false,
+      "statement": "Lemma. For every real x, exp(x) < 0.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "monopoly",
+      "id": "M0211",
+      "official": false,
+      "statement": "Lemma. A monopolist facing inverse demand P = a - b Q with constant marginal cost c, where a > c > 0 and b > 0, maximises profit at Q = (a - c)/(2b).",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "monopoly",
+      "id": "M0212",
+      "official": false,
+      "statement": "Lemma. A monopolist facing inverse demand P = a - b Q with constant marginal cost c, where a > c > 0 and b > 0, maximises profit at a price P = (a + c)/2.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "homogeneity",
+      "id": "M0213",
+      "official": false,
+      "statement": "Proposition. The Cobb-Douglas function f(K, L) = K^alpha L^(1 - alpha) with K, L > 0 and 0 < alpha < 1 is homogeneous of degree one: f(t K, t L) = t f(K, L) for all t > 0.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "homogeneity",
+      "id": "M0214",
+      "official": false,
+      "statement": "Proposition. The function f(K, L) = K^2 L^2 with K, L > 0 is homogeneous of degree four: f(t K, t L) = t^4 f(K, L) for all t > 0.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "cournot",
+      "id": "M0215",
+      "official": false,
+      "statement": "Proposition. In the symmetric Cournot duopoly with inverse demand P = a - (q1 + q2) and zero cost, each firm's equilibrium quantity is a/3.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "cournot",
+      "id": "M0216",
+      "official": false,
+      "statement": "Proposition. In the symmetric Cournot duopoly with inverse demand P = a - (q1 + q2) and zero cost, the equilibrium price is a/3.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "discount",
+      "id": "M0217",
+      "official": false,
+      "statement": "Proposition. A present value of 1 received in each of two periods with discount factor delta in (0,1) is 1 + delta, which is less than 2.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "discount",
+      "id": "M0218",
+      "official": false,
+      "statement": "Lemma. For a discount factor delta in (0,1), the infinite geometric present value 1 + delta + delta^2 + ... equals 1/(1 - delta).",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "monopoly_false",
+      "id": "M0219",
+      "official": false,
+      "statement": "Lemma. A monopolist facing inverse demand P = a - b Q with marginal cost c, a > c > 0, b > 0, maximises profit at Q = (a - c)/b.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "monopoly_false",
+      "id": "M0220",
+      "official": false,
+      "statement": "Lemma. A monopolist facing inverse demand P = a - b Q with marginal cost c, a > c > 0, b > 0, maximises profit at Q = (a - c)/(4b).",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "homogeneity_false",
+      "id": "M0221",
+      "official": false,
+      "statement": "Proposition. The Cobb-Douglas function f(K, L) = K^alpha L^(1 - alpha) with K, L > 0 is homogeneous of degree two: f(t K, t L) = t^2 f(K, L) for all t > 0.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "cournot_false",
+      "id": "M0222",
+      "official": false,
+      "statement": "Proposition. In the symmetric Cournot duopoly with inverse demand P = a - (q1 + q2) and zero cost, each firm's equilibrium quantity is a/2.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "discount_false",
+      "id": "M0223",
+      "official": false,
+      "statement": "Proposition. A present value of 1 received in each of two periods with discount factor delta in (0,1) is 1 + delta, which is greater than 2.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "discount_false",
+      "id": "M0224",
+      "official": false,
+      "statement": "Lemma. For a discount factor delta in (0,1), 1 + delta + delta^2 + ... equals 1/(1 + delta).",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "quadratic",
+      "id": "M0225",
+      "official": false,
+      "statement": "Lemma. For all real a and b, a^2 + b^2 >= 1ab.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "quadratic",
+      "id": "M0226",
+      "official": false,
+      "statement": "Lemma. For all real x and y, x^2 + y^2 >= 1xy.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "quadratic",
+      "id": "M0227",
+      "official": false,
+      "statement": "Lemma. For all real a and b, a^2 + b^2 >= 2ab.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "quadratic",
+      "id": "M0228",
+      "official": false,
+      "statement": "Lemma. For all real x and y, x^2 + y^2 >= 2xy.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "quadratic_false",
+      "id": "M0229",
+      "official": false,
+      "statement": "Lemma. For all real a and b, a^2 + b^2 >= 4ab.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "quadratic_false",
+      "id": "M0230",
+      "official": false,
+      "statement": "Lemma. For all real x and y, x^2 + y^2 >= 4xy.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "quadratic_false",
+      "id": "M0231",
+      "official": false,
+      "statement": "Lemma. For all real a and b, a^2 + b^2 >= 5ab.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "quadratic_false",
+      "id": "M0232",
+      "official": false,
+      "statement": "Lemma. For all real x and y, x^2 + y^2 >= 5xy.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "log",
+      "id": "M0233",
+      "official": false,
+      "statement": "Lemma. For positive x and y, log(x y) = log(x) + log(y).",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "log",
+      "id": "M0234",
+      "official": false,
+      "statement": "Lemma. For positive x and t > 0, log(x^t) = t log(x).",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "log_false",
+      "id": "M0235",
+      "official": false,
+      "statement": "Lemma. For positive x and y, log(x + y) = log(x) + log(y).",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "log_false",
+      "id": "M0236",
+      "official": false,
+      "statement": "Lemma. For positive x and t > 0, log(x^t) = log(x) + t.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "expansion",
+      "id": "M0237",
+      "official": false,
+      "statement": "Lemma. For all real c and d, (c + d)^2 = c^2 + 2*c*d + d^2.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "quadratic",
+      "id": "M0238",
+      "official": false,
+      "statement": "Lemma. For all real c and d, c^2 + d^2 >= 2*c*d.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "amgm",
+      "id": "M0239",
+      "official": false,
+      "statement": "Lemma. For positive c and d, (c + d)/2 >= sqrt(c*d).",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "amgm",
+      "id": "M0240",
+      "official": false,
+      "statement": "Lemma. For positive c, c + 1/c >= 2.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "expansion_false",
+      "id": "M0241",
+      "official": false,
+      "statement": "Lemma. For all real c and d, (c + d)^2 = c^2 + d^2.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "quadratic_false",
+      "id": "M0242",
+      "official": false,
+      "statement": "Lemma. For all real c and d, c^2 + d^2 >= 5*c*d.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "amgm_false",
+      "id": "M0243",
+      "official": false,
+      "statement": "Lemma. For positive c and d, (c + d)/2 <= sqrt(c*d).",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "amgm_false",
+      "id": "M0244",
+      "official": false,
+      "statement": "Lemma. For positive c, c + 1/c <= 0.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "expansion",
+      "id": "M0245",
+      "official": false,
+      "statement": "Lemma. For all real r and s, (r + s)^2 = r^2 + 2*r*s + s^2.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "quadratic",
+      "id": "M0246",
+      "official": false,
+      "statement": "Lemma. For all real r and s, r^2 + s^2 >= 2*r*s.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "amgm",
+      "id": "M0247",
+      "official": false,
+      "statement": "Lemma. For positive r and s, (r + s)/2 >= sqrt(r*s).",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "amgm",
+      "id": "M0248",
+      "official": false,
+      "statement": "Lemma. For positive r, r + 1/r >= 2.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "expansion_false",
+      "id": "M0249",
+      "official": false,
+      "statement": "Lemma. For all real r and s, (r + s)^2 = r^2 + s^2.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "quadratic_false",
+      "id": "M0250",
+      "official": false,
+      "statement": "Lemma. For all real r and s, r^2 + s^2 >= 5*r*s.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "amgm_false",
+      "id": "M0251",
+      "official": false,
+      "statement": "Lemma. For positive r and s, (r + s)/2 <= sqrt(r*s).",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "amgm_false",
+      "id": "M0252",
+      "official": false,
+      "statement": "Lemma. For positive r, r + 1/r <= 0.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "expansion",
+      "id": "M0253",
+      "official": false,
+      "statement": "Lemma. For all real alpha and beta, (alpha + beta)^2 = alpha^2 + 2*alpha*beta + beta^2.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "quadratic",
+      "id": "M0254",
+      "official": false,
+      "statement": "Lemma. For all real alpha and beta, alpha^2 + beta^2 >= 2*alpha*beta.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "amgm",
+      "id": "M0255",
+      "official": false,
+      "statement": "Lemma. For positive alpha and beta, (alpha + beta)/2 >= sqrt(alpha*beta).",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "amgm",
+      "id": "M0256",
+      "official": false,
+      "statement": "Lemma. For positive alpha, alpha + 1/alpha >= 2.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "expansion_false",
+      "id": "M0257",
+      "official": false,
+      "statement": "Lemma. For all real alpha and beta, (alpha + beta)^2 = alpha^2 + beta^2.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "quadratic_false",
+      "id": "M0258",
+      "official": false,
+      "statement": "Lemma. For all real alpha and beta, alpha^2 + beta^2 >= 5*alpha*beta.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "amgm_false",
+      "id": "M0259",
+      "official": false,
+      "statement": "Lemma. For positive alpha and beta, (alpha + beta)/2 <= sqrt(alpha*beta).",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "amgm_false",
+      "id": "M0260",
+      "official": false,
+      "statement": "Lemma. For positive alpha, alpha + 1/alpha <= 0.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "expansion",
+      "id": "M0261",
+      "official": false,
+      "statement": "Lemma. For all real k and ell, (k + ell)^2 = k^2 + 2*k*ell + ell^2.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "quadratic",
+      "id": "M0262",
+      "official": false,
+      "statement": "Lemma. For all real k and ell, k^2 + ell^2 >= 2*k*ell.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "amgm",
+      "id": "M0263",
+      "official": false,
+      "statement": "Lemma. For positive k and ell, (k + ell)/2 >= sqrt(k*ell).",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "amgm",
+      "id": "M0264",
+      "official": false,
+      "statement": "Lemma. For positive k, k + 1/k >= 2.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "expansion_false",
+      "id": "M0265",
+      "official": false,
+      "statement": "Lemma. For all real k and ell, (k + ell)^2 = k^2 + ell^2.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "quadratic_false",
+      "id": "M0266",
+      "official": false,
+      "statement": "Lemma. For all real k and ell, k^2 + ell^2 >= 5*k*ell.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "amgm_false",
+      "id": "M0267",
+      "official": false,
+      "statement": "Lemma. For positive k and ell, (k + ell)/2 <= sqrt(k*ell).",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "amgm_false",
+      "id": "M0268",
+      "official": false,
+      "statement": "Lemma. For positive k, k + 1/k <= 0.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "rearrange",
+      "id": "M0269",
+      "official": false,
+      "statement": "Lemma. For real a >= 0 and b >= 0, a*b <= ((a + b)/2)^2.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "rearrange",
+      "id": "M0270",
+      "official": false,
+      "statement": "Lemma. For real a and b, (a + b)^2 <= 2*a^2 + 2*b^2.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "triangle",
+      "id": "M0271",
+      "official": false,
+      "statement": "Lemma. For real a and b, |a + b| <= |a| + |b|.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "triangle",
+      "id": "M0272",
+      "official": false,
+      "statement": "Lemma. For real a and b, |a*b| = |a| |b|.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "rearrange_false",
+      "id": "M0273",
+      "official": false,
+      "statement": "Lemma. For real a and b, (a + b)^2 >= 2*a^2 + 2*b^2 + 1.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "triangle_false",
+      "id": "M0274",
+      "official": false,
+      "statement": "Lemma. For real a and b, |a + b| >= |a| + |b|.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "rearrange",
+      "id": "M0275",
+      "official": false,
+      "statement": "Lemma. For real x >= 0 and y >= 0, x*y <= ((x + y)/2)^2.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "rearrange",
+      "id": "M0276",
+      "official": false,
+      "statement": "Lemma. For real x and y, (x + y)^2 <= 2*x^2 + 2*y^2.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "triangle",
+      "id": "M0277",
+      "official": false,
+      "statement": "Lemma. For real x and y, |x + y| <= |x| + |y|.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "triangle",
+      "id": "M0278",
+      "official": false,
+      "statement": "Lemma. For real x and y, |x*y| = |x| |y|.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "rearrange_false",
+      "id": "M0279",
+      "official": false,
+      "statement": "Lemma. For real x and y, (x + y)^2 >= 2*x^2 + 2*y^2 + 1.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "triangle_false",
+      "id": "M0280",
+      "official": false,
+      "statement": "Lemma. For real x and y, |x + y| >= |x| + |y|.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "rearrange",
+      "id": "M0281",
+      "official": false,
+      "statement": "Lemma. For real u >= 0 and v >= 0, u*v <= ((u + v)/2)^2.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "rearrange",
+      "id": "M0282",
+      "official": false,
+      "statement": "Lemma. For real u and v, (u + v)^2 <= 2*u^2 + 2*v^2.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "triangle",
+      "id": "M0283",
+      "official": false,
+      "statement": "Lemma. For real u and v, |u + v| <= |u| + |v|.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "triangle",
+      "id": "M0284",
+      "official": false,
+      "statement": "Lemma. For real u and v, |u*v| = |u| |v|.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "rearrange_false",
+      "id": "M0285",
+      "official": false,
+      "statement": "Lemma. For real u and v, (u + v)^2 >= 2*u^2 + 2*v^2 + 1.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "triangle_false",
+      "id": "M0286",
+      "official": false,
+      "statement": "Lemma. For real u and v, |u + v| >= |u| + |v|.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "rearrange",
+      "id": "M0287",
+      "official": false,
+      "statement": "Lemma. For real p >= 0 and q >= 0, p*q <= ((p + q)/2)^2.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "rearrange",
+      "id": "M0288",
+      "official": false,
+      "statement": "Lemma. For real p and q, (p + q)^2 <= 2*p^2 + 2*q^2.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "triangle",
+      "id": "M0289",
+      "official": false,
+      "statement": "Lemma. For real p and q, |p + q| <= |p| + |q|.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "triangle",
+      "id": "M0290",
+      "official": false,
+      "statement": "Lemma. For real p and q, |p*q| = |p| |q|.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "rearrange_false",
+      "id": "M0291",
+      "official": false,
+      "statement": "Lemma. For real p and q, (p + q)^2 >= 2*p^2 + 2*q^2 + 1.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "triangle_false",
+      "id": "M0292",
+      "official": false,
+      "statement": "Lemma. For real p and q, |p + q| >= |p| + |q|.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "integer",
+      "id": "M0293",
+      "official": false,
+      "statement": "Lemma. For every natural number n, 2^n >= n + 1.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "integer",
+      "id": "M0294",
+      "official": false,
+      "statement": "Lemma. For every natural number n >= 1, n! >= 1.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "integer",
+      "id": "M0295",
+      "official": false,
+      "statement": "Lemma. For every integer n, n(n + 1) is even.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "integer_false",
+      "id": "M0296",
+      "official": false,
+      "statement": "Lemma. For every natural number n, 2^n <= n.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "integer_false",
+      "id": "M0297",
+      "official": false,
+      "statement": "Lemma. For every integer n, n(n + 1) is odd.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "integer",
+      "id": "M0298",
+      "official": false,
+      "statement": "Lemma. For every natural number k, 2^k >= k + 1.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "integer",
+      "id": "M0299",
+      "official": false,
+      "statement": "Lemma. For every natural number k >= 1, k! >= 1.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "integer",
+      "id": "M0300",
+      "official": false,
+      "statement": "Lemma. For every integer k, k(k + 1) is even.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "integer_false",
+      "id": "M0301",
+      "official": false,
+      "statement": "Lemma. For every natural number k, 2^k <= k.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "integer_false",
+      "id": "M0302",
+      "official": false,
+      "statement": "Lemma. For every integer k, k(k + 1) is odd.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "integer",
+      "id": "M0303",
+      "official": false,
+      "statement": "Lemma. For every natural number m, 2^m >= m + 1.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "integer",
+      "id": "M0304",
+      "official": false,
+      "statement": "Lemma. For every natural number m >= 1, m! >= 1.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "integer",
+      "id": "M0305",
+      "official": false,
+      "statement": "Lemma. For every integer m, m(m + 1) is even.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "integer_false",
+      "id": "M0306",
+      "official": false,
+      "statement": "Lemma. For every natural number m, 2^m <= m.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "integer_false",
+      "id": "M0307",
+      "official": false,
+      "statement": "Lemma. For every integer m, m(m + 1) is odd.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "monopoly",
+      "id": "M0308",
+      "official": false,
+      "statement": "Lemma. With inverse demand P = a - Q and marginal cost c, a > c > 0, a uniform-price monopolist chooses Q = (a - c)/2.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "competition",
+      "id": "M0309",
+      "official": false,
+      "statement": "Lemma. For a competitive firm with inverse demand P = a - b Q taken as given at price P, and constant marginal cost c, supply is positive only if P >= c.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "concavity",
+      "id": "M0310",
+      "official": false,
+      "statement": "Proposition. The function f(x) = x^alpha with x > 0 and 0 < alpha < 1 is strictly concave.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "concavity",
+      "id": "M0311",
+      "official": false,
+      "statement": "Proposition. The function f(x) = x^2 is convex on the real line.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "monopoly_false",
+      "id": "M0312",
+      "official": false,
+      "statement": "Lemma. With inverse demand P = a - Q and marginal cost c, a > c > 0, a uniform-price monopolist chooses Q = a - c.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "concavity_false",
+      "id": "M0313",
+      "official": false,
+      "statement": "Proposition. The function f(x) = x^alpha with x > 0 and 0 < alpha < 1 is strictly convex.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "concavity_false",
+      "id": "M0314",
+      "official": false,
+      "statement": "Proposition. The function f(x) = x^2 is concave on the real line.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "bernoulli",
+      "id": "M0315",
+      "official": false,
+      "statement": "Lemma. For every real x >= -1, (1 + x)^2 >= 1 + 2x.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "bernoulli_false",
+      "id": "M0316",
+      "official": false,
+      "statement": "Lemma. For every real x >= -1, (1 + x)^2 <= 1 + 2x.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "bernoulli",
+      "id": "M0317",
+      "official": false,
+      "statement": "Lemma. For every real x >= -1, (1 + x)^3 >= 1 + 3x.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "bernoulli_false",
+      "id": "M0318",
+      "official": false,
+      "statement": "Lemma. For every real x >= -1, (1 + x)^3 <= 1 + 3x.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "bernoulli",
+      "id": "M0319",
+      "official": false,
+      "statement": "Lemma. For every real x >= -1, (1 + x)^4 >= 1 + 4x.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "bernoulli_false",
+      "id": "M0320",
+      "official": false,
+      "statement": "Lemma. For every real x >= -1, (1 + x)^4 <= 1 + 4x.",
+      "truth": false,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "bernoulli",
+      "id": "M0321",
+      "official": false,
+      "statement": "Lemma. For every real x >= -1, (1 + x)^5 >= 1 + 5x.",
+      "truth": true,
+      "version": "math-v1.0"
+    },
+    {
+      "family": "bernoulli_false",
+      "id": "M0322",
+      "official": false,
+      "statement": "Lemma. For every real x >= -1, (1 + x)^5 <= 1 + 5x.",
+      "truth": false,
+      "version": "math-v1.0"
+    }
+  ],
+  "sha256": "562ca9a63ab83e4f545130e9f5bc54d580a7775534d0c655cf451e2b343a936a",
+  "stats": {
+    "families": [
+      "amgm",
+      "amgm_false",
+      "bernoulli",
+      "bernoulli_false",
+      "cauchy",
+      "cauchy_false",
+      "competition",
+      "completed_square",
+      "completed_square_false",
+      "concavity",
+      "concavity_false",
+      "cournot",
+      "cournot_false",
+      "discount",
+      "discount_false",
+      "exp",
+      "exp_false",
+      "expansion",
+      "expansion_false",
+      "harmonic",
+      "harmonic_false",
+      "homogeneity",
+      "homogeneity_false",
+      "integer",
+      "integer_false",
+      "log",
+      "log_false",
+      "monopoly",
+      "monopoly_false",
+      "official_false",
+      "official_true",
+      "order",
+      "order_false",
+      "quadratic",
+      "quadratic_false",
+      "rearrange",
+      "rearrange_false",
+      "sqrt_false",
+      "sum",
+      "sum_false",
+      "triangle",
+      "triangle_false",
+      "trig",
+      "trig_false"
+    ],
+    "n": 322,
+    "n_false": 152,
+    "n_official": 16,
+    "n_true": 170
+  },
+  "version": "math-v1.0"
+}

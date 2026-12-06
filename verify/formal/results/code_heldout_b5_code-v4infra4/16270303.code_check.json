@@ -1,0 +1,308 @@
+{
+ "sandbox": "bwrap: no network, no /work or /home, rlimits",
+ "languages": {
+  "R": 27
+ },
+ "entry": "R",
+ "readme_mentions_restricted_data": false,
+ "runs": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i4_b5/work_16270303/PT_FOR_INTERTEMP_CHOICE && /work/repro/renv/bin/Rscript 08_Create_all_Results.R",
+   "rc": 1,
+   "tail": "Error in o(description, open, ...) : cannot open the connection\nCalls: source ... eval -> eval -> read.csv -> read.table -> file -> f0 -> o\nIn addition: Warning message:\nIn o(description, open, ...) :\n  cannot open file './01_Data_Selection_and_Storage/02_Raw_Data/zs20a_EN_1.0p.csv': No such file or directory\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in o(description, open, ...) : cannot open the connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i4_b5/work_16270303/PT_FOR_INTERTEMP_CHOICE && /work/repro/renv/bin/Rscript 09_Start_Replication_Runs.R",
+   "rc": 1,
+   "tail": "Error in o(description, open, ...) : cannot open the connection\nCalls: source ... eval -> eval -> source -> <Anonymous> -> file -> f0 -> o\nIn addition: Warning message:\nIn o(description, open, ...) :\n  cannot open file './02_Main_Analysis_TS_vs_RS/02_R_Codes_for_Runs/02_Intertemporal_PT_Application_Methods.R': No such file or directory\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in o(description, open, ...) : cannot open the connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i4_b5/work_16270303/PT_FOR_INTERTEMP_CHOICE && /work/repro/renv/bin/Rscript 0_Setup.R",
+   "rc": 0,
+   "tail": "\nAttaching package: \u2018dplyr\u2019\n\nThe following objects are masked from \u2018package:stats\u2019:\n\n    filter, lag\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    intersect, setdiff, setequal, union\n\n"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i4_b5/work_16270303/PT_FOR_INTERTEMP_CHOICE && /work/repro/renv/bin/Rscript 10_Compare_Replication_Runs.R",
+   "rc": 1,
+   "tail": "[1] \"Import of previous run result from folder./02_Main_Analysis_TS_vs_RS/03_Results_from_Runs/01_TS_vs_RS/ was succesful\"\n[1] \"CAUTION: No Replication Files Found. No Comparision possible.\"\nError in o(description, open, ...) : cannot open the connection\nCalls: data.frame -> readRDS -> gzfile -> f0 -> o\nIn addition: Warning message:\nIn o(description, open, ...) :\n  cannot open compressed file './06_Run_Replications/03_Results_from_Comparision/02_Main_01_TS_vs_RS_main_run.RDS', probable reason 'No such file or directory'\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in o(description, open, ...) : cannot open the connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  }
+ ],
+ "files": [],
+ "entry_rule": "numbered",
+ "entry_cwd": "/work/repro/formal_eval_work_v4i4_b5/work_16270303/PT_FOR_INTERTEMP_CHOICE",
+ "stata_only": false,
+ "pkg_install": {
+  "r_pkgs": [
+   "devtools",
+   "dplyr",
+   "ggplot2",
+   "haven",
+   "npExact",
+   "readr",
+   "readxl",
+   "tidyr"
+  ],
+  "py_pkgs": [],
+  "failed": []
+ },
+ "compat_shims": [
+  "setwd/chdir to a missing path is ignored"
+ ],
+ "hashseed": [
+  "0"
+ ],
+ "run_errors": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i4_b5/work_16270303/PT_FOR_INTERTEMP_CHOICE && /work/repro/renv/bin/Rscript 08_Create_all_Results.R",
+   "pattern": "Error in",
+   "snippet": "Error in o(description, open, ...) : cannot open the connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i4_b5/work_16270303/PT_FOR_INTERTEMP_CHOICE && /work/repro/renv/bin/Rscript 08_Create_all_Results.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i4_b5/work_16270303/PT_FOR_INTERTEMP_CHOICE && /work/repro/renv/bin/Rscript 09_Start_Replication_Runs.R",
+   "pattern": "Error in",
+   "snippet": "Error in o(description, open, ...) : cannot open the connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i4_b5/work_16270303/PT_FOR_INTERTEMP_CHOICE && /work/repro/renv/bin/Rscript 09_Start_Replication_Runs.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i4_b5/work_16270303/PT_FOR_INTERTEMP_CHOICE && /work/repro/renv/bin/Rscript 10_Compare_Replication_Runs.R",
+   "pattern": "Error in",
+   "snippet": "Error in o(description, open, ...) : cannot open the connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i4_b5/work_16270303/PT_FOR_INTERTEMP_CHOICE && /work/repro/renv/bin/Rscript 10_Compare_Replication_Runs.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  }
+ ],
+ "not_regenerated": [
+  "01_Data_Selection_and_Storage/04_Data_for_Runs/01_Survey_Data/addition_subgroup_1.RDS",
+  "01_Data_Selection_and_Storage/04_Data_for_Runs/01_Survey_Data/addition_subgroup_2.RDS",
+  "01_Data_Selection_and_Storage/04_Data_for_Runs/01_Survey_Data/addition_subgroup_3.RDS",
+  "01_Data_Selection_and_Storage/04_Data_for_Runs/01_Survey_Data/addition_subgroup_4.RDS",
+  "01_Data_Selection_and_Storage/04_Data_for_Runs/01_Survey_Data/addition_subgroup_5.RDS",
+  "01_Data_Selection_and_Storage/04_Data_for_Runs/01_Survey_Data/all_players_clean.RDS",
+  "01_Data_Selection_and_Storage/04_Data_for_Runs/02_Bootstrap_Samples/bootstrap_samples.RDS",
+  "01_Data_Selection_and_Storage/04_Data_for_Runs/02_Bootstrap_Samples/bootstrap_samples_lotteries.RDS",
+  "01_Data_Selection_and_Storage/04_Data_for_Runs/02_Bootstrap_Samples/bootstrap_samples_subgroup_1.RDS",
+  "01_Data_Selection_and_Storage/04_Data_for_Runs/02_Bootstrap_Samples/bootstrap_samples_subgroup_2.RDS",
+  "01_Data_Selection_and_Storage/04_Data_for_Runs/02_Bootstrap_Samples/bootstrap_samples_subgroup_3.RDS",
+  "01_Data_Selection_and_Storage/04_Data_for_Runs/02_Bootstrap_Samples/bootstrap_samples_subgroup_4.RDS",
+  "01_Data_Selection_and_Storage/04_Data_for_Runs/02_Bootstrap_Samples/bootstrap_samples_subgroup_5.RDS",
+  "02_Main_Analysis_TS_vs_RS/03_Results_from_Runs/01_TS_vs_RS/bootstrap_runs.RDS",
+  "02_Main_Analysis_TS_vs_RS/03_Results_from_Runs/01_TS_vs_RS/main_run.RDS",
+  "02_Main_Analysis_TS_vs_RS/03_Results_from_Runs/02_Recalibration/bootstrap_runs.RDS",
+  "02_Main_Analysis_TS_vs_RS/03_Results_from_Runs/02_Recalibration/main_run.RDS",
+  "03_Additional_Analysis_Components_of_PT_and_RSPV/03_Results_from_Runs/bootstrap_runs.RDS",
+  "03_Additional_Analysis_Components_of_PT_and_RSPV/03_Results_from_Runs/main_run.RDS",
+  "04_Robustness_Additional_Subsamples_and_Endog_Ref_Point/03_Results_from_Runs/01_Subsample_01/bootstrap_runs.RDS",
+  "04_Robustness_Additional_Subsamples_and_Endog_Ref_Point/03_Results_from_Runs/01_Subsample_01/main_run.RDS",
+  "04_Robustness_Additional_Subsamples_and_Endog_Ref_Point/03_Results_from_Runs/02_Subsample_02/bootstrap_runs.RDS",
+  "04_Robustness_Additional_Subsamples_and_Endog_Ref_Point/03_Results_from_Runs/02_Subsample_02/main_run.RDS",
+  "04_Robustness_Additional_Subsamples_and_Endog_Ref_Point/03_Results_from_Runs/03_Subsample_03/bootstrap_runs.RDS",
+  "04_Robustness_Additional_Subsamples_and_Endog_Ref_Point/03_Results_from_Runs/03_Subsample_03/main_run.RDS",
+  "04_Robustness_Additional_Subsamples_and_Endog_Ref_Point/03_Results_from_Runs/04_Subsample_04/bootstrap_runs.RDS",
+  "04_Robustness_Additional_Subsamples_and_Endog_Ref_Point/03_Results_from_Runs/04_Subsample_04/main_run.RDS",
+  "04_Robustness_Additional_Subsamples_and_Endog_Ref_Point/03_Results_from_Runs/05_Subsample_05/bootstrap_runs.RDS",
+  "04_Robustness_Additional_Subsamples_and_Endog_Ref_Point/03_Results_from_Runs/05_Subsample_05/main_run.RDS",
+  "04_Robustness_Additional_Subsamples_and_Endog_Ref_Point/03_Results_from_Runs/06_Endogenous_Reference_Points/01_TS_vs_RS/bootstrap_runs.RDS",
+  "04_Robustness_Additional_Subsamples_and_Endog_Ref_Point/03_Results_from_Runs/06_Endogenous_Reference_Points/01_TS_vs_RS/main_run.RDS",
+  "04_Robustness_Additional_Subsamples_and_Endog_Ref_Point/03_Results_from_Runs/06_Endogenous_Reference_Points/02_Recalibration/bootstrap_runs.RDS",
+  "04_Robustness_Additional_Subsamples_and_Endog_Ref_Point/03_Results_from_Runs/06_Endogenous_Reference_Points/02_Recalibration/main_run.RDS",
+  "05_All_Results_and_Replication_of_Results/01_Data_Selection_and_Summary/01_Summary_all_exclusions.RDS",
+  "05_All_Results_and_Replication_of_Results/01_Data_Selection_and_Summary/02_Table_D1_Summary_PG_Responses.RDS",
+  "05_All_Results_and_Replication_of_Results/01_Data_Selection_and_Summary/03_Table_D2_Exclusion_by_PG_Summary.RDS",
+  "05_All_Results_and_Replication_of_Results/01_Data_Selection_and_Summary/04_Table_D3_Summary_Decision_Times.RDS",
+  "05_All_Results_and_Replication_of_Results/01_Data_Selection_and_Summary/05_Table_D4_Demographics_Pool_Sample.RDS",
+  "05_All_Results_and_Replication_of_Results/01_Data_Selection_and_Summary/06_Number_in_additional_Samples.RDS",
+  "05_All_Results_and_Replication_of_Results/01_Data_Selection_and_Summary/07_Table_D4_Demographics_additional_Samples.RDS",
+  "05_All_Results_and_Replication_of_Results/01_Data_Selection_and_Summary/08_Compare_Samples_Repli_and_Stored.RDS",
+  "05_All_Results_and_Replication_of_Results/01_Data_Selection_and_Summary/10_Table_E9_T1_and_T2.RDS",
+  "05_All_Results_and_Replication_of_Results/01_Data_Selection_and_Summary/11_Information_Inc_Hypo.RDS",
+  "05_All_Results_and_Replication_of_Results/02_Main_Analysis_TS_vs_RS/03_Table_E2_MSE_by_Lottery.RDS",
+  "05_All_Results_and_Replication_of_Results/02_Main_Analysis_TS_vs_RS/04_Table_5_Mean_Absolute_Error_by_Lottery.RDS",
+  "05_All_Results_and_Replication_of_Results/02_Main_Analysis_TS_vs_RS/05_Table_E1_Mean_Absolute_Error_by_Lottery.RDS",
+  "05_All_Results_and_Replication_of_Results/02_Main_Analysis_TS_vs_RS/06_Table_6_Subject_Types.RDS",
+  "05_All_Results_and_Replication_of_Results/02_Main_Analysis_TS_vs_RS/08_Table_7_Parameter_Estimates_RS_all_lotteries.RDS",
+  "05_All_Results_and_Replication_of_Results/02_Main_Analysis_TS_vs_RS/09_Table_E4_Parameter_Estimates_RS_all_lotteries.RDS",
+  "05_All_Results_and_Replication_of_Results/02_Main_Analysis_TS_vs_RS/10_Table_E3_Parameter_Estimates_Calibration.RDS",
+  "05_All_Results_and_Replication_of_Results/02_Main_Analysis_TS_vs_RS/11_Table_E5_Parameter_Estimates_TS_all_lotteries.RDS",
+  "05_All_Results_and_Replication_of_Results/02_Main_Analysis_TS_vs_RS/13_Table_2_Test_Lotteries_RS_vs_TS.RDS",
+  "05_All_Results_and_Replication_of_Results/02_Main_Analysis_TS_vs_RS/14_Table_B1_Test_Lotteries_RS_vs_TS_full.RDS",
+  "05_All_Results_and_Replication_of_Results/03_Additional_Analysis_Components_of_PT_and_RSPV/05_Table_8_Parameter_Estimates_RSPV.RDS",
+  "05_All_Results_and_Replication_of_Results/03_Additional_Analysis_Components_of_PT_and_RSPV/06_Table_E6_Parameter_Estimates_RSPV_all_lotteries.RDS",
+  "05_All_Results_and_Replication_of_Results/04_Robustness_Additional_Subsamples_and_Endog_Ref_Point/13_Table_E7_Parameters_RS_endog_ref.RDS",
+  "05_All_Results_and_Replication_of_Results/04_Robustness_Additional_Subsamples_and_Endog_Ref_Point/14_Table_E8_Parameters_TS_endog_ref.RDS"
+ ],
+ "numbers_not_regenerated": 4050,
+ "numbers_unstable": 0,
+ "unstable_indices": [],
+ "deterministic": true,
+ "numbers_compared": 0,
+ "mismatches": 0,
+ "verdict": "not-runnable",
+ "why": "runs failed and produced nothing comparable",
+ "wall_seconds": 29,
+ "hygiene": {
+  "issues": [
+   {
+    "kind": "no_master_script",
+    "where": null,
+    "detail": "no recognised master or entry script"
+   },
+   {
+    "kind": "backslash_path",
+    "where": "01_Data_Selection_and_Storage/01_R_Code_for_Data_Selection/01_Data_Selection_and_Summary.R",
+    "detail": "01_Data_Selection_and_Storage\\03_Surveys_Dutch_and_English\\codeboek_L_Decision_tasks_NL_1.1.pdf"
+   },
+   {
+    "kind": "no_lock_file",
+    "where": null,
+    "detail": "dependencies not declared (no renv.lock, requirements.txt, environment.yml, or Project.toml)"
+   },
+   {
+    "kind": "no_readme_versions",
+    "where": null,
+    "detail": "no README that names runtime or software versions"
+   }
+  ]
+ },
+ "env_repair": {
+  "rounds": 0,
+  "missing": {
+   "r": [],
+   "python": []
+  }
+ },
+ "infra_v4i": {
+  "mem_gb": "12",
+  "timeout": 7200,
+  "nproc_extra": 4000
+ },
+ "paper_target": {
+  "paper_source": null,
+  "targets": 0
+ },
+ "infra_v4i2": {
+  "remote_installs": {
+   "github": {
+    "zauster/npExact": {
+     "ref": "",
+     "installed": true,
+     "resolved": "cea8cf01123f286f9fe39ffaa1ce2be9a60d87b8",
+     "tail": ""
+    }
+   },
+   "version": {}
+  }
+ },
+ "infra_v4i3": {
+  "x5_cwd": {},
+  "x4_args": {},
+  "x1_substitutions": [],
+  "x1_tool_versions": {},
+  "x2": {
+   "trigger": "failed scripts: 3",
+   "pinned": "",
+   "r": {
+    "date": "2025-07-21",
+    "lib": "/work/repro/infra_v4i/x2/r/2025-07-21",
+    "repo": "https://packagemanager.posit.co/cran/2025-07-21",
+    "tail": "onmark\u2019, \u2018brio\u2019, \u2018praise\u2019, \u2018waldo\u2019, \u2018Matrix\u2019, \u2018usethis\u2019, \u2018desc\u2019, \u2018miniUI\u2019, \u2018pkgbuild\u2019, \u2018pkgdown\u2019, \u2018pkgload\u2019, \u2018profvis\u2019, \u2018rcmdcheck\u2019, \u2018remotes\u2019, \u2018roxygen2\u2019, \u2018rversions\u2019, \u2018sessioninfo\u2019, \u2018testthat\u2019, \u2018urlchecker\u2019, \u2018mgcv\u2019\n\nWarning message:\nIn install.packages(c(\"devtools\", \"dplyr\", \"ggplot2\", \"haven\", \"npExact\",  :\n  installation of 5 packages failed:\n  \u2018haven\u2019, \u2018httpuv\u2019, \u2018shiny\u2019, \u2018miniUI\u2019, \u2018devtools\u2019\n",
+    "installed": [
+     "Matrix",
+     "brew",
+     "brio",
+     "commonmark",
+     "credentials",
+     "desc",
+     "diffobj",
+     "downlit",
+     "dplyr",
+     "gert",
+     "ggplot2",
+     "gh",
+     "gitcreds",
+     "htmlwidgets",
+     "httr2",
+     "ini",
+     "later",
+     "mgcv",
+     "npExact",
+     "pkgbuild",
+     "pkgdown",
+     "pkgload",
+     "praise",
+     "profvis",
+     "promises",
+     "rcmdcheck",
+     "readr",
+     "readxl",
+     "remotes",
+     "roxygen2",
+     "rprojroot",
+     "rversions",
+     "sessioninfo",
+     "sourcetools",
+     "testthat",
+     "tidyr",
+     "urlchecker",
+     "usethis",
+     "waldo",
+     "whisker",
+     "xopen",
+     "zip"
+    ],
+    "missing": [
+     "haven",
+     "devtools"
+    ]
+   },
+   "date": "2025-07-21",
+   "applied": true,
+   "default_verdict": "not-runnable"
+  }
+ },
+ "infra_v4i4": {
+  "y1_y4_events": [],
+  "y3_rdata_files_compared": []
+ }
+}

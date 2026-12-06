@@ -1,0 +1,29 @@
+{
+ "version": "code-v4infra2",
+ "id": 14171433,
+ "title": "Inference with a single treated cluster",
+ "paper_text": true,
+ "outcome": "could-not-run",
+ "reason": "runs failed and produced nothing comparable",
+ "evidence": {
+  "code_check_verdict": "not-runnable",
+  "numbers_compared_to_shipped": 0,
+  "mismatches": 0,
+  "runs": 6,
+  "failed_runs": 3,
+  "paper_decimals_found": 0,
+  "paper_decimals_of": 2398,
+  "paper_match_min_p": 1.0,
+  "could_not_run_cause": "crash",
+  "paper_target": {
+   "paper_source": "manifest",
+   "targets": 287,
+   "found": 280,
+   "coverage": 0.9756,
+   "chance_rate": 0.035,
+   "p_value": 0.0
+  },
+  "paper_target_pass": false
+ },
+ "seconds": 1171
+}

@@ -1,0 +1,441 @@
+{
+ "version": "code-v1",
+ "selection": "heldout",
+ "data_dir": "/work/lean_eval/code/data_b4",
+ "records": [
+  {
+   "id": 22862790,
+   "doi": "10.5281/zenodo.22862790",
+   "title": "Do Water Audits Work?",
+   "files": [
+    {
+     "name": "3-replication-package.zip",
+     "sha256": "4ad5a7de8b76d40c61d2280985b884410e7808ef2046b7012f926f2f80aca0b5",
+     "bytes": 27536039
+    },
+    {
+     "name": "README.pdf",
+     "sha256": "7aace1eddd7e5bca97d8c52855e23f7e0746c8ce313ec94cf04d07809fe2e2f8",
+     "bytes": 153152
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W4388647958",
+    "pdf_url": "http://s3.amazonaws.com/fieldexperiments-papers2/papers/00820.pdf",
+    "sha256": "d9a8f23d958a810731619860c4b6758d35f4026aa55f00044bc42b6989e7f535"
+   }
+  },
+  {
+   "id": 21486584,
+   "doi": "10.5281/zenodo.21486584",
+   "title": "Intergroup Contact, Empathy Education, and Refugee-Native Integration in Lebanon.",
+   "files": [
+    {
+     "name": "ReadMe.pdf",
+     "sha256": "662395df6ffaa59e0ec19749180a4616e04aa0dc22fa8d8cd6467333be0f0f13",
+     "bytes": 68401
+    },
+    {
+     "name": "3-replication-package.zip",
+     "sha256": "cc42bfe7d43017d6c234f51b55ac23e97877e3f1c7a97feee45b5bca42876668",
+     "bytes": 25359387
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W7213522023",
+    "why": "no downloadable open-access PDF (1 candidate urls)"
+   }
+  },
+  {
+   "id": 20703811,
+   "doi": "10.5281/zenodo.20703811",
+   "title": "The Emergence of the Child Quantity-Quality Tradeoff - insights from early modern academics",
+   "files": [
+    {
+     "name": "3-Replication.zip",
+     "sha256": "783d4e5fb1a2b53419536c3f6dd8ed035f395952088c9dd43638e9352a61c15d",
+     "bytes": 46655685
+    },
+    {
+     "name": "ReadMe.pdf",
+     "sha256": "0a3ce635b91116fe6f1539f4bd2c546af3b705c248a665fe507930bb163c8660",
+     "bytes": 194238
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W7166318663",
+    "pdf_url": "https://sites.uclouvain.be/econ/DP/IRES/2023015.pdf",
+    "sha256": "71731d45b76264f6ac78976c0c54001c82071cd5aaa7fa4799def31583205460"
+   }
+  },
+  {
+   "id": 20079600,
+   "doi": "10.5281/zenodo.20079600",
+   "title": "Extreme justifications fuel polarisation",
+   "files": [
+    {
+     "name": "README.pdf",
+     "sha256": "73c59189bc1e745b419deac9b607660233bdec4f4c51694f3425ba50b26379e8",
+     "bytes": 126326
+    },
+    {
+     "name": "3-replication-package.zip",
+     "sha256": "ce5ca7a6981216b61e6c17ff05e9e4db338baab91c729d68840c33cf32b23d8d",
+     "bytes": 5763373
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W7162186294",
+    "pdf_url": "https://www.econstor.eu/bitstream/10419/320434/1/1929938535.pdf",
+    "sha256": "8d3f3c173e6fa838542f7a1eaa9b69ab240ca075dbf315d162df3b480808039c"
+   }
+  },
+  {
+   "id": 20079094,
+   "doi": "10.5281/zenodo.20079094",
+   "title": "Does Unfairness Hurt Women? The Effects of Losing Unfair Competitions",
+   "files": [
+    {
+     "name": "3-replication-package.zip",
+     "sha256": "762bfb0fb46099eb181d98281542fbe6e40b0dc00395132aefe42583c28e97cd",
+     "bytes": 4762231
+    },
+    {
+     "name": "README.pdf",
+     "sha256": "6f935a65a0223d955a8fedec89b199170e8b92ddfdda6a1f3e11e95aadcc013e",
+     "bytes": 331217
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W4385331668",
+    "why": "no downloadable open-access PDF (0 candidate urls)"
+   }
+  },
+  {
+   "id": 19676520,
+   "doi": "10.5281/zenodo.19676520",
+   "title": "The Bright Side of Tax Evasion",
+   "files": [
+    {
+     "name": "3-replication-package.zip",
+     "sha256": "9bd6fefc4cc3d3f20fc3d93dcf91207e0dd338e3bae0f5d8bd8705104f7bfc89",
+     "bytes": 241284047
+    },
+    {
+     "name": "README.pdf",
+     "sha256": "dcaf8b263d0cc5fbc83319bdbcc28403cb53a53eb677632f54833f3743cdb32b",
+     "bytes": 158618
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W4386500008",
+    "pdf_url": "https://www.ifo.de/DocDL/cesifo1_wp10615.pdf",
+    "sha256": "e7174ae9451d5e5007debd456c31e9fb5a479f08fc057f4719d6dac077eb2923"
+   }
+  },
+  {
+   "id": 19672997,
+   "doi": "10.5281/zenodo.19672997",
+   "title": "Bounds, Benefits, and Bad Air: Net Benefits of Pollution Alerts",
+   "files": [
+    {
+     "name": "3-replication-package.zip",
+     "sha256": "2db0f3a0f52c55b70164a1fc12a69d5d6f3dbabe7537b6e7be1fa6a247d4031b",
+     "bytes": 132679388
+    },
+    {
+     "name": "README.pdf",
+     "sha256": "a7afc36443c85106345c7062cfe1d8777b804b7793c24ecc1f9b3e721477262b",
+     "bytes": 98368
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W7160102589",
+    "why": "no downloadable open-access PDF (2 candidate urls)"
+   }
+  },
+  {
+   "id": 19670063,
+   "doi": "10.5281/zenodo.19670063",
+   "title": "Animosity is for the audience: How social context shapes expressions of political hostility.",
+   "files": [
+    {
+     "name": "README.pdf",
+     "sha256": "85aaf21833d64e45573ac5cea075c202e6291c9e84a2f24942c92cf5dbc2964b",
+     "bytes": 40916
+    },
+    {
+     "name": "3-replication-package.zip",
+     "sha256": "ac5bd3f6057bcc27f34e92764df714360267e6541cbf3458bf1c48f850568f26",
+     "bytes": 1219343
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W7155087238",
+    "why": "no downloadable open-access PDF (0 candidate urls)"
+   }
+  },
+  {
+   "id": 19553884,
+   "doi": "10.5281/zenodo.19553884",
+   "title": "Exposure to diversity, social proximity and ingroup bias",
+   "files": [
+    {
+     "name": "README.pdf",
+     "sha256": "79a8f52730dce2e83e37d76456f2f4f9b1ca95ebc7e158aa3d187bc587b9c528",
+     "bytes": 78072
+    },
+    {
+     "name": "3-replication-package.zip",
+     "sha256": "11b2c72e3533cadc5ab41fc4339b79f3d06c35147436c18ca6a2070483149293",
+     "bytes": 1568492
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W4401339063",
+    "why": "no downloadable open-access PDF (0 candidate urls)"
+   }
+  },
+  {
+   "id": 19367168,
+   "doi": "10.5281/zenodo.19367168",
+   "title": "From Gridlock to Polarisation?\".",
+   "files": [
+    {
+     "name": "README.pdf",
+     "sha256": "f2ae6452e17f1363a1a4ed7f25e6113988bcdfc68181fdd905302baa6922a44a",
+     "bytes": 111320
+    },
+    {
+     "name": "3-replication-package.zip",
+     "sha256": "d9ab1fdcac4d58df7f94556ab18532eb9f198b36bef26e1774daacc8f264f35e",
+     "bytes": 11790192
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W7149319739",
+    "pdf_url": "https://www.econstor.eu/bitstream/10419/283894/1/1881551768.pdf",
+    "sha256": "8457641757dc4ea14c3ec939db70ca8f7940f09284fcb8b31b29bb73f58675e0"
+   }
+  },
+  {
+   "id": 18420142,
+   "doi": "10.5281/zenodo.18420142",
+   "title": "Comment on Telementoring and Homeschooling during School Closures: A Randomized Experiment in Rural Bangladesh by Hassan et al.",
+   "files": [
+    {
+     "name": "3-replication-package_updated.zip",
+     "sha256": "523ba74c0b347dfa6a06f1619fa9011391852bc2cb15334317de88e22532e1d6",
+     "bytes": 221422
+    },
+    {
+     "name": "README.pdf",
+     "sha256": "68a824b8420ac40e960953684234600289fe1b904f13154ed7484d9f6e344047",
+     "bytes": 206356
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W7147301899",
+    "why": "no downloadable open-access PDF (0 candidate urls)"
+   }
+  },
+  {
+   "id": 15698351,
+   "doi": "10.5281/zenodo.15698351",
+   "title": "International Sanctions and Dollar Dominance",
+   "files": [
+    {
+     "name": "3-replication-package.zip",
+     "sha256": "9ed0a9c468baf29681232cb16291f27a6eb72085ff50739bc31dbdba322dfda4",
+     "bytes": 106281
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W4412105680",
+    "why": "no downloadable open-access PDF (0 candidate urls)"
+   }
+  },
+  {
+   "id": 15349753,
+   "doi": "10.5281/zenodo.15349753",
+   "title": "Counteracting Narratives: Evidence from An Online Experiment",
+   "files": [
+    {
+     "name": "3-replication-package.zip",
+     "sha256": "98d5dbae1b2a98b2c82299d9f9ed8e6098383717968e08ad268e4f570de51b59",
+     "bytes": 2191753
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W4410382972",
+    "why": "no downloadable open-access PDF (0 candidate urls)"
+   }
+  },
+  {
+   "id": 13742789,
+   "doi": "10.5281/zenodo.13742789",
+   "title": "Strategic conformity or anticonformity to avoid punishment and attract reward\".",
+   "files": [
+    {
+     "name": "3-replication-package.zip",
+     "sha256": "8b166433dd7db806f208959627ccefbe191a57b788d08613cea3b6f334f1fdcb",
+     "bytes": 34746961
+    }
+   ],
+   "paper": {
+    "why": "no OpenAlex work with a matching title"
+   }
+  },
+  {
+   "id": 10185000,
+   "doi": "10.5281/zenodo.10185000",
+   "title": "The Welfare Effects of Mobile Internet Access - Evidence from Roam-Like-At-Home",
+   "files": [
+    {
+     "name": "3-replication-package.zip",
+     "sha256": "26b2255ce48cc5ffcfd3f034f191babf13a16a0a8fe22b8cbdd82465436a706e",
+     "bytes": 13911040
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W4388984050",
+    "pdf_url": "https://www.ifo.de/DocDL/cesifo1_wp9612.pdf",
+    "sha256": "6d4be8028453077557de185c265022f69806b070292b9a83e33dee282319b2e8"
+   }
+  },
+  {
+   "id": 8372384,
+   "doi": "10.5281/zenodo.8372384",
+   "title": "Taste-Based Gender Favouritism in High Stakes Decisions: Evidence from The Price Is Right",
+   "files": [
+    {
+     "name": "3. replication package.zip",
+     "sha256": "5acbeece78979dd9f79bc2bd2af598274758b994046bcf3c80bbd4334c4c3d0e",
+     "bytes": 106815178
+    }
+   ],
+   "paper": {
+    "why": "no OpenAlex work with a matching title"
+   }
+  },
+  {
+   "id": 8170197,
+   "doi": "10.5281/zenodo.8170197",
+   "title": "Decision Times Reveal Private Information in Strategic Settings: Evidence from Bargaining Experiments",
+   "files": [
+    {
+     "name": "3 Replication package.zip",
+     "sha256": "9dad41da26eaf925be94c09bf244e044cea4c2cfe216675c7ee498bacf0ebf9d",
+     "bytes": 3170958
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W4385234206",
+    "why": "no downloadable open-access PDF (1 candidate urls)"
+   }
+  },
+  {
+   "id": 8170048,
+   "doi": "10.5281/zenodo.8170048",
+   "title": "Corrupted by Algorithms? How AI-generated and Human-written Advice Shape (Dis)honesty",
+   "files": [
+    {
+     "name": "3 replication package.zip",
+     "sha256": "c5b3d2f3a6e1d772697eb6c55f128dabd29f4dcff65a5f35c431a8a93143b4d6",
+     "bytes": 1023658
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W4386640324",
+    "why": "no downloadable open-access PDF (1 candidate urls)"
+   }
+  },
+  {
+   "id": 8095574,
+   "doi": "10.5281/zenodo.8095574",
+   "title": "Catholic Censorship and the Demise of Knowledge Production in Early Modern Italy",
+   "files": [
+    {
+     "name": "3 Replication package.zip",
+     "sha256": "7500ca113caba88ca6eeb0ff5679b1300125e173bffd4e86ae7b2877242b8ff9",
+     "bytes": 87145352
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W3202588827",
+    "pdf_url": "https://sites.uclouvain.be/econ/DP/IRES/2022011.pdf",
+    "sha256": "2fdd3ae0915d6bfd789fd0f947e2b2b9f2a1ee8f2721267845e5ae567b2494a3"
+   }
+  },
+  {
+   "id": 5855357,
+   "doi": "10.5281/zenodo.5855357",
+   "title": "Discrimination between Religious and Non-Religious Groups: Evidence from Marking High-Stakes Exams",
+   "files": [
+    {
+     "name": "3 Replication package.zip",
+     "sha256": "0ea7076ea9c78c7a9c37f08a596f4b3f799cdb693d5136a1f7042988b0a52e44",
+     "bytes": 6539946
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W4210944457",
+    "pdf_url": "https://wrap.warwick.ac.uk/156870/1/WRAP-Discrimination-between-religious-non-religious-groups-evidence-marking-high-stakes-exams-2021.pdf",
+    "sha256": "917deaecf5229148c65a8659b5859cb265cea62712887fb1d8d8fe70b0480641"
+   }
+  },
+  {
+   "id": 5634269,
+   "doi": "10.5281/zenodo.5634269",
+   "title": "Heterogeneous Dynasties and Long-Run Mobility",
+   "files": [
+    {
+     "name": "3 replication package.zip",
+     "sha256": "a86ae2dd68f12cf2db598400cb87754c709483af9bfa8825e19e38f177a9b8eb",
+     "bytes": 114871
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W4200297537",
+    "why": "no downloadable open-access PDF (0 candidate urls)"
+   }
+  },
+  {
+   "id": 22718495,
+   "doi": "10.5281/zenodo.22718495",
+   "title": "Knowledge diffusion, rising inequality, and the dynamics of a pulled front",
+   "files": [
+    {
+     "name": "3-replication-package.zip",
+     "sha256": "abe69622b129108fe5031562bac2ed9435601303e62e016981216afa7dbea13c",
+     "bytes": 260829
+    },
+    {
+     "name": "README.pdf",
+     "sha256": "c7dda9d272f17e57cf36536c28cda4f74645df1fe030aadcdc706d7f1b630b1b",
+     "bytes": 203546
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W7213933128",
+    "why": "no downloadable open-access PDF (1 candidate urls)"
+   }
+  },
+  {
+   "id": 15183049,
+   "doi": "10.5281/zenodo.15183049",
+   "title": "Information Aggregation in Stratified Societies",
+   "files": [
+    {
+     "name": "3-replication-package.zip",
+     "sha256": "3d30eb144825c1bc947fa8f6eb05a59306c2d184bf08df319948b7fc3ee4a37a",
+     "bytes": 1793920
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W3031342065",
+    "why": "no downloadable open-access PDF (0 candidate urls)"
+   }
+  }
+ ]
+}

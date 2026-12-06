@@ -1,0 +1,20 @@
+{
+ "version": "code-v2",
+ "id": 8192998,
+ "title": "Which Investors Matter for Equity Valuations and Expected Returns?",
+ "paper_text": false,
+ "outcome": "could-not-run",
+ "reason": "runs failed and produced nothing comparable",
+ "evidence": {
+  "code_check_verdict": "not-runnable",
+  "numbers_compared_to_shipped": 0,
+  "mismatches": 0,
+  "runs": 8,
+  "failed_runs": 8,
+  "paper_decimals_found": 0,
+  "paper_decimals_of": 0,
+  "paper_match_min_p": null,
+  "could_not_run_cause": "crash"
+ },
+ "seconds": 80
+}

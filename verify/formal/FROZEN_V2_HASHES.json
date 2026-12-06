@@ -1,0 +1,376 @@
+{
+ "version": "formal-v2/code-v2",
+ "lean": {
+  "heldout": [
+   {
+    "arxiv": "2610.01333v1",
+    "source_sha256": "040520fcc297b55636cfc844547c41445a590ad2272bbdffe25c7928ca41c6f1",
+    "n_claims": 5
+   },
+   {
+    "arxiv": "2610.01805v2",
+    "source_sha256": "a130cc62eb9e89d9d480800a5172808a8b43224d0566e8835dc0aeb43420ba97",
+    "n_claims": 5
+   },
+   {
+    "arxiv": "2610.03814v1",
+    "source_sha256": "70026579ffdc68ac6e7aa17cb5abdfa84c96e9c7d9779029d97f5eefcf40e6ba",
+    "n_claims": 5
+   },
+   {
+    "arxiv": "2610.03146v1",
+    "source_sha256": "b2729f599446670720ad6ddbd7acc63b91df4f59f8c47dad40b26e307dd7ce56",
+    "n_claims": 1
+   },
+   {
+    "arxiv": "2610.03157v1",
+    "source_sha256": "59853dce069b4b4999871a31eec4acbf84e035ca2e7c009b9c66ff2e106e3097",
+    "n_claims": 5
+   },
+   {
+    "arxiv": "2610.04015v1",
+    "source_sha256": "7078b286c2ca384042788db3c1ec6e6c1113af79ad853ede13685af5bb21069b",
+    "n_claims": 5
+   },
+   {
+    "arxiv": "2610.04688v3",
+    "source_sha256": "7687fb9bfd6db55f06f18eaecbbdd52438a7eb5c7523bdab29e215699d694c47",
+    "n_claims": 3
+   },
+   {
+    "arxiv": "2610.05253v1",
+    "source_sha256": "4edf8dbb47a8ec08da37719b686c0914e0252e808b93b35bac3bf13e2ce41fc8",
+    "n_claims": 5
+   },
+   {
+    "arxiv": "2610.06296v1",
+    "source_sha256": "a28c4447bf8bf68aec8a84abbe1b1dd2432697037a7d4978f567319ebd86609b",
+    "n_claims": 5
+   },
+   {
+    "arxiv": "2610.06428v2",
+    "source_sha256": "a138a44fbff00c0e9cd3b29f4f82717b33f16dc590825e5a28a9c6a362d3214b",
+    "n_claims": 5
+   },
+   {
+    "arxiv": "2610.06572v1",
+    "source_sha256": "2df438cdf175b33f6d0371c3b12a922cfd045d00d9d4bde6545c8ddef3ff6683",
+    "n_claims": 5
+   },
+   {
+    "arxiv": "2610.07189v2",
+    "source_sha256": "d8e0041527e4aee55ed7faaa238819c368254d29c689e25a1b0fdfa3b098c49c",
+    "n_claims": 5
+   }
+  ],
+  "heldout_claims_sha256": "6e52a78ee25a6405926e57151ea79cc944d0b22ab35e5437965736b939d87912",
+  "heldout_n_claims": 54,
+  "dev": [
+   {
+    "arxiv": "2609.00799v1",
+    "source_sha256": "01eeadb828f7e50d0508523b1226ed3d91739c8477bd25c9a0be2e958b9adcda",
+    "n_claims": 5
+   },
+   {
+    "arxiv": "2609.26223v1",
+    "source_sha256": "c4c03da9dc8b2bb31746e9f0e4e59afc86dd0c4b61199d38a8aa03e4b1cb9c34",
+    "n_claims": 5
+   },
+   {
+    "arxiv": "2609.27888v1",
+    "source_sha256": "a560641ad8a99a35494df3efa2b82314a727d0074a293b67ab264a058522d6bf",
+    "n_claims": 5
+   },
+   {
+    "arxiv": "2609.01489v1",
+    "source_sha256": "fafe1f0fd6e44a550a7d35bcb62b13230c82bd967b59e7096fc9318680dc2a75",
+    "n_claims": 5
+   },
+   {
+    "arxiv": "2609.01595v1",
+    "source_sha256": "401a7498bb4f0c200e373f60cc53e52ed1da6eb99e6f419ead1a56887d053a37",
+    "n_claims": 5
+   }
+  ],
+  "dev_claims_sha256": "9b00e681f258868aa7769eea80113780e49ba3fba44e1be9e9ba8a3b9abfc6c2",
+  "toolchain": "leanprover/lean4:v4.36.0-rc1",
+  "mathlib_rev": "625d8914199bc567cca9b91f90e8e5afafa5ae51",
+  "repl_rev": "a85a1d2f4bdeab19c3d34be979ea336c9ee9b3ed"
+ },
+ "code": {
+  "selection_rule": "Zenodo community restud-replication, API sort=newest, records in that order; exclude 5 previously used (dev) records; total size <= 300 MB; zip listing via HTTP range; pass when >=1 R/Python file (.R .Rmd .qmd .py .ipynb) and no Stata/MATLAB/Julia/Fortran/GAMS/SAS/Dynare files. Held-out = first 12 passing; dev = passing records 13-16.",
+  "heldout": [
+   {
+    "zenodo": 23195869,
+    "files": [
+     {
+      "name": "README.html",
+      "sha256": "659a516e98ec68bb28c1ff1a3b62495a92cc3800375042f53067458fdbaf9cdc",
+      "bytes": 50634
+     },
+     {
+      "name": "README.md",
+      "sha256": "3efe3436f0503a56c97ac4eb89455049dbe8e92e60ca1e4eb11a47037db0d37e",
+      "bytes": 31391
+     },
+     {
+      "name": "replication.zip",
+      "sha256": "4fe319977376b1afc7eee0c70d884b47c85e90f416106f44183499a3ad733b2f",
+      "bytes": 35732046
+     }
+    ],
+    "paper_pdf_sha256": "1e5e0fcf78e6f022bbfca4b5a5a8fe0f037016cfff2204955cf54568323d25b4",
+    "paper_url": "https://arxiv.org/pdf/2111.08157"
+   },
+   {
+    "zenodo": 21983902,
+    "files": [
+     {
+      "name": "OptimalBailouts_ReplicationPackage.zip",
+      "sha256": "ce7d4a44a8c336c292420404a9576962313aeab3e90bb4a9fab43e39147f4261",
+      "bytes": 41461
+     },
+     {
+      "name": "README.txt",
+      "sha256": "30bb900c4ceb41752cb7ea07200877abda070e075cce31a686e29fbe5f71da4b",
+      "bytes": 11693
+     }
+    ],
+    "paper_pdf_sha256": "ed62d71b8d75c2854b9f2cd1a2c08c2d34af8f6400bba3583f0a577163c594f5",
+    "paper_url": "https://arxiv.org/pdf/2406.12818"
+   },
+   {
+    "zenodo": 22819480,
+    "files": [
+     {
+      "name": "gh_restud_34731_clean.zip",
+      "sha256": "7b1a90159ec8fa80215ebe8f0163cffae205a99d5f44c2ee1dd52764555b13c7",
+      "bytes": 11649
+     },
+     {
+      "name": "README.md",
+      "sha256": "ac3f17f138a5193f6403e5f2d2c0109163144321fcf217b1fe07edd9e8eb1754",
+      "bytes": 4804
+     }
+    ],
+    "paper_pdf_sha256": null,
+    "paper_url": null
+   },
+   {
+    "zenodo": 22144388,
+    "files": [
+     {
+      "name": "README.md",
+      "sha256": "a58eee7cdb3ca074b02d15fd17b45b95c15eeca98282a6aaa0b90643afe5b780",
+      "bytes": 3232
+     },
+     {
+      "name": "MS36173_Replication_REStud.zip",
+      "sha256": "0330aed2e16c49dc649048f4a4435617b6384bb5e56b4b4e5e91f6c7277af301",
+      "bytes": 152087
+     }
+    ],
+    "paper_pdf_sha256": "e8d6df37d4b70094bf56848aad74089f97d0a586e5752b188aeff6a32d3f905a",
+    "paper_url": "https://arxiv.org/pdf/2311.01592"
+   },
+   {
+    "zenodo": 20442708,
+    "files": [
+     {
+      "name": "MS28227-code.zip",
+      "sha256": "ed08b030353549024a67b963f5a7f6661d2bd56aa85bfbd374eb5a81b1caeedf",
+      "bytes": 31064959
+     },
+     {
+      "name": "README.md",
+      "sha256": "f494f199b857592699d9bf37a4750fa63b96d4c31b3a6d984e4083a2a47fcac1",
+      "bytes": 20507
+     }
+    ],
+    "paper_pdf_sha256": "d1d8cc910db91ee14ed2c81ddcce8cb625be4d729f5a40cf644d2fe186476365",
+    "paper_url": "https://eprints.lancs.ac.uk/id/eprint/88599/1/LancasterWP2017_027.pdf"
+   },
+   {
+    "zenodo": 18763475,
+    "files": [
+     {
+      "name": "Replication_Package_v2.zip",
+      "sha256": "92d6340c684bf951f9c23d8776079a267479551113ad50d5f9aa6333dcc29f1a",
+      "bytes": 5361
+     }
+    ],
+    "paper_pdf_sha256": null,
+    "paper_url": null
+   },
+   {
+    "zenodo": 18946845,
+    "files": [
+     {
+      "name": "TestingMechanisms_replication.zip",
+      "sha256": "0868241c124026282a11036a612ee26fedddf84f5357aa58e0c7e9ab38b96c5d",
+      "bytes": 2394825
+     }
+    ],
+    "paper_pdf_sha256": "e0f9adf3794b0ebf319b01b0a2e7915f2307092e5451d76a684d809e0598a920",
+    "paper_url": "https://arxiv.org/pdf/2404.11739"
+   },
+   {
+    "zenodo": 18825708,
+    "files": [
+     {
+      "name": "replication_package_submission.zip",
+      "sha256": "78537ff38d376729dfb6a1ba0569b8e64757f3a3e08f1d3915b24d1381fc62a6",
+      "bytes": 734087
+     }
+    ],
+    "paper_pdf_sha256": "7bef98b96834bb9dad5026cff3c7dd076c08d5ad12b5fab850d4fb0a37c67937",
+    "paper_url": "https://arxiv.org/pdf/2104.13367"
+   },
+   {
+    "zenodo": 18939177,
+    "files": [
+     {
+      "name": "Codes_final.zip",
+      "sha256": "d8fe442d65e6b2b596eaaa1de162c7ecd25957b6f4c3c57566d2c5387556a53f",
+      "bytes": 34681967
+     }
+    ],
+    "paper_pdf_sha256": null,
+    "paper_url": null
+   },
+   {
+    "zenodo": 18760575,
+    "files": [
+     {
+      "name": "replication_Liski_Salanie.zip",
+      "sha256": "1a9b4ace0ca19c0de1a6501377f312bca16f63f7a6df7a80268824f68bd7ef84",
+      "bytes": 530161
+     }
+    ],
+    "paper_pdf_sha256": null,
+    "paper_url": null
+   },
+   {
+    "zenodo": 17711688,
+    "files": [
+     {
+      "name": "MQS.zip",
+      "sha256": "73632ea6bb8596cc03251c328b47cf66b57291016bd935fe4f4d06400dddd3fd",
+      "bytes": 703044
+     }
+    ],
+    "paper_pdf_sha256": "57ec901f78fdb24acb96a21e2c6bbf2f5ab0ccdb6cb7e65aeda9cc2bfe1b2fec",
+    "paper_url": "https://arxiv.org/pdf/2312.17623"
+   },
+   {
+    "zenodo": 17834787,
+    "files": [
+     {
+      "name": "targeting_replication_package.zip",
+      "sha256": "e761aca68f51cae82c41015d0e638b6d641f85d11bb60baec7d673d1ff19b72b",
+      "bytes": 133317
+     }
+    ],
+    "paper_pdf_sha256": "6c62b308334248f07a12b98cd9fc3b62bea9b7e275ab6a212964abe7a660fee4",
+    "paper_url": "https://arxiv.org/pdf/2206.00727"
+   }
+  ],
+  "dev": [
+   {
+    "zenodo": 13732512,
+    "files": [
+     {
+      "name": "surrogates_package_public.zip",
+      "sha256": "9b9d0fe860ae76ea7a9e5127f397c7086d4176cc1e653e06676d53a0aaf5ea87",
+      "bytes": 18422664
+     }
+    ]
+   },
+   {
+    "zenodo": 16895137,
+    "files": [
+     {
+      "name": "Replication Package for Public.zip",
+      "sha256": "e9ce35408ba1161d29a48f845345ddeffee95513e0e4303c1355a6861df14809",
+      "bytes": 28888457
+     }
+    ]
+   },
+   {
+    "zenodo": 14968870,
+    "files": [
+     {
+      "name": "replication_package.zip",
+      "sha256": "ecf041ded0782b8cd0848d150c9f7a19b622634a58e199521e4ebc9970c0322e",
+      "bytes": 51774133
+     }
+    ]
+   },
+   {
+    "zenodo": 15044955,
+    "files": [
+     {
+      "name": "Data Package.zip",
+      "sha256": "2daaf605d6d66fd3256c66f50807848f4d7e3dc87bae67bbfb31c24e952b0bef",
+      "bytes": 46697227
+     }
+    ]
+   },
+   {
+    "zenodo": 21419250,
+    "files": [
+     {
+      "name": "MS37335.zip",
+      "sha256": "fed74f35582a5a7c59d05b956cc67d0c12de366faa34d0327294a2f12264742c",
+      "bytes": 2759009
+     },
+     {
+      "name": "README.md",
+      "sha256": "023cf89dae5e46c1d327dc2d1a96ae3b6b39e8c55bf05d7fd08333c0e0471e45",
+      "bytes": 11396
+     }
+    ]
+   }
+  ]
+ },
+ "pipeline_sha256": {
+  "formal/formalize.py": "276a06a8d31f3cfccc59ab82d8709d5db31a301e6f88eef3282e1034e3ca68fb",
+  "formal/lean_repl.py": "f64a524a1f6fdc3a0c6d90529e678e43617671068bdae56ff4b053996b1a6d6f",
+  "formal/models.py": "741afaa8eac2241b77ec3685e93f5bded96db2a85779041ce2fdd718ab88ef31",
+  "formal/tex_claims.py": "91f76795e05f621435e73845a15c47559c444665c9b507564089adff1c267ef6",
+  "formal/select_papers.py": "69d986c4e147023d9ae119273ba3e6127643c50513b2cca991d11617479bdb64",
+  "formal/code_eval.py": "e8bc9831b34b9d32459434dee1d48bba7eb34108faa29184fbb725b8df180b8f",
+  "formal/judge_calib.py": "b6005e5927fdfe8fc96d6f8c368b13379c7c1bae8550c3f1f6c4ef160c624632",
+  "formal/summarize.py": "d63dd99145ce9186d85b010a2e23408cbd1534613e0283e12c8ee48081e30318",
+  "formal/freeze.py": "ae18ecff1f86a99139634a4a14bed5bcdd0ba5eb199293a3140aaca4f09586c2",
+  "math_check.py": "6b3f60537c9be3e94d128bba7e2b77d52e12b809498fbb3a155dfab550c09adb",
+  "code_check.py": "aca9ced2f41b938ceecf95550372bcfcc2c9c5fa5174b6d97764d2db67774e26",
+  "sandbox.py": "23a3a57e12467a4a452a96c01003ddbe8b1d5ab3e3d082b5cd2aa9d9019f4e41",
+  "llm.py": "71754a239594f918693539c2515a4f431a18494ab269394fa9e0e4a22d893188",
+  "pkg_install.py": "4ec0058ed5c51fb4615643f54de18877b459d63cfce32d66777b27ca0a1e124c",
+  "metamorphic.py": "f698f0fc656b25e3fa48ee80c80709334060358a5b01c10e8c2a1d1fc46f0850",
+  "known_truth.py": "72e484c33f587e521593f71335d40dc26582833632b551c5f3e6bdaacea54197",
+  "numdiff.py": "e36e6921c3755311c76516fe54e80eec922bf9ae655fa6e85a51df4da767b28a",
+  "nbdiff.py": "52ab07e3af5d3a634c75519963cc5fe141726b4aae9e28aade18c44efce95376",
+  "formal/formalize_v2.py": "e97badffb9bc9b86123435a750aaa4ae64c5efc64ea39358dcf0b54854a4a618",
+  "formal/code_eval_v2.py": "0b7e73957f3c96c1a6848b07416c67e6766f61491674ab769d0ba0a603a86548",
+  "formal/v2/rprofile_v2.R": "78cbc4641d92c51ae9c60fedc02c0e3533df70e049b4ae283f94041004431e62",
+  "formal/v2/strata.py": "6228b317b15042dcfa887a930a0eac7c088057efb6c1da1509bf7bb1e8ee8ba1",
+  "formal/v2/funnel.py": "5cb9a5f177d1f5ee021d32ccc038b7e8a307e3f69c790f07b1b604101ecaed11",
+  "formal/v2/select_batch.py": "11d8d3a443a313d675b465dbddd4ed46b297f0cb4ad84c3f705f13355685bbcd",
+  "formal/v2/freeze_sets.py": "c8faa3907e03c6b2fde188f47a02756052a9aca088caded50d171d51533265b9",
+  "formal/v2/freeze_v2.py": "6d6681fffcd505903800359077b490043411f4400beaae56eebd0fa8a27349e0",
+  "entry.py": "bd0077908a871370080da9f7236dc9d7d3a9b3c611f5ca3cccdf1bb1895d137b"
+ },
+ "batches": {
+  "heldout-b2": "1c8d3f99fd98cfed325b57ac7d6b63cca20f6ffabcb6d5a4ae7fb98e1a92614a"
+ },
+ "runtime_env": {
+  "FORMAL_STATE_TRIES": null,
+  "FORMAL_SELFHOST_TIMEOUT": null,
+  "FORMAL_OPENROUTER_TIMEOUT": null,
+  "FORMAL_PROVER_MAX_TOKENS": null,
+  "FORMAL_PROBE_TRIES": null,
+  "VERIFY_TIMEOUT": null
+ }
+}

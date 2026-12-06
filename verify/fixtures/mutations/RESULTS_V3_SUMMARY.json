@@ -1,0 +1,85 @@
+{
+  "catalog_sha256": "a83cb87d947ea1015f1e5ca313be1f1393403fdcee8dccca189de1b06f67b688",
+  "n_done": 144,
+  "n_error": 0,
+  "type_A_recall": {
+    "hits": 24,
+    "n": 24,
+    "rate": 1.0,
+    "ci95": [
+      0.8620194241710247,
+      1.0
+    ]
+  },
+  "type_B_required_recall": {
+    "hits": 24,
+    "n": 24,
+    "rate": 1.0,
+    "ci95": [
+      0.8620194241710247,
+      1.0
+    ]
+  },
+  "type_B_may_miss_recall": {
+    "hits": 0,
+    "n": 0,
+    "rate": null,
+    "ci95": null
+  },
+  "type_C_false_alarms": {
+    "hits": 36,
+    "n": 96,
+    "rate": 0.375,
+    "ci95": [
+      0.2847245670539583,
+      0.4748946698172457
+    ]
+  },
+  "overall_mutant_recall": {
+    "hits": 48,
+    "n": 48,
+    "rate": 1.0,
+    "ci95": [
+      0.9258973488472576,
+      0.9999999999999999
+    ]
+  },
+  "by_group": {
+    "reporting": {
+      "hits": 48,
+      "n": 48,
+      "rate": 1.0,
+      "ci95": [
+        0.9258973488472576,
+        0.9999999999999999
+      ]
+    }
+  },
+  "by_mutator": {
+    "corr_as_coef": {
+      "hits": 24,
+      "n": 24,
+      "rate": 1.0,
+      "ci95": [
+        0.8620194241710247,
+        1.0
+      ]
+    },
+    "corr_as_coef_manual": {
+      "hits": 24,
+      "n": 24,
+      "rate": 1.0,
+      "ci95": [
+        0.8620194241710247,
+        1.0
+      ]
+    }
+  },
+  "limitations_flagged": {
+    "hits": 0,
+    "n": 0,
+    "rate": null,
+    "ci95": null
+  },
+  "errors": []
+}

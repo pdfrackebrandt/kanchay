@@ -1,0 +1,46 @@
+{
+ "version": "code-v4infra",
+ "files": {
+  "formal/code_eval.py": "e8bc9831b34b9d32459434dee1d48bba7eb34108faa29184fbb725b8df180b8f",
+  "formal/code_eval_v2.py": "0b7e73957f3c96c1a6848b07416c67e6766f61491674ab769d0ba0a603a86548",
+  "formal/code_eval_v3.py": "0eadc51a55f466d0536defd314c7586c6238c9354e8db7453938e3aed5a5cac8",
+  "formal/code_eval_v4.py": "ecff2c2983af00925263e84d4fac4f36b4492e73de07c6cf42c6c6a63c7574a9",
+  "formal/code_eval_v4i.py": "d12a581e64ae5176ce65c57c36161e1c37be9b93a3b8fba7a1c2c76ecc2fe1a0",
+  "formal/v2/rprofile_v2.R": "78cbc4641d92c51ae9c60fedc02c0e3533df70e049b4ae283f94041004431e62",
+  "formal/v3/rprofile_v3_extra.R": "2808bb80c7bf1a55b1e108a719f8abecca1e80e271225efa65e693a9656d2b9f",
+  "formal/v4i/sitecustomize_extra.py": "e0e1449c2e98608df36e7cdba5c261ab88e2c0572014ad990264b4df32acf7f3",
+  "formal/v4i/freeze_v4i.py": "14bb9b7dba410e6020c5922962b5da3b0466b53e01d7b1185aa72706abd1aaae",
+  "formal/v4i/score_v4i.py": "dce017c89711ab533ed30495f04d109d6267db11d40e1c88592a111343149627",
+  "code_check.py": "aca9ced2f41b938ceecf95550372bcfcc2c9c5fa5174b6d97764d2db67774e26",
+  "pkg_install.py": "4ec0058ed5c51fb4615643f54de18877b459d63cfce32d66777b27ca0a1e124c",
+  "sandbox.py": "23a3a57e12467a4a452a96c01003ddbe8b1d5ab3e3d082b5cd2aa9d9019f4e41",
+  "numdiff.py": "e36e6921c3755311c76516fe54e80eec922bf9ae655fa6e85a51df4da767b28a",
+  "entry.py": "bd0077908a871370080da9f7236dc9d7d3a9b3c611f5ca3cccdf1bb1895d137b",
+  "hygiene.py": "e520506137867b068c1ab5a6afb18dd3b1961d7a03d638eb2f42ac9e4096b010",
+  "shims/sitecustomize.py": "c02b4ec133cd68eb7022e9b4f7c4ae33035c538e0771326f950403028be1b903",
+  "shims/setwd_guard.R": "732e5e2f346a46ec83a3e3c12315f12a77ee8200b75c23c86e9853e8c15a36b2",
+  "formal/sets/code_heldout.json": "82d6954865bf50a8ae5557e434d98a29a990131c166126961b5981c879cf3a4f",
+  "formal/sets/code_heldout_b2.json": "db9e9d640bfc27945907a235ee172dd4d252c7e232af71bfaff402250ae5168b",
+  "formal/results/ELIGIBILITY_22nov.json": "4ab2e63b9356ede15ee41cb2925f2f2890b54b3dcf4c33ca9f782eefcb447c5b",
+  "formal/v2/eligibility.py": "d080169c6fc9857730c15d0ac48a9ab5043631a919c6305bcfd115984b4e248b",
+  "formal/v2/interim.py": "03959c94ba5872ad637d486d045641082f207f0fbfdb2cf2cd98c4df9a5b680a",
+  "formal/v2/final.py": "165b251e75b0432a5b75536fcc3e8b28b67b334c678f2902c1356eb9f490b3d7"
+ },
+ "missing": [],
+ "tools": {
+  "python": "Python 3.13.5",
+  "R": "R version 4.4.3 (2025-02-28) -- \"Trophy Case\"",
+  "pandoc": "pandoc 3.13",
+  "julia": "julia version 1.10.10",
+  "pdflatex": "pdfTeX 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian)",
+  "bwrap": "bubblewrap 0.12.0"
+ },
+ "env": {
+  "VERIFY_SB_MEM_GB": "12",
+  "VERIFY_TIMEOUT": "7200",
+  "nproc_extra": 4000,
+  "swap_gb": 3,
+  "VERIFY_R_PREFIX": "/work/repro/renv",
+  "VERIFY_PYTHON": "/work/repro/pyenv/bin/python"
+ }
+}

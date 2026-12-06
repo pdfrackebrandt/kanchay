@@ -1,0 +1,29 @@
+{
+ "version": "code-v4infra2",
+ "id": 7459498,
+ "title": "A Theory of Falling Growth and Rising Rents",
+ "paper_text": false,
+ "outcome": "could-not-run",
+ "reason": "runs failed and produced nothing comparable",
+ "evidence": {
+  "code_check_verdict": "not-runnable",
+  "numbers_compared_to_shipped": 0,
+  "mismatches": 0,
+  "runs": 5,
+  "failed_runs": 3,
+  "paper_decimals_found": 0,
+  "paper_decimals_of": 0,
+  "paper_match_min_p": null,
+  "could_not_run_cause": "crash",
+  "paper_target": {
+   "paper_source": "paper_fetch:b2",
+   "targets": 41,
+   "found": 22,
+   "coverage": 0.5366,
+   "chance_rate": 0.1146,
+   "p_value": 5.46e-11
+  },
+  "paper_target_pass": false
+ },
+ "seconds": 723
+}

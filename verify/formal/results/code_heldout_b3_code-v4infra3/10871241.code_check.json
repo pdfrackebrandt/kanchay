@@ -1,0 +1,1011 @@
+{
+ "sandbox": "bwrap: no network, no /work or /home, rlimits",
+ "languages": {
+  "R": 16
+ },
+ "entry": "R",
+ "readme_mentions_restricted_data": false,
+ "runs": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code0.R",
+   "rc": 0,
+   "tail": "stata13\nLoading required package: lfe\nLoading required package: car\nLoading required package: carData\nLoading required package: caret\nLoading required package: ggplot2\n\nAttaching package: \u2018ggplot2\u2019\n\nThe following object is masked from \u2018package:randomForest\u2019:\n\n    margin\n\nLoading required package: lattice\nLoading required package: multcomp\nLoading required package: mvtnorm\nLoading required package: survival\n\nAttaching package: \u2018survival\u2019\n\nThe following object is masked from \u2018package:caret\u2019:\n\n    cluster\n\nThe following object is masked from \u2018package:quantreg\u2019:\n\n    untangle.specials\n\nLoading required package: TH.data\n\nAttaching package: \u2018TH.data\u2019\n\nThe following object is masked from \u2018package:MASS\u2019:\n\n    geyser\n\nLoading required package: cowplot\nLoading required package: data.table\nLoading required package: dplyr\n\nAttaching package: \u2018dplyr\u2019\n\nThe following objects are masked from \u2018package:data.table\u2019:\n\n    between, first, last\n\nThe following object is masked from \u2018package:car\u2019:\n\n    recode\n\nThe following object is masked from \u2018package:matrixStats\u2019:\n\n    count\n\nThe following object is masked from \u2018package:randomForest\u2019:\n\n    combine\n\nThe following object is masked from \u2018package:MASS\u2019:\n\n    select\n\nThe following objects are masked from \u2018package:stats\u2019:\n\n    filter, lag\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    intersect, setdiff, setequal, union\n\nWarning message:\nThe `...` argument of `group_indices()` is deprecated as of dplyr 1.0.0.\n\u2139 Please `group_by()` first \n"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code1.R",
+   "rc": 1,
+   "tail": "e\u2019:\n\n    between, first, last\n\nThe following object is masked from \u2018package:car\u2019:\n\n    recode\n\nThe following object is masked from \u2018package:matrixStats\u2019:\n\n    count\n\nThe following object is masked from \u2018package:randomForest\u2019:\n\n    combine\n\nThe following object is masked from \u2018package:MASS\u2019:\n\n    select\n\nThe following objects are masked from \u2018package:stats\u2019:\n\n    filter, lag\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    intersect, setdiff, setequal, union\n\n\nAttaching package: \u2018survival\u2019\n\nThe following object is masked from \u2018package:caret\u2019:\n\n    cluster\n\nThe following object is masked from \u2018package:quantreg\u2019:\n\n    untangle.specials\n\nLoading required package: TH.data\n\nAttaching package: \u2018TH.data\u2019\n\nThe following object is masked from \u2018package:MASS\u2019:\n\n    geyser\n\n\nAttaching package: \u2018dplyr\u2019\n\nThe following objects are masked from \u2018package:data.table\u2019:\n\n    between, first, last\n\nThe following object is masked from \u2018package:car\u2019:\n\n    recode\n\nThe following object is masked from \u2018package:matrixStats\u2019:\n\n    count\n\nThe following object is masked from \u2018package:randomForest\u2019:\n\n    combine\n\nThe following object is masked from \u2018package:MASS\u2019:\n\n    select\n\nThe following objects are masked from \u2018package:stats\u2019:\n\n    filter, lag\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    intersect, setdiff, setequal, union\n\nError in unserialize(socklist[[n]]) : error reading from connection\nCalls: %dopar% ... recvOneData -> recvOneData.SOCKcluster -> unserialize\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(socklist[[n]]) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code2.R",
+   "rc": 1,
+   "tail": "\n    cluster\n\nThe following object is masked from \u2018package:quantreg\u2019:\n\n    untangle.specials\n\nLoading required package: TH.data\n\nAttaching package: \u2018TH.data\u2019\n\nThe following object is masked from \u2018package:MASS\u2019:\n\n    geyser\n\n\nAttaching package: \u2018dplyr\u2019\n\nThe following objects are masked from \u2018package:data.table\u2019:\n\n    between, first, last\n\nThe following object is masked from \u2018package:car\u2019:\n\n    recode\n\nThe following object is masked from \u2018package:matrixStats\u2019:\n\n    count\n\nThe following object is masked from \u2018package:randomForest\u2019:\n\n    combine\n\nThe following object is masked from \u2018package:MASS\u2019:\n\n    select\n\nThe following objects are masked from \u2018package:stats\u2019:\n\n    filter, lag\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    intersect, setdiff, setequal, union\n\n\nAttaching package: \u2018dplyr\u2019\n\nThe following objects are masked from \u2018package:data.table\u2019:\n\n    between, first, last\n\nThe following object is masked from \u2018package:car\u2019:\n\n    recode\n\nThe following object is masked from \u2018package:matrixStats\u2019:\n\n    count\n\nThe following object is masked from \u2018package:randomForest\u2019:\n\n    combine\n\nThe following object is masked from \u2018package:MASS\u2019:\n\n    select\n\nThe following objects are masked from \u2018package:stats\u2019:\n\n    filter, lag\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    intersect, setdiff, setequal, union\n\nError in unserialize(socklist[[n]]) : error reading from connection\nCalls: %dopar% ... recvOneData -> recvOneData.SOCKcluster -> unserialize\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(socklist[[n]]) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code3.R",
+   "rc": 1,
+   "tail": "\n    cluster\n\nThe following object is masked from \u2018package:quantreg\u2019:\n\n    untangle.specials\n\nLoading required package: TH.data\n\nAttaching package: \u2018TH.data\u2019\n\nThe following object is masked from \u2018package:MASS\u2019:\n\n    geyser\n\n\nAttaching package: \u2018dplyr\u2019\n\nThe following objects are masked from \u2018package:data.table\u2019:\n\n    between, first, last\n\nThe following object is masked from \u2018package:car\u2019:\n\n    recode\n\nThe following object is masked from \u2018package:matrixStats\u2019:\n\n    count\n\nThe following object is masked from \u2018package:randomForest\u2019:\n\n    combine\n\nThe following object is masked from \u2018package:MASS\u2019:\n\n    select\n\nThe following objects are masked from \u2018package:stats\u2019:\n\n    filter, lag\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    intersect, setdiff, setequal, union\n\n\nAttaching package: \u2018dplyr\u2019\n\nThe following objects are masked from \u2018package:data.table\u2019:\n\n    between, first, last\n\nThe following object is masked from \u2018package:car\u2019:\n\n    recode\n\nThe following object is masked from \u2018package:matrixStats\u2019:\n\n    count\n\nThe following object is masked from \u2018package:randomForest\u2019:\n\n    combine\n\nThe following object is masked from \u2018package:MASS\u2019:\n\n    select\n\nThe following objects are masked from \u2018package:stats\u2019:\n\n    filter, lag\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    intersect, setdiff, setequal, union\n\nError in unserialize(socklist[[n]]) : error reading from connection\nCalls: %dopar% ... recvOneData -> recvOneData.SOCKcluster -> unserialize\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(socklist[[n]]) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code4.R",
+   "rc": 1,
+   "tail": "ackage:car\u2019:\n\n    recode\n\nThe following object is masked from \u2018package:matrixStats\u2019:\n\n    count\n\nThe following object is masked from \u2018package:randomForest\u2019:\n\n    combine\n\nThe following object is masked from \u2018package:MASS\u2019:\n\n    select\n\nThe following objects are masked from \u2018package:stats\u2019:\n\n    filter, lag\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    intersect, setdiff, setequal, union\n\nLoading required package: mvtnorm\nLoading required package: survival\n\nAttaching package: \u2018survival\u2019\n\nThe following object is masked from \u2018package:caret\u2019:\n\n    cluster\n\nThe following object is masked from \u2018package:quantreg\u2019:\n\n    untangle.specials\n\nLoading required package: TH.data\n\nAttaching package: \u2018TH.data\u2019\n\nThe following object is masked from \u2018package:MASS\u2019:\n\n    geyser\n\n\nAttaching package: \u2018dplyr\u2019\n\nThe following objects are masked from \u2018package:data.table\u2019:\n\n    between, first, last\n\nThe following object is masked from \u2018package:car\u2019:\n\n    recode\n\nThe following object is masked from \u2018package:matrixStats\u2019:\n\n    count\n\nThe following object is masked from \u2018package:randomForest\u2019:\n\n    combine\n\nThe following object is masked from \u2018package:MASS\u2019:\n\n    select\n\nThe following objects are masked from \u2018package:stats\u2019:\n\n    filter, lag\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    intersect, setdiff, setequal, union\n\nError in unserialize(socklist[[n]]) : error reading from connection\nCalls: %dopar% ... recvOneData -> recvOneData.SOCKcluster -> unserialize\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(socklist[[n]]) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code5.R",
+   "rc": 1,
+   "tail": "ackage:car\u2019:\n\n    recode\n\nThe following object is masked from \u2018package:matrixStats\u2019:\n\n    count\n\nThe following object is masked from \u2018package:randomForest\u2019:\n\n    combine\n\nThe following object is masked from \u2018package:MASS\u2019:\n\n    select\n\nLoading required package: mvtnorm\nThe following objects are masked from \u2018package:stats\u2019:\n\n    filter, lag\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    intersect, setdiff, setequal, union\n\nLoading required package: survival\n\nAttaching package: \u2018survival\u2019\n\nThe following object is masked from \u2018package:caret\u2019:\n\n    cluster\n\nThe following object is masked from \u2018package:quantreg\u2019:\n\n    untangle.specials\n\nLoading required package: TH.data\n\nAttaching package: \u2018TH.data\u2019\n\nThe following object is masked from \u2018package:MASS\u2019:\n\n    geyser\n\n\nAttaching package: \u2018dplyr\u2019\n\nThe following objects are masked from \u2018package:data.table\u2019:\n\n    between, first, last\n\nThe following object is masked from \u2018package:car\u2019:\n\n    recode\n\nThe following object is masked from \u2018package:matrixStats\u2019:\n\n    count\n\nThe following object is masked from \u2018package:randomForest\u2019:\n\n    combine\n\nThe following object is masked from \u2018package:MASS\u2019:\n\n    select\n\nThe following objects are masked from \u2018package:stats\u2019:\n\n    filter, lag\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    intersect, setdiff, setequal, union\n\nError in unserialize(socklist[[n]]) : error reading from connection\nCalls: %dopar% ... recvOneData -> recvOneData.SOCKcluster -> unserialize\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(socklist[[n]]) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code6.R",
+   "rc": 1,
+   "tail": "ackage:car\u2019:\n\n    recode\n\nThe following object is masked from \u2018package:matrixStats\u2019:\n\n    count\n\nThe following object is masked from \u2018package:randomForest\u2019:\n\n    combine\n\nThe following object is masked from \u2018package:MASS\u2019:\n\n    select\n\nThe following objects are masked from \u2018package:stats\u2019:\n\n    filter, lag\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    intersect, setdiff, setequal, union\n\nLoading required package: mvtnorm\nLoading required package: survival\n\nAttaching package: \u2018survival\u2019\n\nThe following object is masked from \u2018package:caret\u2019:\n\n    cluster\n\nThe following object is masked from \u2018package:quantreg\u2019:\n\n    untangle.specials\n\nLoading required package: TH.data\n\nAttaching package: \u2018TH.data\u2019\n\nThe following object is masked from \u2018package:MASS\u2019:\n\n    geyser\n\n\nAttaching package: \u2018dplyr\u2019\n\nThe following objects are masked from \u2018package:data.table\u2019:\n\n    between, first, last\n\nThe following object is masked from \u2018package:car\u2019:\n\n    recode\n\nThe following object is masked from \u2018package:matrixStats\u2019:\n\n    count\n\nThe following object is masked from \u2018package:randomForest\u2019:\n\n    combine\n\nThe following object is masked from \u2018package:MASS\u2019:\n\n    select\n\nThe following objects are masked from \u2018package:stats\u2019:\n\n    filter, lag\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    intersect, setdiff, setequal, union\n\nError in unserialize(socklist[[n]]) : error reading from connection\nCalls: %dopar% ... recvOneData -> recvOneData.SOCKcluster -> unserialize\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(socklist[[n]]) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code7.R",
+   "rc": 1,
+   "tail": "ading required package: TH.data\n\nAttaching package: \u2018TH.data\u2019\n\nThe following object is masked from \u2018package:MASS\u2019:\n\n    geyser\n\n\nAttaching package: \u2018TH.data\u2019\n\nThe following object is masked from \u2018package:MASS\u2019:\n\n    geyser\n\n\nAttaching package: \u2018dplyr\u2019\n\n\nAttaching package: \u2018dplyr\u2019\n\nThe following objects are masked from \u2018package:data.table\u2019:\n\n    between, first, last\n\nThe following object is masked from \u2018package:car\u2019:\n\n    recode\n\nThe following objects are masked from \u2018package:data.table\u2019:\n\n    between, first, last\n\nThe following object is masked from \u2018package:matrixStats\u2019:\n\n    count\n\nThe following object is masked from \u2018package:car\u2019:\n\n    recode\n\nThe following object is masked from \u2018package:randomForest\u2019:\n\n    combine\n\nThe following object is masked from \u2018package:matrixStats\u2019:\n\n    count\n\nThe following object is masked from \u2018package:MASS\u2019:\n\n    select\n\nThe following object is masked from \u2018package:randomForest\u2019:\n\n    combine\n\nThe following objects are masked from \u2018package:stats\u2019:\n\n    filter, lag\n\nThe following object is masked from \u2018package:MASS\u2019:\n\n    select\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    intersect, setdiff, setequal, union\n\nThe following objects are masked from \u2018package:stats\u2019:\n\n    filter, lag\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    intersect, setdiff, setequal, union\n\nError in unserialize(socklist[[n]]) : error reading from connection\nCalls: %dopar% ... recvOneData -> recvOneData.SOCKcluster -> unserialize\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in unserialize(socklist[[n]]) : error reading from connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript Figure1-het.R",
+   "rc": 0,
+   "tail": "rror: 0.479 on 498 degrees of freedom\nMultiple R-squared:  0.3468,\tAdjusted R-squared:  0.3455 \nF-statistic: 264.4 on 1 and 498 DF,  p-value: < 2.2e-16\n\n[1] 4\nnull device \n          1 \nLoading required package: foreign\nLoading required package: quantreg\nLoading required package: SparseM\n\nAttaching package: \u2018SparseM\u2019\n\nThe following object is masked from \u2018package:base\u2019:\n\n    backsolve\n\nLoading required package: mnormt\nLoading required package: gbm\nLoaded gbm 2.1.9\nThis version of gbm is no longer under development. Consider transitioning to gbm3, https://github.com/gbm-developers/gbm3\nLoading required package: glmnet\nLoading required package: Matrix\nLoaded glmnet 4.1-8\nLoading required package: MASS\nLoading required package: rpart\nLoading required package: doParallel\nLoading required package: foreach\nLoading required package: iterators\nLoading required package: parallel\nLoading required package: sandwich\nLoading required package: hdm\nLoading required package: randomForest\nrandomForest 4.7-1.1\nType rfNews() to see new features/changes/bug fixes.\nLoading required package: nnet\nLoading required package: matrixStats\nLoading required package: quadprog\nLoading required package: ivmodel\nLoading required package: xtable\nLoading required package: ranger\n\nAttaching package: \u2018ranger\u2019\n\nThe following object is masked from \u2018package:randomForest\u2019:\n\n    importance\n\nWarning message:\nIn lm.fit(x, y, offset = offset, singular.ok = singular.ok, ...) :\n extra argument \u2018weighs\u2019 will be disregarded \n"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript Figure1-hom.R",
+   "rc": 0,
+   "tail": "ckage: foreign\nLoading required package: quantreg\nLoading required package: SparseM\n\nAttaching package: \u2018SparseM\u2019\n\nThe following object is masked from \u2018package:base\u2019:\n\n    backsolve\n\nLoading required package: mnormt\nLoading required package: gbm\nLoaded gbm 2.1.9\nThis version of gbm is no longer under development. Consider transitioning to gbm3, https://github.com/gbm-developers/gbm3\nLoading required package: glmnet\nLoading required package: Matrix\nLoaded glmnet 4.1-8\nLoading required package: MASS\nLoading required package: rpart\nLoading required package: doParallel\nLoading required package: foreach\nLoading required package: iterators\nLoading required package: parallel\nLoading required package: sandwich\nLoading required package: hdm\nLoading required package: randomForest\nrandomForest 4.7-1.1\nType rfNews() to see new features/changes/bug fixes.\nLoading required package: nnet\nLoading required package: matrixStats\nLoading required package: quadprog\nLoading required package: ivmodel\nLoading required package: xtable\nLoading required package: ranger\n\nAttaching package: \u2018ranger\u2019\n\nThe following object is masked from \u2018package:randomForest\u2019:\n\n    importance\n\nLoading required package: caret\nLoading required package: ggplot2\n\nAttaching package: \u2018ggplot2\u2019\n\nThe following object is masked from \u2018package:randomForest\u2019:\n\n    margin\n\nLoading required package: lattice\nWarning message:\nIn lm.fit(x, y, offset = offset, singular.ok = singular.ok, ...) :\n extra argument \u2018weighs\u2019 will be disregarded \n"
+  }
+ ],
+ "files": [
+  {
+   "n_orig": 0,
+   "n_rerun": 96,
+   "n_compared": 0,
+   "n_mismatch": 96,
+   "count_equal": false,
+   "first_mismatches": [
+    [
+     0,
+     null,
+     4.4
+    ],
+    [
+     1,
+     null,
+     3.0
+    ],
+    [
+     2,
+     null,
+     1.8
+    ],
+    [
+     3,
+     null,
+     -4.0
+    ],
+    [
+     4,
+     null,
+     23.0
+    ],
+    [
+     5,
+     null,
+     15.0
+    ],
+    [
+     6,
+     null,
+     12.0
+    ],
+    [
+     7,
+     null,
+     57.0
+    ],
+    [
+     8,
+     null,
+     2026.0
+    ],
+    [
+     9,
+     null,
+     1.0
+    ]
+   ],
+   "all_mismatches": [
+    [
+     0,
+     null,
+     4.4
+    ],
+    [
+     1,
+     null,
+     3.0
+    ],
+    [
+     2,
+     null,
+     1.8
+    ],
+    [
+     3,
+     null,
+     -4.0
+    ],
+    [
+     4,
+     null,
+     23.0
+    ],
+    [
+     5,
+     null,
+     15.0
+    ],
+    [
+     6,
+     null,
+     12.0
+    ],
+    [
+     7,
+     null,
+     57.0
+    ],
+    [
+     8,
+     null,
+     2026.0
+    ],
+    [
+     9,
+     null,
+     1.0
+    ],
+    [
+     10,
+     null,
+     2.0
+    ],
+    [
+     11,
+     null,
+     3.0
+    ],
+    [
+     12,
+     null,
+     4.0
+    ],
+    [
+     13,
+     null,
+     8.239
+    ],
+    [
+     14,
+     null,
+     10.071
+    ],
+    [
+     15,
+     null,
+     7.303
+    ],
+    [
+     16,
+     null,
+     5.0
+    ],
+    [
+     17,
+     null,
+     3.474
+    ],
+    [
+     18,
+     null,
+     3.163
+    ],
+    [
+     19,
+     null,
+     3.633
+    ],
+    [
+     20,
+     null,
+     0.19
+    ],
+    [
+     21,
+     null,
+     0.196
+    ],
+    [
+     22,
+     null,
+     0.187
+    ],
+    [
+     23,
+     null,
+     0.229
+    ],
+    [
+     24,
+     null,
+     0.216
+    ],
+    [
+     25,
+     null,
+     0.236
+    ],
+    [
+     26,
+     null,
+     0.912
+    ],
+    [
+     27,
+     null,
+     0.854
+    ],
+    [
+     28,
+     null,
+     0.942
+    ],
+    [
+     29,
+     null,
+     0.06
+    ],
+    [
+     30,
+     null,
+     0.11
+    ],
+    [
+     31,
+     null,
+     0.034
+    ],
+    [
+     32,
+     null,
+     0.001
+    ],
+    [
+     33,
+     null,
+     0.002
+    ],
+    [
+     34,
+     null,
+     0.0
+    ],
+    [
+     35,
+     null,
+     0.797
+    ],
+    [
+     36,
+     null,
+     0.788
+    ],
+    [
+     37,
+     null,
+     0.801
+    ],
+    [
+     38,
+     null,
+     0.052
+    ],
+    [
+     39,
+     null,
+     0.051
+    ],
+    [
+     40,
+     null,
+     0.053
+    ],
+    [
+     41,
+     null,
+     0.516
+    ],
+    [
+     42,
+     null,
+     0.499
+    ],
+    [
+     43,
+     null,
+     0.525
+    ],
+    [
+     44,
+     null,
+     0.003
+    ],
+    [
+     45,
+     null,
+     0.003
+    ],
+    [
+     46,
+     null,
+     0.003
+    ],
+    [
+     47,
+     null,
+     0.002
+    ],
+    [
+     48,
+     null,
+     0.006
+    ],
+    [
+     49,
+     null,
+     0.0
+    ],
+    [
+     50,
+     null,
+     0.039
+    ],
+    [
+     51,
+     null,
+     0.036
+    ],
+    [
+     52,
+     null,
+     0.041
+    ],
+    [
+     53,
+     null,
+     0.152
+    ],
+    [
+     54,
+     null,
+     0.152
+    ],
+    [
+     55,
+     null,
+     0.151
+    ],
+    [
+     56,
+     null,
+     0.081
+    ],
+    [
+     57,
+     null,
+     0.08
+    ],
+    [
+     58,
+     null,
+     0.082
+    ],
+    [
+     59,
+     null,
+     0.157
+    ],
+    [
+     60,
+     null,
+     0.162
+    ],
+    [
+     61,
+     null,
+     0.154
+    ],
+    [
+     62,
+     null,
+     0.246
+    ],
+    [
+     63,
+     null,
+     0.223
+    ],
+    [
+     64,
+     null,
+     0.257
+    ],
+    [
+     65,
+     null,
+     0.085
+    ],
+    [
+     66,
+     null,
+     0.078
+    ],
+    [
+     67,
+     null,
+     0.088
+    ],
+    [
+     68,
+     null,
+     2.265
+    ],
+    [
+     69,
+     null,
+     2.194
+    ],
+    [
+     70,
+     null,
+     2.301
+    ],
+    [
+     71,
+     null,
+     4.464
+    ],
+    [
+     72,
+     null,
+     4.373
+    ],
+    [
+     73,
+     null,
+     4.51
+    ],
+    [
+     74,
+     null,
+     0.999
+    ],
+    [
+     75,
+     null,
+     1.0
+    ],
+    [
+     76,
+     null,
+     0.999
+    ],
+    [
+     77,
+     null,
+     2.982
+    ],
+    [
+     78,
+     null,
+     2.984
+    ],
+    [
+     79,
+     null,
+     2.981
+    ],
+    [
+     80,
+     null,
+     0.91
+    ],
+    [
+     81,
+     null,
+     0.869
+    ],
+    [
+     82,
+     null,
+     0.931
+    ],
+    [
+     83,
+     null,
+     5.0
+    ],
+    [
+     84,
+     null,
+     0.191
+    ],
+    [
+     85,
+     null,
+     0.17
+    ],
+    [
+     86,
+     null,
+     0.201
+    ],
+    [
+     87,
+     null,
+     0.381
+    ],
+    [
+     88,
+     null,
+     0.362
+    ],
+    [
+     89,
+     null,
+     0.391
+    ],
+    [
+     90,
+     null,
+     103.0
+    ],
+    [
+     91,
+     null,
+     25.0
+    ],
+    [
+     92,
+     null,
+     78.0
+    ],
+    [
+     93,
+     null,
+     843.0
+    ],
+    [
+     94,
+     null,
+     204.0
+    ],
+    [
+     95,
+     null,
+     639.0
+    ]
+   ],
+   "file": "Tables/Table1.txt (new)",
+   "decimals_in_output": 74,
+   "decimals_found_in_paper": 73,
+   "paper_match": {
+    "found": 47,
+    "of": 47,
+    "chance_rate": 0.2457,
+    "p_value": 2.25e-29
+   }
+  }
+ ],
+ "entry_rule": "readme",
+ "entry_cwd": "/work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code",
+ "stata_only": false,
+ "pkg_install": {
+  "r_pkgs": [
+   "Hmisc",
+   "MASS",
+   "c060",
+   "car",
+   "caret",
+   "clubSandwich",
+   "cowplot",
+   "data.table",
+   "doParallel",
+   "dplyr",
+   "dummies",
+   "foreach",
+   "foreign",
+   "gbm",
+   "glmnet",
+   "grf",
+   "hdm",
+   "ivmodel",
+   "lettercase",
+   "lfe",
+   "matrixStats",
+   "mnormt",
+   "multcomp",
+   "nnet",
+   "quadprog",
+   "quantreg",
+   "randomForest",
+   "ranger",
+   "readstata13",
+   "rpart",
+   "sandwich",
+   "stargazer",
+   "stringr",
+   "xtable"
+  ],
+  "py_pkgs": [],
+  "failed": [
+   {
+    "package": "dummies",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018dummies\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "lettercase",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018lettercase\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   }
+  ]
+ },
+ "compat_shims": [
+  "setwd/chdir to a missing path is ignored"
+ ],
+ "hashseed": [
+  "0"
+ ],
+ "run_errors": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code1.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(socklist[[n]]) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code1.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code2.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(socklist[[n]]) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code2.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code3.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(socklist[[n]]) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code3.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code4.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(socklist[[n]]) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code4.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code5.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(socklist[[n]]) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code5.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code6.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(socklist[[n]]) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code6.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code7.R",
+   "pattern": "Error in",
+   "snippet": "Error in unserialize(socklist[[n]]) : error reading from connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_10871241/replication_package/Code && /work/repro/renv/bin/Rscript code7.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  }
+ ],
+ "not_regenerated": [
+  "Code/Desc Stat/Baseline_Village_updated_new_measures.csv",
+  "Code/Desc Stat/Tablet_Village.csv",
+  "Tables/Appendix-Table1.txt",
+  "Tables/Appendix-Table10.txt",
+  "Tables/Appendix-Table11.txt",
+  "Tables/Appendix-Table2.txt",
+  "Tables/Appendix-Table3.txt",
+  "Tables/Appendix-Table4.txt",
+  "Tables/Appendix-Table5.txt",
+  "Tables/Appendix-Table6.txt",
+  "Tables/Appendix-Table7.txt",
+  "Tables/Appendix-Table8.txt",
+  "Tables/Appendix-Table9.txt",
+  "Tables/Table2.txt",
+  "Tables/Table3.txt",
+  "Tables/Table4-1.txt",
+  "Tables/Table4-2.txt",
+  "Tables/Table5.txt",
+  "Tables/Table6.txt"
+ ],
+ "numbers_not_regenerated": 187127,
+ "numbers_unstable": 0,
+ "unstable_indices": [],
+ "deterministic": true,
+ "numbers_compared": 0,
+ "mismatches": 0,
+ "verdict": "not-runnable",
+ "why": "runs failed and produced nothing comparable",
+ "wall_seconds": 2277,
+ "hygiene": {
+  "issues": [
+   {
+    "kind": "no_master_script",
+    "where": null,
+    "detail": "no recognised master or entry script"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "Code/figure3-OLS.R",
+    "detail": "/Users/vchern/Dropbox/Research/DML/DML_sorted_effects/Code/Figure4\")"
+   },
+   {
+    "kind": "no_lock_file",
+    "where": null,
+    "detail": "dependencies not declared (no renv.lock, requirements.txt, environment.yml, or Project.toml)"
+   },
+   {
+    "kind": "no_readme_versions",
+    "where": null,
+    "detail": "no README that names runtime or software versions"
+   }
+  ]
+ },
+ "env_repair": {
+  "rounds": 0,
+  "missing": {
+   "r": [],
+   "python": []
+  }
+ },
+ "infra_v4i": {
+  "mem_gb": "12",
+  "timeout": 7200,
+  "nproc_extra": 4000
+ },
+ "paper_target": {
+  "paper_source": "manifest",
+  "targets": 490,
+  "found": 62,
+  "coverage": 0.1265,
+  "chance_rate": 0.0528,
+  "p_value": 2.84e-10
+ },
+ "infra_v4i2": {},
+ "infra_v4i3": {
+  "x5_cwd": {},
+  "x4_args": {},
+  "x1_substitutions": [],
+  "x1_tool_versions": {},
+  "x2": {
+   "trigger": "failed scripts: 8",
+   "pinned": "",
+   "r": {
+    "date": "2024-03-26",
+    "lib": "/work/repro/infra_v4i/x2/r/2024-03-26",
+    "repo": "https://packagemanager.posit.co/cran/2024-03-26",
+    "tail": "mmies\u2019, \u2018lettercase\u2019 are not available for this version of R\n\nVersions of these packages for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n2: In install.packages(c(\"Hmisc\", \"MASS\", \"c060\", \"car\", \"caret\", \"clubSandwich\",  :\n  installation of 4 packages failed:  \u2018nloptr\u2019, \u2018lme4\u2019, \u2018pbkrtest\u2019, \u2018car\u2019\n",
+    "installed": [
+     "DiceKriging",
+     "Hmisc",
+     "KernSmooth",
+     "MASS",
+     "Matrix",
+     "MatrixModels",
+     "ModelMetrics",
+     "RcppArmadillo",
+     "RcppEigen",
+     "SQUAREM",
+     "SparseM",
+     "TH.data",
+     "abind",
+     "boot",
+     "brio",
+     "c060",
+     "carData",
+     "caret",
+     "class",
+     "clock",
+     "clubSandwich",
+     "cluster",
+     "codetools",
+     "corpcor",
+     "cowplot",
+     "data.table",
+     "desc",
+     "diagram",
+     "diffobj",
+     "doParallel",
+     "dplyr",
+     "e1071",
+     "foreach",
+     "foreign",
+     "future",
+     "future.apply",
+     "gbm",
+     "glmnet",
+     "globals",
+     "gower",
+     "grf",
+     "gridExtra",
+     "hardhat",
+     "hdm",
+     "htmlTable",
+     "htmlwidgets",
+     "ipred",
+     "iterators",
+     "ivmodel",
+     "lava",
+     "lfe",
+     "listenv",
+     "maptree",
+     "matrixStats",
+     "mgcv",
+     "minqa",
+     "mlegp",
+     "mnormt",
+     "multcomp",
+     "mvtnorm",
+     "nnet",
+     "pROC",
+     "parallelly",
+     "penalized",
+     "penalizedSVM",
+     "peperr",
+     "pkgbuild",
+     "pkgload",
+     "plyr",
+     "praise",
+     "prodlim",
+     "progressr",
+     "proxy",
+     "quadprog",
+     "quantreg",
+     "randomForest",
+     "ranger",
+     "readstata13",
+     "recipes",
+     "reshape2",
+     "rpart",
+     "rprojroot",
+     "sandwich",
+     "shape",
+     "snow",
+     "snowfall",
+     "stargazer",
+     "statmod",
+     "stringr",
+     "survival",
+     "testthat",
+     "tgp",
+     "timeDate",
+     "viridis",
+     "waldo",
+     "xtable"
+    ],
+    "missing": [
+     "lettercase",
+     "car",
+     "dummies"
+    ]
+   },
+   "date": "2024-03-26",
+   "applied": true,
+   "default_verdict": "not-runnable"
+  }
+ }
+}

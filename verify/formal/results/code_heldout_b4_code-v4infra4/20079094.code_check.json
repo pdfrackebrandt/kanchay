@@ -1,0 +1,270 @@
+{
+ "sandbox": "bwrap: no network, no /work or /home, rlimits",
+ "languages": {
+  "R": 6
+ },
+ "entry": "R",
+ "readme_mentions_restricted_data": false,
+ "runs": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i4_b4/work_20079094/3-replication-package && /work/repro/renv/bin/Rscript replication_code/01_code_merge.R",
+   "rc": 1,
+   "tail": "\nAttaching package: \u2018zoo\u2019\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    as.Date, as.Date.numeric\n\n\nAttaching package: \u2018dplyr\u2019\n\nThe following objects are masked from \u2018package:stats\u2019:\n\n    filter, lag\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    intersect, setdiff, setequal, union\n\n\nAttaching package: \u2018reshape2\u2019\n\nThe following object is masked from \u2018package:tidyr\u2019:\n\n    smiths\n\nLoading required package: spatstat.data\nLoading required package: spatstat.univar\nspatstat.univar 3.2-0\nLoading required package: spatstat.geom\nspatstat.geom 3.8-3\nLoading required package: spatstat.random\nspatstat.random 3.5-2\nLoading required package: spatstat.explore\nLoading required package: nlme\n\nAttaching package: \u2018nlme\u2019\n\nThe following object is masked from \u2018package:dplyr\u2019:\n\n    collapse\n\nspatstat.explore 3.8-3\nLoading required package: spatstat.model\nLoading required package: rpart\nspatstat.model 3.7-2\nLoading required package: spatstat.linnet\nspatstat.linnet 3.5-4\n\nspatstat 3.6-3 \nFor an introduction to spatstat, type \u2018beginner\u2019 \n\nError in o(description, open, ...) : cannot open the connection\nCalls: rbind ... load_session -> read.csv -> read.table -> file -> f0 -> o\nIn addition: Warning message:\nIn o(description, open, ...) :\n  cannot open file 'C:/Users/Administrator/Dropbox/TransGender/00_Replication Package/replication_data/raw_data_anonymous/2nd session MEN 02.06.2021/2nd session men 02.06.2021 prolific data.csv': No such file or directory\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in o(description, open, ...) : cannot open the connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i4_b4/work_20079094/3-replication-package && /work/repro/renv/bin/Rscript replication_code/03_code_survey.R",
+   "rc": 1,
+   "tail": "--- Survey 1 gender differences (var.equal t-test) ---\n  fair1     Male: 81.2  Female: 74.4  diff: -6.8  p = 8.4e-05\n  merit1    Male: 75.7  Female: 68.8  diff: -6.9  p = 0.000361\n  random1   Male: 26.8  Female: 33.1  diff: +6.3  p = 0.00241\n  fair2     Male: 43.0  Female: 40.6  diff: -2.5  p = 0.208\n  merit2    Male: 53.0  Female: 44.6  diff: -8.4  p = 1.46e-05\n  random2   Male: 47.0  Female: 51.8  diff: +4.8  p = 0.0144\n\n--- DiD: gender gap (Female-Male) Unfair minus Meritocratic ---\n  fair      DiD (F-M gap change): +4.3  p = 0.0669\n  merit     DiD (F-M gap change): -1.4  p = 0.516\n  random    DiD (F-M gap change): -1.5  p = 0.537\n\n============================================================\n FIGURE A1\n============================================================\n\nspatstat.univar 3.2-0\nspatstat.geom 3.8-3\nspatstat.random 3.5-2\n\nAttaching package: \u2018nlme\u2019\n\nThe following object is masked from \u2018package:dplyr\u2019:\n\n    collapse\n\nspatstat.explore 3.8-3\nspatstat.model 3.7-2\nspatstat.linnet 3.5-4\n\nspatstat 3.6-3 \nFor an introduction to spatstat, type \u2018beginner\u2019 \n\nError in `o()`:\n! Cannot find directory\n  'C:/Users/Administrator/Dropbox/TransGender/00_Replication\n  Package/replication_data/figures_survey'.\n\u2139 Please supply an existing directory or use `create.dir = TRUE`.\nBacktrace:\n    \u2586\n 1. \u2514\u2500ggplot2::ggsave(...)\n 2.   \u2514\u2500ggplot2 (local) o(...)\n 3.     \u2514\u2500ggplot2:::validate_path(path, filename, create.dir)\n 4.       \u2514\u2500cli::cli_abort(...)\n 5.         \u2514\u2500rlang::abort(...)\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in `o()`:"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  }
+ ],
+ "files": [],
+ "entry_rule": "readme",
+ "entry_cwd": "/work/repro/formal_eval_work_v4i4_b4/work_20079094/3-replication-package",
+ "stata_only": false,
+ "pkg_install": {
+  "r_pkgs": [
+   "car",
+   "dplyr",
+   "ggplot2",
+   "grf",
+   "hdm",
+   "lmtest",
+   "moments",
+   "plyr",
+   "readxl",
+   "remotes",
+   "reshape2",
+   "sandwich",
+   "spatstat",
+   "spatstat.data",
+   "spatstat.utils",
+   "stargazer",
+   "tibble",
+   "tidyr",
+   "vtable",
+   "xtable",
+   "zoo"
+  ],
+  "py_pkgs": [],
+  "failed": []
+ },
+ "compat_shims": [
+  "setwd/chdir to a missing path is ignored"
+ ],
+ "hashseed": [
+  "0"
+ ],
+ "run_errors": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i4_b4/work_20079094/3-replication-package && /work/repro/renv/bin/Rscript replication_code/01_code_merge.R",
+   "pattern": "Error in",
+   "snippet": "Error in o(description, open, ...) : cannot open the connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i4_b4/work_20079094/3-replication-package && /work/repro/renv/bin/Rscript replication_code/01_code_merge.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i4_b4/work_20079094/3-replication-package && /work/repro/renv/bin/Rscript replication_code/03_code_survey.R",
+   "pattern": "Error in",
+   "snippet": "Error in `o()`:"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i4_b4/work_20079094/3-replication-package && /work/repro/renv/bin/Rscript replication_code/03_code_survey.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  }
+ ],
+ "not_regenerated": [
+  "replication_data/raw_data_anonymous/1st session MEN 21.05.2021/1st session men (21.05.2021) extra data.csv",
+  "replication_data/raw_data_anonymous/1st session WOMEN 20.05.2021/1st session WOMEN 20.05.2021 (prolific additional data).csv",
+  "replication_data/raw_data_anonymous/2nd session MEN 02.06.2021/2nd session MEN 02.06.2021 prolific data.csv",
+  "replication_data/raw_data_anonymous/2nd session WOMEN 25.05.2021/2nd session WOMEN 25.05.2021 prolific data comma.txt",
+  "replication_data/raw_data_anonymous/2nd session WOMEN 25.05.2021/2nd session WOMEN 25.05.2021 prolific data space.csv",
+  "replication_data/raw_data_anonymous/2nd session WOMEN 25.05.2021/2nd session WOMEN 25.05.2021 prolific data.csv",
+  "replication_data/raw_data_anonymous/3rd session MEN 06.06.2021/3rd session MEN 06.06.2021 prolific data comma.txt",
+  "replication_data/raw_data_anonymous/3rd session MEN 06.06.2021/3rd session MEN 06.06.2021 prolific data space.csv",
+  "replication_data/raw_data_anonymous/3rd session MEN 06.06.2021/3rd session MEN 06.06.2021 prolific data.csv",
+  "replication_data/raw_data_anonymous/3rd session Women 03.06.2021/3rd session Women 03.06.2021 additional data.csv",
+  "replication_data/raw_data_anonymous/4th session MEN 10.06.2021/4th session men prolific data 10.06.2021 comma.txt",
+  "replication_data/raw_data_anonymous/4th session MEN 10.06.2021/4th session men prolific data 10.06.2021 space.csv",
+  "replication_data/raw_data_anonymous/4th session MEN 10.06.2021/4th session men prolific data 10.06.2021.csv",
+  "replication_data/raw_data_anonymous/4th session Women 07.06.2021/4th session WOMEN 07.06.2021 prolific data comma.txt",
+  "replication_data/raw_data_anonymous/4th session Women 07.06.2021/4th session WOMEN 07.06.2021 prolific data space.csv",
+  "replication_data/raw_data_anonymous/4th session Women 07.06.2021/4th session WOMEN 07.06.2021 prolific data.csv",
+  "replication_data/raw_data_anonymous/5th session MEN 24.06.2021/5th session men 24.06.2021 prolific data comma.txt",
+  "replication_data/raw_data_anonymous/5th session MEN 24.06.2021/5th session men 24.06.2021 prolific data space.csv",
+  "replication_data/raw_data_anonymous/5th session MEN 24.06.2021/5th session men 24.06.2021 prolific data.csv",
+  "replication_data/raw_data_anonymous/5th session WOMEN 16.06.2021/5th session Women 16.06.2021 prolific data comma.txt",
+  "replication_data/raw_data_anonymous/5th session WOMEN 16.06.2021/5th session Women 16.06.2021 prolific data space.csv",
+  "replication_data/raw_data_anonymous/5th session WOMEN 16.06.2021/5th session Women 16.06.2021 prolific data.csv",
+  "replication_data/raw_data_anonymous/6th session Men + Women 30.06.2021/6th session women + women 30.06.2021 prolific data comma.txt",
+  "replication_data/raw_data_anonymous/6th session Men + Women 30.06.2021/6th session women + women 30.06.2021 prolific data space.csv",
+  "replication_data/raw_data_anonymous/6th session Men + Women 30.06.2021/6th session women + women 30.06.2021 prolific data.csv",
+  "replication_data/survey_data_anonymous/demographics_survey1_anonymous.csv",
+  "replication_data/tables/Table1.tex",
+  "replication_data/tables/Table2.tex",
+  "replication_data/tables/TableA2.tex",
+  "replication_data/tables/TableA3.tex",
+  "replication_data/tables/TableA4.tex",
+  "replication_data/tables/TableA5.tex",
+  "replication_data/tables/TableA6.tex",
+  "replication_data/tables/TableA7.tex",
+  "replication_data/tables/TableA8.tex",
+  "replication_data/tables/TableA9.tex",
+  "replication_data/tables_ML/TableA10.tex",
+  "replication_data/tables_ML/TableA11.tex"
+ ],
+ "numbers_not_regenerated": 83620,
+ "numbers_unstable": 0,
+ "unstable_indices": [],
+ "deterministic": true,
+ "numbers_compared": 0,
+ "mismatches": 0,
+ "verdict": "not-runnable",
+ "why": "runs failed and produced nothing comparable",
+ "wall_seconds": 57,
+ "hygiene": {
+  "issues": [
+   {
+    "kind": "no_master_script",
+    "where": null,
+    "detail": "no recognised master or entry script"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "replication_code/00_install_packages_windows.R",
+    "detail": "s://cran.r-project.org/bin/windows/Rtools/"
+   },
+   {
+    "kind": "backslash_path",
+    "where": "replication_code/00_install_packages_windows.R",
+    "detail": "PATH.\\n\\n\", rtools_needed$label))"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "replication_code/01_code_merge.R",
+    "detail": "s://cloud.r-project.org\","
+   },
+   {
+    "kind": "absolute_path",
+    "where": "replication_code/02_code_main_analysis.R",
+    "detail": "s://cloud.r-project.org\")"
+   },
+   {
+    "kind": "backslash_path",
+    "where": "replication_code/02_code_main_analysis.R",
+    "detail": "variables\\n\\n\")"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "replication_code/03_code_survey.R",
+    "detail": "C:/Users/Administrator/Dropbox/TransGender/00_Replication Package/replication_data\""
+   },
+   {
+    "kind": "backslash_path",
+    "where": "replication_code/03_code_survey.R",
+    "detail": "saved.\\n\\n\")"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "replication_code/00_install_packages_unix.R",
+    "detail": "s://mac.r-project.org/tools/"
+   },
+   {
+    "kind": "backslash_path",
+    "where": "replication_code/00_install_packages_unix.R",
+    "detail": "detected.\\n\\n\")"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "replication_code/04_code_machine_learning_part.R",
+    "detail": "s://cloud.r-project.org\")"
+   },
+   {
+    "kind": "backslash_path",
+    "where": "replication_code/04_code_machine_learning_part.R",
+    "detail": "variables\\n\\n\")"
+   },
+   {
+    "kind": "no_lock_file",
+    "where": null,
+    "detail": "dependencies not declared (no renv.lock, requirements.txt, environment.yml, or Project.toml)"
+   },
+   {
+    "kind": "no_readme_versions",
+    "where": "replication_data/raw_data_anonymous/README.txt",
+    "detail": "README does not name a runtime or software version"
+   }
+  ]
+ },
+ "env_repair": {
+  "rounds": 0,
+  "missing": {
+   "r": [],
+   "python": []
+  }
+ },
+ "infra_v4i": {
+  "mem_gb": "12",
+  "timeout": 7200,
+  "nproc_extra": 4000
+ },
+ "paper_target": {
+  "paper_source": null,
+  "targets": 318,
+  "found": 175,
+  "coverage": 0.5503,
+  "chance_rate": 0.5965,
+  "p_value": 0.958
+ },
+ "infra_v4i2": {
+  "remote_installs": {
+   "github": {},
+   "version": {
+    "vtable": {
+     "ref": "1.4.8",
+     "installed": true,
+     "resolved": "1.4.8",
+     "tail": ""
+    }
+   }
+  }
+ },
+ "infra_v4i3": {
+  "x5_cwd": {},
+  "x4_args": {},
+  "x1_substitutions": [],
+  "x1_tool_versions": {},
+  "x2": {
+   "trigger": "failed scripts: 2",
+   "pinned": "install_version",
+   "applied": false
+  }
+ },
+ "infra_v4i4": {
+  "y1_y4_events": [],
+  "y3_rdata_files_compared": []
+ }
+}

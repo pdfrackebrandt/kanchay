@@ -1,0 +1,29 @@
+{
+ "version": "code-v4infra3",
+ "id": 12789158,
+ "title": "Replication files for \"Comment on 'Generic machine learning inference on heterogeneous treatment effects in randomized experiments",
+ "paper_text": false,
+ "outcome": "could-not-run",
+ "reason": "runs failed and produced nothing comparable",
+ "evidence": {
+  "code_check_verdict": "not-runnable",
+  "numbers_compared_to_shipped": 0,
+  "mismatches": 0,
+  "runs": 1,
+  "failed_runs": 1,
+  "paper_decimals_found": 0,
+  "paper_decimals_of": 0,
+  "paper_match_min_p": null,
+  "could_not_run_cause": "crash",
+  "paper_target": {
+   "paper_source": null,
+   "targets": 0,
+   "found": null,
+   "coverage": null,
+   "chance_rate": null,
+   "p_value": null
+  },
+  "paper_target_pass": false
+ },
+ "seconds": 1291
+}

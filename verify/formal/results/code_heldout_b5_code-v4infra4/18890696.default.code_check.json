@@ -1,0 +1,674 @@
+{
+ "sandbox": "bwrap: no network, no /work or /home, rlimits",
+ "languages": {
+  "R": 61
+ },
+ "entry": "R",
+ "readme_mentions_restricted_data": false,
+ "runs": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i4_b5/work_18890696/Replication_package_CataniaLuatiVallarino && /work/repro/renv/bin/Rscript empirical_full_sample_Section3/Figure2.R",
+   "rc": 0,
+   "tail": "Loading required package: stats4\n\nAttaching package: \u2018sn\u2019\n\nThe following object is masked from \u2018package:stats\u2019:\n\n    sd\n\n"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i4_b5/work_18890696/Replication_package_CataniaLuatiVallarino && /work/repro/renv/bin/Rscript empirical_full_sample_Section3/Figure3.R",
+   "rc": 0,
+   "tail": ""
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i4_b5/work_18890696/Replication_package_CataniaLuatiVallarino && /work/repro/renv/bin/Rscript empirical_full_sample_Section3/Figure4.R",
+   "rc": 1,
+   "tail": "Error: object 'vES.ind' not found\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error:",
+     "snippet": "Error: object 'vES.ind' not found"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i4_b5/work_18890696/Replication_package_CataniaLuatiVallarino && /work/repro/renv/bin/Rscript empirical_full_sample_Section3/Table2.R",
+   "rc": 0,
+   "tail": "\nIter: 1 fn: 259.9067\t Pars:  0.01009 0.63814 2.93203\nIter: 2 fn: 259.9067\t Pars:  0.01009 0.63814 2.93203\nsolnp--> Completed in 2 iterations\n\n\tAsymptotic one-sample Kolmogorov-Smirnov test\n\ndata:  (vY[-1] - vP[1])/vP[2]\nD = 0.035839, p-value = 0.9637\nalternative hypothesis: two-sided\n\n\n\tCramer-von Mises test of goodness-of-fit\n\tNull hypothesis: Student's t distribution\n\twith parameter df = 2.93202862933415\n\tParameters assumed to be fixed\n\ndata:  (vY[-1] - vP[1])/vP[2]\nomega2 = 0.037098, p-value = 0.9479\n\n\n\tAnderson-Darling test of goodness-of-fit\n\tNull hypothesis: Student's t distribution\n\twith parameter df = 2.93202862933415\n\tParameters assumed to be fixed\n\ndata:  (vY[-1] - vP[1])/vP[2]\nAn = 0.32252, p-value = 0.9202\n\nLoading required package: parallel\n\nDEoptim package\nDifferential Evolution algorithm in R\nAuthors: D. Ardia, K. Mullen, B. Peterson and J. Ulrich\n\n"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i4_b5/work_18890696/Replication_package_CataniaLuatiVallarino/empirical_full_sample_Section3 && /work/repro/renv/bin/Rscript Table3.R",
+   "rc": 0,
+   "tail": "\nDEoptim package\nDifferential Evolution algorithm in R\nAuthors: D. Ardia, K. Mullen, B. Peterson and J. Ulrich\n\n"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i4_b5/work_18890696/Replication_package_CataniaLuatiVallarino && /work/repro/renv/bin/Rscript empirical_predictions_Section4/Table4.R",
+   "rc": 0,
+   "tail": "\nDEoptim package\nDifferential Evolution algorithm in R\nAuthors: D. Ardia, K. Mullen, B. Peterson and J. Ulrich\n\n\nAttaching package: \u2018GAS\u2019\n\nThe following object is masked from \u2018package:sn\u2019:\n\n    residuals\n\nThe following object is masked from \u2018package:stats\u2019:\n\n    residuals\n\n"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i4_b5/work_18890696/Replication_package_CataniaLuatiVallarino && /work/repro/renv/bin/Rscript empirical_otherMeasures_Section5/IP.R",
+   "rc": 137,
+   "tail": "stvalit: 3575.077552 bestmemit:    0.540529    0.297147    0.859235    0.398080   -0.702272   -0.217277    1.780447    0.073653    2.974105\nIteration: 74 bestvalit: 3575.077552 bestmemit:    0.540529    0.297147    0.859235    0.398080   -0.702272   -0.217277    1.780447    0.073653    2.974105\nIteration: 75 bestvalit: 3575.077552 bestmemit:    0.540529    0.297147    0.859235    0.398080   -0.702272   -0.217277    1.780447    0.073653    2.974105\nIteration: 76 bestvalit: 3575.077552 bestmemit:    0.540529    0.297147    0.859235    0.398080   -0.702272   -0.217277    1.780447    0.073653    2.974105\nIteration: 77 bestvalit: 3575.077552 bestmemit:    0.540529    0.297147    0.859235    0.398080   -0.702272   -0.217277    1.780447    0.073653    2.974105\nIteration: 78 bestvalit: 3575.077552 bestmemit:    0.540529    0.297147    0.859235    0.398080   -0.702272   -0.217277    1.780447    0.073653    2.974105\nIteration: 79 bestvalit: 3575.077552 bestmemit:    0.540529    0.297147    0.859235    0.398080   -0.702272   -0.217277    1.780447    0.073653    2.974105\nIteration: 80 bestvalit: 3575.077552 bestmemit:    0.540529    0.297147    0.859235    0.398080   -0.702272   -0.217277    1.780447    0.073653    2.974105\nIteration: 81 bestvalit: 3575.077552 bestmemit:    0.540529    0.297147    0.859235    0.398080   -0.702272   -0.217277    1.780447    0.073653    2.974105\n\nDEoptim package\nDifferential Evolution algorithm in R\nAuthors: D. Ardia, K. Mullen, B. Peterson and J. Ulrich\n\n"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i4_b5/work_18890696/Replication_package_CataniaLuatiVallarino && /work/repro/renv/bin/Rscript empirical_otherMeasures_Section5/PCE.R",
+   "rc": "timeout",
+   "tail": ""
+  }
+ ],
+ "files": [],
+ "entry_rule": "readme",
+ "entry_cwd": "/work/repro/formal_eval_work_v4i4_b5/work_18890696/Replication_package_CataniaLuatiVallarino",
+ "stata_only": false,
+ "pkg_install": {
+  "r_pkgs": [
+   "DEoptim",
+   "GAS",
+   "MQX",
+   "Rcpp",
+   "Rsolnp",
+   "forecast",
+   "goftest",
+   "quantreg",
+   "sn"
+  ],
+  "py_pkgs": [],
+  "failed": [
+   {
+    "package": "MQX",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018MQX\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   }
+  ]
+ },
+ "compat_shims": [
+  "setwd/chdir to a missing path is ignored"
+ ],
+ "hashseed": [
+  "0"
+ ],
+ "run_errors": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i4_b5/work_18890696/Replication_package_CataniaLuatiVallarino && /work/repro/renv/bin/Rscript empirical_full_sample_Section3/Figure4.R",
+   "pattern": "Error:",
+   "snippet": "Error: object 'vES.ind' not found"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i4_b5/work_18890696/Replication_package_CataniaLuatiVallarino && /work/repro/renv/bin/Rscript empirical_full_sample_Section3/Figure4.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  }
+ ],
+ "not_regenerated": [
+  "results_OutOfSample/M0T_oos.Rdata",
+  "results_OutOfSample/M1T_oos.Rdata",
+  "results_OutOfSample/M2T_oos.Rdata",
+  "results_OutOfSample/M3T_oos.Rdata",
+  "results_OutOfSample/M4T_oos.Rdata",
+  "results_OutOfSample/M5T_oos.Rdata",
+  "results_OutOfSample/list_giannoneX_2step_oos.Rdata",
+  "results_OutOfSample/merged_results.Rdata",
+  "results_empiricalSupplementary/M5Gau.Rdata",
+  "results_empiricalSupplementary/M5Gau_firstStep.Rdata",
+  "results_empiricalSupplementary/M5SkewGau.Rdata",
+  "results_empiricalSupplementary/M5SkewGau_firstStep.Rdata",
+  "results_empiricalSupplementary/M5SkewT.Rdata",
+  "results_empiricalSupplementary/M5SkewT_firstStep.Rdata",
+  "results_empiricalSupplementary/M5T_baselineSN.Rdata",
+  "results_empiricalSupplementary/M5T_baselineST.Rdata",
+  "results_empiricalSupplementary/M5T_baselineT.Rdata",
+  "results_empiricalSupplementary/M5T_firstStep.Rdata",
+  "results_empiricalSupplementary/bootstrap_firstStep_Gau.Rdata",
+  "results_empiricalSupplementary/bootstrap_firstStep_SkewGau.Rdata",
+  "results_empiricalSupplementary/bootstrap_firstStep_SkewT.Rdata",
+  "results_empiricalSupplementary/bootstrap_firstStep_T.Rdata",
+  "results_full_sample/DMQparams.Rdata",
+  "results_full_sample/M1T.Rdata",
+  "results_full_sample/M2T.Rdata",
+  "results_full_sample/M3T.Rdata",
+  "results_full_sample/M4T.Rdata",
+  "results_full_sample/M5T.Rdata",
+  "results_full_sample/boot_GDP_1stepT.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block100_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block101_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block102_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block103_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block104_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block105_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block106_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block107_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block108_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block109_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block10_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block110_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block111_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block112_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block113_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block114_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block115_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block116_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block117_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block118_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block119_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block11_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block120_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block121_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block122_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block123_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block124_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block125_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block126_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block127_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block128_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block129_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block12_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block130_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block131_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block132_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block133_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block134_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block135_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block136_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block137_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block138_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block139_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block13_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block140_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block141_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block142_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block143_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block144_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block145_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block146_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block147_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block148_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block149_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block14_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block150_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block151_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block152_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block153_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block154_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block155_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block156_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block157_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block158_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block159_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block15_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block160_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block161_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block162_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block163_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block164_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block165_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block166_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block167_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block168_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block169_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block16_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block170_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block171_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block172_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block173_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block174_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block175_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block176_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block177_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block178_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block179_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block17_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block180_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block181_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block182_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block183_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block184_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block185_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block186_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block187_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block188_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block189_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block18_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block190_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block191_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block192_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block193_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block194_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block195_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block196_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block197_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block198_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block199_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block19_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block1_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block200_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block20_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block21_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block22_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block23_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block24_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block25_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block26_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block27_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block28_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block29_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block2_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block30_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block31_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block32_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block33_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block34_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block35_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block36_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block37_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block38_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block39_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block3_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block40_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block41_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block42_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block43_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block44_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block45_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block46_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block47_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block48_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block49_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block4_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block50_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block51_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block52_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block53_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block54_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block55_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block56_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block57_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block58_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block59_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block5_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block60_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block61_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block62_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block63_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block64_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block65_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block66_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block67_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block68_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block69_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block6_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block70_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block71_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block72_sameMu_T.Rdata",
+  "results_full_sample/bootstrap_GDP_M1T/booty_GDP_block73_sameMu_T.Rdata"
+ ],
+ "numbers_not_regenerated": 127871,
+ "numbers_unstable": 0,
+ "unstable_indices": [],
+ "deterministic": true,
+ "numbers_compared": 0,
+ "mismatches": 0,
+ "verdict": "not-runnable",
+ "why": "runs failed and produced nothing comparable",
+ "wall_seconds": 18089,
+ "hygiene": {
+  "issues": [
+   {
+    "kind": "no_master_script",
+    "where": null,
+    "detail": "no recognised master or entry script"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "empirical_supplementary/M5_baselineST.R",
+    "detail": "C:/Users/pierl/Dropbox/CataniaLuatiVallarini/Paper_DMQX/Code/Code_CataniaLuatiVallarino/ReplicationFolder_EJ/data/\""
+   },
+   {
+    "kind": "absolute_path",
+    "where": "empirical_supplementary/M5SkewGau.R",
+    "detail": "C:/Users/pierl/Dropbox/CataniaLuatiVallarini/Paper_DMQX/Code/Code_CataniaLuatiVallarino/ReplicationFolder_EJ/data/\""
+   },
+   {
+    "kind": "absolute_path",
+    "where": "empirical_supplementary/results_multi_unconditional.R",
+    "detail": "C:/Users/pierl/Dropbox/CataniaLuatiVallarini/Paper_DMQX/Code/Code_CataniaLuatiVallarino/ReplicationFolder_EJ/results_empiricalSupplementary/M5Gau_firstStep.Rdat"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "empirical_supplementary/bootstrap_firstStepGau.R",
+    "detail": "C:/Users/89970pva/Dropbox/CataniaLuatiVallarini/Paper_DMQX/Code/Code_CataniaLuatiVallarino/ReplicationFolder_EJ/data/\""
+   },
+   {
+    "kind": "absolute_path",
+    "where": "empirical_supplementary/bootstrap_firstStepSkewGau.R",
+    "detail": "C:/Users/pierl/Dropbox/CataniaLuatiVallarini/Paper_DMQX/Code/Code_CataniaLuatiVallarino/ReplicationFolder_EJ/data/\""
+   },
+   {
+    "kind": "absolute_path",
+    "where": "empirical_supplementary/results_multi_baseline.R",
+    "detail": "C:/Users/pierl/Dropbox/CataniaLuatiVallarini/Paper_DMQX/Code/Code_CataniaLuatiVallarino/empirical/data/GDPC1.csv')$data"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "empirical_supplementary/bootstrap_firstStepSkewT.R",
+    "detail": "C:/Users/pierl/Dropbox/CataniaLuatiVallarini/Paper_DMQX/Code/Code_CataniaLuatiVallarino/ReplicationFolder_EJ/data/\""
+   },
+   {
+    "kind": "absolute_path",
+    "where": "empirical_supplementary/M5SkewT.R",
+    "detail": "C:/Users/pierl/Dropbox/CataniaLuatiVallarini/Paper_DMQX/Code/Code_CataniaLuatiVallarino/ReplicationFolder_EJ/data/\""
+   },
+   {
+    "kind": "absolute_path",
+    "where": "empirical_supplementary/bootstrap_baselineSN.R",
+    "detail": "/home/pierval/DMQX/empirical/data/\""
+   },
+   {
+    "kind": "absolute_path",
+    "where": "empirical_supplementary/M5_baselineSN.R",
+    "detail": "C:/Users/pierl/Dropbox/CataniaLuatiVallarini/Paper_DMQX/Code/Code_CataniaLuatiVallarino/ReplicationFolder_EJ/data/\""
+   },
+   {
+    "kind": "absolute_path",
+    "where": "empirical_supplementary/M5Gau.R",
+    "detail": "C:/Users/pierl/Dropbox/CataniaLuatiVallarini/Paper_DMQX/Code/Code_CataniaLuatiVallarino/ReplicationFolder_EJ/data/\""
+   },
+   {
+    "kind": "absolute_path",
+    "where": "empirical_supplementary/M5_baselineT.R",
+    "detail": "C:/Users/pierl/Dropbox/CataniaLuatiVallarini/Paper_DMQX/Code/Code_CataniaLuatiVallarino/ReplicationFolder_EJ/data/\""
+   },
+   {
+    "kind": "absolute_path",
+    "where": "empirical_otherMeasures_Section5/full_sample_bootstrap_SE_PCE.R",
+    "detail": "C:/Users/pierl/Dropbox/CataniaLuatiVallarini/Paper_DMQX/Code/Code_CataniaLuatiVallarino/ReplicationFolder_EJ/data/\""
+   },
+   {
+    "kind": "absolute_path",
+    "where": "empirical_otherMeasures_Section5/leverage_subindex.R",
+    "detail": "C:/Users/pierl/Dropbox/CataniaLuatiVallarini/Paper_DMQX/Code/Code_CataniaLuatiVallarino/ReplicationFolder_EJ/data/\""
+   },
+   {
+    "kind": "absolute_path",
+    "where": "empirical_otherMeasures_Section5/full_sample_bootstrap_SE_UR.R",
+    "detail": "C:/Users/pierl/Dropbox/CataniaLuatiVallarini/Paper_DMQX/Code/Code_CataniaLuatiVallarino/ReplicationFolder_EJ/data/\""
+   },
+   {
+    "kind": "absolute_path",
+    "where": "empirical_otherMeasures_Section5/full_sample_bootstrap_SE_IP.R",
+    "detail": "C:/Users/pierl/Dropbox/CataniaLuatiVallarini/Paper_DMQX/Code/Code_CataniaLuatiVallarino/ReplicationFolder_EJ/data/\""
+   },
+   {
+    "kind": "absolute_path",
+    "where": "empirical_otherMeasures_Section5/bootstrap_credit_subindex.R",
+    "detail": "C:/Users/pierl/Dropbox/CataniaLuatiVallarini/Paper_DMQX/Code/Code_CataniaLuatiVallarino/ReplicationFolder_EJ/data/\""
+   },
+   {
+    "kind": "absolute_path",
+    "where": "empirical_otherMeasures_Section5/PCE.R",
+    "detail": "C:/Users/pierl/Dropbox/CataniaLuatiVallarini/Paper_DMQX/Code/Code_CataniaLuatiVallarino/ReplicationFolder_EJ/data/\""
+   },
+   {
+    "kind": "absolute_path",
+    "where": "empirical_otherMeasures_Section5/CFNAI.R",
+    "detail": "C:/Users/pierl/Dropbox/CataniaLuatiVallarini/Paper_DMQX/Code/Code_CataniaLuatiVallarino/ReplicationFolder_EJ/data/\""
+   },
+   {
+    "kind": "absolute_path",
+    "where": "empirical_otherMeasures_Section5/bootstrap_leverage_subindex.R",
+    "detail": "C:/Users/89970pva/Dropbox/CataniaLuatiVallarini/Paper_DMQX/Code/Code_CataniaLuatiVallarino/ReplicationFolder_EJ/data/\""
+   },
+   {
+    "kind": "absolute_path",
+    "where": "empirical_otherMeasures_Section5/bootstrap_risk_subindex.R",
+    "detail": "C:/Users/pierl/Dropbox/CataniaLuatiVallarini/Paper_DMQX/Code/Code_CataniaLuatiVallarino/ReplicationFolder_EJ/data/\""
+   },
+   {
+    "kind": "absolute_path",
+    "where": "empirical_otherMeasures_Section5/credit_subindex.R",
+    "detail": "C:/Users/pierl/Dropbox/CataniaLuatiVallarini/Paper_DMQX/Code/Code_CataniaLuatiVallarino/ReplicationFolder_EJ/data/\""
+   },
+   {
+    "kind": "absolute_path",
+    "where": "empirical_otherMeasures_Section5/IP.R",
+    "detail": "C:/Users/pierl/Dropbox/CataniaLuatiVallarini/Paper_DMQX/Code/Code_CataniaLuatiVallarino/ReplicationFolder_EJ/data/\""
+   },
+   {
+    "kind": "absolute_path",
+    "where": "empirical_otherMeasures_Section5/full_sample_bootstrap_SE_CFNAI.R",
+    "detail": "C:/Users/pierl/Dropbox/CataniaLuatiVallarini/Paper_DMQX/Code/Code_CataniaLuatiVallarino/ReplicationFolder_EJ/data/\""
+   },
+   {
+    "kind": "absolute_path",
+    "where": "empirical_otherMeasures_Section5/Table6.R",
+    "detail": "C:/Users/89970pva/Dropbox/CataniaLuatiVallarini/Paper_DMQX/Code/Code_CataniaLuatiVallarino/ReplicationFolder_EJ/results_otherMeasures/\""
+   },
+   {
+    "kind": "absolute_path",
+    "where": "empirical_otherMeasures_Section5/risk_subindex.R",
+    "detail": "C:/Users/pierl/Dropbox/CataniaLuatiVallarini/Paper_DMQX/Code/Code_CataniaLuatiVallarino/ReplicationFolder_EJ/data/\""
+   },
+   {
+    "kind": "absolute_path",
+    "where": "empirical_otherMeasures_Section5/UR.R",
+    "detail": "C:/Users/pierl/Dropbox/CataniaLuatiVallarini/Paper_DMQX/Code/Code_CataniaLuatiVallarino/ReplicationFolder_EJ/data/\""
+   },
+   {
+    "kind": "absolute_path",
+    "where": "empirical_otherMeasures_Section5/Table5.R",
+    "detail": "C:/Users/pierl/Dropbox/CataniaLuatiVallarini/Paper_DMQX/Code/Code_CataniaLuatiVallarino/ReplicationFolder_EJ/results_otherMeasures/\""
+   },
+   {
+    "kind": "absolute_path",
+    "where": "empirical_predictions_Section4/oos_estimation_prediction_M3.R",
+    "detail": "C:/Users/pierl/Dropbox/CataniaLuatiVallarini/Paper_DMQX/Code/Code_CataniaLuatiVallarino/ReplicationFolder_EJ/data/\""
+   },
+   {
+    "kind": "absolute_path",
+    "where": "empirical_predictions_Section4/merge_results.R",
+    "detail": "C:/Users/pierl/Dropbox/CataniaLuatiVallarini/Paper_DMQX/Code/Code_CataniaLuatiVallarino/ReplicationFolder_EJ/results_OutOfSample/\""
+   },
+   {
+    "kind": "absolute_path",
+    "where": "empirical_predictions_Section4/oos_estimation_prediction_M4.R",
+    "detail": "C:/Users/pierl/Dropbox/CataniaLuatiVallarini/Paper_DMQX/Code/Code_CataniaLuatiVallarino/ReplicationFolder_EJ/data/\""
+   },
+   {
+    "kind": "absolute_path",
+    "where": "empirical_predictions_Section4/oos_estimation_prediction_M5.R",
+    "detail": "C:/Users/pierl/Dropbox/CataniaLuatiVallarini/Paper_DMQX/Code/Code_CataniaLuatiVallarino/ReplicationFolder_EJ/data/\""
+   },
+   {
+    "kind": "absolute_path",
+    "where": "empirical_predictions_Section4/Table4.R",
+    "detail": "C:/Users/\", sUser, \"/Dropbox/CataniaLuatiVallarini/Paper_DMQX/Code/Code_CataniaLuatiVallarino/ReplicationFolder_EJ/data/\", sep =\"\")"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "empirical_predictions_Section4/oos_estimation_prediction_M0.R",
+    "detail": "C:/Users/pierl/Dropbox/CataniaLuatiVallarini/Paper_DMQX/Code/Code_CataniaLuatiVallarino/ReplicationFolder_EJ/data/\""
+   },
+   {
+    "kind": "absolute_path",
+    "where": "empirical_predictions_Section4/oos_estimation_prediction_M1.R",
+    "detail": "C:/Users/pierl/Dropbox/CataniaLuatiVallarini/Paper_DMQX/Code/Code_CataniaLuatiVallarino/ReplicationFolder_EJ/data/\""
+   },
+   {
+    "kind": "absolute_path",
+    "where": "empirical_predictions_Section4/oos_estimation_prediction_M2.R",
+    "detail": "C:/Users/pierl/Dropbox/CataniaLuatiVallarini/Paper_DMQX/Code/Code_CataniaLuatiVallarino/ReplicationFolder_EJ/data/\""
+   },
+   {
+    "kind": "absolute_path",
+    "where": "empirical_predictions_Section4/oos_estimation_prediction_ABG.R",
+    "detail": "C:/Users/pierl/Dropbox/CataniaLuatiVallarini/Paper_DMQX/Code/Code_CataniaLuatiVallarino/ReplicationFolder_EJ/data/\""
+   },
+   {
+    "kind": "absolute_path",
+    "where": "empirical_full_sample_Section3/full_sample_estimation_ABG_noNFCI.R",
+    "detail": "C:/Users/89970pva/Dropbox/CataniaLuatiVallarini/Paper_DMQX/Code/Code_CataniaLuatiVallarino/ReplicationFolder_EJ/data/\""
+   },
+   {
+    "kind": "absolute_path",
+    "where": "empirical_full_sample_Section3/Table2.R",
+    "detail": "C:/Users/pierl/Dropbox/CataniaLuatiVallarini/Paper_DMQX/Code/Code_CataniaLuatiVallarino/ReplicationFolder_EJ/data/\""
+   },
+   {
+    "kind": "absolute_path",
+    "where": "empirical_full_sample_Section3/Figure3.R",
+    "detail": "C:/Users/pierl/Dropbox/CataniaLuatiVallarini/Paper_DMQX/Code/Code_CataniaLuatiVallarino/ReplicationFolder_EJ/data/\""
+   },
+   {
+    "kind": "absolute_path",
+    "where": "empirical_full_sample_Section3/full_sample_estimation_M5.R",
+    "detail": "C:/Users/pierl/Dropbox/CataniaLuatiVallarini/Paper_DMQX/Code/Code_CataniaLuatiVallarino/ReplicationFolder_EJ/data/\""
+   },
+   {
+    "kind": "absolute_path",
+    "where": "empirical_full_sample_Section3/full_sample_estimation_M4.R",
+    "detail": "C:/Users/pierl/Dropbox/CataniaLuatiVallarini/Paper_DMQX/Code/Code_CataniaLuatiVallarino/ReplicationFolder_EJ/data/\""
+   },
+   {
+    "kind": "absolute_path",
+    "where": "empirical_full_sample_Section3/full_sample_bootstrap_SE_M3.R",
+    "detail": "C:/Users/pierl/Dropbox/CataniaLuatiVallarini/Paper_DMQX/Code/Code_CataniaLuatiVallarino/ReplicationFolder_EJ/data/\""
+   },
+   {
+    "kind": "absolute_path",
+    "where": "empirical_full_sample_Section3/full_sample_estimation_M3.R",
+    "detail": "C:/Users/pierl/Dropbox/CataniaLuatiVallarini/Paper_DMQX/Code/Code_CataniaLuatiVallarino/ReplicationFolder_EJ/data/\""
+   },
+   {
+    "kind": "absolute_path",
+    "where": "empirical_full_sample_Section3/full_sample_estimation_M1.R",
+    "detail": "C:/Users/pierl/Dropbox/CataniaLuatiVallarini/Paper_DMQX/Code/Code_CataniaLuatiVallarino/ReplicationFolder_EJ/data/\""
+   },
+   {
+    "kind": "absolute_path",
+    "where": "empirical_full_sample_Section3/full_sample_bootstrap_SE_M5.R",
+    "detail": "C:/Users/pierl/Dropbox/CataniaLuatiVallarini/Paper_DMQX/Code/Code_CataniaLuatiVallarino/ReplicationFolder_EJ/data/\""
+   },
+   {
+    "kind": "absolute_path",
+    "where": "empirical_full_sample_Section3/full_sample_bootstrap_SE_M2.R",
+    "detail": "C:/Users/pierl/Dropbox/CataniaLuatiVallarini/Paper_DMQX/Code/Code_CataniaLuatiVallarino/ReplicationFolder_EJ/data/\""
+   },
+   {
+    "kind": "absolute_path",
+    "where": "empirical_full_sample_Section3/full_sample_bootstrap_SE_Table2.R",
+    "detail": "C:/Users/89970pva/Dropbox/CataniaLuatiVallarini/Paper_DMQX/Code/Code_CataniaLuatiVallarino/ReplicationFolder_EJ/data/\""
+   },
+   {
+    "kind": "absolute_path",
+    "where": "empirical_full_sample_Section3/Figure4.R",
+    "detail": "C:/Users/pierl/Dropbox/CataniaLuatiVallarini/Paper_DMQX/Code/Code_CataniaLuatiVallarino/ReplicationFolder_EJ/data/\""
+   },
+   {
+    "kind": "absolute_path",
+    "where": "empirical_full_sample_Section3/Figure2.R",
+    "detail": "C:/Users/pierl/Dropbox/CataniaLuatiVallarini/Paper_DMQX/Code/Code_CataniaLuatiVallarino/ReplicationFolder_EJ/data/\""
+   },
+   {
+    "kind": "absolute_path",
+    "where": "empirical_full_sample_Section3/full_sample_bootstrap_SE_M1.R",
+    "detail": "C:/Users/pierl/Dropbox/CataniaLuatiVallarini/Paper_DMQX/Code/Code_CataniaLuatiVallarino/ReplicationFolder_EJ/data/\""
+   },
+   {
+    "kind": "absolute_path",
+    "where": "empirical_full_sample_Section3/full_sample_estimation_ABG.R",
+    "detail": "C:/Users/pierl/Dropbox/CataniaLuatiVallarini/Paper_DMQX/Code/Code_CataniaLuatiVallarino/ReplicationFolder_EJ/data/\""
+   },
+   {
+    "kind": "absolute_path",
+    "where": "empirical_full_sample_Section3/full_sample_bootstrap_SE_M4.R",
+    "detail": "C:/Users/pierl/Dropbox/CataniaLuatiVallarini/Paper_DMQX/Code/Code_CataniaLuatiVallarino/ReplicationFolder_EJ/data/\""
+   },
+   {
+    "kind": "absolute_path",
+    "where": "empirical_full_sample_Section3/full_sample_estimation_M2.R",
+    "detail": "C:/Users/pierl/Dropbox/CataniaLuatiVallarini/Paper_DMQX/Code/Code_CataniaLuatiVallarino/ReplicationFolder_EJ/data/\""
+   },
+   {
+    "kind": "absolute_path",
+    "where": "empirical_full_sample_Section3/Table3.R",
+    "detail": "C:/Users/pierl/Dropbox/CataniaLuatiVallarini/Paper_DMQX/Code/Code_CataniaLuatiVallarino/ReplicationFolder_EJ/results_full_sample/\")"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "simulation/Table1_supp.R",
+    "detail": "C:/Users/pierl/Dropbox/CataniaLuatiVallarini/Paper_DMQX/Code/Code_CataniaLuatiVallarino/ReplicationFolder_EJ/results_simulation/\""
+   },
+   {
+    "kind": "absolute_path",
+    "where": "simulation/T2000.R",
+    "detail": "C:/Users/pierl/Dropbox/CataniaLuatiVallarini/Paper_DMQX/Code/Code_CataniaLuatiVallarino/ReplicationFolder_EJ/results_simulation/T2000.Rdata\""
+   },
+   {
+    "kind": "absolute_path",
+    "where": "simulation/T200.R",
+    "detail": "C:/Users/pierl/Dropbox/CataniaLuatiVallarini/Paper_DMQX/Code/Code_CataniaLuatiVallarino/ReplicationFolder_EJ/results_simulation/T200.Rdata\""
+   },
+   {
+    "kind": "absolute_path",
+    "where": "simulation/T5000.R",
+    "detail": "C:/Users/pierl/Dropbox/CataniaLuatiVallarini/Paper_DMQX/Code/Code_CataniaLuatiVallarino/ReplicationFolder_EJ/results_simulation/T5000.Rdata\""
+   },
+   {
+    "kind": "absolute_path",
+    "where": "simulation/T500.R",
+    "detail": "C:/Users/pierl/Dropbox/CataniaLuatiVallarini/Paper_DMQX/Code/Code_CataniaLuatiVallarino/ReplicationFolder_EJ/results_simulation/T500.Rdata\""
+   },
+   {
+    "kind": "absolute_path",
+    "where": "simulation/T1000.R",
+    "detail": "C:/Users/pierl/Dropbox/CataniaLuatiVallarini/Paper_DMQX/Code/Code_CataniaLuatiVallarino/ReplicationFolder_EJ/results_simulation/T1000.Rdata\""
+   },
+   {
+    "kind": "no_lock_file",
+    "where": null,
+    "detail": "dependencies not declared (no renv.lock, requirements.txt, environment.yml, or Project.toml)"
+   },
+   {
+    "kind": "no_readme_versions",
+    "where": null,
+    "detail": "no README that names runtime or software versions"
+   }
+  ]
+ },
+ "env_repair": {
+  "rounds": 0,
+  "missing": {
+   "r": [],
+   "python": []
+  }
+ },
+ "infra_v4i": {
+  "mem_gb": "12",
+  "timeout": 7200,
+  "nproc_extra": 4000
+ },
+ "paper_target": {
+  "paper_source": null,
+  "targets": 148,
+  "found": 136,
+  "coverage": 0.9189,
+  "chance_rate": 0.9206,
+  "p_value": 0.606
+ },
+ "infra_v4i2": {},
+ "infra_v4i3": {
+  "x5_cwd": {
+   "empirical_full_sample_Section3/Table3.R": "empirical_full_sample_Section3",
+   "empirical_otherMeasures_Section5/Table5.R": "empirical_otherMeasures_Section5",
+   "empirical_otherMeasures_Section5/Table6.R": "empirical_otherMeasures_Section5",
+   "simulation/T200.R": "simulation",
+   "simulation/T500.R": "simulation",
+   "simulation/T1000.R": "simulation",
+   "simulation/T2000.R": "simulation",
+   "simulation/T5000.R": "simulation"
+  },
+  "x4_args": {},
+  "x1_substitutions": [],
+  "x1_tool_versions": {}
+ }
+}

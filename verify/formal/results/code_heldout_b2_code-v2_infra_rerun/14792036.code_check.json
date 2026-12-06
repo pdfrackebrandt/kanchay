@@ -1,0 +1,151 @@
+{
+ "sandbox": "bwrap: no network, no /work or /home, rlimits",
+ "languages": {},
+ "entry": "R",
+ "readme_mentions_restricted_data": false,
+ "runs": [
+  {
+   "cmd": "rkspace/repro/formal_eval_work_infra/work_14792036/Replication package' && /work/repro/renv/bin/Rscript -e 'rmarkdown::render(\"Minimax_risk_profile_Bernoulli/Minimax_risk_profile_Bernoulli.Rmd\")'",
+   "rc": 1,
+   "tail": "Error: pandoc version 2.8 or higher is required and was not found (see the help page ?rmarkdown::pandoc_available).\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error:",
+     "snippet": "Error: pandoc version 2.8 or higher is required and was not found (see the help page ?rmarkdown::pandoc_available)."
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd '/work/repro/formal_eval_work_infra/work_14792036/Replication package' && /work/repro/renv/bin/Rscript -e 'rmarkdown::render(\"Best_response_functions/Best_reponse.Rmd\")'",
+   "rc": 1,
+   "tail": "Error: pandoc version 2.8 or higher is required and was not found (see the help page ?rmarkdown::pandoc_available).\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error:",
+     "snippet": "Error: pandoc version 2.8 or higher is required and was not found (see the help page ?rmarkdown::pandoc_available)."
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "o/formal_eval_work_infra/work_14792036/Replication package' && /work/repro/renv/bin/Rscript -e 'rmarkdown::render(\"Minimax_risk_profile_Bernoulli_prior/Minimax_risk_profile_Bernoulli_prior.Rmd\")'",
+   "rc": 1,
+   "tail": "Error: pandoc version 2.8 or higher is required and was not found (see the help page ?rmarkdown::pandoc_available).\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error:",
+     "snippet": "Error: pandoc version 2.8 or higher is required and was not found (see the help page ?rmarkdown::pandoc_available)."
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd '/work/repro/formal_eval_work_infra/work_14792036/Replication package' && /work/repro/renv/bin/Rscript -e 'rmarkdown::render(\"Minimax_risk_profile_Gaussian/Minimax_risk_profile.Rmd\")'",
+   "rc": 1,
+   "tail": "Error: pandoc version 2.8 or higher is required and was not found (see the help page ?rmarkdown::pandoc_available).\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error:",
+     "snippet": "Error: pandoc version 2.8 or higher is required and was not found (see the help page ?rmarkdown::pandoc_available)."
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  }
+ ],
+ "files": [],
+ "entry_rule": "readme",
+ "entry_cwd": "/work/repro/formal_eval_work_infra/work_14792036/Replication package",
+ "stata_only": false,
+ "pkg_install": {
+  "r_pkgs": [
+   "tidyverse"
+  ],
+  "py_pkgs": [],
+  "failed": []
+ },
+ "compat_shims": [
+  "setwd/chdir to a missing path is ignored"
+ ],
+ "hashseed": [
+  "0"
+ ],
+ "run_errors": [
+  {
+   "cmd": "rkspace/repro/formal_eval_work_infra/work_14792036/Replication package' && /work/repro/renv/bin/Rscript -e 'rmarkdown::render(\"Minimax_risk_profile_Bernoulli/Minimax_risk_profile_Bernoulli.Rmd\")'",
+   "pattern": "Error:",
+   "snippet": "Error: pandoc version 2.8 or higher is required and was not found (see the help page ?rmarkdown::pandoc_available)."
+  },
+  {
+   "cmd": "rkspace/repro/formal_eval_work_infra/work_14792036/Replication package' && /work/repro/renv/bin/Rscript -e 'rmarkdown::render(\"Minimax_risk_profile_Bernoulli/Minimax_risk_profile_Bernoulli.Rmd\")'",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd '/work/repro/formal_eval_work_infra/work_14792036/Replication package' && /work/repro/renv/bin/Rscript -e 'rmarkdown::render(\"Best_response_functions/Best_reponse.Rmd\")'",
+   "pattern": "Error:",
+   "snippet": "Error: pandoc version 2.8 or higher is required and was not found (see the help page ?rmarkdown::pandoc_available)."
+  },
+  {
+   "cmd": "cd '/work/repro/formal_eval_work_infra/work_14792036/Replication package' && /work/repro/renv/bin/Rscript -e 'rmarkdown::render(\"Best_response_functions/Best_reponse.Rmd\")'",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "o/formal_eval_work_infra/work_14792036/Replication package' && /work/repro/renv/bin/Rscript -e 'rmarkdown::render(\"Minimax_risk_profile_Bernoulli_prior/Minimax_risk_profile_Bernoulli_prior.Rmd\")'",
+   "pattern": "Error:",
+   "snippet": "Error: pandoc version 2.8 or higher is required and was not found (see the help page ?rmarkdown::pandoc_available)."
+  },
+  {
+   "cmd": "o/formal_eval_work_infra/work_14792036/Replication package' && /work/repro/renv/bin/Rscript -e 'rmarkdown::render(\"Minimax_risk_profile_Bernoulli_prior/Minimax_risk_profile_Bernoulli_prior.Rmd\")'",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd '/work/repro/formal_eval_work_infra/work_14792036/Replication package' && /work/repro/renv/bin/Rscript -e 'rmarkdown::render(\"Minimax_risk_profile_Gaussian/Minimax_risk_profile.Rmd\")'",
+   "pattern": "Error:",
+   "snippet": "Error: pandoc version 2.8 or higher is required and was not found (see the help page ?rmarkdown::pandoc_available)."
+  },
+  {
+   "cmd": "cd '/work/repro/formal_eval_work_infra/work_14792036/Replication package' && /work/repro/renv/bin/Rscript -e 'rmarkdown::render(\"Minimax_risk_profile_Gaussian/Minimax_risk_profile.Rmd\")'",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  }
+ ],
+ "not_regenerated": [],
+ "numbers_not_regenerated": 0,
+ "numbers_unstable": 0,
+ "unstable_indices": [],
+ "deterministic": true,
+ "numbers_compared": 0,
+ "mismatches": 0,
+ "verdict": "not-runnable",
+ "why": "runs failed and produced nothing comparable",
+ "wall_seconds": 1,
+ "hygiene": {
+  "issues": [
+   {
+    "kind": "no_master_script",
+    "where": null,
+    "detail": "no recognised master or entry script"
+   },
+   {
+    "kind": "no_lock_file",
+    "where": null,
+    "detail": "dependencies not declared (no renv.lock, requirements.txt, environment.yml, or Project.toml)"
+   }
+  ]
+ }
+}

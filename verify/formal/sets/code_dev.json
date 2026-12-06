@@ -1,0 +1,92 @@
+{
+ "version": "code-v1",
+ "selection": "dev",
+ "data_dir": "/work/lean_eval/code/data",
+ "records": [
+  {
+   "id": 13732512,
+   "doi": "10.5281/zenodo.13732512",
+   "title": "The Surrogate Index: Combining Short-Term Proxies to Estimate Long-Term Treatment Effects More Rapidly and Precisely",
+   "files": [
+    {
+     "name": "surrogates_package_public.zip",
+     "sha256": "9b9d0fe860ae76ea7a9e5127f397c7086d4176cc1e653e06676d53a0aaf5ea87",
+     "bytes": 18422664
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W2986211311",
+    "why": "no downloadable open-access PDF (1 candidate urls)"
+   }
+  },
+  {
+   "id": 16895137,
+   "doi": "10.5281/zenodo.16895137",
+   "title": "Firm Quality Dynamics and the Slippery Slope of Credit Intervention",
+   "files": [
+    {
+     "name": "Replication Package for Public.zip",
+     "sha256": "e9ce35408ba1161d29a48f845345ddeffee95513e0e4303c1355a6861df14809",
+     "bytes": 28888457
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W3128581565",
+    "why": "no downloadable open-access PDF (1 candidate urls)"
+   }
+  },
+  {
+   "id": 14968870,
+   "doi": "10.5281/zenodo.14968870",
+   "title": "Counterfactual Identification and Latent Space Enumeration in Discrete Outcome Models",
+   "files": [
+    {
+     "name": "replication_package.zip",
+     "sha256": "ecf041ded0782b8cd0848d150c9f7a19b622634a58e199521e4ebc9970c0322e",
+     "bytes": 51774133
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W4413078036",
+    "why": "no downloadable open-access PDF (0 candidate urls)"
+   }
+  },
+  {
+   "id": 15044955,
+   "doi": "10.5281/zenodo.15044955",
+   "title": "Retractions: Updating from Complex Information",
+   "files": [
+    {
+     "name": "Data Package.zip",
+     "sha256": "2daaf605d6d66fd3256c66f50807848f4d7e3dc87bae67bbfb31c24e952b0bef",
+     "bytes": 46697227
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W4411183025",
+    "why": "no downloadable open-access PDF (0 candidate urls)"
+   }
+  },
+  {
+   "id": 21419250,
+   "doi": "10.5281/zenodo.21419250",
+   "title": "Measuring Markets for Network Goods",
+   "files": [
+    {
+     "name": "MS37335.zip",
+     "sha256": "fed74f35582a5a7c59d05b956cc67d0c12de366faa34d0327294a2f12264742c",
+     "bytes": 2759009
+    },
+    {
+     "name": "README.md",
+     "sha256": "023cf89dae5e46c1d327dc2d1a96ae3b6b39e8c55bf05d7fd08333c0e0471e45",
+     "bytes": 11396
+    }
+   ],
+   "paper": {
+    "openalex": "https://openalex.org/W4411139770",
+    "why": "no downloadable open-access PDF (1 candidate urls)"
+   }
+  }
+ ]
+}

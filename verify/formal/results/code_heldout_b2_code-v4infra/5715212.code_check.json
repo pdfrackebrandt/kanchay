@@ -1,0 +1,314 @@
+{
+ "sandbox": "bwrap: no network, no /work or /home, rlimits",
+ "languages": {
+  "R": 1,
+  "Python": 19
+ },
+ "entry": "shell",
+ "readme_mentions_restricted_data": false,
+ "runs": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i/work_5715212/ReplicationPackagev3 && /work/repro/renv/bin/Rscript Code/DataTransformation/DataStep1.R",
+   "rc": 0,
+   "tail": ""
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i/work_5715212/ReplicationPackagev3 && /work/repro/pyenv/bin/python Code/Analysis/cupid_main.py",
+   "rc": 1,
+   "tail": "Traceback (most recent call last):\n  File \"/work/repro/formal_eval_work_v4i/work_5715212/ReplicationPackagev3/Code/Analysis/cupid_main.py\", line 17, in <module>\n    from estimate_model import maximize_loglik, maximize_loglik_fcmnl_MPEC\n  File \"/work/repro/formal_eval_work_v4i/work_5715212/ReplicationPackagev3/Code/Analysis/estimate_model.py\", line 13, in <module>\n    from cupid_optim_utils import print_optimization_results, minimize_some_fixed, print_optimization_results_MPEC\nImportError: cannot import name 'minimize_some_fixed' from 'cupid_optim_utils' (/work/repro/formal_eval_work_v4i/work_5715212/ReplicationPackagev3/Code/Analysis/cupid_optim_utils.py)\n",
+   "run_errors": [
+    {
+     "pattern": "Traceback (most recent call last)",
+     "snippet": "Traceback (most recent call last):"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i/work_5715212/ReplicationPackagev3 && /work/repro/pyenv/bin/python Code/Analysis/estimate_model.py",
+   "rc": 1,
+   "tail": "Traceback (most recent call last):\n  File \"/work/repro/formal_eval_work_v4i/work_5715212/ReplicationPackagev3/Code/Analysis/estimate_model.py\", line 13, in <module>\n    from cupid_optim_utils import print_optimization_results, minimize_some_fixed, print_optimization_results_MPEC\nImportError: cannot import name 'minimize_some_fixed' from 'cupid_optim_utils' (/work/repro/formal_eval_work_v4i/work_5715212/ReplicationPackagev3/Code/Analysis/cupid_optim_utils.py)\n",
+   "run_errors": [
+    {
+     "pattern": "Traceback (most recent call last)",
+     "snippet": "Traceback (most recent call last):"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i/work_5715212/ReplicationPackagev3 && /work/repro/pyenv/bin/python Code/Analysis/log_likelihood.py",
+   "rc": 0,
+   "tail": ""
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i/work_5715212/ReplicationPackagev3 && /work/repro/pyenv/bin/python Code/Analysis/solve_for_mus.py",
+   "rc": 0,
+   "tail": ""
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i/work_5715212/ReplicationPackagev3 && /work/repro/pyenv/bin/python Code/Analysis/log_likelihood_MPEC.py",
+   "rc": 0,
+   "tail": ""
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i/work_5715212/ReplicationPackagev3 && /work/repro/pyenv/bin/python Code/Analysis/fcmnl.py",
+   "rc": 0,
+   "tail": ""
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i/work_5715212/ReplicationPackagev3 && /work/repro/pyenv/bin/python Code/Analysis/cupid_classes.py",
+   "rc": 0,
+   "tail": ""
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i/work_5715212/ReplicationPackagev3 && /work/repro/pyenv/bin/python Code/Analysis/check_fits.py",
+   "rc": 1,
+   "tail": "Traceback (most recent call last):\n  File \"/work/repro/formal_eval_work_v4i/work_5715212/ReplicationPackagev3/Code/Analysis/check_fits.py\", line 20, in <module>\n    fits_homo = make_fits(np.loadtxt(results_dir\n                          ~~~~~~~~~~^^^^^^^^^^^^\n                                     / \"homoskedastic/fits.txt\"))\n                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/run/verify-ro/6f5a32349e0a/numpy/lib/_npyio_impl.py\", line 1381, in loadtxt\n    arr = _read(fname, dtype=dtype, comment=comment, delimiter=delimiter,\n                converters=converters, skiplines=skiprows, usecols=usecols,\n                unpack=unpack, ndmin=ndmin, encoding=encoding,\n                max_rows=max_rows, quote=quotechar)\n  File \"/run/verify-ro/6f5a32349e0a/numpy/lib/_npyio_impl.py\", line 1011, in _read\n    fh = np.lib._datasource.open(fname, 'rt', encoding=encoding)\n  File \"/run/verify-ro/6f5a32349e0a/numpy/lib/_datasource.py\", line 192, in open\n    return ds.open(path, mode, encoding=encoding, newline=newline)\n           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/run/verify-ro/6f5a32349e0a/numpy/lib/_datasource.py\", line 529, in open\n    raise FileNotFoundError(f\"{path} not found.\")\nFileNotFoundError: Results/homoskedastic/fits.txt not found.\n",
+   "run_errors": [
+    {
+     "pattern": "Traceback (most recent call last)",
+     "snippet": "Traceback (most recent call last):"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i/work_5715212/ReplicationPackagev3 && /work/repro/pyenv/bin/python Code/Analysis/plot_menshares.py",
+   "rc": 1,
+   "tail": "Traceback (most recent call last):\n  File \"/work/repro/formal_eval_work_v4i/work_5715212/ReplicationPackagev3/Code/Analysis/plot_menshares.py\", line 21, in <module>\n    mu_hat_norm, nx_norm, my_norm, phibases, varmus = read_inputs(data_dir)\n                                                      ~~~~~~~~~~~^^^^^^^^^^\n  File \"/work/repro/formal_eval_work_v4i/work_5715212/ReplicationPackagev3/Code/Analysis/read_inputs.py\", line 11, in read_inputs\n    muxy_hat = np.loadtxt(datadir / \"muxy70nN.txt\")\n  File \"/run/verify-ro/6f5a32349e0a/numpy/lib/_npyio_impl.py\", line 1381, in loadtxt\n    arr = _read(fname, dtype=dtype, comment=comment, delimiter=delimiter,\n                converters=converters, skiplines=skiprows, usecols=usecols,\n                unpack=unpack, ndmin=ndmin, encoding=encoding,\n                max_rows=max_rows, quote=quotechar)\n  File \"/run/verify-ro/6f5a32349e0a/numpy/lib/_npyio_impl.py\", line 1011, in _read\n    fh = np.lib._datasource.open(fname, 'rt', encoding=encoding)\n  File \"/run/verify-ro/6f5a32349e0a/numpy/lib/_datasource.py\", line 192, in open\n    return ds.open(path, mode, encoding=encoding, newline=newline)\n           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/run/verify-ro/6f5a32349e0a/numpy/lib/_datasource.py\", line 529, in open\n    raise FileNotFoundError(f\"{path} not found.\")\nFileNotFoundError: Data/Output/muxy70nN.txt not found.\n",
+   "run_errors": [
+    {
+     "pattern": "Traceback (most recent call last)",
+     "snippet": "Traceback (most recent call last):"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i/work_5715212/ReplicationPackagev3 && /work/repro/pyenv/bin/python Code/Analysis/plot_fcmnl.py",
+   "rc": 1,
+   "tail": "Traceback (most recent call last):\n  File \"/work/repro/formal_eval_work_v4i/work_5715212/ReplicationPackagev3/Code/Analysis/plot_fcmnl.py\", line 10, in <module>\n    from fcmnl import derivs_GplusH_fcmnl, make_b_interp\nImportError: cannot import name 'make_b_interp' from 'fcmnl' (/work/repro/formal_eval_work_v4i/work_5715212/ReplicationPackagev3/Code/Analysis/fcmnl.py)\n",
+   "run_errors": [
+    {
+     "pattern": "Traceback (most recent call last)",
+     "snippet": "Traceback (most recent call last):"
+    }
+   ]
+  }
+ ],
+ "files": [],
+ "entry_rule": "readme",
+ "entry_cwd": "/work/repro/formal_eval_work_v4i/work_5715212/ReplicationPackagev3",
+ "stata_only": false,
+ "pkg_install": {
+  "r_pkgs": [],
+  "py_pkgs": [
+   "analyze_results",
+   "cupid_classes",
+   "cupid_math_utils",
+   "cupid_numpy_utils",
+   "cupid_optim_utils",
+   "cupid_utils",
+   "estimate_model",
+   "fcmnl",
+   "fcmnl_specifs",
+   "ipfp_solvers",
+   "knitro",
+   "log_likelihood",
+   "log_likelihood_MPEC",
+   "matplotlib",
+   "numpy",
+   "pandas",
+   "read_inputs",
+   "scipy",
+   "solve_for_mus"
+  ],
+  "failed": [
+   {
+    "package": "analyze_results",
+    "lang": "python",
+    "tail": "ERROR: Could not find a version that satisfies the requirement analyze_results (from versions: none)\nERROR: No matching distribution found for analyze_results\n"
+   },
+   {
+    "package": "cupid_classes",
+    "lang": "python",
+    "tail": "ERROR: Could not find a version that satisfies the requirement cupid_classes (from versions: none)\nERROR: No matching distribution found for cupid_classes\n"
+   },
+   {
+    "package": "cupid_math_utils",
+    "lang": "python",
+    "tail": "ERROR: Could not find a version that satisfies the requirement cupid_math_utils (from versions: none)\nERROR: No matching distribution found for cupid_math_utils\n"
+   },
+   {
+    "package": "cupid_numpy_utils",
+    "lang": "python",
+    "tail": "ERROR: Could not find a version that satisfies the requirement cupid_numpy_utils (from versions: none)\nERROR: No matching distribution found for cupid_numpy_utils\n"
+   },
+   {
+    "package": "cupid_optim_utils",
+    "lang": "python",
+    "tail": "ERROR: Could not find a version that satisfies the requirement cupid_optim_utils (from versions: none)\nERROR: No matching distribution found for cupid_optim_utils\n"
+   },
+   {
+    "package": "cupid_utils",
+    "lang": "python",
+    "tail": "ERROR: Could not find a version that satisfies the requirement cupid_utils (from versions: none)\nERROR: No matching distribution found for cupid_utils\n"
+   },
+   {
+    "package": "estimate_model",
+    "lang": "python",
+    "tail": "ERROR: Could not find a version that satisfies the requirement estimate_model (from versions: none)\nERROR: No matching distribution found for estimate_model\n"
+   },
+   {
+    "package": "fcmnl",
+    "lang": "python",
+    "tail": "ERROR: Could not find a version that satisfies the requirement fcmnl (from versions: none)\nERROR: No matching distribution found for fcmnl\n"
+   },
+   {
+    "package": "fcmnl_specifs",
+    "lang": "python",
+    "tail": "ERROR: Could not find a version that satisfies the requirement fcmnl_specifs (from versions: none)\nERROR: No matching distribution found for fcmnl_specifs\n"
+   },
+   {
+    "package": "ipfp_solvers",
+    "lang": "python",
+    "tail": "ERROR: Could not find a version that satisfies the requirement ipfp_solvers (from versions: none)\nERROR: No matching distribution found for ipfp_solvers\n"
+   },
+   {
+    "package": "log_likelihood",
+    "lang": "python",
+    "tail": "ERROR: Could not find a version that satisfies the requirement log_likelihood (from versions: none)\nERROR: No matching distribution found for log_likelihood\n"
+   },
+   {
+    "package": "log_likelihood_MPEC",
+    "lang": "python",
+    "tail": "ERROR: Could not find a version that satisfies the requirement log_likelihood_MPEC (from versions: none)\nERROR: No matching distribution found for log_likelihood_MPEC\n"
+   },
+   {
+    "package": "read_inputs",
+    "lang": "python",
+    "tail": "ERROR: Could not find a version that satisfies the requirement read_inputs (from versions: none)\nERROR: No matching distribution found for read_inputs\n"
+   },
+   {
+    "package": "solve_for_mus",
+    "lang": "python",
+    "tail": "ERROR: Could not find a version that satisfies the requirement solve_for_mus (from versions: none)\nERROR: No matching distribution found for solve_for_mus\n"
+   }
+  ]
+ },
+ "compat_shims": [
+  "setwd/chdir to a missing path is ignored"
+ ],
+ "hashseed": [
+  "0"
+ ],
+ "run_errors": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i/work_5715212/ReplicationPackagev3 && /work/repro/pyenv/bin/python Code/Analysis/cupid_main.py",
+   "pattern": "Traceback (most recent call last)",
+   "snippet": "Traceback (most recent call last):"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i/work_5715212/ReplicationPackagev3 && /work/repro/pyenv/bin/python Code/Analysis/estimate_model.py",
+   "pattern": "Traceback (most recent call last)",
+   "snippet": "Traceback (most recent call last):"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i/work_5715212/ReplicationPackagev3 && /work/repro/pyenv/bin/python Code/Analysis/check_fits.py",
+   "pattern": "Traceback (most recent call last)",
+   "snippet": "Traceback (most recent call last):"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i/work_5715212/ReplicationPackagev3 && /work/repro/pyenv/bin/python Code/Analysis/plot_menshares.py",
+   "pattern": "Traceback (most recent call last)",
+   "snippet": "Traceback (most recent call last):"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i/work_5715212/ReplicationPackagev3 && /work/repro/pyenv/bin/python Code/Analysis/plot_fcmnl.py",
+   "pattern": "Traceback (most recent call last)",
+   "snippet": "Traceback (most recent call last):"
+  }
+ ],
+ "not_regenerated": [
+  "Results/Estimates/Fcmnl_b_interp3_0_5/U.txt",
+  "Results/Estimates/Fcmnl_b_interp3_0_5/estimates.txt",
+  "Results/Estimates/Fcmnl_b_interp3_0_5/fits.txt",
+  "Results/Estimates/Fcmnl_b_interp3_0_5/mu0y_norm.txt",
+  "Results/Estimates/Fcmnl_b_interp3_0_5/mux0_norm.txt",
+  "Results/Estimates/Fcmnl_b_interp3_0_5/muxy_norm.txt",
+  "Results/Estimates/Fcmnl_b_interp3_0_5/thetas.txt",
+  "Results/Estimates/gender_age_heteroskedastic_1020_0/U.txt",
+  "Results/Estimates/gender_age_heteroskedastic_1020_0/estimates.txt",
+  "Results/Estimates/gender_age_heteroskedastic_1020_0/fits.txt",
+  "Results/Estimates/gender_age_heteroskedastic_1020_0/mu0y_norm.txt",
+  "Results/Estimates/gender_age_heteroskedastic_1020_0/mux0_norm.txt",
+  "Results/Estimates/gender_age_heteroskedastic_1020_0/muxy_norm.txt",
+  "Results/Estimates/gender_age_heteroskedastic_1020_0/thetas.txt",
+  "Results/Estimates/gender_heteroskedastic/U.txt",
+  "Results/Estimates/gender_heteroskedastic/estimates.txt",
+  "Results/Estimates/gender_heteroskedastic/fits.txt",
+  "Results/Estimates/gender_heteroskedastic/mu0y_norm.txt",
+  "Results/Estimates/gender_heteroskedastic/mux0_norm.txt",
+  "Results/Estimates/gender_heteroskedastic/muxy_norm.txt",
+  "Results/Estimates/gender_heteroskedastic/thetas.txt",
+  "Results/Estimates/homoskedastic/U.txt",
+  "Results/Estimates/homoskedastic/estimates.txt",
+  "Results/Estimates/homoskedastic/fits.txt",
+  "Results/Estimates/homoskedastic/mu0y_norm.txt",
+  "Results/Estimates/homoskedastic/mux0_norm.txt",
+  "Results/Estimates/homoskedastic/muxy_norm.txt",
+  "Results/Estimates/homoskedastic/thetas.txt"
+ ],
+ "numbers_not_regenerated": 5720,
+ "numbers_unstable": 0,
+ "unstable_indices": [],
+ "deterministic": true,
+ "numbers_compared": 0,
+ "mismatches": 0,
+ "verdict": "not-runnable",
+ "why": "runs failed and produced nothing comparable",
+ "wall_seconds": 49,
+ "hygiene": {
+  "issues": [
+   {
+    "kind": "no_master_script",
+    "where": null,
+    "detail": "no recognised master or entry script"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "Code/Analysis/cupid_numpy_utils.py",
+    "detail": "h:\\\\exp(a)`  :math:`C^2`-extended above `bigx` and below `lowx`"
+   },
+   {
+    "kind": "backslash_path",
+    "where": "Code/Analysis/cupid_numpy_utils.py",
+    "detail": "h:\\\\exp(a)`  :math:`C^2`-extended above `bigx` and below `lowx`"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "Code/Analysis/ipfp_solvers.py",
+    "detail": "s://www.jstor.org/stable/10.1086/498585?seq=1>`_ model:"
+   },
+   {
+    "kind": "no_lock_file",
+    "where": null,
+    "detail": "dependencies not declared (no renv.lock, requirements.txt, environment.yml, or Project.toml)"
+   },
+   {
+    "kind": "no_readme_versions",
+    "where": null,
+    "detail": "no README that names runtime or software versions"
+   }
+  ]
+ },
+ "env_repair": {
+  "rounds": 0,
+  "missing": {
+   "r": [],
+   "python": []
+  }
+ },
+ "infra_v4i": {
+  "mem_gb": "12",
+  "timeout": 7200,
+  "nproc_extra": 4000
+ }
+}

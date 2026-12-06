@@ -1,0 +1,98 @@
+{
+ "sandbox": "bwrap: no network, no /work or /home, rlimits",
+ "languages": {
+  "R": 9
+ },
+ "entry": "R",
+ "readme_mentions_restricted_data": false,
+ "runs": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_7502048/code_and_data/functions && /work/repro/renv/bin/Rscript common-testfunctions.R",
+   "rc": 0,
+   "tail": ""
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_7502048/code_and_data/functions && /work/repro/renv/bin/Rscript common-emp.R",
+   "rc": 0,
+   "tail": ""
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_7502048/code_and_data/functions && /work/repro/renv/bin/Rscript common-basic.R",
+   "rc": 0,
+   "tail": ""
+  }
+ ],
+ "files": [],
+ "entry_rule": "readme",
+ "entry_cwd": "/work/repro/formal_eval_work_v2/work_7502048/code_and_data/functions",
+ "stata_only": false,
+ "pkg_install": {
+  "r_pkgs": [
+   "foreach",
+   "gms_.95",
+   "gms_.955",
+   "spur1"
+  ],
+  "py_pkgs": [],
+  "failed": [
+   {
+    "package": "gms_.95",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018gms_.95\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "gms_.955",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018gms_.955\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "spur1",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018spur1\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   }
+  ]
+ },
+ "compat_shims": [
+  "setwd/chdir to a missing path is ignored"
+ ],
+ "hashseed": [
+  "0"
+ ],
+ "not_regenerated": [
+  "baseline_table.csv",
+  "mici_table.csv"
+ ],
+ "numbers_not_regenerated": 57,
+ "numbers_unstable": 0,
+ "unstable_indices": [],
+ "deterministic": true,
+ "numbers_compared": 0,
+ "mismatches": 0,
+ "verdict": "partial",
+ "why": "ran cleanly but rewrote none of the shipped outputs",
+ "wall_seconds": 8,
+ "hygiene": {
+  "issues": [
+   {
+    "kind": "no_master_script",
+    "where": null,
+    "detail": "no recognised master or entry script"
+   },
+   {
+    "kind": "no_lock_file",
+    "where": null,
+    "detail": "dependencies not declared (no renv.lock, requirements.txt, environment.yml, or Project.toml)"
+   },
+   {
+    "kind": "no_readme_versions",
+    "where": null,
+    "detail": "no README that names runtime or software versions"
+   },
+   {
+    "kind": "no_seed",
+    "where": "functions/common-emp.R",
+    "detail": "sample/rnorm/np.random/bootstrap appears and no seed is set in the package"
+   }
+  ]
+ }
+}

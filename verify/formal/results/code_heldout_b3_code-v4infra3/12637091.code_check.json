@@ -1,0 +1,307 @@
+{
+ "sandbox": "bwrap: no network, no /work or /home, rlimits",
+ "languages": {
+  "R": 7
+ },
+ "entry": "R",
+ "readme_mentions_restricted_data": false,
+ "runs": [
+  {
+   "cmd": "cd '/work/repro/formal_eval_work_v4i3_b3/work_12637091/QE_updated_package 2' && /work/repro/renv/bin/Rscript R/simul_weights.R",
+   "rc": 1,
+   "tail": "\u2500\u2500 Attaching core tidyverse packages \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 tidyverse 2.0.0 \u2500\u2500\n\u2714 dplyr     1.2.1     \u2714 readr     2.2.0\n\u2714 forcats   1.0.1     \u2714 stringr   1.6.0\n\u2714 ggplot2   4.0.3     \u2714 tibble    3.3.1\n\u2714 lubridate 1.9.5     \u2714 tidyr     1.3.2\n\u2714 purrr     1.2.2     \n\u2500\u2500 Conflicts \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 tidyverse_conflicts() \u2500\u2500\n\u2716 dplyr::filter() masks stats::filter()\n\u2716 dplyr::lag()    masks stats::lag()\n\u2139 Use the conflicted package (<http://conflicted.r-lib.org/>) to force all conflicts to become errors\nScale for x is already present.\nAdding another scale for x, which will replace the existing scale.\nError in `ggsave()`:\n! Cannot find directory '../figs'.\n\u2139 Please supply an existing directory or use `create.dir = TRUE`.\nBacktrace:\n    \u2586\n 1. \u2514\u2500ggplot2::ggsave(...)\n 2.   \u2514\u2500ggplot2:::validate_path(path, filename, create.dir)\n 3.     \u2514\u2500cli::cli_abort(...)\n 4.       \u2514\u2500rlang::abort(...)\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in `ggsave()`:"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd '/work/repro/formal_eval_work_v4i3_b3/work_12637091/QE_updated_package 2' && /work/repro/renv/bin/Rscript R/simul_design.R",
+   "rc": 0,
+   "tail": "0\n[1] 9200\n[1] 9300\n[1] 9400\n[1] 9500\n[1] 9600\n[1] 9700\n[1] 9800\n[1] 9900\n[1] 10000\n[1] 100\n[1] 200\n[1] 300\n[1] 400\n[1] 500\n[1] 600\n[1] 700\n[1] 800\n[1] 900\n[1] 1000\n[1] 1100\n[1] 1200\n[1] 1300\n[1] 1400\n[1] 1500\n[1] 1600\n[1] 1700\n[1] 1800\n[1] 1900\n[1] 2000\n[1] 2100\n[1] 2200\n[1] 2300\n[1] 2400\n[1] 2500\n[1] 2600\n[1] 2700\n[1] 2800\n[1] 2900\n[1] 3000\n[1] 3100\n[1] 3200\n[1] 3300\n[1] 3400\n[1] 3500\n[1] 3600\n[1] 3700\n[1] 3800\n[1] 3900\n[1] 4000\n[1] 4100\n[1] 4200\n[1] 4300\n[1] 4400\n[1] 4500\n[1] 4600\n[1] 4700\n[1] 4800\n[1] 4900\n[1] 5000\n[1] 5100\n[1] 5200\n[1] 5300\n[1] 5400\n[1] 5500\n[1] 5600\n[1] 5700\n[1] 5800\n[1] 5900\n[1] 6000\n[1] 6100\n[1] 6200\n[1] 6300\n[1] 6400\n[1] 6500\n[1] 6600\n[1] 6700\n[1] 6800\n[1] 6900\n[1] 7000\n[1] 7100\n[1] 7200\n[1] 7300\n[1] 7400\n[1] 7500\n[1] 7600\n[1] 7700\n[1] 7800\n[1] 7900\n[1] 8000\n[1] 8100\n[1] 8200\n[1] 8300\n[1] 8400\n[1] 8500\n[1] 8600\n[1] 8700\n[1] 8800\n[1] 8900\n[1] 9000\n[1] 9100\n[1] 9200\n[1] 9300\n[1] 9400\n[1] 9500\n[1] 9600\n[1] 9700\n[1] 9800\n[1] 9900\n[1] 10000\n\u2500\u2500 Attaching core tidyverse packages \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 tidyverse 2.0.0 \u2500\u2500\n\u2714 dplyr     1.2.1     \u2714 readr     2.2.0\n\u2714 forcats   1.0.1     \u2714 stringr   1.6.0\n\u2714 ggplot2   4.0.3     \u2714 tibble    3.3.1\n\u2714 lubridate 1.9.5     \u2714 tidyr     1.3.2\n\u2714 purrr     1.2.2     \n\u2500\u2500 Conflicts \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 tidyverse_conflicts() \u2500\u2500\n\u2716 dplyr::filter() masks stats::filter()\n\u2716 dplyr::lag()    masks stats::lag()\n\u2139 Use the conflicted package (<http://conflicted.r-lib.org/>) to force all conflicts to become errors\n"
+  },
+  {
+   "cmd": "cd '/work/repro/formal_eval_work_v4i3_b3/work_12637091/QE_updated_package 2' && /work/repro/renv/bin/Rscript R/plot_simul_design.R",
+   "rc": 1,
+   "tail": "\u2500\u2500 Attaching core tidyverse packages \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 tidyverse 2.0.0 \u2500\u2500\n\u2714 dplyr     1.2.1     \u2714 readr     2.2.0\n\u2714 forcats   1.0.1     \u2714 stringr   1.6.0\n\u2714 ggplot2   4.0.3     \u2714 tibble    3.3.1\n\u2714 lubridate 1.9.5     \u2714 tidyr     1.3.2\n\u2714 purrr     1.2.2     \n\u2500\u2500 Conflicts \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 tidyverse_conflicts() \u2500\u2500\n\u2716 dplyr::filter() masks stats::filter()\n\u2716 dplyr::lag()    masks stats::lag()\n\u2139 Use the conflicted package (<http://conflicted.r-lib.org/>) to force all conflicts to become errors\nError in `ggsave()`:\n! Cannot find directory '../figs'.\n\u2139 Please supply an existing directory or use `create.dir = TRUE`.\nBacktrace:\n    \u2586\n 1. \u2514\u2500ggplot2::ggsave(file = filename, plot, width = 6, height = 5)\n 2.   \u2514\u2500ggplot2:::validate_path(path, filename, create.dir)\n 3.     \u2514\u2500cli::cli_abort(...)\n 4.       \u2514\u2500rlang::abort(...)\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in `ggsave()`:"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd '/work/repro/formal_eval_work_v4i3_b3/work_12637091/QE_updated_package 2' && /work/repro/renv/bin/Rscript R/simul_aipw.R",
+   "rc": 1,
+   "tail": "\u2500\u2500 Attaching core tidyverse packages \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 tidyverse 2.0.0 \u2500\u2500\n\u2714 dplyr     1.2.1     \u2714 readr     2.2.0\n\u2714 forcats   1.0.1     \u2714 stringr   1.6.0\n\u2714 ggplot2   4.0.3     \u2714 tibble    3.3.1\n\u2714 lubridate 1.9.5     \u2714 tidyr     1.3.2\n\u2714 purrr     1.2.2     \n\u2500\u2500 Conflicts \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 tidyverse_conflicts() \u2500\u2500\n\u2716 dplyr::filter() masks stats::filter()\n\u2716 dplyr::lag()    masks stats::lag()\n\u2139 Use the conflicted package (<http://conflicted.r-lib.org/>) to force all conflicts to become errors\nError in library(\"ripw\") : there is no package called \u2018ripw\u2019\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in library(\"ripw\") : there is no package called \u2018ripw\u2019"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd '/work/repro/formal_eval_work_v4i3_b3/work_12637091/QE_updated_package 2' && /work/repro/renv/bin/Rscript R/plot_simul_aipw.R",
+   "rc": 1,
+   "tail": "\u2500\u2500 Attaching core tidyverse packages \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 tidyverse 2.0.0 \u2500\u2500\n\u2714 dplyr     1.2.1     \u2714 readr     2.2.0\n\u2714 forcats   1.0.1     \u2714 stringr   1.6.0\n\u2714 ggplot2   4.0.3     \u2714 tibble    3.3.1\n\u2714 lubridate 1.9.5     \u2714 tidyr     1.3.2\n\u2714 purrr     1.2.2     \n\u2500\u2500 Conflicts \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 tidyverse_conflicts() \u2500\u2500\n\u2716 dplyr::filter() masks stats::filter()\n\u2716 dplyr::lag()    masks stats::lag()\n\u2139 Use the conflicted package (<http://conflicted.r-lib.org/>) to force all conflicts to become errors\nError in readChar(con, 5L, useBytes = TRUE) : cannot open the connection\nCalls: load -> readChar\nIn addition: Warning message:\nIn readChar(con, 5L, useBytes = TRUE) :\n  cannot open compressed file '../data/simul_aipw.RData', probable reason 'No such file or directory'\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd '/work/repro/formal_eval_work_v4i3_b3/work_12637091/QE_updated_package 2' && /work/repro/renv/bin/Rscript R/real_opentable.R",
+   "rc": 1,
+   "tail": "\u2500\u2500 Attaching core tidyverse packages \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 tidyverse 2.0.0 \u2500\u2500\n\u2714 dplyr     1.2.1     \u2714 readr     2.2.0\n\u2714 forcats   1.0.1     \u2714 stringr   1.6.0\n\u2714 ggplot2   4.0.3     \u2714 tibble    3.3.1\n\u2714 lubridate 1.9.5     \u2714 tidyr     1.3.2\n\u2714 purrr     1.2.2     \n\u2500\u2500 Conflicts \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 tidyverse_conflicts() \u2500\u2500\n\u2716 dplyr::filter() masks stats::filter()\n\u2716 dplyr::lag()    masks stats::lag()\n\u2139 Use the conflicted package (<http://conflicted.r-lib.org/>) to force all conflicts to become errors\nError in library(\"ripw\") : there is no package called \u2018ripw\u2019\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in library(\"ripw\") : there is no package called \u2018ripw\u2019"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd '/work/repro/formal_eval_work_v4i3_b3/work_12637091/QE_updated_package 2' && /work/repro/renv/bin/Rscript R/expr_helpers.R",
+   "rc": 0,
+   "tail": "\u2500\u2500 Attaching core tidyverse packages \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 tidyverse 2.0.0 \u2500\u2500\n\u2714 dplyr     1.2.1     \u2714 readr     2.2.0\n\u2714 forcats   1.0.1     \u2714 stringr   1.6.0\n\u2714 ggplot2   4.0.3     \u2714 tibble    3.3.1\n\u2714 lubridate 1.9.5     \u2714 tidyr     1.3.2\n\u2714 purrr     1.2.2     \n\u2500\u2500 Conflicts \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 tidyverse_conflicts() \u2500\u2500\n\u2716 dplyr::filter() masks stats::filter()\n\u2716 dplyr::lag()    masks stats::lag()\n\u2139 Use the conflicted package (<http://conflicted.r-lib.org/>) to force all conflicts to become errors\n\nAttaching package: \u2018Matrix\u2019\n\nThe following objects are masked from \u2018package:tidyr\u2019:\n\n    expand, pack, unpack\n\nRegistered S3 method overwritten by 'broom':\n  method    from\n  nobs.felm lfe \n## See bit.ly/panelview4r for more info.\n## Report bugs -> [email removed].\n\n"
+  }
+ ],
+ "files": [],
+ "entry_rule": "readme",
+ "entry_cwd": "/work/repro/formal_eval_work_v4i3_b3/work_12637091/QE_updated_package 2",
+ "stata_only": false,
+ "pkg_install": {
+  "r_pkgs": [
+   "Matrix",
+   "hrbrthemes",
+   "latex2exp",
+   "lfe",
+   "panelView",
+   "ripw",
+   "survival",
+   "survminer",
+   "tidyverse"
+  ],
+  "py_pkgs": [],
+  "failed": [
+   {
+    "package": "ripw",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018ripw\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   }
+  ]
+ },
+ "compat_shims": [
+  "setwd/chdir to a missing path is ignored"
+ ],
+ "hashseed": [
+  "0"
+ ],
+ "run_errors": [
+  {
+   "cmd": "cd '/work/repro/formal_eval_work_v4i3_b3/work_12637091/QE_updated_package 2' && /work/repro/renv/bin/Rscript R/simul_weights.R",
+   "pattern": "Error in",
+   "snippet": "Error in `ggsave()`:"
+  },
+  {
+   "cmd": "cd '/work/repro/formal_eval_work_v4i3_b3/work_12637091/QE_updated_package 2' && /work/repro/renv/bin/Rscript R/simul_weights.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd '/work/repro/formal_eval_work_v4i3_b3/work_12637091/QE_updated_package 2' && /work/repro/renv/bin/Rscript R/plot_simul_design.R",
+   "pattern": "Error in",
+   "snippet": "Error in `ggsave()`:"
+  },
+  {
+   "cmd": "cd '/work/repro/formal_eval_work_v4i3_b3/work_12637091/QE_updated_package 2' && /work/repro/renv/bin/Rscript R/plot_simul_design.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd '/work/repro/formal_eval_work_v4i3_b3/work_12637091/QE_updated_package 2' && /work/repro/renv/bin/Rscript R/simul_aipw.R",
+   "pattern": "Error in",
+   "snippet": "Error in library(\"ripw\") : there is no package called \u2018ripw\u2019"
+  },
+  {
+   "cmd": "cd '/work/repro/formal_eval_work_v4i3_b3/work_12637091/QE_updated_package 2' && /work/repro/renv/bin/Rscript R/simul_aipw.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd '/work/repro/formal_eval_work_v4i3_b3/work_12637091/QE_updated_package 2' && /work/repro/renv/bin/Rscript R/plot_simul_aipw.R",
+   "pattern": "Error in",
+   "snippet": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection"
+  },
+  {
+   "cmd": "cd '/work/repro/formal_eval_work_v4i3_b3/work_12637091/QE_updated_package 2' && /work/repro/renv/bin/Rscript R/plot_simul_aipw.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd '/work/repro/formal_eval_work_v4i3_b3/work_12637091/QE_updated_package 2' && /work/repro/renv/bin/Rscript R/real_opentable.R",
+   "pattern": "Error in",
+   "snippet": "Error in library(\"ripw\") : there is no package called \u2018ripw\u2019"
+  },
+  {
+   "cmd": "cd '/work/repro/formal_eval_work_v4i3_b3/work_12637091/QE_updated_package 2' && /work/repro/renv/bin/Rscript R/real_opentable.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  }
+ ],
+ "not_regenerated": [],
+ "numbers_not_regenerated": 0,
+ "numbers_unstable": 0,
+ "unstable_indices": [],
+ "deterministic": true,
+ "numbers_compared": 0,
+ "mismatches": 0,
+ "verdict": "not-runnable",
+ "why": "runs failed and produced nothing comparable",
+ "wall_seconds": 204,
+ "hygiene": {
+  "issues": [
+   {
+    "kind": "no_master_script",
+    "where": null,
+    "detail": "no recognised master or entry script"
+   },
+   {
+    "kind": "no_lock_file",
+    "where": null,
+    "detail": "dependencies not declared (no renv.lock, requirements.txt, environment.yml, or Project.toml)"
+   },
+   {
+    "kind": "no_readme_versions",
+    "where": null,
+    "detail": "no README that names runtime or software versions"
+   }
+  ]
+ },
+ "env_repair": {
+  "rounds": 0,
+  "missing": {
+   "r": [
+    "ripw"
+   ],
+   "python": []
+  },
+  "install_failed": [
+   "ripw"
+  ]
+ },
+ "infra_v4i": {
+  "mem_gb": "12",
+  "timeout": 7200,
+  "nproc_extra": 4000
+ },
+ "paper_target": {
+  "paper_source": "manifest",
+  "targets": 17,
+  "found": 1,
+  "coverage": 0.0588,
+  "chance_rate": 0.0294,
+  "p_value": 0.398
+ },
+ "infra_v4i2": {},
+ "infra_v4i3": {
+  "x5_cwd": {},
+  "x4_args": {},
+  "x1_substitutions": [],
+  "x1_tool_versions": {},
+  "x2": {
+   "trigger": "failed scripts: 5",
+   "pinned": "",
+   "r": {
+    "date": "2024-07-03",
+    "lib": "/work/repro/infra_v4i/x2/r/2024-07-03",
+    "repo": "https://packagemanager.posit.co/cran/2024-07-03",
+    "tail": "of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n2: In install.packages(c(\"Matrix\", \"hrbrthemes\", \"latex2exp\", \"lfe\",  :\n  installation of 15 packages failed:\n  \u2018nloptr\u2019, \u2018png\u2019, \u2018lme4\u2019, \u2018httpuv\u2019, \u2018pbkrtest\u2019, \u2018gridtext\u2019, \u2018shiny\u2019, \u2018car\u2019, \u2018ggtext\u2019, \u2018gfonts\u2019, \u2018rstatix\u2019, \u2018gdtools\u2019, \u2018ggpubr\u2019, \u2018hrbrthemes\u2019, \u2018survminer\u2019\n",
+    "installed": [
+     "Deriv",
+     "KMsurv",
+     "Matrix",
+     "MatrixModels",
+     "RcppEigen",
+     "Rttf2pt1",
+     "SparseM",
+     "abind",
+     "boot",
+     "carData",
+     "commonmark",
+     "corrplot",
+     "cowplot",
+     "crul",
+     "doBy",
+     "exactRankTests",
+     "extrafont",
+     "extrafontdb",
+     "fontBitstreamVera",
+     "fontLiberation",
+     "fontquiver",
+     "ggrepel",
+     "ggsci",
+     "ggsignif",
+     "gridExtra",
+     "httpcode",
+     "jpeg",
+     "km.ci",
+     "later",
+     "latex2exp",
+     "lfe",
+     "markdown",
+     "maxstat",
+     "mgcv",
+     "microbenchmark",
+     "minqa",
+     "mvtnorm",
+     "nnet",
+     "panelView",
+     "polynom",
+     "promises",
+     "quantreg",
+     "sourcetools",
+     "survMisc",
+     "survival",
+     "tidyverse",
+     "triebeard",
+     "urltools"
+    ],
+    "missing": [
+     "survminer",
+     "ripw",
+     "hrbrthemes"
+    ]
+   },
+   "date": "2024-07-03",
+   "applied": true,
+   "default_verdict": "not-runnable"
+  }
+ }
+}

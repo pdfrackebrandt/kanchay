@@ -1,0 +1,115 @@
+{
+ "sandbox": "bwrap: no network, no /work or /home, rlimits",
+ "languages": {
+  "R": 2
+ },
+ "entry": "R",
+ "readme_mentions_restricted_data": false,
+ "runs": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_14156677/R_code && /work/repro/renv/bin/Rscript Main.R",
+   "rc": 1,
+   "tail": "[1] \"2026-11-21 21:02:41 GMT\"\nInstalling packages into \u2018/run/verify-ro/7218f777199a\u2019\n(as \u2018lib\u2019 is unspecified)\nWarning in install.packages(new.packages) :\n  'lib = \"/run/verify-ro/7218f777199a\"' is not writable\nError in install.packages(new.packages) : unable to install packages\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in install.packages(new.packages) : unable to install packages"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_14156677/R_code && /work/repro/renv/bin/Rscript speed_check.R",
+   "rc": 1,
+   "tail": "[1] \"2026-11-21 21:02:42 GMT\"\nInstalling packages into \u2018/run/verify-ro/7218f777199a\u2019\n(as \u2018lib\u2019 is unspecified)\nWarning in install.packages(new.packages) :\n  'lib = \"/run/verify-ro/7218f777199a\"' is not writable\nError in install.packages(new.packages) : unable to install packages\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in install.packages(new.packages) : unable to install packages"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  }
+ ],
+ "files": [],
+ "entry_rule": "readme",
+ "entry_cwd": "/work/repro/formal_eval_work/work_14156677/R_code",
+ "stata_only": false,
+ "pkg_install": {
+  "r_pkgs": [],
+  "py_pkgs": [],
+  "failed": []
+ },
+ "compat_shims": [
+  "setwd/chdir to a missing path is ignored"
+ ],
+ "hashseed": [
+  "0"
+ ],
+ "run_errors": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_14156677/R_code && /work/repro/renv/bin/Rscript Main.R",
+   "pattern": "Error in",
+   "snippet": "Error in install.packages(new.packages) : unable to install packages"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_14156677/R_code && /work/repro/renv/bin/Rscript Main.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_14156677/R_code && /work/repro/renv/bin/Rscript speed_check.R",
+   "pattern": "Error in",
+   "snippet": "Error in install.packages(new.packages) : unable to install packages"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_14156677/R_code && /work/repro/renv/bin/Rscript speed_check.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  }
+ ],
+ "n_gap": [
+  {
+   "file": "results.txt",
+   "paper": 3,
+   "rerun": 1000
+  }
+ ],
+ "not_regenerated": [
+  "results.txt"
+ ],
+ "numbers_not_regenerated": 1210,
+ "numbers_unstable": 0,
+ "unstable_indices": [],
+ "deterministic": true,
+ "numbers_compared": 0,
+ "mismatches": 0,
+ "verdict": "not-runnable",
+ "why": "runs failed and produced nothing comparable",
+ "wall_seconds": 1,
+ "hygiene": {
+  "issues": [
+   {
+    "kind": "no_master_script",
+    "where": null,
+    "detail": "no recognised master or entry script"
+   },
+   {
+    "kind": "no_lock_file",
+    "where": null,
+    "detail": "dependencies not declared (no renv.lock, requirements.txt, environment.yml, or Project.toml)"
+   },
+   {
+    "kind": "no_readme_versions",
+    "where": "Readme.txt",
+    "detail": "README does not name a runtime or software version"
+   }
+  ]
+ }
+}

@@ -1,0 +1,306 @@
+{
+ "rule": "Batch 3 held-out (code): every es-replication-repository record that passes the batch-2 per-record screen (API sort=newest, screening order in screen_es.jsonl), after the 23 passes already used by batch 2 (1-12) and dev-3 (13-23). Selected before any v3 held-out scoring. Headline = public-data subset under v2/eligibility.py (fixed 22 Nov, README-only).",
+ "heldout": [
+  {
+   "id": 15597345,
+   "date": "2025-06-05",
+   "title": "Testing Mean Stationarity of Intraday Volatility Curves",
+   "size_mb": 40.9,
+   "doi": "10.5281/zenodo.15597345",
+   "langs": {
+    "R": 13,
+    "py": 1
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 15171317,
+   "date": "2025-04-08",
+   "title": "Replication package for: \"Gaussian Transforms Modeling and the Estimation of Distributional Regression Functions\".",
+   "size_mb": 31.6,
+   "doi": "10.5281/zenodo.15171317",
+   "langs": {
+    "R": 23
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 15042114,
+   "date": "2025-03-17",
+   "title": "Replication package for: \"Adaptive maximization of social welfare\"",
+   "size_mb": 1.0,
+   "doi": "10.5281/zenodo.15042114",
+   "langs": {
+    "py": 1
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 14946864,
+   "date": "2025-02-28",
+   "title": "Replication package for \"Reply to: Comments on \"Fisher- Schultz Lecture: Generic Machine Learning Inference on Heterogenous Treatment Effects in Randomized Experiments, with an Application to Immunization in India\"\"",
+   "size_mb": 0.0,
+   "doi": "10.5281/zenodo.14946864",
+   "langs": {
+    "R": 2
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 14040733,
+   "date": "2024-11-05",
+   "title": "Replication package for \"How much do we learn? Measuring symmetric and asymmetric deviations from Bayesian updating through choices\"",
+   "size_mb": 116.6,
+   "doi": "10.5281/zenodo.14040733",
+   "langs": {
+    "R": 26
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 14009344,
+   "date": "2024-10-29",
+   "title": "Replication for:  \"Comment on Fisher-Schultz Lecture: Generic Machine Learning Inference on Heterogenous Treatment Effects in Randomized Experiments, with an Application to Immunization in India\"",
+   "size_mb": 0.0,
+   "doi": "10.5281/zenodo.14009344",
+   "langs": {
+    "R": 1
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 13350919,
+   "date": "2024-08-20",
+   "title": "Replication Package for \"Fisher-Schultz Lecture: Contracting over Pharmaceutical Formularies and Rebates\"",
+   "size_mb": 0.1,
+   "doi": "10.5281/zenodo.13350919",
+   "langs": {
+    "py": 17
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 13323460,
+   "date": "2024-08-14",
+   "title": "Adaptive, Rate-Optimal Hypothesis Testing in Nonparametric IV Models",
+   "size_mb": 0.8,
+   "doi": "10.5281/zenodo.13323460",
+   "langs": {
+    "R": 27
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 12811612,
+   "date": "2024-07-24",
+   "title": "Replication package for: \"Sparse network asymptotics for logistic regression under possible misspecification\"",
+   "size_mb": 0.7,
+   "doi": "10.5281/zenodo.12811612",
+   "langs": {
+    "py": 2
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 12789158,
+   "date": "2024-07-20",
+   "title": "Replication files for \"Comment on 'Generic machine learning inference on heterogeneous treatment effects in randomized experiments'\"",
+   "size_mb": 0.2,
+   "doi": "10.5281/zenodo.12789158",
+   "langs": {
+    "R": 1
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 12674972,
+   "date": "2024-07-06",
+   "title": "Replication Package for: \"Covariate Adjustment in Stratified Experiments\"",
+   "size_mb": 1.0,
+   "doi": "10.5281/zenodo.12674972",
+   "langs": {
+    "py": 3
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 12637091,
+   "date": "2024-07-03",
+   "title": "Replication package for: Design-Robust Two-Way-Fixed-Effects Regression For Panel Data",
+   "size_mb": 0.4,
+   "doi": "10.5281/zenodo.12637091",
+   "langs": {
+    "R": 7
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 11392582,
+   "date": "2024-05-29",
+   "title": "Replication package for: \"Selecting the Most Effective Nudge: Evidence from a Large-Scale Experiment on Immunization\"",
+   "size_mb": 12.2,
+   "doi": "10.5281/zenodo.11392582",
+   "langs": {
+    "R": 37
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 10957107,
+   "date": "2024-04-10",
+   "title": "Replication package for \"Efficient Bias Correction for Cross-section and Panel Data\"",
+   "size_mb": 1.3,
+   "doi": "10.5281/zenodo.10957107",
+   "langs": {
+    "R": 2
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 10871241,
+   "date": "2024-03-26",
+   "title": "Replication Package for: Fisher-Schultz Lecture: Generic Machine Learning Inference on Heterogenous Treatment Effects in Randomized Experiments, with an Application to Immunization in India",
+   "size_mb": 4.2,
+   "doi": "10.5281/zenodo.10871241",
+   "langs": {
+    "R": 16
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 10724847,
+   "date": "2024-02-29",
+   "title": "Replication package for: \"Bias-Aware Inference in Fuzzy Regression Discontinuity Designs\"",
+   "size_mb": 77.8,
+   "doi": "10.5281/zenodo.10724847",
+   "langs": {
+    "R": 7
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 10601297,
+   "date": "2024-01-31",
+   "title": "Replication package for: \"Inference for Matched Tuples and Fully Blocked Factorial Designs\"",
+   "size_mb": 3.1,
+   "doi": "10.5281/zenodo.10601297",
+   "langs": {
+    "py": 13
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 8423395,
+   "date": "2023-10-09",
+   "title": "Replication package for: \"Same Root Different Leaves: Time Series and Cross-Sectional Methods in Panel Data\"",
+   "size_mb": 3.1,
+   "doi": "10.5281/zenodo.8423395",
+   "langs": {
+    "py": 10
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 8336416,
+   "date": "2023-09-11",
+   "title": "Replication package for: Randomization tests for peer effects in group formation experiments",
+   "size_mb": 1.1,
+   "doi": "10.5281/zenodo.8336416",
+   "langs": {
+    "R": 10
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 8322609,
+   "date": "2023-09-06",
+   "title": "Estimation based on nearest neighbor matching: from density ratio to average treatment effect",
+   "size_mb": 49.3,
+   "doi": "10.5281/zenodo.8322609",
+   "langs": {
+    "R": 10,
+    "py": 2
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 24359237,
+   "date": "2026-11-19",
+   "title": "Replication Package for \"A Dimension-Agnostic Bootstrap Anderson-Rubin Test For Instrumental Variable Regressions\"",
+   "size_mb": 1.9,
+   "doi": "10.5281/zenodo.24359237",
+   "langs": {
+    "R": 6
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 22959748,
+   "date": "2026-09-25",
+   "title": "Replication package for: \"Clustering for Multi-Dimensional Heterogeneity with an Application to Production Function Estimation\"",
+   "size_mb": 3.6,
+   "doi": "10.5281/zenodo.22959748",
+   "langs": {
+    "R": 39
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 21539794,
+   "date": "2026-07-24",
+   "title": "Replication package for: \"Improved Bayes Risk Can Yield Reduced Collective Accuracy Under Competition\"",
+   "size_mb": 172.1,
+   "doi": "10.5281/zenodo.21539794",
+   "langs": {
+    "py": 12
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 18967487,
+   "date": "2026-03-11",
+   "title": "Replication package for: \"Binary choice with asymmetric loss in a data-rich environment: theory and an application to algorithmic fairness\"",
+   "size_mb": 6.4,
+   "doi": "10.5281/zenodo.18967487",
+   "langs": {
+    "R": 2,
+    "py": 4
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 17074824,
+   "date": "2025-09-08",
+   "title": "Replication Package for \"Choosing Who Chooses: Selection-Driven Targeting in Energy Rebate Programs\"",
+   "size_mb": 3.6,
+   "doi": "10.5281/zenodo.17074824",
+   "langs": {
+    "R": 26,
+    "py": 1
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 16963156,
+   "date": "2025-08-27",
+   "title": "Replication package for \"Dynamic Programming in Economics on a Quantum Annealer\"",
+   "size_mb": 0.3,
+   "doi": "10.5281/zenodo.16963156",
+   "langs": {
+    "py": 12
+   },
+   "reason": "pass"
+  },
+  {
+   "id": 15851727,
+   "date": "2025-07-10",
+   "title": "Replication package for \"Extreme Value Theory with Heterogeneous Agents\"",
+   "size_mb": 0.1,
+   "doi": "10.5281/zenodo.15851727",
+   "langs": {
+    "py": 1
+   },
+   "reason": "pass"
+  }
+ ]
+}

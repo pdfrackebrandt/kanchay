@@ -1,0 +1,531 @@
+{
+ "sandbox": "bwrap: no network, no /work or /home, rlimits",
+ "languages": {
+  "R": 13,
+  "Python": 1
+ },
+ "entry": "shell",
+ "readme_mentions_restricted_data": false,
+ "runs": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_15597345/replicationpackage/submitcode/Simulation && /work/repro/renv/bin/Rscript sim_SizePower_table1table2.R",
+   "rc": 0,
+   "tail": ".109 0.015 0.046 0.102 0.011 0.051 0.091 0.009 0.053 0.110\n[7,] 0.013 0.055 0.101 0.014 0.054 0.104 0.011 0.049 0.109 0.009 0.043 0.091\n     [,13] [,14] [,15] [,16] [,17] [,18]\n[1,] 0.000 0.000 0.000 0.000 0.000 0.000\n[2,] 0.000 0.006 0.035 0.000 0.000 0.002\n[3,] 0.001 0.031 0.085 0.000 0.009 0.030\n[4,] 0.004 0.032 0.083 0.001 0.016 0.045\n[5,] 0.006 0.043 0.099 0.001 0.025 0.071\n[6,] 0.008 0.034 0.096 0.002 0.030 0.076\n[7,] 0.008 0.039 0.091 0.003 0.028 0.069\n[1] 200\n[1] 500\n[1] 1000\n[1] 1500\n[1] 2000\n[1] 2500\n[1] 3000\n      [,1]  [,2]  [,3]  [,4]  [,5]  [,6]  [,7]  [,8]  [,9] [,10] [,11] [,12]\n[1,] 0.334 0.872 0.961 0.155 0.711 0.893 0.038 0.621 0.841 0.000 0.236 0.666\n[2,] 0.997 1.000 1.000 0.994 1.000 1.000 0.990 1.000 1.000 0.993 1.000 1.000\n[3,] 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000\n[4,] 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000\n[5,] 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000\n[6,] 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000\n[7,] 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000\n     [,13] [,14] [,15] [,16] [,17] [,18]\n[1,]  0.00 0.000 0.000     0 0.000 0.000\n[2,]  0.74 0.992 0.999     0 0.018 0.369\n[3,]  1.00 1.000 1.000     1 1.000 1.000\n[4,]  1.00 1.000 1.000     1 1.000 1.000\n[5,]  1.00 1.000 1.000     1 1.000 1.000\n[6,]  1.00 1.000 1.000     1 1.000 1.000\n[7,]  1.00 1.000 1.000     1 1.000 1.000\nTime difference of 2.9705 mins\n"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_15597345/replicationpackage/submitcode/Simulation && /work/repro/renv/bin/Rscript sim_AnalysesData_TNrealizations.R",
+   "rc": 1,
+   "tail": "Error in o(description, open, ...) : cannot open the connection\nCalls: read.table -> file -> o\nIn addition: Warning message:\nIn o(description, open, ...) :\n  cannot open file 'LogPrice_Alter_Iter1.txt': No such file or directory\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in o(description, open, ...) : cannot open the connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_15597345/replicationpackage/submitcode/Simulation && /work/repro/renv/bin/Rscript sim_Histogram_figure1.R",
+   "rc": 0,
+   "tail": "null device \n          1 \nnull device \n          1 \nnull device \n          1 \nnull device \n          1 \nnull device \n          1 \nnull device \n          1 \nnull device \n          1 \nnull device \n          1 \nnull device \n          1 \nnull device \n          1 \nnull device \n          1 \nnull device \n          1 \nTime difference of 11.40571 secs\n"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_15597345/replicationpackage/submitcode/Empirical && /work/repro/renv/bin/Rscript emp_dataclean_1.R",
+   "rc": 1,
+   "tail": "\nAttaching package: \u2018lubridate\u2019\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    date, intersect, setdiff, union\n\nError in o(description, open, ...) : cannot open the connection\nCalls: read.csv -> read.table -> file -> o\nIn addition: Warning message:\nIn o(description, open, ...) :\n  cannot open file 'ES2005_2020(30s).csv': No such file or directory\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in o(description, open, ...) : cannot open the connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_15597345/replicationpackage/submitcode/Empirical && /work/repro/renv/bin/Rscript fun_regionalpartition.R",
+   "rc": 0,
+   "tail": ""
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_15597345/replicationpackage/submitcode/Empirical && /work/repro/renv/bin/Rscript emp_eigenfunctions_figure2.R",
+   "rc": 1,
+   "tail": "Error in o(description, open, ...) : cannot open the connection\nCalls: read.csv -> read.table -> file -> o\nIn addition: Warning message:\nIn o(description, open, ...) :\n  cannot open file 'sample_data.csv': No such file or directory\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in o(description, open, ...) : cannot open the connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_15597345/replicationpackage/submitcode/Empirical && /work/repro/renv/bin/Rscript emp_ratio_figure3.R",
+   "rc": 1,
+   "tail": "\nAttaching package: \u2018zoo\u2019\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    as.Date, as.Date.numeric\n\nError in o(description, open, ...) : cannot open the connection\nCalls: read.csv -> read.table -> file -> o\nIn addition: Warning message:\nIn o(description, open, ...) :\n  cannot open file 'sample_data.csv': No such file or directory\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in o(description, open, ...) : cannot open the connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_15597345/replicationpackage/submitcode/Empirical && /work/repro/renv/bin/Rscript emp_FOMC_patterns_full_figure4left.R",
+   "rc": 1,
+   "tail": "Error in o(description, open, ...) : cannot open the connection\nCalls: read.csv -> read.table -> file -> o\nIn addition: Warning message:\nIn o(description, open, ...) :\n  cannot open file 'sample_data_FOMC.csv': No such file or directory\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in o(description, open, ...) : cannot open the connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_15597345/replicationpackage/submitcode/Empirical && /work/repro/renv/bin/Rscript emp_FOMC_patterns_American_figure4right.R",
+   "rc": 1,
+   "tail": "Error in o(description, open, ...) : cannot open the connection\nCalls: read.csv -> read.table -> file -> o\nIn addition: Warning message:\nIn o(description, open, ...) :\n  cannot open file 'sample_data_FOMC.csv': No such file or directory\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in o(description, open, ...) : cannot open the connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_15597345/replicationpackage/submitcode/Empirical && /work/repro/renv/bin/Rscript emp_variancedecomposition_table4.R",
+   "rc": 1,
+   "tail": "Error in o(description, open, ...) : cannot open the connection\nCalls: read.csv -> read.table -> file -> o\nIn addition: Warning message:\nIn o(description, open, ...) :\n  cannot open file 'sample_data.csv': No such file or directory\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in o(description, open, ...) : cannot open the connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_15597345/replicationpackage/submitcode/Empirical && /work/repro/renv/bin/Rscript emp_testresults_full_table3.R",
+   "rc": 1,
+   "tail": "Error in o(description, open, ...) : cannot open the connection\nCalls: read.csv -> read.table -> file -> o\nIn addition: Warning message:\nIn o(description, open, ...) :\n  cannot open file 'sample_data.csv': No such file or directory\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in o(description, open, ...) : cannot open the connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_15597345/replicationpackage/submitcode/Empirical && /work/repro/pyenv/bin/python emp_dataclean_2.py",
+   "rc": 1,
+   "tail": "Traceback (most recent call last):\n  File \"/work/repro/formal_eval_work_v4i3_b3/work_15597345/replicationpackage/submitcode/Empirical/emp_dataclean_2.py\", line 13, in <module>\n    data_raw = pd.read_csv(\"E:/paper_data/stationarity/QE_quasi/clean_1_data.csv\",header=0)\n  File \"/run/verify-ro/6f5a32349e0a/pandas/io/parsers/readers.py\", line 1866, in read_csv\n    return _read(filepath_or_buffer, kwds)\n  File \"/run/verify-ro/6f5a32349e0a/pandas/io/parsers/readers.py\", line 423, in _read\n    parser = TextFileReader(filepath_or_buffer, **kwds)\n  File \"/run/verify-ro/6f5a32349e0a/pandas/io/parsers/readers.py\", line 2721, in __init__\n    self._engine = self._make_engine(f, self.engine)\n                   ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^\n  File \"/run/verify-ro/6f5a32349e0a/pandas/io/parsers/readers.py\", line 2988, in _make_engine\n    self.handles = get_handle(\n                   ~~~~~~~~~~^\n        f,\n        ^^\n    ...<6 lines>...\n        storage_options=self.options.get(\"storage_options\", None),\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"/run/verify-ro/6f5a32349e0a/pandas/io/common.py\", line 954, in get_handle\n    handle = open(handle, ioargs.mode)\nFileNotFoundError: [Errno 2] No such file or directory: 'E:/paper_data/stationarity/QE_quasi/clean_1_data.csv'\n",
+   "run_errors": [
+    {
+     "pattern": "Traceback (most recent call last)",
+     "snippet": "Traceback (most recent call last):"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_15597345/replicationpackage/submitcode/Empirical && /work/repro/renv/bin/Rscript emp_mse_figure5.R",
+   "rc": 1,
+   "tail": "\nAttaching package: \u2018dplyr\u2019\n\nThe following objects are masked from \u2018package:stats\u2019:\n\n    filter, lag\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    intersect, setdiff, setequal, union\n\n\nAttaching package: \u2018data.table\u2019\n\nThe following objects are masked from \u2018package:dplyr\u2019:\n\n    between, first, last\n\nThe following objects are masked from \u2018package:zoo\u2019:\n\n    yearmon, yearqtr\n\nThe following objects are masked from \u2018package:lubridate\u2019:\n\n    hour, isoweek, isoyear, mday, minute, month, quarter, second, wday,\n    week, yday, year\n\nError in o(description, open, ...) : cannot open the connection\nCalls: read.csv -> read.table -> file -> o\nIn addition: Warning message:\nIn o(description, open, ...) :\n  cannot open file 'dates_FOMC.csv': No such file or directory\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in o(description, open, ...) : cannot open the connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_15597345/replicationpackage/submitcode/Empirical && /work/repro/renv/bin/Rscript emp_testresults_American_table5.R",
+   "rc": 1,
+   "tail": "Error in o(description, open, ...) : cannot open the connection\nCalls: read.csv -> read.table -> file -> o\nIn addition: Warning message:\nIn o(description, open, ...) :\n  cannot open file 'sample_data.csv': No such file or directory\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in o(description, open, ...) : cannot open the connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  }
+ ],
+ "files": [],
+ "entry_rule": "llm_readme",
+ "entry_cwd": ".",
+ "stata_only": false,
+ "pkg_install": {
+  "r_pkgs": [
+   "data.table",
+   "dplyr",
+   "ggsci",
+   "lubridate",
+   "readxl",
+   "zoo"
+  ],
+  "py_pkgs": [
+   "pandas"
+  ],
+  "failed": []
+ },
+ "compat_shims": [
+  "setwd/chdir to a missing path is ignored"
+ ],
+ "hashseed": [
+  "0"
+ ],
+ "run_errors": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_15597345/replicationpackage/submitcode/Simulation && /work/repro/renv/bin/Rscript sim_AnalysesData_TNrealizations.R",
+   "pattern": "Error in",
+   "snippet": "Error in o(description, open, ...) : cannot open the connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_15597345/replicationpackage/submitcode/Simulation && /work/repro/renv/bin/Rscript sim_AnalysesData_TNrealizations.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_15597345/replicationpackage/submitcode/Empirical && /work/repro/renv/bin/Rscript emp_dataclean_1.R",
+   "pattern": "Error in",
+   "snippet": "Error in o(description, open, ...) : cannot open the connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_15597345/replicationpackage/submitcode/Empirical && /work/repro/renv/bin/Rscript emp_dataclean_1.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_15597345/replicationpackage/submitcode/Empirical && /work/repro/renv/bin/Rscript emp_eigenfunctions_figure2.R",
+   "pattern": "Error in",
+   "snippet": "Error in o(description, open, ...) : cannot open the connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_15597345/replicationpackage/submitcode/Empirical && /work/repro/renv/bin/Rscript emp_eigenfunctions_figure2.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_15597345/replicationpackage/submitcode/Empirical && /work/repro/renv/bin/Rscript emp_ratio_figure3.R",
+   "pattern": "Error in",
+   "snippet": "Error in o(description, open, ...) : cannot open the connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_15597345/replicationpackage/submitcode/Empirical && /work/repro/renv/bin/Rscript emp_ratio_figure3.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_15597345/replicationpackage/submitcode/Empirical && /work/repro/renv/bin/Rscript emp_FOMC_patterns_full_figure4left.R",
+   "pattern": "Error in",
+   "snippet": "Error in o(description, open, ...) : cannot open the connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_15597345/replicationpackage/submitcode/Empirical && /work/repro/renv/bin/Rscript emp_FOMC_patterns_full_figure4left.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_15597345/replicationpackage/submitcode/Empirical && /work/repro/renv/bin/Rscript emp_FOMC_patterns_American_figure4right.R",
+   "pattern": "Error in",
+   "snippet": "Error in o(description, open, ...) : cannot open the connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_15597345/replicationpackage/submitcode/Empirical && /work/repro/renv/bin/Rscript emp_FOMC_patterns_American_figure4right.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_15597345/replicationpackage/submitcode/Empirical && /work/repro/renv/bin/Rscript emp_variancedecomposition_table4.R",
+   "pattern": "Error in",
+   "snippet": "Error in o(description, open, ...) : cannot open the connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_15597345/replicationpackage/submitcode/Empirical && /work/repro/renv/bin/Rscript emp_variancedecomposition_table4.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_15597345/replicationpackage/submitcode/Empirical && /work/repro/renv/bin/Rscript emp_testresults_full_table3.R",
+   "pattern": "Error in",
+   "snippet": "Error in o(description, open, ...) : cannot open the connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_15597345/replicationpackage/submitcode/Empirical && /work/repro/renv/bin/Rscript emp_testresults_full_table3.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_15597345/replicationpackage/submitcode/Empirical && /work/repro/pyenv/bin/python emp_dataclean_2.py",
+   "pattern": "Traceback (most recent call last)",
+   "snippet": "Traceback (most recent call last):"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_15597345/replicationpackage/submitcode/Empirical && /work/repro/renv/bin/Rscript emp_mse_figure5.R",
+   "pattern": "Error in",
+   "snippet": "Error in o(description, open, ...) : cannot open the connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_15597345/replicationpackage/submitcode/Empirical && /work/repro/renv/bin/Rscript emp_mse_figure5.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_15597345/replicationpackage/submitcode/Empirical && /work/repro/renv/bin/Rscript emp_testresults_American_table5.R",
+   "pattern": "Error in",
+   "snippet": "Error in o(description, open, ...) : cannot open the connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_15597345/replicationpackage/submitcode/Empirical && /work/repro/renv/bin/Rscript emp_testresults_American_table5.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  }
+ ],
+ "not_regenerated": [
+  "submitcode/Simulation/AnalysesData/H0_T_1000.csv",
+  "submitcode/Simulation/AnalysesData/H0_T_1500.csv",
+  "submitcode/Simulation/AnalysesData/H0_T_200.csv",
+  "submitcode/Simulation/AnalysesData/H0_T_2000.csv",
+  "submitcode/Simulation/AnalysesData/H0_T_2500.csv",
+  "submitcode/Simulation/AnalysesData/H0_T_3000.csv",
+  "submitcode/Simulation/AnalysesData/H0_T_500.csv",
+  "submitcode/Simulation/AnalysesData/HA_T_1000.csv",
+  "submitcode/Simulation/AnalysesData/HA_T_1500.csv",
+  "submitcode/Simulation/AnalysesData/HA_T_200.csv",
+  "submitcode/Simulation/AnalysesData/HA_T_2000.csv",
+  "submitcode/Simulation/AnalysesData/HA_T_2500.csv",
+  "submitcode/Simulation/AnalysesData/HA_T_3000.csv",
+  "submitcode/Simulation/AnalysesData/HA_T_500.csv",
+  "submitcode/Simulation/delta.txt",
+  "submitcode/Simulation/hat_g1.txt"
+ ],
+ "numbers_not_regenerated": 261802,
+ "numbers_unstable": 0,
+ "unstable_indices": [],
+ "deterministic": true,
+ "numbers_compared": 0,
+ "mismatches": 0,
+ "verdict": "not-runnable",
+ "why": "runs failed and produced nothing comparable",
+ "wall_seconds": 217,
+ "hygiene": {
+  "issues": [
+   {
+    "kind": "no_master_script",
+    "where": null,
+    "detail": "no recognised master or entry script"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "submitcode/Simulation/sim_SizePower_table1table2.R",
+    "detail": "D:\\\\OneDrive - Northwestern University\\\\paper\\\\stationarity\\\\simulation\\\\Result\\\\QE_submission\")"
+   },
+   {
+    "kind": "backslash_path",
+    "where": "submitcode/Simulation/sim_SizePower_table1table2.R",
+    "detail": "D:\\\\OneDrive - Northwestern University\\\\paper\\\\stationarity\\\\simulation\\\\Result\\\\QE_submission\")"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "submitcode/Simulation/sim_AnalysesData_TNrealizations.R",
+    "detail": "E:\\\\paper_data\\\\stationarity\\\\data_QE\\\\N_\",N_day,\"\\\\H0\\\\\",sep=\"\")"
+   },
+   {
+    "kind": "backslash_path",
+    "where": "submitcode/Simulation/sim_AnalysesData_TNrealizations.R",
+    "detail": "E:\\\\paper_data\\\\stationarity\\\\data_QE\\\\N_\",N_day,\"\\\\H0\\\\\",sep=\"\")"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "submitcode/Simulation/sim_Histogram_figure1.R",
+    "detail": "D:\\\\OneDrive - Northwestern University\\\\paper\\\\stationarity\\\\simulation\\\\Result\\\\QE_submission\")"
+   },
+   {
+    "kind": "backslash_path",
+    "where": "submitcode/Simulation/sim_Histogram_figure1.R",
+    "detail": "D:\\\\OneDrive - Northwestern University\\\\paper\\\\stationarity\\\\simulation\\\\Result\\\\QE_submission\")"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "submitcode/Empirical/emp_mse_figure5.R",
+    "detail": "E:\\\\paper_data\\\\stationarity\\\\QE_quasi\")"
+   },
+   {
+    "kind": "backslash_path",
+    "where": "submitcode/Empirical/emp_mse_figure5.R",
+    "detail": "E:\\\\paper_data\\\\stationarity\\\\QE_quasi\")"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "submitcode/Empirical/emp_testresults_American_table5.R",
+    "detail": "C:\\\\Users\\\\lap\\\\Dropbox\\\\cal_test\\\\text_time\\\\QE_submission\\\\submitcode\\\\Empirical\\\\fun_regionalpartition.R\")"
+   },
+   {
+    "kind": "backslash_path",
+    "where": "submitcode/Empirical/emp_testresults_American_table5.R",
+    "detail": "C:\\\\Users\\\\lap\\\\Dropbox\\\\cal_test\\\\text_time\\\\QE_submission\\\\submitcode\\\\Empirical\\\\fun_regionalpartition.R\")"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "submitcode/Empirical/emp_FOMC_patterns_full_figure4left.R",
+    "detail": "E:\\\\paper_data\\\\stationarity\\\\QE_quasi\")"
+   },
+   {
+    "kind": "backslash_path",
+    "where": "submitcode/Empirical/emp_FOMC_patterns_full_figure4left.R",
+    "detail": "E:\\\\paper_data\\\\stationarity\\\\QE_quasi\")"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "submitcode/Empirical/emp_testresults_full_table3.R",
+    "detail": "E:\\\\paper_data\\\\stationarity\\\\QE_quasi\")"
+   },
+   {
+    "kind": "backslash_path",
+    "where": "submitcode/Empirical/emp_testresults_full_table3.R",
+    "detail": "E:\\\\paper_data\\\\stationarity\\\\QE_quasi\")"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "submitcode/Empirical/emp_dataclean_2.py",
+    "detail": "E:/paper_data/stationarity/QE_quasi/clean_1_data.csv\",header=0)"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "submitcode/Empirical/emp_FOMC_patterns_American_figure4right.R",
+    "detail": "C:\\\\Users\\\\lap\\\\Dropbox\\\\cal_test\\\\text_time\\\\QE_submission\\\\submitcode\\\\Empirical\\\\fun_regionalpartition.R\")"
+   },
+   {
+    "kind": "backslash_path",
+    "where": "submitcode/Empirical/emp_FOMC_patterns_American_figure4right.R",
+    "detail": "C:\\\\Users\\\\lap\\\\Dropbox\\\\cal_test\\\\text_time\\\\QE_submission\\\\submitcode\\\\Empirical\\\\fun_regionalpartition.R\")"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "submitcode/Empirical/emp_variancedecomposition_table4.R",
+    "detail": "E:\\\\paper_data\\\\stationarity\\\\QE_quasi\")"
+   },
+   {
+    "kind": "backslash_path",
+    "where": "submitcode/Empirical/emp_variancedecomposition_table4.R",
+    "detail": "E:\\\\paper_data\\\\stationarity\\\\QE_quasi\")"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "submitcode/Empirical/emp_ratio_figure3.R",
+    "detail": "C:\\\\Users\\\\lap\\\\Dropbox\\\\cal_test\\\\text_time\\\\QE_submission\\\\submitcode\\\\Empirical\\\\fun_regionalpartition.R\")"
+   },
+   {
+    "kind": "backslash_path",
+    "where": "submitcode/Empirical/emp_ratio_figure3.R",
+    "detail": "C:\\\\Users\\\\lap\\\\Dropbox\\\\cal_test\\\\text_time\\\\QE_submission\\\\submitcode\\\\Empirical\\\\fun_regionalpartition.R\")"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "submitcode/Empirical/emp_eigenfunctions_figure2.R",
+    "detail": "E:\\\\paper_data\\\\stationarity\\\\QE_quasi\")"
+   },
+   {
+    "kind": "backslash_path",
+    "where": "submitcode/Empirical/emp_eigenfunctions_figure2.R",
+    "detail": "E:\\\\paper_data\\\\stationarity\\\\QE_quasi\")"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "submitcode/Empirical/emp_dataclean_1.R",
+    "detail": "D:\\\\OneDrive - Northwestern University\\\\paper\\\\stationarity\\\\empirical\\\\data\\\\ori_data\")"
+   },
+   {
+    "kind": "backslash_path",
+    "where": "submitcode/Empirical/emp_dataclean_1.R",
+    "detail": "D:\\\\OneDrive - Northwestern University\\\\paper\\\\stationarity\\\\empirical\\\\data\\\\ori_data\")"
+   },
+   {
+    "kind": "no_lock_file",
+    "where": null,
+    "detail": "dependencies not declared (no renv.lock, requirements.txt, environment.yml, or Project.toml)"
+   },
+   {
+    "kind": "no_readme_versions",
+    "where": null,
+    "detail": "no README that names runtime or software versions"
+   }
+  ]
+ },
+ "env_repair": {
+  "rounds": 0,
+  "missing": {
+   "r": [],
+   "python": []
+  }
+ },
+ "infra_v4i": {
+  "mem_gb": "12",
+  "timeout": 7200,
+  "nproc_extra": 4000
+ },
+ "paper_target": {
+  "paper_source": "paper_fetch:b3",
+  "targets": 2,
+  "found": 0,
+  "coverage": 0.0,
+  "chance_rate": 0.0,
+  "p_value": 1.0
+ },
+ "infra_v4i2": {},
+ "infra_v4i3": {
+  "x5_cwd": {
+   "submitcode/Simulation/sim_SizePower_table1table2.R": "submitcode/Simulation",
+   "submitcode/Simulation/sim_AnalysesData_TNrealizations.R": "submitcode/Simulation",
+   "submitcode/Simulation/sim_Histogram_figure1.R": "submitcode/Simulation",
+   "submitcode/Empirical/emp_dataclean_1.R": "submitcode/Empirical",
+   "submitcode/Empirical/fun_regionalpartition.R": "submitcode/Empirical",
+   "submitcode/Empirical/emp_eigenfunctions_figure2.R": "submitcode/Empirical",
+   "submitcode/Empirical/emp_ratio_figure3.R": "submitcode/Empirical",
+   "submitcode/Empirical/emp_FOMC_patterns_full_figure4left.R": "submitcode/Empirical",
+   "submitcode/Empirical/emp_FOMC_patterns_American_figure4right.R": "submitcode/Empirical",
+   "submitcode/Empirical/emp_variancedecomposition_table4.R": "submitcode/Empirical",
+   "submitcode/Empirical/emp_testresults_full_table3.R": "submitcode/Empirical",
+   "submitcode/Empirical/emp_dataclean_2.py": "submitcode/Empirical",
+   "submitcode/Empirical/emp_mse_figure5.R": "submitcode/Empirical",
+   "submitcode/Empirical/emp_testresults_American_table5.R": "submitcode/Empirical"
+  },
+  "x4_args": {},
+  "x1_substitutions": [],
+  "x1_tool_versions": {}
+ }
+}

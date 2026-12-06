@@ -1,0 +1,5 @@
+4 of 4 faulty pass clean, 0 of 2 correct flagged
+# Official Python set, recorded before metamorphic / known-truth checks (item 10 / 11B).
+# This is the problem those checks exist to measure: the four faulty packages still
+# get a clean reproduced verdict, and neither correct package is flagged.
+# R copies, same line (information): 4 of 4 faulty pass clean, 0 of 2 correct flagged

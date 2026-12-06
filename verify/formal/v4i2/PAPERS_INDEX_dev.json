@@ -1,0 +1,38 @@
+{
+ "13732512": {
+  "title": "The Surrogate Index: Combining Short-Term Proxies to Estimate Long-Term Treatment Effects More Rapidly and Precisely",
+  "tried": [
+   "https://doi.org/10.3386/w26463",
+   "https://academic.oup.com/restud/advance-article-pdf/doi/10.1093/restud/rdaf087/64442235/rdaf087.pdf",
+   "http://www.nber.org/papers/w26463.pdf",
+   "https://doi.org/10.7910/dvn/qckjyl"
+  ]
+ },
+ "16895137": {
+  "title": "Firm Quality Dynamics and the Slippery Slope of Credit Intervention",
+  "tried": [
+   "https://papers.ssrn.com/sol3/Delivery.cfm/SSRN_ID3763162_code2428588.pdf?abstractid=3737511&mirid=1",
+   "https://doi.org/10.2139/ssrn.3737511",
+   "https://doi.org/10.1093/restud/rdaf100",
+   "http://www.nber.org/papers/w33796.pdf",
+   "https://doi.org/10.2139/ssrn.5259632",
+   "https://doi.org/10.3386/w33796"
+  ]
+ },
+ "14968870": {
+  "title": "Counterfactual Identification and Latent Space Enumeration in Discrete Outcome Models",
+  "tried": [
+   "https://doi.org/10.1093/restud/rdaf058"
+  ]
+ },
+ "15044955": {
+  "title": "Retractions: Updating from Complex Information",
+  "tried": [
+   "https://doi.org/10.1093/restud/rdaf032"
+  ]
+ },
+ "21419250": {
+  "source": "manifest",
+  "note": "paper text already in the frozen manifest data"
+ }
+}

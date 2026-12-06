@@ -1,0 +1,427 @@
+{
+ "n_public": 29,
+ "scored": 29,
+ "pending": [],
+ "v4infra": {
+  "replicated": {
+   "n": 1,
+   "wilson95": [
+    0.006,
+    0.172
+   ]
+  },
+  "partial": {
+   "n": 11,
+   "wilson95": [
+    0.227,
+    0.56
+   ]
+  },
+  "failed": {
+   "n": 1,
+   "wilson95": [
+    0.006,
+    0.172
+   ]
+  },
+  "could-not-run": {
+   "n": 16,
+   "wilson95": [
+    0.375,
+    0.716
+   ]
+  }
+ },
+ "full_replications_hand_checked": {
+  "n": 0,
+  "of": 29,
+  "wilson95": [
+   0.0,
+   0.117
+  ]
+ },
+ "matches_paper_rule": 0,
+ "rows": [
+  {
+   "id": 21983902,
+   "batch": "b1",
+   "v2": "partial",
+   "v4infra": "could-not-run",
+   "reason": "runs failed and produced nothing comparable",
+   "cause": "crash",
+   "numbers_compared": 0,
+   "paper_decimals": "0/78",
+   "matches_paper": null,
+   "fix_signals": "E8 pins",
+   "hand_check": null
+  },
+  {
+   "id": 22819480,
+   "batch": "b1",
+   "v2": "partial",
+   "v4infra": "partial",
+   "reason": "ran, but 0 of 0 regenerated decimals found in the paper text (no shipped outputs)",
+   "cause": null,
+   "numbers_compared": 0,
+   "paper_decimals": "0/0",
+   "matches_paper": false,
+   "fix_signals": "",
+   "hand_check": null
+  },
+  {
+   "id": 22144388,
+   "batch": "b1",
+   "v2": "could-not-run",
+   "v4infra": "partial",
+   "reason": "ran, but 0 of 0 regenerated decimals found in the paper text (no shipped outputs)",
+   "cause": null,
+   "numbers_compared": 0,
+   "paper_decimals": "0/0",
+   "matches_paper": false,
+   "fix_signals": "E8 pins",
+   "hand_check": null
+  },
+  {
+   "id": 18763475,
+   "batch": "b1",
+   "v2": "partial",
+   "v4infra": "partial",
+   "reason": "ran, but 0 of 0 regenerated decimals found in the paper text (no shipped outputs)",
+   "cause": null,
+   "numbers_compared": 0,
+   "paper_decimals": "0/0",
+   "matches_paper": false,
+   "fix_signals": "",
+   "hand_check": null
+  },
+  {
+   "id": 18946845,
+   "batch": "b1",
+   "v2": "could-not-run",
+   "v4infra": "could-not-run",
+   "reason": "runs failed and produced nothing comparable",
+   "cause": "crash",
+   "numbers_compared": 0,
+   "paper_decimals": "0/0",
+   "matches_paper": null,
+   "fix_signals": "",
+   "hand_check": null
+  },
+  {
+   "id": 18825708,
+   "batch": "b1",
+   "v2": "could-not-run",
+   "v4infra": "could-not-run",
+   "reason": "runs failed and produced nothing comparable",
+   "cause": "crash",
+   "numbers_compared": 0,
+   "paper_decimals": "62/110",
+   "matches_paper": null,
+   "fix_signals": "",
+   "hand_check": null
+  },
+  {
+   "id": 18760575,
+   "batch": "b1",
+   "v2": "could-not-run",
+   "v4infra": "could-not-run",
+   "reason": "runs failed and produced nothing comparable",
+   "cause": "crash",
+   "numbers_compared": 0,
+   "paper_decimals": "0/0",
+   "matches_paper": null,
+   "fix_signals": "",
+   "hand_check": null
+  },
+  {
+   "id": 17834787,
+   "batch": "b1",
+   "v2": "could-not-run",
+   "v4infra": "could-not-run",
+   "reason": "runs failed and produced nothing comparable",
+   "cause": "missing data",
+   "numbers_compared": 0,
+   "paper_decimals": "0/0",
+   "matches_paper": null,
+   "fix_signals": "",
+   "hand_check": null
+  },
+  {
+   "id": 14792036,
+   "batch": "b2",
+   "v2": "could-not-run",
+   "v4infra": "partial",
+   "reason": "ran, but 0 of 0 regenerated decimals found in the paper text (no shipped outputs)",
+   "cause": null,
+   "numbers_compared": 0,
+   "paper_decimals": "0/0",
+   "matches_paper": false,
+   "fix_signals": "",
+   "hand_check": null
+  },
+  {
+   "id": 14156677,
+   "batch": "b2",
+   "v2": "could-not-run",
+   "v4infra": "could-not-run",
+   "reason": "runs failed and produced nothing comparable",
+   "cause": "crash",
+   "numbers_compared": 0,
+   "paper_decimals": "0/0",
+   "matches_paper": null,
+   "fix_signals": "",
+   "hand_check": null
+  },
+  {
+   "id": 10913062,
+   "batch": "b2",
+   "v2": "could-not-run",
+   "v4infra": "replicated",
+   "reason": "all 23 regenerated numbers match the shipped outputs",
+   "cause": null,
+   "numbers_compared": 23,
+   "paper_decimals": "0/0",
+   "matches_paper": false,
+   "fix_signals": "E7 julia",
+   "hand_check": {
+    "full_replication": false,
+    "checked": "2026-11-23 12:15 GMT, one auditor (disclosed), against paper.txt of the frozen manifest",
+    "note": "Automated 'replicated' = 23 notebook cell numbers match the shipped notebook outputs. Against the paper: its numerical example reports 4 values; the regenerated text gives lambda_E 0.8421 (paper 0.84) and alpha* 0.1051 (paper 0.11), both matching at printed precision. The other two (lambda_E 0.9 under full commitment, 0.78 under partial commitment) and all figures are produced only as PDFs that are not compared, so they are unverified. Theory paper, no tables. Verdict: confirmed for the paper numbers it regenerates in text (2 of 4); not counted as a full replication."
+   }
+  },
+  {
+   "id": 10693520,
+   "batch": "b2",
+   "v2": "could-not-run",
+   "v4infra": "could-not-run",
+   "reason": "runs failed and produced nothing comparable",
+   "cause": "crash",
+   "numbers_compared": 0,
+   "paper_decimals": "0/0",
+   "matches_paper": null,
+   "fix_signals": "",
+   "hand_check": null
+  },
+  {
+   "id": 8226636,
+   "batch": "b2",
+   "v2": "partial",
+   "v4infra": "partial",
+   "reason": "match share 1.0",
+   "cause": null,
+   "numbers_compared": 8,
+   "paper_decimals": "4/4",
+   "matches_paper": false,
+   "fix_signals": "",
+   "hand_check": null
+  },
+  {
+   "id": 7379460,
+   "batch": "b2",
+   "v2": "partial",
+   "v4infra": "could-not-run",
+   "reason": "runs failed and produced nothing comparable",
+   "cause": "crash",
+   "numbers_compared": 0,
+   "paper_decimals": "0/0",
+   "matches_paper": null,
+   "fix_signals": "",
+   "hand_check": null
+  },
+  {
+   "id": 7502048,
+   "batch": "b2",
+   "v2": "partial",
+   "v4infra": "partial",
+   "reason": "ran, but 0 of 0 regenerated decimals found in the paper text (no shipped outputs)",
+   "cause": null,
+   "numbers_compared": 0,
+   "paper_decimals": "0/0",
+   "matches_paper": false,
+   "fix_signals": "",
+   "hand_check": null
+  },
+  {
+   "id": 7459498,
+   "batch": "b2",
+   "v2": "could-not-run",
+   "v4infra": "could-not-run",
+   "reason": "runs failed and produced nothing comparable",
+   "cause": "crash",
+   "numbers_compared": 0,
+   "paper_decimals": "0/0",
+   "matches_paper": null,
+   "fix_signals": "v4 error-driven install",
+   "hand_check": null
+  },
+  {
+   "id": 7075310,
+   "batch": "b2",
+   "v2": "could-not-run",
+   "v4infra": "could-not-run",
+   "reason": "runs failed and produced nothing comparable",
+   "cause": "missing data",
+   "numbers_compared": 0,
+   "paper_decimals": "0/0",
+   "matches_paper": null,
+   "fix_signals": "",
+   "hand_check": null
+  },
+  {
+   "id": 6861907,
+   "batch": "b2",
+   "v2": "failed",
+   "v4infra": "failed",
+   "reason": "match share 0.8906 against shipped outputs",
+   "cause": null,
+   "numbers_compared": 128,
+   "paper_decimals": "0/27",
+   "matches_paper": false,
+   "fix_signals": "",
+   "hand_check": null
+  },
+  {
+   "id": 5715212,
+   "batch": "b2",
+   "v2": "could-not-run",
+   "v4infra": "could-not-run",
+   "reason": "runs failed and produced nothing comparable",
+   "cause": "missing data",
+   "numbers_compared": 0,
+   "paper_decimals": "0/0",
+   "matches_paper": null,
+   "fix_signals": "",
+   "hand_check": null
+  },
+  {
+   "id": 5529688,
+   "batch": "b2",
+   "v2": "could-not-run",
+   "v4infra": "could-not-run",
+   "reason": "runs failed and produced nothing comparable",
+   "cause": "crash",
+   "numbers_compared": 0,
+   "paper_decimals": "0/0",
+   "matches_paper": null,
+   "fix_signals": "",
+   "hand_check": null
+  },
+  {
+   "id": 4266119,
+   "batch": "b2",
+   "v2": "could-not-run",
+   "v4infra": "partial",
+   "reason": "match share 1.0",
+   "cause": null,
+   "numbers_compared": 20,
+   "paper_decimals": "0/20",
+   "matches_paper": false,
+   "fix_signals": "E7 julia",
+   "hand_check": null
+  },
+  {
+   "id": 22085713,
+   "batch": "b2",
+   "v2": "partial",
+   "v4infra": "partial",
+   "reason": "match share 0.9977",
+   "cause": null,
+   "numbers_compared": 1745,
+   "paper_decimals": "0/1496",
+   "matches_paper": false,
+   "fix_signals": "",
+   "hand_check": null
+  },
+  {
+   "id": 14171433,
+   "batch": "b2",
+   "v2": "could-not-run",
+   "v4infra": "could-not-run",
+   "reason": "runs failed and produced nothing comparable",
+   "cause": "crash",
+   "numbers_compared": 0,
+   "paper_decimals": "0/2398",
+   "matches_paper": null,
+   "fix_signals": "",
+   "hand_check": null
+  },
+  {
+   "id": 24113303,
+   "batch": "b2",
+   "v2": "could-not-run",
+   "v4infra": "partial",
+   "reason": "match share 1.0",
+   "cause": null,
+   "numbers_compared": 8703,
+   "paper_decimals": "6/8481",
+   "matches_paper": false,
+   "fix_signals": "E8 pins",
+   "hand_check": null
+  },
+  {
+   "id": 24021488,
+   "batch": "b2",
+   "v2": "could-not-run",
+   "v4infra": "could-not-run",
+   "reason": "runs failed and produced nothing comparable",
+   "cause": "crash",
+   "numbers_compared": 0,
+   "paper_decimals": "0/0",
+   "matches_paper": null,
+   "fix_signals": "E8 pins",
+   "hand_check": null
+  },
+  {
+   "id": 23717327,
+   "batch": "b2",
+   "v2": "could-not-run",
+   "v4infra": "could-not-run",
+   "reason": "runs failed and produced nothing comparable",
+   "cause": "crash",
+   "numbers_compared": 0,
+   "paper_decimals": "0/0",
+   "matches_paper": null,
+   "fix_signals": "",
+   "hand_check": null
+  },
+  {
+   "id": 22114729,
+   "batch": "b2",
+   "v2": "could-not-run",
+   "v4infra": "could-not-run",
+   "reason": "runs failed and produced nothing comparable",
+   "cause": "crash",
+   "numbers_compared": 0,
+   "paper_decimals": "0/29",
+   "matches_paper": null,
+   "fix_signals": "",
+   "hand_check": null
+  },
+  {
+   "id": 21527658,
+   "batch": "b2",
+   "v2": "partial",
+   "v4infra": "partial",
+   "reason": "match share 1.0",
+   "cause": null,
+   "numbers_compared": 294,
+   "paper_decimals": "0/0",
+   "matches_paper": false,
+   "fix_signals": "",
+   "hand_check": null
+  },
+  {
+   "id": 21522732,
+   "batch": "b2",
+   "v2": "could-not-run",
+   "v4infra": "partial",
+   "reason": "ran, but 0 of 0 regenerated decimals found in the paper text (no shipped outputs)",
+   "cause": null,
+   "numbers_compared": 0,
+   "paper_decimals": "0/0",
+   "matches_paper": false,
+   "fix_signals": "E8 pins",
+   "hand_check": null
+  }
+ ]
+}

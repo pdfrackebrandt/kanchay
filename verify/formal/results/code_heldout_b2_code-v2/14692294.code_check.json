@@ -1,0 +1,594 @@
+{
+ "sandbox": "bwrap: no network, no /work or /home, rlimits",
+ "languages": {
+  "R": 15
+ },
+ "entry": "R",
+ "readme_mentions_restricted_data": true,
+ "runs": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_14692294/Replication_Package_Attention_Utility && /work/repro/renv/bin/Rscript Experiments/codes/Experiment_1_22.R",
+   "rc": 1,
+   "tail": "ted package (<http://conflicted.r-lib.org/>) to force all conflicts to become errors\nWarning message:\nIn `[.data.table`(dat.with.stocks.change, , `:=`(error1, 0)) :\n  A shallow copy of this data.table was taken so that := can add or remove 1 columns by reference. At an earlier point, this data.table was copied by R (or was created manually using structure() or similar). Avoid names<- and attr<- which in R currently (and oddly) may copy the whole data.table. Use set* syntax instead to avoid copying: ?set, ?setnames and ?setattr. It's also not unusual for data.table-agnostic packages to produce tables affected by this issue. If this message doesn't help, please report your use case to the data.table issue tracker so the root cause can be fixed or this message improved.\nWarning messages:\n1: In chisq.test(table(for.chi2$login, colu$col)) :\n  Chi-squared approximation may be incorrect\n2: In chisq.test(table(for.chi2$login, colu$col)) :\n  Chi-squared approximation may be incorrect\nError:\n! The `.dots` argument of `group_by()` was deprecated in dplyr 1.0.0 and\n  is now defunct.\nBacktrace:\n    \u2586\n 1. \u251c\u2500... %>% ...\n 2. \u251c\u2500dplyr::summarise(...)\n 3. \u251c\u2500dplyr::group_by(., .dots = variable)\n 4. \u2514\u2500dplyr:::group_by.data.frame(., .dots = variable)\n 5.   \u2514\u2500dplyr::group_by_prepare(.data, ..., .add = .add, error_call = current_env())\n 6.     \u2514\u2500lifecycle::deprecate_stop(\"1.0.0\", \"group_by(.dots = )\")\n 7.       \u2514\u2500lifecycle:::deprecate_stop0(msg)\n 8.         \u2514\u2500rlang::cnd_signal(...)\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error:",
+     "snippet": "Error:"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "rkspace/repro/formal_eval_work_v2/work_14692294/Replication_Package_Attention_Utility && /work/repro/renv/bin/Rscript Retail_Investors_Analysis/230830_WM_1_Initial_Processing_Import_Login_Files.R",
+   "rc": 1,
+   "tail": "\u2716 dplyr::first()       masks data.table::first()\n\u2716 lubridate::hour()    masks data.table::hour()\n\u2716 lubridate::isoweek() masks data.table::isoweek()\n\u2716 lubridate::isoyear() masks data.table::isoyear()\n\u2716 dplyr::lag()         masks stats::lag()\n\u2716 dplyr::last()        masks data.table::last()\n\u2716 lubridate::mday()    masks data.table::mday()\n\u2716 lubridate::minute()  masks data.table::minute()\n\u2716 lubridate::month()   masks data.table::month()\n\u2716 lubridate::quarter() masks data.table::quarter()\n\u2716 lubridate::second()  masks data.table::second()\n\u2716 purrr::transpose()   masks data.table::transpose()\n\u2716 lubridate::wday()    masks data.table::wday()\n\u2716 lubridate::week()    masks data.table::week()\n\u2716 lubridate::yday()    masks data.table::yday()\n\u2716 lubridate::year()    masks data.table::year()\n\u2139 Use the conflicted package (<http://conflicted.r-lib.org/>) to force all conflicts to become errors\nLoading required package: broom\nLoading required package: chron\n\nAttaching package: \u2018chron\u2019\n\nThe following objects are masked from \u2018package:lubridate\u2019:\n\n    days, hours, minutes, seconds, years\n\nLoading required package: mondate\n\nAttaching package: \u2018mondate\u2019\n\nThe following objects are masked from \u2018package:lubridate\u2019:\n\n    as.difftime, day, month, quarter, year, ymd\n\nThe following objects are masked from \u2018package:data.table\u2019:\n\n    month, quarter, year\n\nThe following object is masked from \u2018package:base\u2019:\n\n    as.difftime\n\nError in setwd(wd_location_all_account) : object '.verify_env' not found\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in setwd(wd_location_all_account) : object '.verify_env' not found"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "/formal_eval_work_v2/work_14692294/Replication_Package_Attention_Utility && /work/repro/renv/bin/Rscript Retail_Investors_Analysis/230830_WM_2_Portfolio_Stock_Characteristics_Potential_Accounts.R",
+   "rc": 1,
+   "tail": "[1] \"\"\n\nAttaching package: \u2018zoo\u2019\n\nThe following objects are masked from \u2018package:data.table\u2019:\n\n    yearmon, yearqtr\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    as.Date, as.Date.numeric\n\n\nAttaching package: \u2018dplyr\u2019\n\nThe following objects are masked from \u2018package:data.table\u2019:\n\n    between, first, last\n\nThe following objects are masked from \u2018package:stats\u2019:\n\n    filter, lag\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    intersect, setdiff, setequal, union\n\n\nAttaching package: \u2018lubridate\u2019\n\nThe following objects are masked from \u2018package:data.table\u2019:\n\n    hour, isoweek, isoyear, mday, minute, month, quarter, second, wday,\n    week, yday, year\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    date, intersect, setdiff, union\n\nWarning message:\nIn Sys.setlocale(\"LC_TIME\", \"us\") :\n  OS reports request to set locale to \"us\" cannot be honored\nsh: 1: Syntax error: \"(\" unexpected (expecting \")\")\nError in fread(\"d:/settings/besjg/Desktop/260118 data january december merged v2 (1)/260118 isins sedols recovered static and industry.csv\") : \n  External command failed with exit code 2. This can happen when the disk is full in the temporary directory ('/work/repro/formal_eval_work_v2/RtmpbNeBD2'). See ?fread for the tmpdir argument.\nCalls: fread -> stopf -> raise_condition -> signal\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in fread(\"d:/settings/besjg/Desktop/260118 data january december merged v2 (1)/260118 isins sedols recovered static and industry.csv\") : "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_14692294/Replication_Package_Attention_Utility && /work/repro/renv/bin/Rscript Retail_Investors_Analysis/230830_WM_3_Month_Analysis.R",
+   "rc": 1,
+   "tail": "          used (Mb) gc trigger (Mb) max used (Mb)\nNcells 1059711 56.6    1625390 86.9  1625390 86.9\nVcells 1768391 13.5    8388608 64.0  3097871 23.7\n\nAttaching package: \u2018zoo\u2019\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    as.Date, as.Date.numeric\n\n\nAttaching package: \u2018dplyr\u2019\n\nThe following objects are masked from \u2018package:stats\u2019:\n\n    filter, lag\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    intersect, setdiff, setequal, union\n\n\nAttaching package: \u2018lubridate\u2019\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    date, intersect, setdiff, union\n\n\nAttaching package: \u2018data.table\u2019\n\nThe following objects are masked from \u2018package:lubridate\u2019:\n\n    hour, isoweek, isoyear, mday, minute, month, quarter, second, wday,\n    week, yday, year\n\nThe following objects are masked from \u2018package:dplyr\u2019:\n\n    between, first, last\n\nThe following objects are masked from \u2018package:zoo\u2019:\n\n    yearmon, yearqtr\n\nError in setwd(wd_location_data_cleaned_2) : \n  object '.verify_env' not found\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in setwd(wd_location_data_cleaned_2) : "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_14692294/Replication_Package_Attention_Utility && /work/repro/renv/bin/Rscript Retail_Investors_Analysis/230830_WM_4_Week_Analysis.R",
+   "rc": 1,
+   "tail": "          used (Mb) gc trigger (Mb) max used (Mb)\nNcells 1059711 56.6    1625390 86.9  1625390 86.9\nVcells 1768391 13.5    8388608 64.0  3097871 23.7\n\nAttaching package: \u2018zoo\u2019\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    as.Date, as.Date.numeric\n\n\nAttaching package: \u2018dplyr\u2019\n\nThe following objects are masked from \u2018package:stats\u2019:\n\n    filter, lag\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    intersect, setdiff, setequal, union\n\n\nAttaching package: \u2018lubridate\u2019\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    date, intersect, setdiff, union\n\n\nAttaching package: \u2018data.table\u2019\n\nThe following objects are masked from \u2018package:lubridate\u2019:\n\n    hour, isoweek, isoyear, mday, minute, month, quarter, second, wday,\n    week, yday, year\n\nThe following objects are masked from \u2018package:dplyr\u2019:\n\n    between, first, last\n\nThe following objects are masked from \u2018package:zoo\u2019:\n\n    yearmon, yearqtr\n\nError in setwd(wd_location_data_cleaned_2) : \n  object '.verify_env' not found\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in setwd(wd_location_data_cleaned_2) : "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": " /work/repro/formal_eval_work_v2/work_14692294/Replication_Package_Attention_Utility && /work/repro/renv/bin/Rscript Retail_Investors_Analysis/230830_WM_5_Logins_Before_and_After_Purchases.R",
+   "rc": 1,
+   "tail": "\nAttaching package: \u2018zoo\u2019\n\nThe following objects are masked from \u2018package:data.table\u2019:\n\n    yearmon, yearqtr\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    as.Date, as.Date.numeric\n\n\nAttaching package: \u2018lubridate\u2019\n\nThe following objects are masked from \u2018package:data.table\u2019:\n\n    hour, isoweek, isoyear, mday, minute, month, quarter, second, wday,\n    week, yday, year\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    date, intersect, setdiff, union\n\nLoading required package: ggplot2\n\nAttaching package: \u2018dplyr\u2019\n\nThe following objects are masked from \u2018package:data.table\u2019:\n\n    between, first, last\n\nThe following objects are masked from \u2018package:stats\u2019:\n\n    filter, lag\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    intersect, setdiff, setequal, union\n\nError in setwd(wd_location_data_cleaned_2) : \n  object '.verify_env' not found\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in setwd(wd_location_data_cleaned_2) : "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "pace/repro/formal_eval_work_v2/work_14692294/Replication_Package_Attention_Utility && /work/repro/renv/bin/Rscript Retail_Investors_Analysis/230830_WM_6_Logins_on_Market_Closure_Days_Four_Weeks.R",
+   "rc": 1,
+   "tail": "\nAttaching package: \u2018zoo\u2019\n\nThe following objects are masked from \u2018package:data.table\u2019:\n\n    yearmon, yearqtr\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    as.Date, as.Date.numeric\n\n\nAttaching package: \u2018dplyr\u2019\n\nThe following objects are masked from \u2018package:data.table\u2019:\n\n    between, first, last\n\nThe following objects are masked from \u2018package:stats\u2019:\n\n    filter, lag\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    intersect, setdiff, setequal, union\n\n\nAttaching package: \u2018lubridate\u2019\n\nThe following objects are masked from \u2018package:data.table\u2019:\n\n    hour, isoweek, isoyear, mday, minute, month, quarter, second, wday,\n    week, yday, year\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    date, intersect, setdiff, union\n\nError in setwd(wd_location_data_cleaned_2) : \n  object '.verify_env' not found\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in setwd(wd_location_data_cleaned_2) : "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_14692294/Replication_Package_Attention_Utility && /work/repro/renv/bin/Rscript Retail_Investors_Analysis/230830_WM_7_Effect_on_Trades.R",
+   "rc": 1,
+   "tail": "\nAttaching package: \u2018zoo\u2019\n\nThe following objects are masked from \u2018package:data.table\u2019:\n\n    yearmon, yearqtr\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    as.Date, as.Date.numeric\n\n\nAttaching package: \u2018lubridate\u2019\n\nThe following objects are masked from \u2018package:data.table\u2019:\n\n    hour, isoweek, isoyear, mday, minute, month, quarter, second, wday,\n    week, yday, year\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    date, intersect, setdiff, union\n\nError in setwd(wd) : object '.verify_env' not found\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in setwd(wd) : object '.verify_env' not found"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_14692294/Replication_Package_Attention_Utility && /work/repro/renv/bin/Rscript Retail_Investors_Analysis/230830_WM_8_Effect_on_Trades_Two_Weeks.R",
+   "rc": 1,
+   "tail": "\nAttaching package: \u2018zoo\u2019\n\nThe following objects are masked from \u2018package:data.table\u2019:\n\n    yearmon, yearqtr\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    as.Date, as.Date.numeric\n\n\nAttaching package: \u2018lubridate\u2019\n\nThe following objects are masked from \u2018package:data.table\u2019:\n\n    hour, isoweek, isoyear, mday, minute, month, quarter, second, wday,\n    week, yday, year\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    date, intersect, setdiff, union\n\nLoading required package: Matrix\nError in fread(\"C:/Barclays/datastream_20180601/datastream_20180601.csv\") : \n  File 'C:/Barclays/datastream_20180601/datastream_20180601.csv' does not exist or is non-readable. getwd()=='/work/repro/formal_eval_work_v2/work_14692294/Replication_Package_Attention_Utility'\nCalls: fread -> stopf -> raise_condition -> signal\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in fread(\"C:/Barclays/datastream_20180601/datastream_20180601.csv\") : "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "epro/formal_eval_work_v2/work_14692294/Replication_Package_Attention_Utility && /work/repro/renv/bin/Rscript Retail_Investors_Analysis/230830_WM_9_Effect_on_Trades_Following_Market_Closure_Days.R",
+   "rc": 1,
+   "tail": "\nAttaching package: \u2018zoo\u2019\n\nThe following objects are masked from \u2018package:data.table\u2019:\n\n    yearmon, yearqtr\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    as.Date, as.Date.numeric\n\n\nAttaching package: \u2018lubridate\u2019\n\nThe following objects are masked from \u2018package:data.table\u2019:\n\n    hour, isoweek, isoyear, mday, minute, month, quarter, second, wday,\n    week, yday, year\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    date, intersect, setdiff, union\n\nLoading required package: Matrix\nError in setwd(wd_location_data_cleaned_1) : \n  object '.verify_env' not found\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in setwd(wd_location_data_cleaned_1) : "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_14692294/Replication_Package_Attention_Utility && /work/repro/renv/bin/Rscript Retail_Investors_Analysis/230830_WM_10_Post_Sale_Logins.R",
+   "rc": 1,
+   "tail": "\nAttaching package: \u2018zoo\u2019\n\nThe following objects are masked from \u2018package:data.table\u2019:\n\n    yearmon, yearqtr\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    as.Date, as.Date.numeric\n\n\nAttaching package: \u2018lubridate\u2019\n\nThe following objects are masked from \u2018package:data.table\u2019:\n\n    hour, isoweek, isoyear, mday, minute, month, quarter, second, wday,\n    week, yday, year\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    date, intersect, setdiff, union\n\nError in setwd(wd) : object '.verify_env' not found\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in setwd(wd) : object '.verify_env' not found"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_14692294/Replication_Package_Attention_Utility && /work/repro/renv/bin/Rscript Experiments/codes/Experiment_2_23.R",
+   "rc": 1,
+   "tail": ":yday()    masks data.table::yday()\n\u2716 lubridate::year()    masks data.table::year()\n\u2139 Use the conflicted package (<http://conflicted.r-lib.org/>) to force all conflicts to become errors\nWarning message:\nIn `[.data.table`(dat.with.stocks.change, , `:=`(error1, 0)) :\n  A shallow copy of this data.table was taken so that := can add or remove 1 columns by reference. At an earlier point, this data.table was copied by R (or was created manually using structure() or similar). Avoid names<- and attr<- which in R currently (and oddly) may copy the whole data.table. Use set* syntax instead to avoid copying: ?set, ?setnames and ?setattr. It's also not unusual for data.table-agnostic packages to produce tables affected by this issue. If this message doesn't help, please report your use case to the data.table issue tracker so the root cause can be fixed or this message improved.\nWarning message:\nIn chisq.test(table(for.chi2$login, colu$col)) :\n  Chi-squared approximation may be incorrect\nError:\n! The `.dots` argument of `group_by()` was deprecated in dplyr 1.0.0 and\n  is now defunct.\nBacktrace:\n    \u2586\n 1. \u251c\u2500... %>% ...\n 2. \u251c\u2500dplyr::summarise(...)\n 3. \u251c\u2500dplyr::group_by(., .dots = variable)\n 4. \u2514\u2500dplyr:::group_by.data.frame(., .dots = variable)\n 5.   \u2514\u2500dplyr::group_by_prepare(.data, ..., .add = .add, error_call = current_env())\n 6.     \u2514\u2500lifecycle::deprecate_stop(\"1.0.0\", \"group_by(.dots = )\")\n 7.       \u2514\u2500lifecycle:::deprecate_stop0(msg)\n 8.         \u2514\u2500rlang::cnd_signal(...)\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error:",
+     "snippet": "Error:"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_14692294/Replication_Package_Attention_Utility && /work/repro/renv/bin/Rscript Experiments/codes/Experiment_3_23.R",
+   "rc": 1,
+   "tail": "stats::filter()\n\u2716 dplyr::first()       masks data.table::first()\n\u2716 lubridate::hour()    masks data.table::hour()\n\u2716 lubridate::isoweek() masks data.table::isoweek()\n\u2716 lubridate::isoyear() masks data.table::isoyear()\n\u2716 dplyr::lag()         masks stats::lag()\n\u2716 dplyr::last()        masks data.table::last()\n\u2716 lubridate::mday()    masks data.table::mday()\n\u2716 lubridate::minute()  masks data.table::minute()\n\u2716 lubridate::month()   masks data.table::month()\n\u2716 tidyr::pack()        masks Matrix::pack()\n\u2716 lubridate::quarter() masks data.table::quarter()\n\u2716 lubridate::second()  masks data.table::second()\n\u2716 purrr::transpose()   masks data.table::transpose()\n\u2716 tidyr::unpack()      masks Matrix::unpack()\n\u2716 lubridate::wday()    masks data.table::wday()\n\u2716 lubridate::week()    masks data.table::week()\n\u2716 lubridate::yday()    masks data.table::yday()\n\u2716 lubridate::year()    masks data.table::year()\n\u2139 Use the conflicted package (<http://conflicted.r-lib.org/>) to force all conflicts to become errors\nError:\n! The `.dots` argument of `group_by()` was deprecated in dplyr 1.0.0 and\n  is now defunct.\nBacktrace:\n    \u2586\n 1. \u251c\u2500... %>% ...\n 2. \u251c\u2500dplyr::summarise(...)\n 3. \u251c\u2500dplyr::group_by(., .dots = variable)\n 4. \u2514\u2500dplyr:::group_by.data.frame(., .dots = variable)\n 5.   \u2514\u2500dplyr::group_by_prepare(.data, ..., .add = .add, error_call = current_env())\n 6.     \u2514\u2500lifecycle::deprecate_stop(\"1.0.0\", \"group_by(.dots = )\")\n 7.       \u2514\u2500lifecycle:::deprecate_stop0(msg)\n 8.         \u2514\u2500rlang::cnd_signal(...)\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error:",
+     "snippet": "Error:"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  }
+ ],
+ "files": [
+  {
+   "n_orig": 120,
+   "n_rerun": 120,
+   "n_compared": 120,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "Experiments/tables/comparison.tex",
+   "decimals_in_output": 87,
+   "decimals_found_in_paper": 40,
+   "paper_match": {
+    "found": 0,
+    "of": 13,
+    "chance_rate": 0.0231,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 120,
+   "n_rerun": 120,
+   "n_compared": 120,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "Experiments/tables/comparison2023.tex",
+   "decimals_in_output": 88,
+   "decimals_found_in_paper": 44,
+   "paper_match": {
+    "found": 0,
+    "of": 13,
+    "chance_rate": 0.0115,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 120,
+   "n_rerun": 120,
+   "n_compared": 120,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "Experiments/tables/comparison2023US.tex",
+   "decimals_in_output": 90,
+   "decimals_found_in_paper": 35,
+   "paper_match": {
+    "found": 0,
+    "of": 5,
+    "chance_rate": 0.04,
+    "p_value": 1.0
+   }
+  }
+ ],
+ "entry_rule": "readme",
+ "entry_cwd": "/work/repro/formal_eval_work_v2/work_14692294/Replication_Package_Attention_Utility",
+ "stata_only": false,
+ "pkg_install": {
+  "r_pkgs": [
+   "RColorBrewer",
+   "Rmisc",
+   "binom",
+   "broom",
+   "car",
+   "chron",
+   "cowplot",
+   "data.table",
+   "devtools",
+   "dotwhisker",
+   "dplyr",
+   "fastDummies",
+   "ggplot2",
+   "ggpubr",
+   "ggthemes",
+   "gmodels",
+   "gridExtra",
+   "keyring",
+   "knitr",
+   "lattice",
+   "lfe",
+   "lubridate",
+   "marginaleffects",
+   "modelsummary",
+   "mondate",
+   "package",
+   "pkg",
+   "rd.categorical",
+   "rdrobust",
+   "readr",
+   "reshape2",
+   "rstudioapi",
+   "scales",
+   "stargazer",
+   "statar",
+   "stringr",
+   "tidyr",
+   "tidyverse",
+   "xtable",
+   "zoo"
+  ],
+  "py_pkgs": [],
+  "failed": [
+   {
+    "package": "package",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018package\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "pkg",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018pkg\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "rd.categorical",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018rd.categorical\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   }
+  ]
+ },
+ "compat_shims": [
+  "setwd/chdir to a missing path is ignored"
+ ],
+ "hashseed": [
+  "0"
+ ],
+ "run_errors": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_14692294/Replication_Package_Attention_Utility && /work/repro/renv/bin/Rscript Experiments/codes/Experiment_1_22.R",
+   "pattern": "Error:",
+   "snippet": "Error:"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_14692294/Replication_Package_Attention_Utility && /work/repro/renv/bin/Rscript Experiments/codes/Experiment_1_22.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "rkspace/repro/formal_eval_work_v2/work_14692294/Replication_Package_Attention_Utility && /work/repro/renv/bin/Rscript Retail_Investors_Analysis/230830_WM_1_Initial_Processing_Import_Login_Files.R",
+   "pattern": "Error in",
+   "snippet": "Error in setwd(wd_location_all_account) : object '.verify_env' not found"
+  },
+  {
+   "cmd": "rkspace/repro/formal_eval_work_v2/work_14692294/Replication_Package_Attention_Utility && /work/repro/renv/bin/Rscript Retail_Investors_Analysis/230830_WM_1_Initial_Processing_Import_Login_Files.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "/formal_eval_work_v2/work_14692294/Replication_Package_Attention_Utility && /work/repro/renv/bin/Rscript Retail_Investors_Analysis/230830_WM_2_Portfolio_Stock_Characteristics_Potential_Accounts.R",
+   "pattern": "Error in",
+   "snippet": "Error in fread(\"d:/settings/besjg/Desktop/260118 data january december merged v2 (1)/260118 isins sedols recovered static and industry.csv\") : "
+  },
+  {
+   "cmd": "/formal_eval_work_v2/work_14692294/Replication_Package_Attention_Utility && /work/repro/renv/bin/Rscript Retail_Investors_Analysis/230830_WM_2_Portfolio_Stock_Characteristics_Potential_Accounts.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_14692294/Replication_Package_Attention_Utility && /work/repro/renv/bin/Rscript Retail_Investors_Analysis/230830_WM_3_Month_Analysis.R",
+   "pattern": "Error in",
+   "snippet": "Error in setwd(wd_location_data_cleaned_2) : "
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_14692294/Replication_Package_Attention_Utility && /work/repro/renv/bin/Rscript Retail_Investors_Analysis/230830_WM_3_Month_Analysis.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_14692294/Replication_Package_Attention_Utility && /work/repro/renv/bin/Rscript Retail_Investors_Analysis/230830_WM_4_Week_Analysis.R",
+   "pattern": "Error in",
+   "snippet": "Error in setwd(wd_location_data_cleaned_2) : "
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_14692294/Replication_Package_Attention_Utility && /work/repro/renv/bin/Rscript Retail_Investors_Analysis/230830_WM_4_Week_Analysis.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": " /work/repro/formal_eval_work_v2/work_14692294/Replication_Package_Attention_Utility && /work/repro/renv/bin/Rscript Retail_Investors_Analysis/230830_WM_5_Logins_Before_and_After_Purchases.R",
+   "pattern": "Error in",
+   "snippet": "Error in setwd(wd_location_data_cleaned_2) : "
+  },
+  {
+   "cmd": " /work/repro/formal_eval_work_v2/work_14692294/Replication_Package_Attention_Utility && /work/repro/renv/bin/Rscript Retail_Investors_Analysis/230830_WM_5_Logins_Before_and_After_Purchases.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "pace/repro/formal_eval_work_v2/work_14692294/Replication_Package_Attention_Utility && /work/repro/renv/bin/Rscript Retail_Investors_Analysis/230830_WM_6_Logins_on_Market_Closure_Days_Four_Weeks.R",
+   "pattern": "Error in",
+   "snippet": "Error in setwd(wd_location_data_cleaned_2) : "
+  },
+  {
+   "cmd": "pace/repro/formal_eval_work_v2/work_14692294/Replication_Package_Attention_Utility && /work/repro/renv/bin/Rscript Retail_Investors_Analysis/230830_WM_6_Logins_on_Market_Closure_Days_Four_Weeks.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_14692294/Replication_Package_Attention_Utility && /work/repro/renv/bin/Rscript Retail_Investors_Analysis/230830_WM_7_Effect_on_Trades.R",
+   "pattern": "Error in",
+   "snippet": "Error in setwd(wd) : object '.verify_env' not found"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_14692294/Replication_Package_Attention_Utility && /work/repro/renv/bin/Rscript Retail_Investors_Analysis/230830_WM_7_Effect_on_Trades.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_14692294/Replication_Package_Attention_Utility && /work/repro/renv/bin/Rscript Retail_Investors_Analysis/230830_WM_8_Effect_on_Trades_Two_Weeks.R",
+   "pattern": "Error in",
+   "snippet": "Error in fread(\"C:/Barclays/datastream_20180601/datastream_20180601.csv\") : "
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_14692294/Replication_Package_Attention_Utility && /work/repro/renv/bin/Rscript Retail_Investors_Analysis/230830_WM_8_Effect_on_Trades_Two_Weeks.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "epro/formal_eval_work_v2/work_14692294/Replication_Package_Attention_Utility && /work/repro/renv/bin/Rscript Retail_Investors_Analysis/230830_WM_9_Effect_on_Trades_Following_Market_Closure_Days.R",
+   "pattern": "Error in",
+   "snippet": "Error in setwd(wd_location_data_cleaned_1) : "
+  },
+  {
+   "cmd": "epro/formal_eval_work_v2/work_14692294/Replication_Package_Attention_Utility && /work/repro/renv/bin/Rscript Retail_Investors_Analysis/230830_WM_9_Effect_on_Trades_Following_Market_Closure_Days.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_14692294/Replication_Package_Attention_Utility && /work/repro/renv/bin/Rscript Retail_Investors_Analysis/230830_WM_10_Post_Sale_Logins.R",
+   "pattern": "Error in",
+   "snippet": "Error in setwd(wd) : object '.verify_env' not found"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_14692294/Replication_Package_Attention_Utility && /work/repro/renv/bin/Rscript Retail_Investors_Analysis/230830_WM_10_Post_Sale_Logins.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_14692294/Replication_Package_Attention_Utility && /work/repro/renv/bin/Rscript Experiments/codes/Experiment_2_23.R",
+   "pattern": "Error:",
+   "snippet": "Error:"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_14692294/Replication_Package_Attention_Utility && /work/repro/renv/bin/Rscript Experiments/codes/Experiment_2_23.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_14692294/Replication_Package_Attention_Utility && /work/repro/renv/bin/Rscript Experiments/codes/Experiment_3_23.R",
+   "pattern": "Error:",
+   "snippet": "Error:"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_14692294/Replication_Package_Attention_Utility && /work/repro/renv/bin/Rscript Experiments/codes/Experiment_3_23.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  }
+ ],
+ "not_regenerated": [
+  "Experiments/Experiments_1_2_and_3_data/input_data_exp1/masked_cross_section_clean_stocks_june22.csv",
+  "Experiments/Experiments_1_2_and_3_data/input_data_exp1/masked_id_pilot_survey1_2022.csv",
+  "Experiments/Experiments_1_2_and_3_data/input_data_exp1/masked_id_survey1_2022.csv",
+  "Experiments/Experiments_1_2_and_3_data/input_data_exp1/masked_id_survey2_2022.csv",
+  "Experiments/Experiments_1_2_and_3_data/input_data_exp2/masked_clicks_exp2.csv",
+  "Experiments/Experiments_1_2_and_3_data/input_data_exp2/masked_cross_section_clean_stocks_august2023.csv",
+  "Experiments/Experiments_1_2_and_3_data/input_data_exp2/masked_id_survey1_2023.csv",
+  "Experiments/Experiments_1_2_and_3_data/input_data_exp2/masked_id_survey2_2023.csv",
+  "Experiments/Experiments_1_2_and_3_data/input_data_exp3/masked_clicks_exp3.csv",
+  "Experiments/Experiments_1_2_and_3_data/input_data_exp3/masked_cross_section_clean_stocks_october2023_US.csv",
+  "Experiments/Experiments_1_2_and_3_data/input_data_exp3/masked_id_survey1_2023_US_sample.csv",
+  "Experiments/Experiments_1_2_and_3_data/input_data_exp3/masked_id_survey2_2023_US_sample.csv",
+  "Experiments/Experiments_1_2_and_3_data/input_data_exp3/masked_id_survey2_2023_US_sample_treatment2.csv",
+  "Experiments/tables/experiment_June_login.tex",
+  "Experiments/tables/experiment_June_login2023.tex",
+  "Experiments/tables/experiment_June_login2023_click.tex",
+  "Experiments/tables/experiment_June_login_perceived.tex",
+  "Experiments/tables/experiment_June_login_perceived2023.tex",
+  "Experiments/tables/experiment_June_login_perceived2023_click.tex",
+  "Experiments/tables/experiment_October2023_click.tex",
+  "Experiments/tables/experiment_October_login_perceived2023.tex",
+  "Experiments/tables/experiment_October_login_perceived2023_click.tex",
+  "Experiments/tables/experiment_october2023.tex",
+  "Experiments/tables/experiment_october2023_interaction.tex",
+  "Experiments/tables/experiment_october2023_interaction_click.tex"
+ ],
+ "numbers_not_regenerated": 678390,
+ "numbers_unstable": 0,
+ "unstable_indices": [],
+ "deterministic": true,
+ "numbers_compared": 360,
+ "mismatches": 0,
+ "match_share": 1.0,
+ "verdict": "partial",
+ "wall_seconds": 35,
+ "hygiene": {
+  "issues": [
+   {
+    "kind": "no_master_script",
+    "where": null,
+    "detail": "no recognised master or entry script"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "Experiments/codes/Experiment_1_22.R",
+    "detail": "C:/Users/edika/Documents/Replication_RESTUD\""
+   },
+   {
+    "kind": "absolute_path",
+    "where": "Experiments/codes/Experiment_3_23.R",
+    "detail": "C:/Users/edika/Documents/Replication_RESTUD\""
+   },
+   {
+    "kind": "absolute_path",
+    "where": "Experiments/codes/Experiment_2_23.R",
+    "detail": "C:/Users/edika/Documents/Replication_RESTUD\""
+   },
+   {
+    "kind": "absolute_path",
+    "where": "Retail_Investors_Analysis/230830_WM_8_Effect_on_Trades_Two_Weeks.R",
+    "detail": "D:/output_attention_acc/input_merging_logins/\")"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "Retail_Investors_Analysis/230830_WM_6_Logins_on_Market_Closure_Days_Four_Weeks.R",
+    "detail": "D:/output_attention_acc/input_merging_logins/\")"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "Retail_Investors_Analysis/230830_WM_4_Week_Analysis.R",
+    "detail": "D:/output_attention_acc/input_merging_logins/\")"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "Retail_Investors_Analysis/230830_WM_5_Logins_Before_and_After_Purchases.R",
+    "detail": "D:/output_attention_acc/input_merging_logins/\")"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "Retail_Investors_Analysis/230830_WM_10_Post_Sale_Logins.R",
+    "detail": "D:/output_attention_acc/input_merging_logins/\")"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "Retail_Investors_Analysis/230830_WM_2_Portfolio_Stock_Characteristics_Potential_Accounts.R",
+    "detail": "D:/output_attention_acc/input_merging_logins/\")"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "Retail_Investors_Analysis/230830_WM_1_Initial_Processing_Import_Login_Files.R",
+    "detail": "D:/output_attention_acc/input_merging_logins/\")"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "Retail_Investors_Analysis/230830_WM_9_Effect_on_Trades_Following_Market_Closure_Days.R",
+    "detail": "D:/output_attention_acc/input_merging_logins/\") #J VM"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "Retail_Investors_Analysis/230830_WM_1b_Portfolio_Start_Month.R",
+    "detail": "C:/Attention_C/temporal\""
+   },
+   {
+    "kind": "absolute_path",
+    "where": "Retail_Investors_Analysis/230830_WM_3_Month_Analysis.R",
+    "detail": "D:/output_attention_acc/input_merging_logins/\")"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "Retail_Investors_Analysis/230830_WM_7_Effect_on_Trades.R",
+    "detail": "D:/output_attention_acc/input_merging_logins/\")"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "Retail_Investors_Analysis/230830_WM_1a_Clean_Transaction_Files.R",
+    "detail": "D:/output_attention_acc/acc_clean_Tr\"."
+   },
+   {
+    "kind": "no_lock_file",
+    "where": null,
+    "detail": "dependencies not declared (no renv.lock, requirements.txt, environment.yml, or Project.toml)"
+   },
+   {
+    "kind": "no_readme_versions",
+    "where": null,
+    "detail": "no README that names runtime or software versions"
+   }
+  ]
+ }
+}

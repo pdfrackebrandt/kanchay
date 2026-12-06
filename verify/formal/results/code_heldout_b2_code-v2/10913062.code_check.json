@@ -1,0 +1,114 @@
+{
+ "sandbox": "bwrap: no network, no /work or /home, rlimits",
+ "languages": {
+  "Python": 2
+ },
+ "entry": "notebooks",
+ "readme_mentions_restricted_data": false,
+ "runs": [
+  {
+   "cmd": "nbconvert Competitive Equilibrium.ipynb",
+   "rc": 1,
+   "error_cells": -1,
+   "tail": "in run_until_complete\n    return future.result()\n           ~~~~~~~~~~~~~^^\n  File \"/run/verify-ro/6f5a32349e0a/nbclient/client.py\", line 550, in async_start_new_kernel\n    await ensure_async(self.km.start_kernel(extra_arguments=self.extra_arguments, **kwargs))\n  File \"/run/verify-ro/6f5a32349e0a/jupyter_core/utils/__init__.py\", line 214, in ensure_async\n    result = await obj\n             ^^^^^^^^^\n  File \"/run/verify-ro/6f5a32349e0a/jupyter_client/manager.py\", line 116, in wrapper\n    raise e\n  File \"/run/verify-ro/6f5a32349e0a/jupyter_client/manager.py\", line 107, in wrapper\n    out = await method(self, *args, **kwargs)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/run/verify-ro/6f5a32349e0a/jupyter_client/manager.py\", line 528, in _async_start_kernel\n    kernel_cmd, kw = await self._async_pre_start_kernel(**kw)\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/run/verify-ro/6f5a32349e0a/jupyter_client/manager.py\", line 490, in _async_pre_start_kernel\n    self.kernel_spec,\n    ^^^^^^^^^^^^^^^^\n  File \"/run/verify-ro/6f5a32349e0a/jupyter_client/manager.py\", line 267, in kernel_spec\n    self._kernel_spec = self.kernel_spec_manager.get_kernel_spec(self.kernel_name)\n                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^\n  File \"/run/verify-ro/6f5a32349e0a/jupyter_client/kernelspec.py\", line 295, in get_kernel_spec\n    raise NoSuchKernel(kernel_name)\njupyter_client.kernelspec.NoSuchKernel: No such kernel named julia-1.9\n",
+   "run_errors": [
+    {
+     "pattern": "Traceback (most recent call last)",
+     "snippet": "Traceback (most recent call last):"
+    },
+    {
+     "pattern": "Traceback (most recent call last)",
+     "snippet": "Traceback (most recent call last):"
+    }
+   ]
+  },
+  {
+   "cmd": "nbconvert Welfare.ipynb",
+   "rc": 1,
+   "error_cells": -1,
+   "tail": "in run_until_complete\n    return future.result()\n           ~~~~~~~~~~~~~^^\n  File \"/run/verify-ro/6f5a32349e0a/nbclient/client.py\", line 550, in async_start_new_kernel\n    await ensure_async(self.km.start_kernel(extra_arguments=self.extra_arguments, **kwargs))\n  File \"/run/verify-ro/6f5a32349e0a/jupyter_core/utils/__init__.py\", line 214, in ensure_async\n    result = await obj\n             ^^^^^^^^^\n  File \"/run/verify-ro/6f5a32349e0a/jupyter_client/manager.py\", line 116, in wrapper\n    raise e\n  File \"/run/verify-ro/6f5a32349e0a/jupyter_client/manager.py\", line 107, in wrapper\n    out = await method(self, *args, **kwargs)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/run/verify-ro/6f5a32349e0a/jupyter_client/manager.py\", line 528, in _async_start_kernel\n    kernel_cmd, kw = await self._async_pre_start_kernel(**kw)\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/run/verify-ro/6f5a32349e0a/jupyter_client/manager.py\", line 490, in _async_pre_start_kernel\n    self.kernel_spec,\n    ^^^^^^^^^^^^^^^^\n  File \"/run/verify-ro/6f5a32349e0a/jupyter_client/manager.py\", line 267, in kernel_spec\n    self._kernel_spec = self.kernel_spec_manager.get_kernel_spec(self.kernel_name)\n                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^\n  File \"/run/verify-ro/6f5a32349e0a/jupyter_client/kernelspec.py\", line 295, in get_kernel_spec\n    raise NoSuchKernel(kernel_name)\njupyter_client.kernelspec.NoSuchKernel: No such kernel named julia-1.9\n",
+   "run_errors": [
+    {
+     "pattern": "Traceback (most recent call last)",
+     "snippet": "Traceback (most recent call last):"
+    },
+    {
+     "pattern": "Traceback (most recent call last)",
+     "snippet": "Traceback (most recent call last):"
+    }
+   ]
+  }
+ ],
+ "files": [],
+ "entry_rule": "notebooks",
+ "entry_cwd": "/work/repro/formal_eval_work_v2/work_10913062",
+ "stata_only": false,
+ "pkg_install": {
+  "r_pkgs": [],
+  "py_pkgs": [],
+  "failed": []
+ },
+ "compat_shims": [
+  "random.sample(set) restored as in Python <= 3.10 (tuple(set)); set-order-dependent results may still differ",
+  "setwd/chdir to a missing path is ignored"
+ ],
+ "hashseed": [
+  "0"
+ ],
+ "run_errors": [
+  {
+   "cmd": "nbconvert Competitive Equilibrium.ipynb",
+   "pattern": "Traceback (most recent call last)",
+   "snippet": "Traceback (most recent call last):"
+  },
+  {
+   "cmd": "nbconvert Competitive Equilibrium.ipynb",
+   "pattern": "Traceback (most recent call last)",
+   "snippet": "Traceback (most recent call last):"
+  },
+  {
+   "cmd": "nbconvert Welfare.ipynb",
+   "pattern": "Traceback (most recent call last)",
+   "snippet": "Traceback (most recent call last):"
+  },
+  {
+   "cmd": "nbconvert Welfare.ipynb",
+   "pattern": "Traceback (most recent call last)",
+   "snippet": "Traceback (most recent call last):"
+  }
+ ],
+ "not_regenerated": [],
+ "numbers_not_regenerated": 0,
+ "numbers_unstable": 0,
+ "unstable_indices": [],
+ "deterministic": true,
+ "numbers_compared": 0,
+ "mismatches": 0,
+ "verdict": "not-runnable",
+ "why": "runs failed and produced nothing comparable",
+ "wall_seconds": 4,
+ "hygiene": {
+  "issues": [
+   {
+    "kind": "absolute_path",
+    "where": "Competitive Equilibrium.ipynb",
+    "detail": "p://www.w3.org/2000/svg\\\" xmlns:xlink=\\\"http://www.w3.org/1999/xlink\\\" width=\\\"600\\\" height=\\\"400\\\" viewBox=\\\"0 0 2400 1600\\\">\\n\","
+   },
+   {
+    "kind": "absolute_path",
+    "where": "Welfare.ipynb",
+    "detail": "p://www.w3.org/2000/svg\\\" xmlns:xlink=\\\"http://www.w3.org/1999/xlink\\\" width=\\\"600\\\" height=\\\"400\\\" viewBox=\\\"0 0 2400 1600\\\">\\n\","
+   },
+   {
+    "kind": "no_lock_file",
+    "where": null,
+    "detail": "dependencies not declared (no renv.lock, requirements.txt, environment.yml, or Project.toml)"
+   },
+   {
+    "kind": "no_readme_versions",
+    "where": null,
+    "detail": "no README that names runtime or software versions"
+   }
+  ]
+ }
+}

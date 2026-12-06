@@ -1,0 +1,389 @@
+{
+ "sandbox": "bwrap: no network, no /work or /home, rlimits",
+ "languages": {
+  "R": 44
+ },
+ "entry": "R",
+ "readme_mentions_restricted_data": false,
+ "runs": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_8192998/Koijen_Richmond_Yogo/Code && /work/repro/renv/bin/Rscript Convert_KY.R",
+   "rc": 1,
+   "tail": "\nAttaching package: \u2018purrr\u2019\n\nThe following object is masked from \u2018package:data.table\u2019:\n\n    transpose\n\n\nAttaching package: \u2018lubridate\u2019\n\nThe following objects are masked from \u2018package:data.table\u2019:\n\n    hour, isoweek, isoyear, mday, minute, month, quarter, second, wday,\n    week, yday, year\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    date, intersect, setdiff, union\n\n\nAttaching package: \u2018zoo\u2019\n\nThe following objects are masked from \u2018package:data.table\u2019:\n\n    yearmon, yearqtr\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    as.Date, as.Date.numeric\n\n\nAttaching package: \u2018Hmisc\u2019\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    format.pval, units\n\nRcppRoll: using up to 1 thread; control with options(RcppRoll.threads = <n>)\nError in library(roll) : there is no package called \u2018roll\u2019\nCalls: source ... <Anonymous> -> withVisible -> eval -> eval -> library\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in library(roll) : there is no package called \u2018roll\u2019"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_8192998/Koijen_Richmond_Yogo/Code && /work/repro/renv/bin/Rscript Estimation_CV.R",
+   "rc": 1,
+   "tail": "\nAttaching package: \u2018lubridate\u2019\n\nThe following objects are masked from \u2018package:data.table\u2019:\n\n    hour, isoweek, isoyear, mday, minute, month, quarter, second, wday,\n    week, yday, year\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    date, intersect, setdiff, union\n\n\nAttaching package: \u2018zoo\u2019\n\nThe following objects are masked from \u2018package:data.table\u2019:\n\n    yearmon, yearqtr\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    as.Date, as.Date.numeric\n\nLoading required package: Matrix\nRegistered S3 method overwritten by 'broom':\n  method    from\n  nobs.felm lfe \n\nAttaching package: \u2018purrr\u2019\n\nThe following object is masked from \u2018package:data.table\u2019:\n\n    transpose\n\nLoading required package: foreach\n\nAttaching package: \u2018foreach\u2019\n\nThe following objects are masked from \u2018package:purrr\u2019:\n\n    accumulate, when\n\nLoading required package: future\nLoading required package: iterators\nLoading required package: parallel\n\nAttaching package: \u2018Hmisc\u2019\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    format.pval, units\n\n\nAttaching package: \u2018batchtools\u2019\n\nThe following object is masked from \u2018package:purrr\u2019:\n\n    flatten\n\nError in library(OpenMPController) : \n  there is no package called \u2018OpenMPController\u2019\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in library(OpenMPController) : "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_8192998/Koijen_Richmond_Yogo/Code && /work/repro/renv/bin/Rscript Path.R",
+   "rc": 1,
+   "tail": "\nAttaching package: \u2018purrr\u2019\n\nThe following object is masked from \u2018package:data.table\u2019:\n\n    transpose\n\n\nAttaching package: \u2018lubridate\u2019\n\nThe following objects are masked from \u2018package:data.table\u2019:\n\n    hour, isoweek, isoyear, mday, minute, month, quarter, second, wday,\n    week, yday, year\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    date, intersect, setdiff, union\n\n\nAttaching package: \u2018zoo\u2019\n\nThe following objects are masked from \u2018package:data.table\u2019:\n\n    yearmon, yearqtr\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    as.Date, as.Date.numeric\n\n\nAttaching package: \u2018Hmisc\u2019\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    format.pval, units\n\nRcppRoll: using up to 1 thread; control with options(RcppRoll.threads = <n>)\nError in library(roll) : there is no package called \u2018roll\u2019\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in library(roll) : there is no package called \u2018roll\u2019"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_8192998/Koijen_Richmond_Yogo/Code && /work/repro/renv/bin/Rscript Run.R",
+   "rc": 1,
+   "tail": "Error in base::source(.verify_env$.resolve(file), ...) : \n  ProcessFactSetData.R:10:1: unexpected 'for'\n9: \n10: for\n    ^\nCalls: source -> <Anonymous>\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in base::source(.verify_env$.resolve(file), ...) : "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_8192998/Koijen_Richmond_Yogo/Code && /work/repro/renv/bin/Rscript Tables_Main.R",
+   "rc": 1,
+   "tail": "\nAttaching package: \u2018purrr\u2019\n\nThe following object is masked from \u2018package:data.table\u2019:\n\n    transpose\n\n\nAttaching package: \u2018lubridate\u2019\n\nThe following objects are masked from \u2018package:data.table\u2019:\n\n    hour, isoweek, isoyear, mday, minute, month, quarter, second, wday,\n    week, yday, year\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    date, intersect, setdiff, union\n\n\nAttaching package: \u2018zoo\u2019\n\nThe following objects are masked from \u2018package:data.table\u2019:\n\n    yearmon, yearqtr\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    as.Date, as.Date.numeric\n\n\nAttaching package: \u2018Hmisc\u2019\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    format.pval, units\n\nRcppRoll: using up to 1 thread; control with options(RcppRoll.threads = <n>)\nError in library(roll) : there is no package called \u2018roll\u2019\nCalls: source ... <Anonymous> -> withVisible -> eval -> eval -> library\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in library(roll) : there is no package called \u2018roll\u2019"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_8192998/Koijen_Richmond_Yogo/Code && /work/repro/renv/bin/Rscript Tables_Appendix.R",
+   "rc": 1,
+   "tail": "\nAttaching package: \u2018purrr\u2019\n\nThe following object is masked from \u2018package:data.table\u2019:\n\n    transpose\n\n\nAttaching package: \u2018lubridate\u2019\n\nThe following objects are masked from \u2018package:data.table\u2019:\n\n    hour, isoweek, isoyear, mday, minute, month, quarter, second, wday,\n    week, yday, year\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    date, intersect, setdiff, union\n\n\nAttaching package: \u2018zoo\u2019\n\nThe following objects are masked from \u2018package:data.table\u2019:\n\n    yearmon, yearqtr\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    as.Date, as.Date.numeric\n\n\nAttaching package: \u2018Hmisc\u2019\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    format.pval, units\n\nRcppRoll: using up to 1 thread; control with options(RcppRoll.threads = <n>)\nError in library(roll) : there is no package called \u2018roll\u2019\nCalls: source ... <Anonymous> -> withVisible -> eval -> eval -> library\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in library(roll) : there is no package called \u2018roll\u2019"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_8192998/Koijen_Richmond_Yogo/Code && /work/repro/renv/bin/Rscript Import_Compustat_Segments.R",
+   "rc": 1,
+   "tail": "r   1.2.2     \u2714 tidyr   1.3.2\n\u2500\u2500 Conflicts \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 tidyverse_conflicts() \u2500\u2500\n\u2716 dplyr::between()     masks data.table::between()\n\u2716 dplyr::filter()      masks stats::filter()\n\u2716 dplyr::first()       masks data.table::first()\n\u2716 lubridate::hour()    masks data.table::hour()\n\u2716 lubridate::isoweek() masks data.table::isoweek()\n\u2716 lubridate::isoyear() masks data.table::isoyear()\n\u2716 dplyr::lag()         masks stats::lag()\n\u2716 dplyr::last()        masks data.table::last()\n\u2716 lubridate::mday()    masks data.table::mday()\n\u2716 lubridate::minute()  masks data.table::minute()\n\u2716 lubridate::month()   masks data.table::month()\n\u2716 lubridate::quarter() masks data.table::quarter()\n\u2716 lubridate::second()  masks data.table::second()\n\u2716 purrr::transpose()   masks data.table::transpose()\n\u2716 lubridate::wday()    masks data.table::wday()\n\u2716 lubridate::week()    masks data.table::week()\n\u2716 lubridate::yday()    masks data.table::yday()\n\u2716 lubridate::year()    masks data.table::year()\n\u2139 Use the conflicted package (<http://conflicted.r-lib.org/>) to force all conflicts to become errors\n\nAttaching package: \u2018Hmisc\u2019\n\nThe following objects are masked from \u2018package:dplyr\u2019:\n\n    src, summarize\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    format.pval, units\n\nRcppRoll: using up to 1 thread; control with options(RcppRoll.threads = <n>)\nError in library(roll) : there is no package called \u2018roll\u2019\nCalls: source ... <Anonymous> -> withVisible -> eval -> eval -> library\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in library(roll) : there is no package called \u2018roll\u2019"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_8192998/Koijen_Richmond_Yogo/Code && /work/repro/renv/bin/Rscript Import_IBES.R",
+   "rc": 1,
+   "tail": "r   1.2.2     \u2714 tidyr   1.3.2\n\u2500\u2500 Conflicts \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 tidyverse_conflicts() \u2500\u2500\n\u2716 dplyr::between()     masks data.table::between()\n\u2716 dplyr::filter()      masks stats::filter()\n\u2716 dplyr::first()       masks data.table::first()\n\u2716 lubridate::hour()    masks data.table::hour()\n\u2716 lubridate::isoweek() masks data.table::isoweek()\n\u2716 lubridate::isoyear() masks data.table::isoyear()\n\u2716 dplyr::lag()         masks stats::lag()\n\u2716 dplyr::last()        masks data.table::last()\n\u2716 lubridate::mday()    masks data.table::mday()\n\u2716 lubridate::minute()  masks data.table::minute()\n\u2716 lubridate::month()   masks data.table::month()\n\u2716 lubridate::quarter() masks data.table::quarter()\n\u2716 lubridate::second()  masks data.table::second()\n\u2716 purrr::transpose()   masks data.table::transpose()\n\u2716 lubridate::wday()    masks data.table::wday()\n\u2716 lubridate::week()    masks data.table::week()\n\u2716 lubridate::yday()    masks data.table::yday()\n\u2716 lubridate::year()    masks data.table::year()\n\u2139 Use the conflicted package (<http://conflicted.r-lib.org/>) to force all conflicts to become errors\n\nAttaching package: \u2018Hmisc\u2019\n\nThe following objects are masked from \u2018package:dplyr\u2019:\n\n    src, summarize\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    format.pval, units\n\nRcppRoll: using up to 1 thread; control with options(RcppRoll.threads = <n>)\nError in library(roll) : there is no package called \u2018roll\u2019\nCalls: source ... <Anonymous> -> withVisible -> eval -> eval -> library\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in library(roll) : there is no package called \u2018roll\u2019"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  }
+ ],
+ "files": [],
+ "entry_rule": "readme",
+ "entry_cwd": "/work/repro/formal_eval_work_v2/work_8192998/Koijen_Richmond_Yogo/Code",
+ "stata_only": false,
+ "pkg_install": {
+  "r_pkgs": [
+   "Gat",
+   "Hmisc",
+   "LNbe",
+   "OpenMPController",
+   "RPostgres",
+   "RcppRoll",
+   "batchtools",
+   "beta",
+   "broom",
+   "cowplot",
+   "data.table",
+   "divA_be",
+   "doFuture",
+   "doMC",
+   "doParallel",
+   "dplyr",
+   "dqrng",
+   "eindex",
+   "escore",
+   "fastDummies",
+   "fixest",
+   "forcats",
+   "foreach",
+   "fs_share",
+   "fst",
+   "ggplot2",
+   "ggrepel",
+   "gridExtra",
+   "haven",
+   "kableExtra",
+   "lerner",
+   "lfe",
+   "lubridate",
+   "missingeindex",
+   "missingescore",
+   "missingsur",
+   "modelsummary",
+   "pracma",
+   "progressr",
+   "purrr",
+   "readstata13",
+   "repurch_net",
+   "roll",
+   "sales_be",
+   "scales",
+   "stringr",
+   "sur",
+   "texreg",
+   "textclean",
+   "tidyverse",
+   "zoo"
+  ],
+  "py_pkgs": [],
+  "failed": [
+   {
+    "package": "Gat",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018Gat\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "LNbe",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018LNbe\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "OpenMPController",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018OpenMPController\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "beta",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018beta\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "divA_be",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018divA_be\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "eindex",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018eindex\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "escore",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018escore\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "fs_share",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018fs_share\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "lerner",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018lerner\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "missingeindex",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018missingeindex\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "missingescore",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018missingescore\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "missingsur",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018missingsur\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "repurch_net",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018repurch_net\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "roll",
+    "lang": "R",
+    "tail": "che/r/roll\u2019\n\nThe downloaded source packages are in\n\t\u2018/tmp/RtmppE2BGY/downloaded_packages\u2019\nWarning messages:\n1: In install.packages(\"roll\", lib = \"/work/jobs/rivendell_pkgcache/r\",  :\n  installation of package \u2018RcppParallel\u2019 had non-zero exit status\n2: In install.packages(\"roll\", lib = \"/work/jobs/rivendell_pkgcache/r\",  :\n  installation of package \u2018roll\u2019 had non-zero exit status\n"
+   },
+   {
+    "package": "sales_be",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018sales_be\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   }
+  ]
+ },
+ "compat_shims": [
+  "setwd/chdir to a missing path is ignored"
+ ],
+ "hashseed": [
+  "0"
+ ],
+ "run_errors": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_8192998/Koijen_Richmond_Yogo/Code && /work/repro/renv/bin/Rscript Convert_KY.R",
+   "pattern": "Error in",
+   "snippet": "Error in library(roll) : there is no package called \u2018roll\u2019"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_8192998/Koijen_Richmond_Yogo/Code && /work/repro/renv/bin/Rscript Convert_KY.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_8192998/Koijen_Richmond_Yogo/Code && /work/repro/renv/bin/Rscript Estimation_CV.R",
+   "pattern": "Error in",
+   "snippet": "Error in library(OpenMPController) : "
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_8192998/Koijen_Richmond_Yogo/Code && /work/repro/renv/bin/Rscript Estimation_CV.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_8192998/Koijen_Richmond_Yogo/Code && /work/repro/renv/bin/Rscript Path.R",
+   "pattern": "Error in",
+   "snippet": "Error in library(roll) : there is no package called \u2018roll\u2019"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_8192998/Koijen_Richmond_Yogo/Code && /work/repro/renv/bin/Rscript Path.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_8192998/Koijen_Richmond_Yogo/Code && /work/repro/renv/bin/Rscript Run.R",
+   "pattern": "Error in",
+   "snippet": "Error in base::source(.verify_env$.resolve(file), ...) : "
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_8192998/Koijen_Richmond_Yogo/Code && /work/repro/renv/bin/Rscript Run.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_8192998/Koijen_Richmond_Yogo/Code && /work/repro/renv/bin/Rscript Tables_Main.R",
+   "pattern": "Error in",
+   "snippet": "Error in library(roll) : there is no package called \u2018roll\u2019"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_8192998/Koijen_Richmond_Yogo/Code && /work/repro/renv/bin/Rscript Tables_Main.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_8192998/Koijen_Richmond_Yogo/Code && /work/repro/renv/bin/Rscript Tables_Appendix.R",
+   "pattern": "Error in",
+   "snippet": "Error in library(roll) : there is no package called \u2018roll\u2019"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_8192998/Koijen_Richmond_Yogo/Code && /work/repro/renv/bin/Rscript Tables_Appendix.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_8192998/Koijen_Richmond_Yogo/Code && /work/repro/renv/bin/Rscript Import_Compustat_Segments.R",
+   "pattern": "Error in",
+   "snippet": "Error in library(roll) : there is no package called \u2018roll\u2019"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_8192998/Koijen_Richmond_Yogo/Code && /work/repro/renv/bin/Rscript Import_Compustat_Segments.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_8192998/Koijen_Richmond_Yogo/Code && /work/repro/renv/bin/Rscript Import_IBES.R",
+   "pattern": "Error in",
+   "snippet": "Error in library(roll) : there is no package called \u2018roll\u2019"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_8192998/Koijen_Richmond_Yogo/Code && /work/repro/renv/bin/Rscript Import_IBES.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  }
+ ],
+ "not_regenerated": [],
+ "numbers_not_regenerated": 0,
+ "numbers_unstable": 0,
+ "unstable_indices": [],
+ "deterministic": true,
+ "numbers_compared": 0,
+ "mismatches": 0,
+ "verdict": "not-runnable",
+ "why": "runs failed and produced nothing comparable",
+ "wall_seconds": 80,
+ "hygiene": {
+  "issues": [
+   {
+    "kind": "no_master_script",
+    "where": null,
+    "detail": "no recognised master or entry script"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "Code/Import_IBES.R",
+    "detail": "s://wrds-www.wharton.upenn.edu/pages/support/applications/portfolio-construction-and-market-anomalies/post-earnings-announcement-drift/"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "Code/Build_IBES.R",
+    "detail": "s://wrds-www.wharton.upenn.edu/pages/support/applications/portfolio-construction-and-market-anomalies/post-earnings-announcement-drift/"
+   },
+   {
+    "kind": "no_lock_file",
+    "where": null,
+    "detail": "dependencies not declared (no renv.lock, requirements.txt, environment.yml, or Project.toml)"
+   }
+  ]
+ }
+}

@@ -1,0 +1,232 @@
+{
+ "sandbox": "bwrap: no network, no /work or /home, rlimits",
+ "languages": {
+  "R": 23
+ },
+ "entry": "R",
+ "readme_mentions_restricted_data": false,
+ "runs": [
+  {
+   "cmd": "cd '/work/repro/formal_eval_work_v2/work_13759561/Replication_Package_BadOil 3/CHR' && /work/repro/renv/bin/Rscript compute_Assets_files.R",
+   "rc": 1,
+   "tail": "\nAttaching package: \u2018data.table\u2019\n\nThe following object is masked from \u2018package:purrr\u2019:\n\n    transpose\n\n\nAttaching package: \u2018slam\u2019\n\nThe following object is masked from \u2018package:data.table\u2019:\n\n    rollup\n\nError in library(gurobi) : there is no package called \u2018gurobi\u2019\nCalls: source ... <Anonymous> -> withVisible -> eval -> eval -> library\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in library(gurobi) : there is no package called \u2018gurobi\u2019"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd '/work/repro/formal_eval_work_v2/work_13759561/Replication_Package_BadOil 3/CHR' && /work/repro/renv/bin/Rscript compute_figures_and_tables.R",
+   "rc": 1,
+   "tail": "1/10                  \n2/10 [unnamed-chunk-1]\n\n\nprocessing file: figure_1.Rmd\nError in `library()`:\n! there is no package called 'gurobi'\nBacktrace:\n    \u2586\n 1. \u2514\u2500base::library(gurobi)\n\nQuitting from figure_1.Rmd:18-22 [unnamed-chunk-1]\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in `library()`:"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  }
+ ],
+ "files": [],
+ "entry_rule": "readme",
+ "entry_cwd": "/work/repro/formal_eval_work_v2/work_13759561/Replication_Package_BadOil 3/CHR",
+ "stata_only": false,
+ "pkg_install": {
+  "r_pkgs": [
+   "Hmisc",
+   "Matrix",
+   "RCurl",
+   "annual_cost",
+   "annual_prod",
+   "annual_prod_optim",
+   "asset_full_field",
+   "data.table",
+   "dplyr",
+   "figure_3_data.xlsx",
+   "figure_4_data.xlsx",
+   "geosphere",
+   "ggplot2",
+   "ggrepel",
+   "gurobi",
+   "here",
+   "knitr",
+   "magrittr",
+   "prod_1900_1969",
+   "prod_capacity",
+   "pryr",
+   "purrr",
+   "readxl",
+   "reserve_totale_1900",
+   "reserves_total_start_of_world",
+   "rio",
+   "rmarkdown",
+   "rstudioapi",
+   "slam",
+   "tidyr",
+   "tidyverse",
+   "xtable"
+  ],
+  "py_pkgs": [],
+  "failed": [
+   {
+    "package": "annual_cost",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018annual_cost\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "annual_prod",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018annual_prod\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "annual_prod_optim",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018annual_prod_optim\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "asset_full_field",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018asset_full_field\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "figure_3_data.xlsx",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018figure_3_data.xlsx\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "figure_4_data.xlsx",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018figure_4_data.xlsx\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "gurobi",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018gurobi\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "prod_1900_1969",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018prod_1900_1969\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "prod_capacity",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018prod_capacity\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "pryr",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018pryr\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "reserve_totale_1900",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018reserve_totale_1900\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "reserves_total_start_of_world",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018reserves_total_start_of_world\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "rio",
+    "lang": "R",
+    "tail": "ctorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -fno-merge-constants -isystem /work/repro/renv/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1781504815701/work=/usr/local/src/conda/r-base-4.4.3 -fdebug-prefix-map=/work/repro/renv=/usr/local/src/conda-prefix  -c libxlsxwriter/src/packager.c -o libxlsxwriter/src/packager.o\n"
+   }
+  ]
+ },
+ "compat_shims": [
+  "setwd/chdir to a missing path is ignored"
+ ],
+ "hashseed": [
+  "0"
+ ],
+ "run_errors": [
+  {
+   "cmd": "cd '/work/repro/formal_eval_work_v2/work_13759561/Replication_Package_BadOil 3/CHR' && /work/repro/renv/bin/Rscript compute_Assets_files.R",
+   "pattern": "Error in",
+   "snippet": "Error in library(gurobi) : there is no package called \u2018gurobi\u2019"
+  },
+  {
+   "cmd": "cd '/work/repro/formal_eval_work_v2/work_13759561/Replication_Package_BadOil 3/CHR' && /work/repro/renv/bin/Rscript compute_Assets_files.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd '/work/repro/formal_eval_work_v2/work_13759561/Replication_Package_BadOil 3/CHR' && /work/repro/renv/bin/Rscript compute_figures_and_tables.R",
+   "pattern": "Error in",
+   "snippet": "Error in `library()`:"
+  },
+  {
+   "cmd": "cd '/work/repro/formal_eval_work_v2/work_13759561/Replication_Package_BadOil 3/CHR' && /work/repro/renv/bin/Rscript compute_figures_and_tables.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  }
+ ],
+ "not_regenerated": [
+  "Estimation_CI/OPGEE_PRELIM/OutputPrelim.csv",
+  "Estimation_CI/OPGEE_PRELIM/opgee_final_output.csv",
+  "Estimation_CI/OPGEE_PRELIM/venting_adjusted_CI_EBA.csv",
+  "Estimation_CI/Output/Tables/Sensitivity/Sensitivity_influential_observations_method_1_EBA.tex",
+  "Estimation_CI/Output/Tables/TableB1_regression_upstream.tex",
+  "Estimation_CI/Output/Tables/TableB3_regression_midstream.tex"
+ ],
+ "numbers_not_regenerated": 37256,
+ "numbers_unstable": 0,
+ "unstable_indices": [],
+ "deterministic": true,
+ "numbers_compared": 0,
+ "mismatches": 0,
+ "verdict": "not-runnable",
+ "why": "runs failed and produced nothing comparable",
+ "wall_seconds": 43,
+ "hygiene": {
+  "issues": [
+   {
+    "kind": "no_master_script",
+    "where": null,
+    "detail": "no recognised master or entry script"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "CHR/docker/install_packages.R",
+    "detail": "s://cran.microsoft.com/snapshot/2022-05-19\")"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "CHR/code/2_2_compute_Deposits.R",
+    "detail": "s://data.worldbank.org/indicator/NY.GDP.DEFL.ZS"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "Estimation_CI/1Script_CI.R",
+    "detail": "/Users/XXXX\")"
+   },
+   {
+    "kind": "no_lock_file",
+    "where": null,
+    "detail": "dependencies not declared (no renv.lock, requirements.txt, environment.yml, or Project.toml)"
+   },
+   {
+    "kind": "no_readme_versions",
+    "where": "README.txt",
+    "detail": "README does not name a runtime or software version"
+   },
+   {
+    "kind": "no_seed",
+    "where": "CHR/code/3_2_compute_Assets.R",
+    "detail": "sample/rnorm/np.random/bootstrap appears and no seed is set in the package"
+   }
+  ]
+ }
+}

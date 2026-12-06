@@ -1,0 +1,349 @@
+{
+ "sandbox": "bwrap: no network, no /work or /home, rlimits",
+ "languages": {
+  "R": 12
+ },
+ "entry": "R",
+ "readme_mentions_restricted_data": false,
+ "runs": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i/work_7075310/replication_package/code && /work/repro/renv/bin/Rscript 01a_build_clean_chains.R",
+   "rc": 1,
+   "tail": " 2.0.0 \u2500\u2500\n\u2714 dplyr     1.2.1     \u2714 readr     2.2.0\n\u2714 forcats   1.0.1     \u2714 stringr   1.6.0\n\u2714 ggplot2   4.0.3     \u2714 tibble    3.3.1\n\u2714 lubridate 1.9.5     \u2714 tidyr     1.3.2\n\u2714 purrr     1.2.2     \n\u2500\u2500 Conflicts \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 tidyverse_conflicts() \u2500\u2500\n\u2716 dplyr::filter() masks stats::filter()\n\u2716 dplyr::lag()    masks stats::lag()\n\u2139 Use the conflicted package (<http://conflicted.r-lib.org/>) to force all conflicts to become errors\nLoading required package: Matrix\n\nAttaching package: \u2018Matrix\u2019\n\nThe following objects are masked from \u2018package:tidyr\u2019:\n\n    expand, pack, unpack\n\nRegistered S3 method overwritten by 'broom':\n  method    from\n  nobs.felm lfe \nError:\n! \n  '/kilts/nielsen_extracts/RMS/2006/Movement_Files/0506_2006/1420_2006.tsv'\n  does not exist.\nBacktrace:\n     \u2586\n  1. \u251c\u2500dplyr::bind_rows(...)\n  2. \u2502 \u2514\u2500rlang::list2(...)\n  3. \u251c\u2500base::lapply(...)\n  4. \u2502 \u2514\u2500global FUN(X[[i]], ...)\n  5. \u2502   \u251c\u2500... %>% filter(!is.na(chain))\n  6. \u2502   \u2514\u2500read_tsv(...)\n  7. \u2502     \u251c\u2500base::do.call(o, a)\n  8. \u2502     \u2514\u2500readr (local) `<fn>`(...)\n  9. \u2502       \u2514\u2500vroom::vroom(...)\n 10. \u2502         \u251c\u2500base::do.call(o, a)\n 11. \u2502         \u2514\u2500vroom (local) `<fn>`(...)\n 12. \u2502           \u2514\u2500vroom:::vroom_(...)\n 13. \u251c\u2500dplyr::filter(., !is.na(chain))\n 14. \u251c\u2500dplyr::left_join(...)\n 15. \u2514\u2500vroom (local) `<fn>`(\"/kilts/nielsen_extracts/RMS/2006/Movement_Files/0506_2006/1420_2006.tsv\")\n 16.   \u2514\u2500vroom:::check_path(path)\n 17.     \u2514\u2500cli::cli_abort(msg, call = call)\n 18.       \u2514\u2500rlang::abort(...)\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error:",
+     "snippet": "Error:"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i/work_7075310/replication_package/code && /work/repro/renv/bin/Rscript 01b_build_by_module.R",
+   "rc": 1,
+   "tail": "\u2500\u2500 Attaching core tidyverse packages \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 tidyverse 2.0.0 \u2500\u2500\n\u2714 dplyr     1.2.1     \u2714 readr     2.2.0\n\u2714 forcats   1.0.1     \u2714 stringr   1.6.0\n\u2714 ggplot2   4.0.3     \u2714 tibble    3.3.1\n\u2714 lubridate 1.9.5     \u2714 tidyr     1.3.2\n\u2714 purrr     1.2.2     \n\u2500\u2500 Conflicts \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 tidyverse_conflicts() \u2500\u2500\n\u2716 dplyr::filter() masks stats::filter()\n\u2716 dplyr::lag()    masks stats::lag()\n\u2139 Use the conflicted package (<http://conflicted.r-lib.org/>) to force all conflicts to become errors\n\nAttaching package: \u2018Matrix\u2019\n\nThe following objects are masked from \u2018package:tidyr\u2019:\n\n    expand, pack, unpack\n\nRegistered S3 method overwritten by 'broom':\n  method    from\n  nobs.felm lfe \n\nAttaching package: \u2018fixest\u2019\n\nThe following object is masked from \u2018package:lfe\u2019:\n\n    fepois\n\nError in o(description, open, ...) : cannot open the connection\nCalls: readRDS -> gzfile -> o\nIn addition: Warning message:\nIn o(description, open, ...) :\n  cannot open compressed file '../InterimData/clean_data_chains.Rds', probable reason 'No such file or directory'\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in o(description, open, ...) : cannot open the connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i/work_7075310/replication_package/code && /work/repro/renv/bin/Rscript 01c_HMS_nielsen_code.R",
+   "rc": 1,
+   "tail": "\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 tidyverse 2.0.0 \u2500\u2500\n\u2714 dplyr     1.2.1     \u2714 readr     2.2.0\n\u2714 forcats   1.0.1     \u2714 stringr   1.6.0\n\u2714 ggplot2   4.0.3     \u2714 tibble    3.3.1\n\u2714 lubridate 1.9.5     \u2714 tidyr     1.3.2\n\u2714 purrr     1.2.2     \n\u2500\u2500 Conflicts \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 tidyverse_conflicts() \u2500\u2500\n\u2716 dplyr::filter() masks stats::filter()\n\u2716 dplyr::lag()    masks stats::lag()\n\u2139 Use the conflicted package (<http://conflicted.r-lib.org/>) to force all conflicts to become errors\n\nAttaching package: \u2018Matrix\u2019\n\nThe following objects are masked from \u2018package:tidyr\u2019:\n\n    expand, pack, unpack\n\nRegistered S3 method overwritten by 'broom':\n  method    from\n  nobs.felm lfe \nError in `filter()`:\n\u2139 In argument: `spec == \"upc\"`.\nCaused by error in `spec == \"upc\"`:\n! comparison (==) is possible only for atomic and list types\nBacktrace:\n     \u2586\n  1. \u251c\u2500... %>% ungroup()\n  2. \u251c\u2500dplyr::ungroup(.)\n  3. \u251c\u2500dplyr::select(., upc)\n  4. \u251c\u2500dplyr::filter(., !is.na(theta.se))\n  5. \u251c\u2500dplyr::filter(., spec == \"upc\")\n  6. \u251c\u2500dplyr:::filter.data.frame(., spec == \"upc\")\n  7. \u2502 \u2514\u2500dplyr:::filter_impl(...)\n  8. \u2502   \u2514\u2500dplyr:::filter_rows(...)\n  9. \u2502     \u2514\u2500dplyr:::filter_eval(...)\n 10. \u2502       \u251c\u2500base::withCallingHandlers(...)\n 11. \u2502       \u2514\u2500mask$eval_all_filter(dots_expanded, invert, env_filter)\n 12. \u2502         \u2514\u2500dplyr (local) eval()\n 13. \u2514\u2500base::.handleSimpleError(...)\n 14.   \u2514\u2500dplyr (local) h(simpleError(msg, call))\n 15.     \u2514\u2500rlang::abort(message, class = error_class, parent = parent, call = error_call)\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in `filter()`:"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i/work_7075310/replication_package/code && /work/repro/renv/bin/Rscript 02a_resids_drop_and_thetas.R",
+   "rc": 1,
+   "tail": "[1] NA\n\u2500\u2500 Attaching core tidyverse packages \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 tidyverse 2.0.0 \u2500\u2500\n\u2714 dplyr     1.2.1     \u2714 readr     2.2.0\n\u2714 forcats   1.0.1     \u2714 stringr   1.6.0\n\u2714 ggplot2   4.0.3     \u2714 tibble    3.3.1\n\u2714 lubridate 1.9.5     \u2714 tidyr     1.3.2\n\u2714 purrr     1.2.2     \n\u2500\u2500 Conflicts \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 tidyverse_conflicts() \u2500\u2500\n\u2716 dplyr::filter() masks stats::filter()\n\u2716 dplyr::lag()    masks stats::lag()\n\u2139 Use the conflicted package (<http://conflicted.r-lib.org/>) to force all conflicts to become errors\n\nAttaching package: \u2018Matrix\u2019\n\nThe following objects are masked from \u2018package:tidyr\u2019:\n\n    expand, pack, unpack\n\nRegistered S3 method overwritten by 'broom':\n  method    from\n  nobs.felm lfe \nLoading required package: viridisLite\nError in o(description, open, ...) : invalid 'description' argument\nCalls: readRDS -> gzfile -> o\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in o(description, open, ...) : invalid 'description' argument"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i/work_7075310/replication_package/code && /work/repro/renv/bin/Rscript 02b_resids_drop_and_thetas.R",
+   "rc": 1,
+   "tail": "\u2500\u2500 Attaching core tidyverse packages \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 tidyverse 2.0.0 \u2500\u2500\n\u2714 dplyr     1.2.1     \u2714 readr     2.2.0\n\u2714 forcats   1.0.1     \u2714 stringr   1.6.0\n\u2714 ggplot2   4.0.3     \u2714 tibble    3.3.1\n\u2714 lubridate 1.9.5     \u2714 tidyr     1.3.2\n\u2714 purrr     1.2.2     \n\u2500\u2500 Conflicts \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 tidyverse_conflicts() \u2500\u2500\n\u2716 dplyr::filter() masks stats::filter()\n\u2716 dplyr::lag()    masks stats::lag()\n\u2139 Use the conflicted package (<http://conflicted.r-lib.org/>) to force all conflicts to become errors\n\nAttaching package: \u2018Matrix\u2019\n\nThe following objects are masked from \u2018package:tidyr\u2019:\n\n    expand, pack, unpack\n\nRegistered S3 method overwritten by 'broom':\n  method    from\n  nobs.felm lfe \nError in `tibble()`:\n! Tibble columns must have compatible sizes.\n\u2022 Size 2: Existing data.\n\u2022 Size 0: Column `module`.\n\u2139 Only values of size one are recycled.\nBacktrace:\n    \u2586\n 1. \u2514\u2500tibble::tibble(id = 1:length(fs), module = str_sub(fs, -13, -5))\n 2.   \u2514\u2500tibble:::tibble_quos(xs, .rows, .name_repair)\n 3.     \u2514\u2500tibble:::vectbl_recycle_rows(...)\n 4.       \u2514\u2500tibble:::abort_incompatible_size(...)\n 5.         \u2514\u2500tibble:::tibble_abort(...)\n 6.           \u2514\u2500rlang::abort(x, class, ..., call = call, parent = parent, use_cli_format = TRUE)\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in `tibble()`:"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i/work_7075310/replication_package/code && /work/repro/renv/bin/Rscript 03_supply1_multiproduct_optimal_pricing_simulation.R",
+   "rc": 1,
+   "tail": "\u2500\u2500 Attaching core tidyverse packages \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 tidyverse 2.0.0 \u2500\u2500\n\u2714 dplyr     1.2.1     \u2714 readr     2.2.0\n\u2714 forcats   1.0.1     \u2714 stringr   1.6.0\n\u2714 ggplot2   4.0.3     \u2714 tibble    3.3.1\n\u2714 lubridate 1.9.5     \u2714 tidyr     1.3.2\n\u2714 purrr     1.2.2     \n\u2500\u2500 Conflicts \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 tidyverse_conflicts() \u2500\u2500\n\u2716 dplyr::filter() masks stats::filter()\n\u2716 dplyr::lag()    masks stats::lag()\n\u2139 Use the conflicted package (<http://conflicted.r-lib.org/>) to force all conflicts to become errors\n\nAttaching package: \u2018Matrix\u2019\n\nThe following objects are masked from \u2018package:tidyr\u2019:\n\n    expand, pack, unpack\n\nRegistered S3 method overwritten by 'broom':\n  method    from\n  nobs.felm lfe \nWarning messages:\n1: `cross_df()` was deprecated in purrr 1.0.0.\n\u2139 Please use `tidyr::expand_grid()` instead.\n\u2139 See <https://github.com/tidyverse/purrr/issues/768>. \n2: `cross()` was deprecated in purrr 1.0.0.\n\u2139 Please use `tidyr::expand_grid()` instead.\n\u2139 See <https://github.com/tidyverse/purrr/issues/768>.\n\u2139 The deprecated feature was likely used in the purrr package.\n  Please report the issue at <https://github.com/tidyverse/purrr/issues>. \nError in seq.default(floor(ci * eii/(eii + 1)) - 0.01, ceiling(ci * eii/(eii +  : \n  'from' must be of length 1\nCalls: %>% ... do.grouped_df -> eval_tidy -> optimal.price -> seq -> seq.default\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in seq.default(floor(ci * eii/(eii + 1)) - 0.01, ceiling(ci * eii/(eii +  : "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i/work_7075310/replication_package/code && /work/repro/renv/bin/Rscript 03_Supply3_SupplySideBS.R",
+   "rc": 1,
+   "tail": "[1] NA\n\u2500\u2500 Attaching core tidyverse packages \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 tidyverse 2.0.0 \u2500\u2500\n\u2714 dplyr     1.2.1     \u2714 readr     2.2.0\n\u2714 forcats   1.0.1     \u2714 stringr   1.6.0\n\u2714 ggplot2   4.0.3     \u2714 tibble    3.3.1\n\u2714 lubridate 1.9.5     \u2714 tidyr     1.3.2\n\u2714 purrr     1.2.2     \n\u2500\u2500 Conflicts \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 tidyverse_conflicts() \u2500\u2500\n\u2716 dplyr::filter() masks stats::filter()\n\u2716 dplyr::lag()    masks stats::lag()\n\u2139 Use the conflicted package (<http://conflicted.r-lib.org/>) to force all conflicts to become errors\n\nAttaching package: \u2018Matrix\u2019\n\nThe following objects are masked from \u2018package:tidyr\u2019:\n\n    expand, pack, unpack\n\nRegistered S3 method overwritten by 'broom':\n  method    from\n  nobs.felm lfe \nError in set.seed(seed) : supplied seed is not a valid integer\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in set.seed(seed) : supplied seed is not a valid integer"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i/work_7075310/replication_package/code && /work/repro/renv/bin/Rscript 03_supply4_counterfactuals.R",
+   "rc": 0,
+   "tail": "  p1 p.1 p.01\n1  3 1.0 0.00\n2  4 0.0 0.00\n3  3 0.9 0.09\n\u2500\u2500 Attaching core tidyverse packages \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 tidyverse 2.0.0 \u2500\u2500\n\u2714 dplyr     1.2.1     \u2714 readr     2.2.0\n\u2714 forcats   1.0.1     \u2714 stringr   1.6.0\n\u2714 ggplot2   4.0.3     \u2714 tibble    3.3.1\n\u2714 lubridate 1.9.5     \u2714 tidyr     1.3.2\n\u2714 purrr     1.2.2     \n\u2500\u2500 Conflicts \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 tidyverse_conflicts() \u2500\u2500\n\u2716 dplyr::filter() masks stats::filter()\n\u2716 dplyr::lag()    masks stats::lag()\n\u2139 Use the conflicted package (<http://conflicted.r-lib.org/>) to force all conflicts to become errors\n\nAttaching package: \u2018Matrix\u2019\n\nThe following objects are masked from \u2018package:tidyr\u2019:\n\n    expand, pack, unpack\n\nRegistered S3 method overwritten by 'broom':\n  method    from\n  nobs.felm lfe \n\nAttaching package: \u2018scales\u2019\n\nThe following object is masked from \u2018package:viridis\u2019:\n\n    viridis_pal\n\nThe following object is masked from \u2018package:fixest\u2019:\n\n    pvalue\n\nThe following object is masked from \u2018package:purrr\u2019:\n\n    discard\n\nThe following object is masked from \u2018package:readr\u2019:\n\n    col_factor\n\n"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i/work_7075310/replication_package/code && /work/repro/renv/bin/Rscript 04_welfare_code.R",
+   "rc": 1,
+   "tail": "msg>  currently suppressed. To see such information on\n:startupmsg>  startup as in versions of this pkg prior to this\n:startupmsg>  versionr, set option \"StartupBanner\" to a value\n:startupmsg>  different to {\"off\", \"no-version\", \"no -\n:startupmsg>  version\"}, e.g., by options(\"StartupBanner\" =\n:startupmsg>  \"complete\") or by options(\"StartupBanner\" = NULL)\n:startupmsg>  or by options(\"StartupBanner\" = \"something else\").\n:startupmsg> \n:startupmsg>  Detailed information about which packages are\n:startupmsg>  currently loaded or attached at which version\n:startupmsg>  (regardless of whether these have start-up\n:startupmsg>  messages managed by this package) can be obtained\n:startupmsg>  by \"sessionInfo()\".\n:startupmsg> \n:startupmsg> \nLoading required package: sfsmisc\n\nAttaching package: \u2018sfsmisc\u2019\n\nThe following object is masked from \u2018package:dplyr\u2019:\n\n    last\n\n:distr>  *** Object Oriented Implementation of Distributions ***\n:distr> \n:distr> \n\nAttaching package: \u2018distr\u2019\n\nThe following object is masked from \u2018package:fixest\u2019:\n\n    d\n\nThe following object is masked from \u2018package:dplyr\u2019:\n\n    n\n\nThe following objects are masked from \u2018package:stats\u2019:\n\n    df, qqplot, sd\n\nError in `ggsave()`:\n! Cannot find directory '../Output/distributions'.\n\u2139 Please supply an existing directory or use `create.dir = TRUE`.\nBacktrace:\n    \u2586\n 1. \u2514\u2500ggplot2::ggsave(...)\n 2.   \u2514\u2500ggplot2:::validate_path(path, filename, create.dir)\n 3.     \u2514\u2500cli::cli_abort(...)\n 4.       \u2514\u2500rlang::abort(...)\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in `ggsave()`:"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i/work_7075310/replication_package/code && /work/repro/renv/bin/Rscript 05_figures.R",
+   "rc": 1,
+   "tail": "cted package (<http://conflicted.r-lib.org/>) to force all conflicts to become errors\n\nAttaching package: \u2018Matrix\u2019\n\nThe following objects are masked from \u2018package:tidyr\u2019:\n\n    expand, pack, unpack\n\nRegistered S3 method overwritten by 'broom':\n  method    from\n  nobs.felm lfe \n:startupmsg>  *** Utilities for Start-Up Messages ***\n:startupmsg> \n:startupmsg>  Version information in start-up messages is\n:startupmsg>  currently suppressed. To see such information on\n:startupmsg>  startup as in versions of this pkg prior to this\n:startupmsg>  versionr, set option \"StartupBanner\" to a value\n:startupmsg>  different to {\"off\", \"no-version\", \"no -\n:startupmsg>  version\"}, e.g., by options(\"StartupBanner\" =\n:startupmsg>  \"complete\") or by options(\"StartupBanner\" = NULL)\n:startupmsg>  or by options(\"StartupBanner\" = \"something else\").\n:startupmsg> \n:startupmsg>  Detailed information about which packages are\n:startupmsg>  currently loaded or attached at which version\n:startupmsg>  (regardless of whether these have start-up\n:startupmsg>  messages managed by this package) can be obtained\n:startupmsg>  by \"sessionInfo()\".\n:startupmsg> \n:startupmsg> \n\nAttaching package: \u2018sfsmisc\u2019\n\nThe following object is masked from \u2018package:dplyr\u2019:\n\n    last\n\n:distr>  *** Object Oriented Implementation of Distributions ***\n:distr> \n:distr> \nError in contrib.url(repos, type) : \n  trying to use CRAN without setting a mirror\nCalls: update.packages -> available.packages -> unique -> contrib.url\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in contrib.url(repos, type) : "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i/work_7075310/replication_package/code && /work/repro/renv/bin/Rscript 05_summary_tables.R",
+   "rc": 1,
+   "tail": "tupmsg>  currently loaded or attached at which version\n:startupmsg>  (regardless of whether these have start-up\n:startupmsg>  messages managed by this package) can be obtained\n:startupmsg>  by \"sessionInfo()\".\n:startupmsg> \n:startupmsg> \n\nAttaching package: \u2018sfsmisc\u2019\n\nThe following object is masked from \u2018package:dplyr\u2019:\n\n    last\n\n:distr>  *** Object Oriented Implementation of Distributions ***\n:distr> \n:distr> \n\nPlease cite as: \n\n Hlavac, Marek (2022). stargazer: Well-Formatted Regression and Summary Statistics Tables.\n R package version 5.2.3. https://CRAN.R-project.org/package=stargazer \n\nError in `mutate()`:\n\u2139 In argument: `Full = as.numeric(Full)`.\nCaused by error:\n! object 'Full' not found\nBacktrace:\n     \u2586\n  1. \u251c\u2500... %>% ungroup()\n  2. \u251c\u2500dplyr::ungroup(.)\n  3. \u251c\u2500dplyr::mutate(., row.order = 1:n())\n  4. \u251c\u2500dplyr::group_by(., Sample)\n  5. \u251c\u2500dplyr::mutate(., Full = as.numeric(Full), Clean = as.numeric(Clean))\n  6. \u251c\u2500dplyr:::mutate.data.frame(., Full = as.numeric(Full), Clean = as.numeric(Clean))\n  7. \u2502 \u2514\u2500dplyr:::mutate_cols(.data, dplyr_quosures(...), by)\n  8. \u2502   \u251c\u2500base::withCallingHandlers(...)\n  9. \u2502   \u2514\u2500dplyr:::mutate_col(dots[[i]], data, mask, new_columns)\n 10. \u2502     \u2514\u2500mask$eval_all_mutate(quo)\n 11. \u2502       \u2514\u2500dplyr (local) eval()\n 12. \u2514\u2500base::.handleSimpleError(`<fn>`, \"object 'Full' not found\", base::quote(NULL))\n 13.   \u2514\u2500dplyr (local) h(simpleError(msg, call))\n 14.     \u2514\u2500rlang::abort(message, class = error_class, parent = parent, call = error_call)\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in `mutate()`:"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  }
+ ],
+ "files": [],
+ "entry_rule": "readme",
+ "entry_cwd": "/work/repro/formal_eval_work_v4i/work_7075310/replication_package/code",
+ "stata_only": false,
+ "pkg_install": {
+  "r_pkgs": [
+   "broom",
+   "distr",
+   "dplyr",
+   "fixest",
+   "ggpubr",
+   "ggthemes",
+   "lfe",
+   "lubridate",
+   "readr",
+   "scales",
+   "stargazer",
+   "stringr",
+   "tidyr",
+   "tidyverse",
+   "viridis"
+  ],
+  "py_pkgs": [],
+  "failed": []
+ },
+ "compat_shims": [
+  "setwd/chdir to a missing path is ignored"
+ ],
+ "hashseed": [
+  "0"
+ ],
+ "run_errors": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i/work_7075310/replication_package/code && /work/repro/renv/bin/Rscript 01a_build_clean_chains.R",
+   "pattern": "Error:",
+   "snippet": "Error:"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i/work_7075310/replication_package/code && /work/repro/renv/bin/Rscript 01a_build_clean_chains.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i/work_7075310/replication_package/code && /work/repro/renv/bin/Rscript 01b_build_by_module.R",
+   "pattern": "Error in",
+   "snippet": "Error in o(description, open, ...) : cannot open the connection"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i/work_7075310/replication_package/code && /work/repro/renv/bin/Rscript 01b_build_by_module.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i/work_7075310/replication_package/code && /work/repro/renv/bin/Rscript 01c_HMS_nielsen_code.R",
+   "pattern": "Error in",
+   "snippet": "Error in `filter()`:"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i/work_7075310/replication_package/code && /work/repro/renv/bin/Rscript 01c_HMS_nielsen_code.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i/work_7075310/replication_package/code && /work/repro/renv/bin/Rscript 02a_resids_drop_and_thetas.R",
+   "pattern": "Error in",
+   "snippet": "Error in o(description, open, ...) : invalid 'description' argument"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i/work_7075310/replication_package/code && /work/repro/renv/bin/Rscript 02a_resids_drop_and_thetas.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i/work_7075310/replication_package/code && /work/repro/renv/bin/Rscript 02b_resids_drop_and_thetas.R",
+   "pattern": "Error in",
+   "snippet": "Error in `tibble()`:"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i/work_7075310/replication_package/code && /work/repro/renv/bin/Rscript 02b_resids_drop_and_thetas.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i/work_7075310/replication_package/code && /work/repro/renv/bin/Rscript 03_supply1_multiproduct_optimal_pricing_simulation.R",
+   "pattern": "Error in",
+   "snippet": "Error in seq.default(floor(ci * eii/(eii + 1)) - 0.01, ceiling(ci * eii/(eii +  : "
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i/work_7075310/replication_package/code && /work/repro/renv/bin/Rscript 03_supply1_multiproduct_optimal_pricing_simulation.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i/work_7075310/replication_package/code && /work/repro/renv/bin/Rscript 03_Supply3_SupplySideBS.R",
+   "pattern": "Error in",
+   "snippet": "Error in set.seed(seed) : supplied seed is not a valid integer"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i/work_7075310/replication_package/code && /work/repro/renv/bin/Rscript 03_Supply3_SupplySideBS.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i/work_7075310/replication_package/code && /work/repro/renv/bin/Rscript 04_welfare_code.R",
+   "pattern": "Error in",
+   "snippet": "Error in `ggsave()`:"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i/work_7075310/replication_package/code && /work/repro/renv/bin/Rscript 04_welfare_code.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i/work_7075310/replication_package/code && /work/repro/renv/bin/Rscript 05_figures.R",
+   "pattern": "Error in",
+   "snippet": "Error in contrib.url(repos, type) : "
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i/work_7075310/replication_package/code && /work/repro/renv/bin/Rscript 05_figures.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i/work_7075310/replication_package/code && /work/repro/renv/bin/Rscript 05_summary_tables.R",
+   "pattern": "Error in",
+   "snippet": "Error in `mutate()`:"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i/work_7075310/replication_package/code && /work/repro/renv/bin/Rscript 05_summary_tables.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  }
+ ],
+ "not_regenerated": [
+  "Output/figures/fig8_welfare_figures.tex",
+  "Output/tables/41_modules_summary_tbl.csv",
+  "Output/tables/41_modules_summary_tbl.tex",
+  "Output/tables/best fit model.csv",
+  "Output/tables/pdf.detailed.csv",
+  "Output/tables/product characteristics correlates.tex",
+  "Output/tables/sum.step_sum_combined.csv",
+  "Output/tables/table2.drops.csv",
+  "Output/tables/table2.thetas.csv",
+  "Output/tables/table3 perceived estimates.csv",
+  "Output/tables/table4 - main counterfactuals.csv",
+  "Output/tables/table4 - robustness counterfactuals.csv",
+  "Output/tables/total_summary_statistics.csv",
+  "doc/modules_w_descriptions.csv"
+ ],
+ "numbers_not_regenerated": 2398,
+ "numbers_unstable": 0,
+ "unstable_indices": [],
+ "deterministic": true,
+ "numbers_compared": 0,
+ "mismatches": 0,
+ "verdict": "not-runnable",
+ "why": "runs failed and produced nothing comparable",
+ "wall_seconds": 377,
+ "hygiene": {
+  "issues": [
+   {
+    "kind": "no_master_script",
+    "where": null,
+    "detail": "no recognised master or entry script"
+   },
+   {
+    "kind": "no_lock_file",
+    "where": null,
+    "detail": "dependencies not declared (no renv.lock, requirements.txt, environment.yml, or Project.toml)"
+   }
+  ]
+ },
+ "env_repair": {
+  "rounds": 0,
+  "missing": {
+   "r": [],
+   "python": []
+  }
+ },
+ "infra_v4i": {
+  "mem_gb": "12",
+  "timeout": 7200,
+  "nproc_extra": 4000
+ }
+}

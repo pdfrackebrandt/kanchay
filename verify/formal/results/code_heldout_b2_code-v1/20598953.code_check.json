@@ -1,0 +1,95 @@
+{
+ "sandbox": "bwrap: no network, no /work or /home, rlimits",
+ "languages": {
+  "R": 10
+ },
+ "entry": "R",
+ "readme_mentions_restricted_data": false,
+ "runs": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_20598953/ReplicationPackageRestud && /work/repro/renv/bin/Rscript code/run_all.R",
+   "rc": 1,
+   "tail": "Error: The master script requires proprietary analysis files in data/proprietary/. See data/proprietary/README_proprietary.md.\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error:",
+     "snippet": "Error: The master script requires proprietary analysis files in data/proprietary/. See data/proprietary/README_proprietary.md."
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  }
+ ],
+ "files": [],
+ "entry_rule": "classic_R",
+ "entry_cwd": "/work/repro/formal_eval_work/work_20598953/ReplicationPackageRestud",
+ "stata_only": false,
+ "pkg_install": {
+  "r_pkgs": [
+   "broom",
+   "fixest",
+   "gridExtra",
+   "latex2exp",
+   "lmtest",
+   "readxl",
+   "sandwich",
+   "tidyverse",
+   "zoo"
+  ],
+  "py_pkgs": [],
+  "failed": []
+ },
+ "compat_shims": [
+  "setwd/chdir to a missing path is ignored"
+ ],
+ "hashseed": [
+  "0"
+ ],
+ "run_errors": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_20598953/ReplicationPackageRestud && /work/repro/renv/bin/Rscript code/run_all.R",
+   "pattern": "Error:",
+   "snippet": "Error: The master script requires proprietary analysis files in data/proprietary/. See data/proprietary/README_proprietary.md."
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_20598953/ReplicationPackageRestud && /work/repro/renv/bin/Rscript code/run_all.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  }
+ ],
+ "not_regenerated": [
+  "output/online_appendix/table_b1.csv",
+  "output/online_appendix/table_b1.tex",
+  "output/online_appendix/table_c1.csv",
+  "output/online_appendix/table_c2.csv",
+  "output/online_appendix/table_c3.csv",
+  "output/online_appendix/uip_to_risk_raw.tex",
+  "output/paper/table1.csv",
+  "sessionInfo.txt"
+ ],
+ "numbers_not_regenerated": 320,
+ "numbers_unstable": 0,
+ "unstable_indices": [],
+ "deterministic": true,
+ "numbers_compared": 0,
+ "mismatches": 0,
+ "verdict": "not-runnable",
+ "why": "runs failed and produced nothing comparable",
+ "wall_seconds": 0,
+ "hygiene": {
+  "issues": [
+   {
+    "kind": "no_lock_file",
+    "where": null,
+    "detail": "dependencies not declared (no renv.lock, requirements.txt, environment.yml, or Project.toml)"
+   },
+   {
+    "kind": "no_seed",
+    "where": "code/table_a1.R",
+    "detail": "sample/rnorm/np.random/bootstrap appears and no seed is set in the package"
+   }
+  ]
+ }
+}

@@ -1,0 +1,183 @@
+{
+ "rule": "Public-data eligibility for the code track, decided from package READMEs only (never from run outputs).\nA package is excluded (private or proprietary data) when any README file in it matches RESTRICTED.\nUsage: eligibility.py MANIFEST.json [MANIFEST.json ...] > OUT.json",
+ "regex": "confidential|restricted[- ]access|cannot be (shared|redistributed)|not (publicly )?available|proprietary|\\bWRDS\\b|\\bCRSP\\b|Compustat|Bloomberg|Datastream|data use agreement|licen[cs]e agreement|must (be )?(purchased|requested|obtained) from",
+ "packages": [
+  {
+   "id": 22862790,
+   "manifest": "code_heldout_b4.json",
+   "readmes": 4,
+   "eligible_public_data": false,
+   "matched_terms": [
+    "proprietary"
+   ]
+  },
+  {
+   "id": 21486584,
+   "manifest": "code_heldout_b4.json",
+   "readmes": 1,
+   "eligible_public_data": true,
+   "matched_terms": []
+  },
+  {
+   "id": 20703811,
+   "manifest": "code_heldout_b4.json",
+   "readmes": 1,
+   "eligible_public_data": true,
+   "matched_terms": []
+  },
+  {
+   "id": 20079600,
+   "manifest": "code_heldout_b4.json",
+   "readmes": 1,
+   "eligible_public_data": true,
+   "matched_terms": []
+  },
+  {
+   "id": 20079094,
+   "manifest": "code_heldout_b4.json",
+   "readmes": 3,
+   "eligible_public_data": true,
+   "matched_terms": []
+  },
+  {
+   "id": 19676520,
+   "manifest": "code_heldout_b4.json",
+   "readmes": 17,
+   "eligible_public_data": false,
+   "matched_terms": [
+    "not available"
+   ]
+  },
+  {
+   "id": 19672997,
+   "manifest": "code_heldout_b4.json",
+   "readmes": 2,
+   "eligible_public_data": false,
+   "matched_terms": [
+    "confidential"
+   ]
+  },
+  {
+   "id": 19670063,
+   "manifest": "code_heldout_b4.json",
+   "readmes": 3,
+   "eligible_public_data": true,
+   "matched_terms": []
+  },
+  {
+   "id": 19553884,
+   "manifest": "code_heldout_b4.json",
+   "readmes": 1,
+   "eligible_public_data": false,
+   "matched_terms": [
+    "confidential"
+   ]
+  },
+  {
+   "id": 19367168,
+   "manifest": "code_heldout_b4.json",
+   "readmes": 1,
+   "eligible_public_data": false,
+   "matched_terms": [
+    "proprietary"
+   ]
+  },
+  {
+   "id": 18420142,
+   "manifest": "code_heldout_b4.json",
+   "readmes": 2,
+   "eligible_public_data": true,
+   "matched_terms": []
+  },
+  {
+   "id": 15698351,
+   "manifest": "code_heldout_b4.json",
+   "readmes": 1,
+   "eligible_public_data": true,
+   "matched_terms": []
+  },
+  {
+   "id": 15349753,
+   "manifest": "code_heldout_b4.json",
+   "readmes": 2,
+   "eligible_public_data": true,
+   "matched_terms": []
+  },
+  {
+   "id": 13742789,
+   "manifest": "code_heldout_b4.json",
+   "readmes": 2,
+   "eligible_public_data": true,
+   "matched_terms": []
+  },
+  {
+   "id": 10185000,
+   "manifest": "code_heldout_b4.json",
+   "readmes": 1,
+   "eligible_public_data": false,
+   "matched_terms": [
+    "confidential",
+    "not available",
+    "proprietary"
+   ]
+  },
+  {
+   "id": 8372384,
+   "manifest": "code_heldout_b4.json",
+   "readmes": 1,
+   "eligible_public_data": true,
+   "matched_terms": []
+  },
+  {
+   "id": 8170197,
+   "manifest": "code_heldout_b4.json",
+   "readmes": 1,
+   "eligible_public_data": true,
+   "matched_terms": []
+  },
+  {
+   "id": 8170048,
+   "manifest": "code_heldout_b4.json",
+   "readmes": 0,
+   "eligible_public_data": true,
+   "matched_terms": []
+  },
+  {
+   "id": 8095574,
+   "manifest": "code_heldout_b4.json",
+   "readmes": 1,
+   "eligible_public_data": true,
+   "matched_terms": []
+  },
+  {
+   "id": 5855357,
+   "manifest": "code_heldout_b4.json",
+   "readmes": 1,
+   "eligible_public_data": false,
+   "matched_terms": [
+    "confidential"
+   ]
+  },
+  {
+   "id": 5634269,
+   "manifest": "code_heldout_b4.json",
+   "readmes": 1,
+   "eligible_public_data": true,
+   "matched_terms": []
+  },
+  {
+   "id": 22718495,
+   "manifest": "code_heldout_b4.json",
+   "readmes": 2,
+   "eligible_public_data": true,
+   "matched_terms": []
+  },
+  {
+   "id": 15183049,
+   "manifest": "code_heldout_b4.json",
+   "readmes": 1,
+   "eligible_public_data": true,
+   "matched_terms": []
+  }
+ ]
+}

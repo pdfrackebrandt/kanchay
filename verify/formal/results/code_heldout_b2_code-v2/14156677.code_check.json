@@ -1,0 +1,184 @@
+{
+ "sandbox": "bwrap: no network, no /work or /home, rlimits",
+ "languages": {
+  "R": 2
+ },
+ "entry": "R",
+ "readme_mentions_restricted_data": false,
+ "runs": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_14156677/R_code && /work/repro/renv/bin/Rscript Main.R",
+   "rc": 1,
+   "tail": "[1] \"2026-11-22 00:17:14 GMT\"\nverify: not installed in the sandbox (no network): gurobi\nLoading required package: iterators\nLoading required package: parallel\nError in library(gurobi) : there is no package called \u2018gurobi\u2019\nCalls: eval -> eval -> library\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in library(gurobi) : there is no package called \u2018gurobi\u2019"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_14156677/R_code && /work/repro/renv/bin/Rscript speed_check.R",
+   "rc": 1,
+   "tail": "[1] \"2026-11-22 00:17:15 GMT\"\nverify: not installed in the sandbox (no network): gurobi\nLoading required package: iterators\nLoading required package: parallel\nError in library(gurobi) : there is no package called \u2018gurobi\u2019\nCalls: eval -> eval -> library\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in library(gurobi) : there is no package called \u2018gurobi\u2019"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  }
+ ],
+ "files": [],
+ "entry_rule": "readme",
+ "entry_cwd": "/work/repro/formal_eval_work_v2/work_14156677/R_code",
+ "stata_only": false,
+ "pkg_install": {
+  "r_pkgs": [
+   "CJN",
+   "CL",
+   "HSA2",
+   "HSA3",
+   "HSB2",
+   "HSB3",
+   "LR",
+   "MASS",
+   "Matrix",
+   "RU_1000",
+   "RU_500",
+   "Rcpp",
+   "doParallel",
+   "foreach",
+   "gurobi",
+   "nloptr",
+   "slam"
+  ],
+  "py_pkgs": [],
+  "failed": [
+   {
+    "package": "CJN",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018CJN\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "CL",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018CL\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "HSA2",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018HSA2\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "HSA3",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018HSA3\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "HSB2",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018HSB2\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "HSB3",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018HSB3\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "LR",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018LR\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "RU_1000",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018RU_1000\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "RU_500",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018RU_500\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "gurobi",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018gurobi\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   }
+  ]
+ },
+ "compat_shims": [
+  "setwd/chdir to a missing path is ignored"
+ ],
+ "hashseed": [
+  "0"
+ ],
+ "run_errors": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_14156677/R_code && /work/repro/renv/bin/Rscript Main.R",
+   "pattern": "Error in",
+   "snippet": "Error in library(gurobi) : there is no package called \u2018gurobi\u2019"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_14156677/R_code && /work/repro/renv/bin/Rscript Main.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_14156677/R_code && /work/repro/renv/bin/Rscript speed_check.R",
+   "pattern": "Error in",
+   "snippet": "Error in library(gurobi) : there is no package called \u2018gurobi\u2019"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v2/work_14156677/R_code && /work/repro/renv/bin/Rscript speed_check.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  }
+ ],
+ "n_gap": [
+  {
+   "file": "results.txt",
+   "paper": 3,
+   "rerun": 1000
+  }
+ ],
+ "not_regenerated": [
+  "results.txt"
+ ],
+ "numbers_not_regenerated": 1210,
+ "numbers_unstable": 0,
+ "unstable_indices": [],
+ "deterministic": true,
+ "numbers_compared": 0,
+ "mismatches": 0,
+ "verdict": "not-runnable",
+ "why": "runs failed and produced nothing comparable",
+ "wall_seconds": 29,
+ "hygiene": {
+  "issues": [
+   {
+    "kind": "no_master_script",
+    "where": null,
+    "detail": "no recognised master or entry script"
+   },
+   {
+    "kind": "no_lock_file",
+    "where": null,
+    "detail": "dependencies not declared (no renv.lock, requirements.txt, environment.yml, or Project.toml)"
+   },
+   {
+    "kind": "no_readme_versions",
+    "where": "Readme.txt",
+    "detail": "README does not name a runtime or software version"
+   }
+  ]
+ }
+}

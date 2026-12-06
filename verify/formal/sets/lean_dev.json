@@ -1,0 +1,255 @@
+{
+ "feed": "sep.xml",
+ "rule": "Mechanical Lean-track selection: arXiv primary econ.TH papers in submission order within a date window,\nkept when the LaTeX source has at least one theorem-like statement. Usage: select_papers.py FEED.xml N SRC_ROOT OUT.json",
+ "max_claims_per_paper": 5,
+ "screened": [
+  {
+   "arxiv": "2609.00799v1",
+   "published": "2026-09-01T06:51:47Z",
+   "reason": "pass",
+   "n_claims": 5
+  },
+  {
+   "arxiv": "2609.26223v1",
+   "published": "2026-09-01T15:30:47Z",
+   "reason": "pass",
+   "n_claims": 5
+  },
+  {
+   "arxiv": "2609.27888v1",
+   "published": "2026-09-01T15:38:03Z",
+   "reason": "pass",
+   "n_claims": 5
+  },
+  {
+   "arxiv": "2609.01468v1",
+   "published": "2026-09-01T16:04:16Z",
+   "reason": "no theorem-like statement in LaTeX source",
+   "n_claims": 0
+  },
+  {
+   "arxiv": "2609.01489v1",
+   "published": "2026-09-01T16:21:47Z",
+   "reason": "pass",
+   "n_claims": 5
+  },
+  {
+   "arxiv": "2609.01595v1",
+   "published": "2026-09-01T17:57:50Z",
+   "reason": "pass",
+   "n_claims": 5
+  }
+ ],
+ "papers": [
+  {
+   "arxiv": "2609.00799v1",
+   "published": "2026-09-01T06:51:47Z",
+   "source_sha256": "01eeadb828f7e50d0508523b1226ed3d91739c8477bd25c9a0be2e958b9adcda",
+   "claims": [
+    {
+     "label": "Proposition 1",
+     "title": "",
+     "statement": "[paper text removed for licence reasons; arXiv 2609.00799v1; sha256 e493dda765e969a9432a27f95cf568a28b40d5d0413f0f40b1c1e29081c6eac2]",
+     "context": "",
+     "preceding_text": "[paper text removed for licence reasons; arXiv 2609.00799v1; sha256 a79d6de1c8580cd920f6ed54a33b3d6ff3ac3a5e5f562e8ea43ffa657b4193a1]"
+    },
+    {
+     "label": "Proposition 2",
+     "title": "",
+     "statement": "[paper text removed for licence reasons; arXiv 2609.00799v1; sha256 f61eff355f3e9c3e2f797cf7a04b137cff2c2da98abc27cbfbe0a4d8813aced0]",
+     "context": "",
+     "preceding_text": "[paper text removed for licence reasons; arXiv 2609.00799v1; sha256 274faca150708d76cd2b979faefb147fd47fda237eeac2e33471c3bfd3b98aaf]"
+    },
+    {
+     "label": "Proposition 3",
+     "title": "",
+     "statement": "[paper text removed for licence reasons; arXiv 2609.00799v1; sha256 9a69354e86022738e87fd949d10643e26b369d76b88d171540b7804908d00da2]",
+     "context": "",
+     "preceding_text": "[paper text removed for licence reasons; arXiv 2609.00799v1; sha256 62a212d68c71abdade7910ed59dfe74e8b858cd92af9185ad4e7daff37fdbc8b]"
+    },
+    {
+     "label": "Proposition 4",
+     "title": "",
+     "statement": "[paper text removed for licence reasons; arXiv 2609.00799v1; sha256 a3707ea7ae602d51487dfe4d39af93235241fe46e1a519c96ca433bf23216cd9]",
+     "context": "",
+     "preceding_text": "[paper text removed for licence reasons; arXiv 2609.00799v1; sha256 df44fa259337d6274e7ab0ac1b5e2d9a5c48468b29c98459412728de2392b031]"
+    },
+    {
+     "label": "Proposition 5",
+     "title": "",
+     "statement": "[paper text removed for licence reasons; arXiv 2609.00799v1; sha256 aeef5577771661c4156c5fa526065a5164e95ba0f6aa8e5a84bf49723b10a09d]",
+     "context": "",
+     "preceding_text": "[paper text removed for licence reasons; arXiv 2609.00799v1; sha256 3df0899933f4c032f7c19024cbe854a095a6be8d76f5cad5279133b98bc36cd1]"
+    }
+   ]
+  },
+  {
+   "arxiv": "2609.26223v1",
+   "published": "2026-09-01T15:30:47Z",
+   "source_sha256": "c4c03da9dc8b2bb31746e9f0e4e59afc86dd0c4b61199d38a8aa03e4b1cb9c34",
+   "claims": [
+    {
+     "label": "Lemma 1",
+     "title": "",
+     "statement": "[paper text removed for licence reasons; arXiv 2609.26223v1; sha256 f4b7967a6dfbb4ad4ceab0992029c064e55085ee571fac823231a324ed7f7434]",
+     "context": "[paper text removed for licence reasons; arXiv 2609.26223v1; sha256 96bc81f1a4d5f568eb810e7c39d75ed6a4f46290843dae1eff5327ba6fa554d0]",
+     "preceding_text": "[paper text removed for licence reasons; arXiv 2609.26223v1; sha256 06a20072de4295f077f572387612528bc4fe9a0e9cc79e17b733b8da7ba6b641]"
+    },
+    {
+     "label": "Theorem 1",
+     "title": "",
+     "statement": "[paper text removed for licence reasons; arXiv 2609.26223v1; sha256 3f272a3502146b069483ec7dc98a92cfb888967c5b9b665ad7c48c72860cb4a4]",
+     "context": "[paper text removed for licence reasons; arXiv 2609.26223v1; sha256 96bc81f1a4d5f568eb810e7c39d75ed6a4f46290843dae1eff5327ba6fa554d0]",
+     "preceding_text": "[paper text removed for licence reasons; arXiv 2609.26223v1; sha256 d9c22603aac5cfb10d60bbb41dfb6ac773caf96c42aaf0b72c6b04ed7fcb59f9]"
+    },
+    {
+     "label": "Corollary 1",
+     "title": "",
+     "statement": "[paper text removed for licence reasons; arXiv 2609.26223v1; sha256 180a0c90754c1588219391fc9848db83c961b2fbdcbc3d0ed25591c7621b8e3c]",
+     "context": "[paper text removed for licence reasons; arXiv 2609.26223v1; sha256 96bc81f1a4d5f568eb810e7c39d75ed6a4f46290843dae1eff5327ba6fa554d0]",
+     "preceding_text": "[paper text removed for licence reasons; arXiv 2609.26223v1; sha256 3d1a5800a47bb21491d4c184582053ce96edfd0e73d28e09764394fe30786cac]"
+    },
+    {
+     "label": "Corollary 2",
+     "title": "",
+     "statement": "[paper text removed for licence reasons; arXiv 2609.26223v1; sha256 29edba67ba5633e60e21322a8fe7830e9b9fd55bf0d51b59d2964352a8cd6bc9]",
+     "context": "[paper text removed for licence reasons; arXiv 2609.26223v1; sha256 96bc81f1a4d5f568eb810e7c39d75ed6a4f46290843dae1eff5327ba6fa554d0]",
+     "preceding_text": "[paper text removed for licence reasons; arXiv 2609.26223v1; sha256 892a1898b18edf346d18bbc6f52cf546173a43e0bb3c747ac8987698b60aeec4]"
+    },
+    {
+     "label": "Proposition 1",
+     "title": "",
+     "statement": "[paper text removed for licence reasons; arXiv 2609.26223v1; sha256 e904fd05707a6ab4e75383336b701656a37bc886cfbfa9e74d3a2ace97bb04cc]",
+     "context": "[paper text removed for licence reasons; arXiv 2609.26223v1; sha256 96bc81f1a4d5f568eb810e7c39d75ed6a4f46290843dae1eff5327ba6fa554d0]",
+     "preceding_text": "[paper text removed for licence reasons; arXiv 2609.26223v1; sha256 7a46dd922c5848a3ba0d4e1e952a1d7866919d64f3f3fb220dec4360208712b4]"
+    }
+   ]
+  },
+  {
+   "arxiv": "2609.27888v1",
+   "published": "2026-09-01T15:38:03Z",
+   "source_sha256": "a560641ad8a99a35494df3efa2b82314a727d0074a293b67ab264a058522d6bf",
+   "claims": [
+    {
+     "label": "Proposition 1",
+     "title": "",
+     "statement": "[paper text removed for licence reasons; arXiv 2609.27888v1; sha256 66d1955c762ad5bd03e633127edae8aaa566f2112c1bbc50bd54411cfcad86cb]",
+     "context": "[paper text removed for licence reasons; arXiv 2609.27888v1; sha256 87c228db627d692d56d272d83f8a53d92194ffe71426cb71167a04e3ed4708f0]",
+     "preceding_text": "[paper text removed for licence reasons; arXiv 2609.27888v1; sha256 94807c630c36587945bd0dd54121f62544c20b640be5ae8067daf26d3710588c]"
+    },
+    {
+     "label": "Lemma 1",
+     "title": "",
+     "statement": "[paper text removed for licence reasons; arXiv 2609.27888v1; sha256 e98a528791aaddb1ceaeec234e52adafc7f5227b7af2984da73239f69a494e11]",
+     "context": "[paper text removed for licence reasons; arXiv 2609.27888v1; sha256 87c228db627d692d56d272d83f8a53d92194ffe71426cb71167a04e3ed4708f0]",
+     "preceding_text": "[paper text removed for licence reasons; arXiv 2609.27888v1; sha256 73ba9d0020b3b7af12421bb496c8d31b1e930b27df4d126ec21a4b1b18f15684]"
+    },
+    {
+     "label": "Lemma 2",
+     "title": "",
+     "statement": "[paper text removed for licence reasons; arXiv 2609.27888v1; sha256 d46af4af222d3a9ea005520d0bda8c05c1479194f82bd71fe42bb4b5aac14a55]",
+     "context": "[paper text removed for licence reasons; arXiv 2609.27888v1; sha256 87c228db627d692d56d272d83f8a53d92194ffe71426cb71167a04e3ed4708f0]",
+     "preceding_text": "[paper text removed for licence reasons; arXiv 2609.27888v1; sha256 674a3528269cab9f123ee7db5a06ba8eacf979597418ddf13dc3fdd801adf369]"
+    },
+    {
+     "label": "Lemma 3",
+     "title": "",
+     "statement": "[paper text removed for licence reasons; arXiv 2609.27888v1; sha256 ce101e2f6531a37f48fb16774d4ba5189da52039d3dd91bf6b738c69f8fb3b93]",
+     "context": "[paper text removed for licence reasons; arXiv 2609.27888v1; sha256 87c228db627d692d56d272d83f8a53d92194ffe71426cb71167a04e3ed4708f0]",
+     "preceding_text": "[paper text removed for licence reasons; arXiv 2609.27888v1; sha256 9a7e7d396ff60b72de49f1828a7883d027603412753980685e1d1eb3953c9de3]"
+    },
+    {
+     "label": "Lemma 4",
+     "title": "",
+     "statement": "[paper text removed for licence reasons; arXiv 2609.27888v1; sha256 e65e465346364de8d12d85192b4401eadd4c02313dfff6e8de6cfb91d11701f2]",
+     "context": "[paper text removed for licence reasons; arXiv 2609.27888v1; sha256 87c228db627d692d56d272d83f8a53d92194ffe71426cb71167a04e3ed4708f0]",
+     "preceding_text": "[paper text removed for licence reasons; arXiv 2609.27888v1; sha256 91a4d7e8cf32c8987855aad56b5324f6ab445fc8f87816de497af33fea267297]"
+    }
+   ]
+  },
+  {
+   "arxiv": "2609.01489v1",
+   "published": "2026-09-01T16:21:47Z",
+   "source_sha256": "fafe1f0fd6e44a550a7d35bcb62b13230c82bd967b59e7096fc9318680dc2a75",
+   "claims": [
+    {
+     "label": "Proposition 1",
+     "title": "Lorenz ranking",
+     "statement": "[paper text removed for licence reasons; arXiv 2609.01489v1; sha256 af7c238b4388bcd47dadc4714231db9b20bf7391dd4ed6075f9dd6d052854b03]",
+     "context": "",
+     "preceding_text": "[paper text removed for licence reasons; arXiv 2609.01489v1; sha256 4ffeb5d1ee9b5f77c509f41fcda871abb92f865ac3f209727adf1c4995696644]"
+    },
+    {
+     "label": "Theorem 1",
+     "title": "Main characterisation",
+     "statement": "[paper text removed for licence reasons; arXiv 2609.01489v1; sha256 a85b6d8d55e05ff66b5773312077d8f405cc2f584b242e938dc4c84687cfceb5]",
+     "context": "",
+     "preceding_text": "[paper text removed for licence reasons; arXiv 2609.01489v1; sha256 e22a6ee69f6d9869c97cdf0b41c3b61cb15781e2db3ae3a4896cb04ebfa22966]"
+    },
+    {
+     "label": "Proposition 2",
+     "title": "Implied continuity",
+     "statement": "[paper text removed for licence reasons; arXiv 2609.01489v1; sha256 1366415eb66936be3c60095b2168345b759bb805931e8073a08b111c4111ac93]",
+     "context": "",
+     "preceding_text": "[paper text removed for licence reasons; arXiv 2609.01489v1; sha256 9bde8f82cb8773f1963a74aa37d8d85fb1c379ff5321a6a6c4ca27018337da9c]"
+    },
+    {
+     "label": "Lemma 1",
+     "title": "Realisability",
+     "statement": "[paper text removed for licence reasons; arXiv 2609.01489v1; sha256 a48f205ea7462f116f2b7b150a5b7182da7dac65965735767e787bc996c81a29]",
+     "context": "",
+     "preceding_text": "[paper text removed for licence reasons; arXiv 2609.01489v1; sha256 35d55365d27c1f0fcbbd65ef238c6208b13a0204b60f709e6e6f41fe80cd8d01]"
+    },
+    {
+     "label": "Proposition 3",
+     "title": "Young representation (Y)",
+     "statement": "[paper text removed for licence reasons; arXiv 2609.01489v1; sha256 87d32999bea1fe6cb3ac82957f475b52ca5e4a133723d3a03792f3269b69ed32]",
+     "context": "",
+     "preceding_text": "[paper text removed for licence reasons; arXiv 2609.01489v1; sha256 f6024505bc58394114d7b925c493a6fac97bcf5905f49fe35f9c9c8f26ae8f13]"
+    }
+   ]
+  },
+  {
+   "arxiv": "2609.01595v1",
+   "published": "2026-09-01T17:57:50Z",
+   "source_sha256": "401a7498bb4f0c200e373f60cc53e52ed1da6eb99e6f419ead1a56887d053a37",
+   "claims": [
+    {
+     "label": "Proposition 1",
+     "title": "Single-agent revelation principle",
+     "statement": "[paper text removed for licence reasons; arXiv 2609.01595v1; sha256 14655b5220d3823d48a2d85743cd094e6de0e04077877dd4423c619bddca902e]",
+     "context": "[paper text removed for licence reasons; arXiv 2609.01595v1; sha256 62724e78fcab810bd6eea23d30dc9bc79a4229cc4ad03fb25983dc3eb66d83a0]",
+     "preceding_text": "[paper text removed for licence reasons; arXiv 2609.01595v1; sha256 aaed2735adad9f307ae64efe4cc502772d35dda43c2bdaef4a40d3d01281d596]"
+    },
+    {
+     "label": "Lemma 1",
+     "title": "Signal-policy cyclical monotonicity",
+     "statement": "[paper text removed for licence reasons; arXiv 2609.01595v1; sha256 a91cf3ffd53b55f393f4e4fc1a74853c7cd617874212f7cb8dc251b8a5c2bb54]",
+     "context": "[paper text removed for licence reasons; arXiv 2609.01595v1; sha256 4dcf38d1febe5f5b22bcf14fbf89836aa7ec5a0f062dc4d83e7e83d3da49ead3]",
+     "preceding_text": "[paper text removed for licence reasons; arXiv 2609.01595v1; sha256 dfc1e78dc4798b88dbc5ceef971dbe1e82ea791edf085efba00a030e3ae6df5f]"
+    },
+    {
+     "label": "Proposition 2",
+     "title": "Cycle characterization",
+     "statement": "[paper text removed for licence reasons; arXiv 2609.01595v1; sha256 95062f76a17701fdbb257b6e85353dfd678ab3d41f43983eec7c02745fb85398]",
+     "context": "[paper text removed for licence reasons; arXiv 2609.01595v1; sha256 4dcf38d1febe5f5b22bcf14fbf89836aa7ec5a0f062dc4d83e7e83d3da49ead3]",
+     "preceding_text": "[paper text removed for licence reasons; arXiv 2609.01595v1; sha256 bdb4217a8a8358df4cc9276edafe909089f6f5438715e2c4277a78c0b20b005b]"
+    },
+    {
+     "label": "Proposition 3",
+     "title": "Optimal caps",
+     "statement": "[paper text removed for licence reasons; arXiv 2609.01595v1; sha256 5dee1608340805bba33fff57ccf77bd20afd9538b0c16a4517db170608849d6c]",
+     "context": "[paper text removed for licence reasons; arXiv 2609.01595v1; sha256 4dcf38d1febe5f5b22bcf14fbf89836aa7ec5a0f062dc4d83e7e83d3da49ead3]",
+     "preceding_text": "[paper text removed for licence reasons; arXiv 2609.01595v1; sha256 2d6e1eaaa85532100be1c1af8f35193dbd23a269cf52088c5574158979afa53b]"
+    },
+    {
+     "label": "Lemma 2",
+     "title": "Continuum ironing",
+     "statement": "[paper text removed for licence reasons; arXiv 2609.01595v1; sha256 ca9c2bca8a8d2d9a3b3149a8df8bfb7b8bf65304f94098c7a8433e508c69a5e7]",
+     "context": "[paper text removed for licence reasons; arXiv 2609.01595v1; sha256 4dcf38d1febe5f5b22bcf14fbf89836aa7ec5a0f062dc4d83e7e83d3da49ead3]",
+     "preceding_text": "[paper text removed for licence reasons; arXiv 2609.01595v1; sha256 f5dafd8246c1ceacc1bc93f5f04d789d61818c3d296963b00f2e1d18f80b53c6]"
+    }
+   ]
+  }
+ ]
+}

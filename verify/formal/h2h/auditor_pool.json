@@ -1,0 +1,63 @@
+{
+ "probed": "2026-11-22T18:22:06+0000",
+ "results": [
+  {
+   "model": "openrouter:baidu/ernie-5.5-flash-preview:free",
+   "family": "ernie",
+   "ok": 3,
+   "median_s": 1.1
+  },
+  {
+   "model": "zen:mimo-v2.6-flash-free",
+   "family": "mimo",
+   "ok": 0,
+   "median_s": 0.0
+  },
+  {
+   "model": "openrouter:google/gemma-4-26b-a4b-it:free",
+   "family": "gemma",
+   "ok": 0,
+   "median_s": 0.1
+  },
+  {
+   "model": "zen:deepseek-v4.1-flash-free",
+   "family": "deepseek",
+   "ok": 0,
+   "median_s": 0.1
+  },
+  {
+   "model": "zen:hy4-flash-free",
+   "family": "hunyuan",
+   "ok": 0,
+   "median_s": 0.1
+  },
+  {
+   "model": "openrouter:google/gemma-4-31b-it:free",
+   "family": "gemma",
+   "ok": 0,
+   "median_s": 0.2
+  },
+  {
+   "model": "openrouter:inclusionai/ling-3.2-flash:free",
+   "family": "ling",
+   "ok": 0,
+   "median_s": 0.4
+  }
+ ],
+ "excluded": {
+  "nemotron": "family of the faithfulness judges",
+  "claude": "translator family",
+  "qwen": "has its own audit in formal-v5",
+  "lfm-3-1.7b": "too small to judge",
+  "big-pickle, iceman, beam, jev, tidepool-alpha, particle-1, flint": "family unknown"
+ },
+ "order": [
+  "openrouter:baidu/ernie-5.5-flash-preview:free",
+  "zen:mimo-v2.6-flash-free",
+  "openrouter:google/gemma-4-26b-a4b-it:free",
+  "zen:deepseek-v4.1-flash-free",
+  "zen:hy4-flash-free",
+  "openrouter:google/gemma-4-31b-it:free",
+  "openrouter:inclusionai/ling-3.2-flash:free"
+ ]
+}

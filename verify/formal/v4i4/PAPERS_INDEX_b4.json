@@ -1,0 +1,136 @@
+{
+ "22862790": {
+  "source": "manifest",
+  "note": "paper text already in the frozen manifest data"
+ },
+ "21486584": {
+  "title": "Intergroup Contact, Empathy Education, and Refugee-Native Integration in Lebanon.",
+  "tried": [
+   "https://academic.oup.com/ej/advance-article-pdf/doi/10.1093/ej/ueag098/71192373/ueag098.pdf"
+  ]
+ },
+ "20703811": {
+  "source": "manifest",
+  "note": "paper text already in the frozen manifest data"
+ },
+ "20079600": {
+  "source": "manifest",
+  "note": "paper text already in the frozen manifest data"
+ },
+ "20079094": {
+  "title": "Does Unfairness Hurt Women? The Effects of Losing Unfair Competitions",
+  "tried": [
+   "https://doi.org/10.2139/ssrn.4521272",
+   "https://www.ifo.de/DocDL/cesifo1_wp10572.pdf"
+  ],
+  "source": "openalex:https://openalex.org/W4385198039",
+  "source_title": "Does Unfairness Hurt Women? The Effects of Losing Unfair Competitions",
+  "pdf_url": "https://www.ifo.de/DocDL/cesifo1_wp10572.pdf",
+  "sha256": "b39723404ad349d8e23e2a4401f9ac7f36b0f58c8cea6b3d095d5291c10a0586"
+ },
+ "19676520": {
+  "source": "manifest",
+  "note": "paper text already in the frozen manifest data"
+ },
+ "19672997": {
+  "title": "Bounds, Benefits, and Bad Air: Net Benefits of Pollution Alerts",
+  "tried": [
+   "https://doi.org/10.3386/w29637",
+   "http://www.nber.org/papers/w29637.pdf",
+   "https://doi.org/10.2139/ssrn.4004850"
+  ]
+ },
+ "19670063": {
+  "title": "Animosity is for the audience: How social context shapes expressions of political hostility.",
+  "tried": [
+   "https://doi.org/10.5281/zenodo.19670062",
+   "https://doi.org/10.31235/osf.io/9tseb_v1"
+  ]
+ },
+ "19553884": {
+  "title": "Exposure to diversity, social proximity and ingroup bias",
+  "tried": [
+   "https://doi.org/10.1093/ej/ueag050"
+  ]
+ },
+ "19367168": {
+  "source": "manifest",
+  "note": "paper text already in the frozen manifest data"
+ },
+ "18420142": {
+  "title": "Comment on Telementoring and Homeschooling during School Closures: A Randomized Experiment in Rural Bangladesh by Hassan et al.",
+  "tried": []
+ },
+ "15698351": {
+  "title": "International Sanctions and Dollar Dominance",
+  "tried": [
+   "https://doi.org/10.2139/ssrn.4386612",
+   "http://www.nber.org/papers/w31024.pdf",
+   "https://rednie.eco.unc.edu.ar/files/DT/227.pdf"
+  ],
+  "source": "openalex:https://openalex.org/W4324030978",
+  "source_title": "International Sanctions and Dollar Dominance",
+  "pdf_url": "https://rednie.eco.unc.edu.ar/files/DT/227.pdf",
+  "sha256": "26ba77f873751d92ae70be7841a2d393b4deab32fd0d06f4e48edb7757aef9ae"
+ },
+ "15349753": {
+  "title": "Counteracting Narratives: Evidence from An Online Experiment",
+  "tried": []
+ },
+ "13742789": {
+  "title": "Strategic conformity or anticonformity to avoid punishment and attract reward\".",
+  "tried": []
+ },
+ "10185000": {
+  "source": "manifest",
+  "note": "paper text already in the frozen manifest data"
+ },
+ "8372384": {
+  "title": "Taste-Based Gender Favouritism in High Stakes Decisions: Evidence from The Price Is Right",
+  "tried": []
+ },
+ "8170197": {
+  "title": "Decision Times Reveal Private Information in Strategic Settings: Evidence from Bargaining Experiments",
+  "tried": [
+   "https://escholarship.org/content/qt648365r7/qt648365r7.pdf?t=s858bg"
+  ]
+ },
+ "8170048": {
+  "title": "Corrupted by Algorithms? How AI-generated and Human-written Advice Shape (Dis)honesty",
+  "tried": [
+   "https://academic.oup.com/ej/advance-article-pdf/doi/10.1093/ej/uead056/51517605/uead056.pdf",
+   "https://arxiv.org/pdf/2301.01954"
+  ],
+  "source": "openalex:https://openalex.org/W4313680272",
+  "source_title": "Corrupted by Algorithms? How AI-generated and Human-written Advice Shape (Dis)honesty",
+  "pdf_url": "https://arxiv.org/pdf/2301.01954",
+  "sha256": "3a8418a235c91c211771f07201727a0b8e85bd7a1b0fe805d3f59c53b2423b71"
+ },
+ "8095574": {
+  "source": "manifest",
+  "note": "paper text already in the frozen manifest data"
+ },
+ "5855357": {
+  "source": "manifest",
+  "note": "paper text already in the frozen manifest data"
+ },
+ "5634269": {
+  "title": "Heterogeneous Dynasties and Long-Run Mobility",
+  "tried": []
+ },
+ "22718495": {
+  "title": "Knowledge diffusion, rising inequality, and the dynamics of a pulled front",
+  "tried": [
+   "https://academic.oup.com/ej/advance-article-pdf/doi/10.1093/ej/ueag119/71292707/ueag119.pdf"
+  ]
+ },
+ "15183049": {
+  "title": "Information Aggregation in Stratified Societies",
+  "tried": [
+   "https://doi.org/10.2139/ssrn.3585370",
+   "https://doi.org/10.3386/w31510",
+   "http://www.nber.org/papers/w31510.pdf",
+   "https://doi.org/10.2139/ssrn.4526298"
+  ]
+ }
+}

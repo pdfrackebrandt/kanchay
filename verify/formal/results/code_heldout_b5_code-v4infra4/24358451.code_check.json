@@ -1,0 +1,1031 @@
+{
+ "sandbox": "bwrap: no network, no /work or /home, rlimits",
+ "languages": {
+  "R": 12
+ },
+ "entry": "R",
+ "readme_mentions_restricted_data": false,
+ "runs": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i4_b5/work_24358451/replication_package && /work/repro/renv/bin/Rscript scripts/run_all.R",
+   "rc": 0,
+   "tail": "8451/replication_package\nVersion:  1.40\nDate:     2026-08-24\nAuthor:   Philip Leifeld (University of Manchester)\n\nConsider submitting praise using the praise or praise_interactive functions.\nPlease cite the JSS article in your publications -- see citation(\"texreg\").\nCreating tables/domains_infl.tex\nCreating tables/domains_inc.tex\nCreating tables/domains_recc.tex\n\nRunning 07_clean_interp_data.R\nhere() starts at /work/repro/formal_eval_work_v4i4_b5/work_24358451/replication_package\n\nAttaching package: \u2018dplyr\u2019\n\nThe following objects are masked from \u2018package:stats\u2019:\n\n    filter, lag\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    intersect, setdiff, setequal, union\n\nhere() starts at /work/repro/formal_eval_work_v4i4_b5/work_24358451/replication_package\ninterpretation: loading and cleaning raw data\nRetained 198 of 240 survey records\nSaved 198 rows and 19 variables\n\nRunning 08_create_interp_output.R\nhere() starts at /work/repro/formal_eval_work_v4i4_b5/work_24358451/replication_package\nhere() starts at /work/repro/formal_eval_work_v4i4_b5/work_24358451/replication_package\nVersion:  1.40\nDate:     2026-08-24\nAuthor:   Philip Leifeld (University of Manchester)\n\nConsider submitting praise using the praise or praise_interactive functions.\nPlease cite the JSS article in your publications -- see citation(\"texreg\").\nCreating logs/interpretation_statistics.log\nCreating tables/interpretation_act_cfact_cuact_interp.tex\n\nReplication completed in 114.2 seconds.\n"
+  }
+ ],
+ "files": [
+  {
+   "n_orig": 33,
+   "n_rerun": 33,
+   "n_compared": 33,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "output/tables/domains_inc.tex",
+   "decimals_in_output": 21,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 4,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 34,
+   "n_rerun": 34,
+   "n_compared": 34,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "output/tables/domains_infl.tex",
+   "decimals_in_output": 21,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 9,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 33,
+   "n_rerun": 33,
+   "n_compared": 33,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "output/tables/domains_recc.tex",
+   "decimals_in_output": 21,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 7,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 41,
+   "n_rerun": 41,
+   "n_compared": 41,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "output/tables/interpretation_act_cfact_cuact_interp.tex",
+   "decimals_in_output": 27,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 15,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 74,
+   "n_rerun": 74,
+   "n_compared": 74,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "output/tables/intervention_act_base_treat.tex",
+   "decimals_in_output": 49,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 22,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 48,
+   "n_rerun": 48,
+   "n_compared": 48,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "output/tables/intervention_act_change_treat_iv.tex",
+   "decimals_in_output": 32,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 15,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 74,
+   "n_rerun": 74,
+   "n_compared": 74,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "output/tables/main_act_base_ccucfact.tex",
+   "decimals_in_output": 49,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 16,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 74,
+   "n_rerun": 74,
+   "n_compared": 74,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "output/tables/main_act_base_cucfact.tex",
+   "decimals_in_output": 50,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 23,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 74,
+   "n_rerun": 74,
+   "n_compared": 74,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "output/tables/main_act_base_treat.tex",
+   "decimals_in_output": 49,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 18,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 41,
+   "n_rerun": 41,
+   "n_compared": 41,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "output/tables/main_act_cfact_ccuact.tex",
+   "decimals_in_output": 27,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 9,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 41,
+   "n_rerun": 41,
+   "n_compared": 41,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "output/tables/main_act_cfact_cuact.tex",
+   "decimals_in_output": 27,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 14,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 41,
+   "n_rerun": 41,
+   "n_compared": 41,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "output/tables/main_act_cfact_treat.tex",
+   "decimals_in_output": 27,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 14,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 48,
+   "n_rerun": 48,
+   "n_compared": 48,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "output/tables/main_act_change_civcfact.tex",
+   "decimals_in_output": 32,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 8,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 64,
+   "n_rerun": 64,
+   "n_compared": 64,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "output/tables/main_act_change_ivcfact.tex",
+   "decimals_in_output": 44,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 18,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 53,
+   "n_rerun": 53,
+   "n_compared": 53,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "output/tables/main_act_change_reduced.tex",
+   "decimals_in_output": 36,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 31,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 49,
+   "n_rerun": 49,
+   "n_compared": 49,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "output/tables/main_act_complex.tex",
+   "decimals_in_output": 31,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 13,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 48,
+   "n_rerun": 48,
+   "n_compared": 48,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "output/tables/main_act_rep_civcfact.tex",
+   "decimals_in_output": 32,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 12,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 75,
+   "n_rerun": 84,
+   "n_compared": 75,
+   "n_mismatch": 9,
+   "count_equal": false,
+   "first_mismatches": [
+    [
+     0,
+     null,
+     4.4
+    ],
+    [
+     1,
+     null,
+     3.0
+    ],
+    [
+     2,
+     null,
+     1.8
+    ],
+    [
+     3,
+     null,
+     -8.0
+    ],
+    [
+     4,
+     null,
+     23.0
+    ],
+    [
+     5,
+     null,
+     19.0
+    ],
+    [
+     6,
+     null,
+     13.0
+    ],
+    [
+     7,
+     null,
+     38.0
+    ],
+    [
+     8,
+     null,
+     2026.0
+    ]
+   ],
+   "all_mismatches": [
+    [
+     0,
+     null,
+     4.4
+    ],
+    [
+     1,
+     null,
+     3.0
+    ],
+    [
+     2,
+     null,
+     1.8
+    ],
+    [
+     3,
+     null,
+     -8.0
+    ],
+    [
+     4,
+     null,
+     23.0
+    ],
+    [
+     5,
+     null,
+     19.0
+    ],
+    [
+     6,
+     null,
+     13.0
+    ],
+    [
+     7,
+     null,
+     38.0
+    ],
+    [
+     8,
+     null,
+     2026.0
+    ]
+   ],
+   "file": "output/tables/main_blf_summary.tex",
+   "decimals_in_output": 23,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 20,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 99,
+   "n_rerun": 99,
+   "n_compared": 99,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "output/tables/main_cu_cfact_cors.tex",
+   "decimals_in_output": 69,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 37,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 71,
+   "n_rerun": 71,
+   "n_compared": 71,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "output/tables/main_cu_switching.tex",
+   "decimals_in_output": 45,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 24,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 74,
+   "n_rerun": 74,
+   "n_compared": 74,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "output/tables/main_full_act_base_cucfact.tex",
+   "decimals_in_output": 50,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 18,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 52,
+   "n_rerun": 52,
+   "n_compared": 52,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "output/tables/main_full_act_base_hr.tex",
+   "decimals_in_output": 36,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 16,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 74,
+   "n_rerun": 74,
+   "n_compared": 74,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "output/tables/main_full_act_base_treat.tex",
+   "decimals_in_output": 49,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 16,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 41,
+   "n_rerun": 41,
+   "n_compared": 41,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "output/tables/main_full_act_cfact_cuact.tex",
+   "decimals_in_output": 27,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 12,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 41,
+   "n_rerun": 41,
+   "n_compared": 41,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "output/tables/main_full_act_cfact_treat.tex",
+   "decimals_in_output": 27,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 13,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 64,
+   "n_rerun": 64,
+   "n_compared": 64,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "output/tables/main_full_act_change_ivcfact.tex",
+   "decimals_in_output": 44,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 16,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 53,
+   "n_rerun": 53,
+   "n_compared": 53,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "output/tables/main_full_act_change_ivhr.tex",
+   "decimals_in_output": 36,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 12,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 39,
+   "n_rerun": 39,
+   "n_compared": 39,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "output/tables/main_full_info_acq.tex",
+   "decimals_in_output": 27,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 0,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 69,
+   "n_rerun": 69,
+   "n_compared": 69,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "output/tables/main_full_info_gather.tex",
+   "decimals_in_output": 42,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 2,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 39,
+   "n_rerun": 39,
+   "n_compared": 39,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "output/tables/main_info_acq.tex",
+   "decimals_in_output": 27,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 0,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 69,
+   "n_rerun": 69,
+   "n_compared": 69,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "output/tables/main_info_gather.tex",
+   "decimals_in_output": 42,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 2,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 54,
+   "n_rerun": 54,
+   "n_compared": 54,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "output/tables/main_info_wt.tex",
+   "decimals_in_output": 34,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 12,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 74,
+   "n_rerun": 74,
+   "n_compared": 74,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "output/tables/main_investors_act_base_cucfact.tex",
+   "decimals_in_output": 50,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 25,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 74,
+   "n_rerun": 74,
+   "n_compared": 74,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "output/tables/main_investors_act_base_treat.tex",
+   "decimals_in_output": 49,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 23,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 41,
+   "n_rerun": 41,
+   "n_compared": 41,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "output/tables/main_investors_act_cfact_cuact.tex",
+   "decimals_in_output": 27,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 14,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 41,
+   "n_rerun": 41,
+   "n_compared": 41,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "output/tables/main_investors_act_cfact_treat.tex",
+   "decimals_in_output": 27,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 14,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 64,
+   "n_rerun": 64,
+   "n_compared": 64,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "output/tables/main_investors_act_change_ivcfact.tex",
+   "decimals_in_output": 44,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 19,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 39,
+   "n_rerun": 39,
+   "n_compared": 39,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "output/tables/main_investors_info_acq.tex",
+   "decimals_in_output": 27,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 0,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 69,
+   "n_rerun": 69,
+   "n_compared": 69,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "output/tables/main_investors_info_gather.tex",
+   "decimals_in_output": 42,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 3,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 53,
+   "n_rerun": 62,
+   "n_compared": 53,
+   "n_mismatch": 9,
+   "count_equal": false,
+   "first_mismatches": [
+    [
+     0,
+     null,
+     4.4
+    ],
+    [
+     1,
+     null,
+     3.0
+    ],
+    [
+     2,
+     null,
+     1.8
+    ],
+    [
+     3,
+     null,
+     -8.0
+    ],
+    [
+     4,
+     null,
+     23.0
+    ],
+    [
+     5,
+     null,
+     19.0
+    ],
+    [
+     6,
+     null,
+     13.0
+    ],
+    [
+     7,
+     null,
+     38.0
+    ],
+    [
+     8,
+     null,
+     2026.0
+    ]
+   ],
+   "all_mismatches": [
+    [
+     0,
+     null,
+     4.4
+    ],
+    [
+     1,
+     null,
+     3.0
+    ],
+    [
+     2,
+     null,
+     1.8
+    ],
+    [
+     3,
+     null,
+     -8.0
+    ],
+    [
+     4,
+     null,
+     23.0
+    ],
+    [
+     5,
+     null,
+     19.0
+    ],
+    [
+     6,
+     null,
+     13.0
+    ],
+    [
+     7,
+     null,
+     38.0
+    ],
+    [
+     8,
+     null,
+     2026.0
+    ]
+   ],
+   "file": "output/tables/main_summary.tex",
+   "decimals_in_output": 23,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 13,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  }
+ ],
+ "entry_rule": "classic_R",
+ "entry_cwd": "/work/repro/formal_eval_work_v4i4_b5/work_24358451/replication_package",
+ "stata_only": false,
+ "pkg_install": {
+  "r_pkgs": [
+   "MASS",
+   "binsreg",
+   "clubSandwich",
+   "dplyr",
+   "here",
+   "ivreg",
+   "lmtest",
+   "modules",
+   "sandwich",
+   "texreg",
+   "xtable"
+  ],
+  "py_pkgs": [],
+  "failed": []
+ },
+ "compat_shims": [
+  "setwd/chdir to a missing path is ignored"
+ ],
+ "hashseed": [
+  "0",
+  "1"
+ ],
+ "not_regenerated": [],
+ "numbers_not_regenerated": 0,
+ "numbers_unstable": 4,
+ "unstable_indices": [
+  {
+   "file": "output/tables/main_blf_summary.tex",
+   "index": 6
+  },
+  {
+   "file": "output/tables/main_blf_summary.tex",
+   "index": 7
+  },
+  {
+   "file": "output/tables/main_summary.tex",
+   "index": 6
+  },
+  {
+   "file": "output/tables/main_summary.tex",
+   "index": 7
+  }
+ ],
+ "deterministic": false,
+ "numbers_compared": 2239,
+ "mismatches": 14,
+ "match_share": 0.9937,
+ "verdict": "partial",
+ "wall_seconds": 253,
+ "hygiene": {
+  "issues": [
+   {
+    "kind": "absolute_path",
+    "where": "scripts/01_clean_main_data.R",
+    "detail": "e://Field/bdm_price} in bonus payment\" ~ \"0\","
+   },
+   {
+    "kind": "absolute_path",
+    "where": "scripts/00_installation.R",
+    "detail": "s://cloud.r-project.org\")"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "lib/data_helpers.R",
+    "detail": "e://Field/risk_val5} for sure\", 1, 0, missing = 0"
+   },
+   {
+    "kind": "no_lock_file",
+    "where": null,
+    "detail": "dependencies not declared (no renv.lock, requirements.txt, environment.yml, or Project.toml)"
+   },
+   {
+    "kind": "no_readme_versions",
+    "where": null,
+    "detail": "no README that names runtime or software versions"
+   }
+  ]
+ },
+ "env_repair": {
+  "rounds": 0,
+  "missing": {
+   "r": [],
+   "python": []
+  }
+ },
+ "infra_v4i": {
+  "mem_gb": "12",
+  "timeout": 7200,
+  "nproc_extra": 4000
+ },
+ "paper_target": {
+  "paper_source": null,
+  "targets": 0
+ },
+ "infra_v4i2": {},
+ "infra_v4i3": {
+  "x5_cwd": {},
+  "x4_args": {},
+  "x1_substitutions": [],
+  "x1_tool_versions": {}
+ },
+ "infra_v4i4": {
+  "y1_y4_events": [],
+  "y3_rdata_files_compared": []
+ }
+}

@@ -1,0 +1,1368 @@
+{
+ "sandbox": "bwrap: no network, no /work or /home, rlimits",
+ "languages": {
+  "R": 11
+ },
+ "entry": "R",
+ "readme_mentions_restricted_data": false,
+ "runs": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i4_b4/work_19670063/3-replication-package && /work/repro/renv/bin/Rscript code/run_all.R",
+   "rc": 0,
+   "tail": "formal_eval_work_v4i4_b4/work_19670063/2-appendices/Figures\n  Copied pretest.pdf -> /work/repro/formal_eval_work_v4i4_b4/work_19670063/2-appendices/Figures\n  Copied tab_anes_A1.tex -> /work/repro/formal_eval_work_v4i4_b4/work_19670063/2-appendices\n  Copied tab_anes_A2.tex -> /work/repro/formal_eval_work_v4i4_b4/work_19670063/2-appendices\n  Copied tab_anes_A3.tex -> /work/repro/formal_eval_work_v4i4_b4/work_19670063/2-appendices\n  Copied tab_anes_A4.tex -> /work/repro/formal_eval_work_v4i4_b4/work_19670063/2-appendices\n  Copied tab_anes_A5.tex -> /work/repro/formal_eval_work_v4i4_b4/work_19670063/2-appendices\n  Copied tab_balance_dem.tex -> /work/repro/formal_eval_work_v4i4_b4/work_19670063/2-appendices\n  Copied tab_balance_rep.tex -> /work/repro/formal_eval_work_v4i4_b4/work_19670063/2-appendices\n  Copied tab_firstround.tex -> /work/repro/formal_eval_work_v4i4_b4/work_19670063/2-appendices\n  Copied tab_mlogit_main.tex -> /work/repro/formal_eval_work_v4i4_b4/work_19670063/2-appendices\n  Copied tab_mlogit_interact.tex -> /work/repro/formal_eval_work_v4i4_b4/work_19670063/2-appendices\n  Copied tab_lagged_mlogit.tex -> /work/repro/formal_eval_work_v4i4_b4/work_19670063/2-appendices\n  Copied tab_sharing.tex -> /work/repro/formal_eval_work_v4i4_b4/work_19670063/2-appendices\n  Copied tab_guess.tex -> /work/repro/formal_eval_work_v4i4_b4/work_19670063/2-appendices\nOutputs distributed to 1-paper/ and 2-appendices/.\n"
+  }
+ ],
+ "files": [
+  {
+   "n_orig": 11,
+   "n_rerun": 11,
+   "n_compared": 11,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "output/tab_anes_A1.tex",
+   "decimals_in_output": 9,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 8,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 11,
+   "n_rerun": 11,
+   "n_compared": 11,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "output/tab_anes_A2.tex",
+   "decimals_in_output": 9,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 8,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 11,
+   "n_rerun": 11,
+   "n_compared": 11,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "output/tab_anes_A3.tex",
+   "decimals_in_output": 9,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 8,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 31,
+   "n_rerun": 31,
+   "n_compared": 31,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "output/tab_anes_A4.tex",
+   "decimals_in_output": 28,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 0,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 31,
+   "n_rerun": 31,
+   "n_compared": 31,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "output/tab_anes_A5.tex",
+   "decimals_in_output": 28,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 0,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 36,
+   "n_rerun": 48,
+   "n_compared": 36,
+   "n_mismatch": 12,
+   "count_equal": false,
+   "first_mismatches": [
+    [
+     6,
+     null,
+     2.0
+    ],
+    [
+     7,
+     null,
+     1.0
+    ],
+    [
+     8,
+     null,
+     -4.0
+    ],
+    [
+     9,
+     null,
+     0.05
+    ],
+    [
+     10,
+     null,
+     1.0
+    ],
+    [
+     11,
+     null,
+     1.0
+    ],
+    [
+     12,
+     null,
+     -4.0
+    ],
+    [
+     13,
+     null,
+     0.08
+    ],
+    [
+     14,
+     null,
+     12.0
+    ],
+    [
+     15,
+     null,
+     1.0
+    ]
+   ],
+   "all_mismatches": [
+    [
+     6,
+     null,
+     2.0
+    ],
+    [
+     7,
+     null,
+     1.0
+    ],
+    [
+     8,
+     null,
+     -4.0
+    ],
+    [
+     9,
+     null,
+     0.05
+    ],
+    [
+     10,
+     null,
+     1.0
+    ],
+    [
+     11,
+     null,
+     1.0
+    ],
+    [
+     12,
+     null,
+     -4.0
+    ],
+    [
+     13,
+     null,
+     0.08
+    ],
+    [
+     14,
+     null,
+     12.0
+    ],
+    [
+     15,
+     null,
+     1.0
+    ],
+    [
+     16,
+     null,
+     -4.0
+    ],
+    [
+     17,
+     null,
+     0.08
+    ]
+   ],
+   "file": "output/tab_anes_dis.tex",
+   "decimals_in_output": 28,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 1,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 63,
+   "n_rerun": 75,
+   "n_compared": 63,
+   "n_mismatch": 12,
+   "count_equal": false,
+   "first_mismatches": [
+    [
+     6,
+     null,
+     2.0
+    ],
+    [
+     7,
+     null,
+     1.0
+    ],
+    [
+     8,
+     null,
+     -7.0
+    ],
+    [
+     9,
+     null,
+     0.05
+    ],
+    [
+     10,
+     null,
+     1.0
+    ],
+    [
+     11,
+     null,
+     1.0
+    ],
+    [
+     12,
+     null,
+     -7.0
+    ],
+    [
+     13,
+     null,
+     0.08
+    ],
+    [
+     14,
+     null,
+     12.0
+    ],
+    [
+     15,
+     null,
+     1.0
+    ]
+   ],
+   "all_mismatches": [
+    [
+     6,
+     null,
+     2.0
+    ],
+    [
+     7,
+     null,
+     1.0
+    ],
+    [
+     8,
+     null,
+     -7.0
+    ],
+    [
+     9,
+     null,
+     0.05
+    ],
+    [
+     10,
+     null,
+     1.0
+    ],
+    [
+     11,
+     null,
+     1.0
+    ],
+    [
+     12,
+     null,
+     -7.0
+    ],
+    [
+     13,
+     null,
+     0.08
+    ],
+    [
+     14,
+     null,
+     12.0
+    ],
+    [
+     15,
+     null,
+     1.0
+    ],
+    [
+     16,
+     null,
+     -7.0
+    ],
+    [
+     17,
+     null,
+     0.08
+    ]
+   ],
+   "file": "output/tab_anes_main.tex",
+   "decimals_in_output": 49,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 35,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 34,
+   "n_rerun": 46,
+   "n_compared": 34,
+   "n_mismatch": 12,
+   "count_equal": false,
+   "first_mismatches": [
+    [
+     4,
+     null,
+     2.0
+    ],
+    [
+     5,
+     null,
+     1.0
+    ],
+    [
+     6,
+     null,
+     -4.0
+    ],
+    [
+     7,
+     null,
+     0.05
+    ],
+    [
+     8,
+     null,
+     1.0
+    ],
+    [
+     9,
+     null,
+     1.0
+    ],
+    [
+     10,
+     null,
+     -4.0
+    ],
+    [
+     11,
+     null,
+     0.08
+    ],
+    [
+     12,
+     null,
+     12.0
+    ],
+    [
+     13,
+     null,
+     1.0
+    ]
+   ],
+   "all_mismatches": [
+    [
+     4,
+     null,
+     2.0
+    ],
+    [
+     5,
+     null,
+     1.0
+    ],
+    [
+     6,
+     null,
+     -4.0
+    ],
+    [
+     7,
+     null,
+     0.05
+    ],
+    [
+     8,
+     null,
+     1.0
+    ],
+    [
+     9,
+     null,
+     1.0
+    ],
+    [
+     10,
+     null,
+     -4.0
+    ],
+    [
+     11,
+     null,
+     0.08
+    ],
+    [
+     12,
+     null,
+     12.0
+    ],
+    [
+     13,
+     null,
+     1.0
+    ],
+    [
+     14,
+     null,
+     -4.0
+    ],
+    [
+     15,
+     null,
+     0.08
+    ]
+   ],
+   "file": "output/tab_anes_placebo.tex",
+   "decimals_in_output": 28,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 0,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 51,
+   "n_rerun": 51,
+   "n_compared": 51,
+   "n_mismatch": 7,
+   "count_equal": true,
+   "first_mismatches": [
+    [
+     0,
+     4.5,
+     4.4
+    ],
+    [
+     1,
+     1.0,
+     3.0
+    ],
+    [
+     3,
+     -4.0,
+     -8.0
+    ],
+    [
+     4,
+     9.0,
+     24.0
+    ],
+    [
+     5,
+     11.0,
+     0.0
+    ],
+    [
+     6,
+     38.0,
+     39.0
+    ],
+    [
+     7,
+     31.0,
+     36.0
+    ]
+   ],
+   "all_mismatches": [
+    [
+     0,
+     4.5,
+     4.4
+    ],
+    [
+     1,
+     1.0,
+     3.0
+    ],
+    [
+     3,
+     -4.0,
+     -8.0
+    ],
+    [
+     4,
+     9.0,
+     24.0
+    ],
+    [
+     5,
+     11.0,
+     0.0
+    ],
+    [
+     6,
+     38.0,
+     39.0
+    ],
+    [
+     7,
+     31.0,
+     36.0
+    ]
+   ],
+   "file": "output/tab_balance_dem.tex",
+   "decimals_in_output": 44,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 0,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 51,
+   "n_rerun": 51,
+   "n_compared": 51,
+   "n_mismatch": 7,
+   "count_equal": true,
+   "first_mismatches": [
+    [
+     0,
+     4.5,
+     4.4
+    ],
+    [
+     1,
+     1.0,
+     3.0
+    ],
+    [
+     3,
+     -4.0,
+     -8.0
+    ],
+    [
+     4,
+     9.0,
+     24.0
+    ],
+    [
+     5,
+     11.0,
+     0.0
+    ],
+    [
+     6,
+     38.0,
+     39.0
+    ],
+    [
+     7,
+     31.0,
+     36.0
+    ]
+   ],
+   "all_mismatches": [
+    [
+     0,
+     4.5,
+     4.4
+    ],
+    [
+     1,
+     1.0,
+     3.0
+    ],
+    [
+     3,
+     -4.0,
+     -8.0
+    ],
+    [
+     4,
+     9.0,
+     24.0
+    ],
+    [
+     5,
+     11.0,
+     0.0
+    ],
+    [
+     6,
+     38.0,
+     39.0
+    ],
+    [
+     7,
+     31.0,
+     36.0
+    ]
+   ],
+   "file": "output/tab_balance_rep.tex",
+   "decimals_in_output": 44,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 0,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 89,
+   "n_rerun": 89,
+   "n_compared": 89,
+   "n_mismatch": 7,
+   "count_equal": true,
+   "first_mismatches": [
+    [
+     0,
+     4.5,
+     4.4
+    ],
+    [
+     1,
+     1.0,
+     3.0
+    ],
+    [
+     3,
+     -4.0,
+     -8.0
+    ],
+    [
+     4,
+     9.0,
+     24.0
+    ],
+    [
+     5,
+     11.0,
+     0.0
+    ],
+    [
+     6,
+     38.0,
+     36.0
+    ],
+    [
+     7,
+     3.0,
+     10.0
+    ]
+   ],
+   "all_mismatches": [
+    [
+     0,
+     4.5,
+     4.4
+    ],
+    [
+     1,
+     1.0,
+     3.0
+    ],
+    [
+     3,
+     -4.0,
+     -8.0
+    ],
+    [
+     4,
+     9.0,
+     24.0
+    ],
+    [
+     5,
+     11.0,
+     0.0
+    ],
+    [
+     6,
+     38.0,
+     36.0
+    ],
+    [
+     7,
+     3.0,
+     10.0
+    ]
+   ],
+   "file": "output/tab_firstround.tex",
+   "decimals_in_output": 82,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 11,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 17,
+   "n_rerun": 17,
+   "n_compared": 17,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "output/tab_guess.tex",
+   "decimals_in_output": 13,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 0,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 214,
+   "n_rerun": 214,
+   "n_compared": 214,
+   "n_mismatch": 7,
+   "count_equal": true,
+   "first_mismatches": [
+    [
+     0,
+     4.5,
+     4.4
+    ],
+    [
+     1,
+     1.0,
+     3.0
+    ],
+    [
+     3,
+     -4.0,
+     -8.0
+    ],
+    [
+     4,
+     9.0,
+     24.0
+    ],
+    [
+     5,
+     11.0,
+     0.0
+    ],
+    [
+     6,
+     38.0,
+     36.0
+    ],
+    [
+     7,
+     5.0,
+     35.0
+    ]
+   ],
+   "all_mismatches": [
+    [
+     0,
+     4.5,
+     4.4
+    ],
+    [
+     1,
+     1.0,
+     3.0
+    ],
+    [
+     3,
+     -4.0,
+     -8.0
+    ],
+    [
+     4,
+     9.0,
+     24.0
+    ],
+    [
+     5,
+     11.0,
+     0.0
+    ],
+    [
+     6,
+     38.0,
+     36.0
+    ],
+    [
+     7,
+     5.0,
+     35.0
+    ]
+   ],
+   "file": "output/tab_lagged_mlogit.tex",
+   "decimals_in_output": 202,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 31,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 129,
+   "n_rerun": 129,
+   "n_compared": 129,
+   "n_mismatch": 9,
+   "count_equal": true,
+   "first_mismatches": [
+    [
+     0,
+     4.5,
+     4.4
+    ],
+    [
+     1,
+     1.0,
+     3.0
+    ],
+    [
+     3,
+     -4.0,
+     -8.0
+    ],
+    [
+     4,
+     null,
+     24.0
+    ],
+    [
+     5,
+     null,
+     0.0
+    ],
+    [
+     6,
+     null,
+     36.0
+    ],
+    [
+     5,
+     11.0,
+     null
+    ],
+    [
+     6,
+     38.0,
+     null
+    ],
+    [
+     7,
+     3.0,
+     null
+    ]
+   ],
+   "all_mismatches": [
+    [
+     0,
+     4.5,
+     4.4
+    ],
+    [
+     1,
+     1.0,
+     3.0
+    ],
+    [
+     3,
+     -4.0,
+     -8.0
+    ],
+    [
+     4,
+     null,
+     24.0
+    ],
+    [
+     5,
+     null,
+     0.0
+    ],
+    [
+     6,
+     null,
+     36.0
+    ],
+    [
+     5,
+     11.0,
+     null
+    ],
+    [
+     6,
+     38.0,
+     null
+    ],
+    [
+     7,
+     3.0,
+     null
+    ]
+   ],
+   "file": "output/tab_mlogit_interact.tex",
+   "decimals_in_output": 122,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 22,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 89,
+   "n_rerun": 89,
+   "n_compared": 89,
+   "n_mismatch": 9,
+   "count_equal": true,
+   "first_mismatches": [
+    [
+     0,
+     4.5,
+     4.4
+    ],
+    [
+     1,
+     1.0,
+     3.0
+    ],
+    [
+     3,
+     -4.0,
+     -8.0
+    ],
+    [
+     4,
+     null,
+     24.0
+    ],
+    [
+     5,
+     null,
+     0.0
+    ],
+    [
+     6,
+     null,
+     36.0
+    ],
+    [
+     5,
+     11.0,
+     null
+    ],
+    [
+     6,
+     38.0,
+     null
+    ],
+    [
+     7,
+     3.0,
+     null
+    ]
+   ],
+   "all_mismatches": [
+    [
+     0,
+     4.5,
+     4.4
+    ],
+    [
+     1,
+     1.0,
+     3.0
+    ],
+    [
+     3,
+     -4.0,
+     -8.0
+    ],
+    [
+     4,
+     null,
+     24.0
+    ],
+    [
+     5,
+     null,
+     0.0
+    ],
+    [
+     6,
+     null,
+     36.0
+    ],
+    [
+     5,
+     11.0,
+     null
+    ],
+    [
+     6,
+     38.0,
+     null
+    ],
+    [
+     7,
+     3.0,
+     null
+    ]
+   ],
+   "file": "output/tab_mlogit_main.tex",
+   "decimals_in_output": 82,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 14,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 30,
+   "n_rerun": 30,
+   "n_compared": 30,
+   "n_mismatch": 7,
+   "count_equal": true,
+   "first_mismatches": [
+    [
+     0,
+     4.5,
+     4.4
+    ],
+    [
+     1,
+     1.0,
+     3.0
+    ],
+    [
+     3,
+     -4.0,
+     -8.0
+    ],
+    [
+     4,
+     9.0,
+     24.0
+    ],
+    [
+     5,
+     11.0,
+     0.0
+    ],
+    [
+     6,
+     37.0,
+     35.0
+    ],
+    [
+     7,
+     59.0,
+     40.0
+    ]
+   ],
+   "all_mismatches": [
+    [
+     0,
+     4.5,
+     4.4
+    ],
+    [
+     1,
+     1.0,
+     3.0
+    ],
+    [
+     3,
+     -4.0,
+     -8.0
+    ],
+    [
+     4,
+     9.0,
+     24.0
+    ],
+    [
+     5,
+     11.0,
+     0.0
+    ],
+    [
+     6,
+     37.0,
+     35.0
+    ],
+    [
+     7,
+     59.0,
+     40.0
+    ]
+   ],
+   "file": "output/tab_sharing.tex",
+   "decimals_in_output": 20,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 0,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 42,
+   "n_rerun": 42,
+   "n_compared": 42,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "output/tab_trust.tex",
+   "decimals_in_output": 35,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 1,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  }
+ ],
+ "entry_rule": "classic_R",
+ "entry_cwd": "/work/repro/formal_eval_work_v4i4_b4/work_19670063/3-replication-package",
+ "stata_only": false,
+ "pkg_install": {
+  "r_pkgs": [
+   "MatchIt",
+   "anesr",
+   "cobalt",
+   "coefplot",
+   "cowplot",
+   "data.table",
+   "dplyr",
+   "effects",
+   "estimatr",
+   "fixest",
+   "ggsignif",
+   "gridExtra",
+   "haven",
+   "lme4",
+   "lmerTest",
+   "lmtest",
+   "mlogit",
+   "modelsummary",
+   "nnet",
+   "pacman",
+   "patchwork",
+   "reshape2",
+   "sandwich",
+   "scales",
+   "stringr",
+   "texreg",
+   "tidyverse",
+   "xtable"
+  ],
+  "py_pkgs": [],
+  "failed": [
+   {
+    "package": "anesr",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018anesr\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   }
+  ]
+ },
+ "compat_shims": [
+  "setwd/chdir to a missing path is ignored"
+ ],
+ "hashseed": [
+  "0",
+  "1"
+ ],
+ "not_regenerated": [],
+ "numbers_not_regenerated": 0,
+ "numbers_unstable": 14,
+ "unstable_indices": [
+  {
+   "file": "output/tab_balance_dem.tex",
+   "index": 6
+  },
+  {
+   "file": "output/tab_balance_dem.tex",
+   "index": 7
+  },
+  {
+   "file": "output/tab_balance_rep.tex",
+   "index": 6
+  },
+  {
+   "file": "output/tab_balance_rep.tex",
+   "index": 7
+  },
+  {
+   "file": "output/tab_firstround.tex",
+   "index": 6
+  },
+  {
+   "file": "output/tab_firstround.tex",
+   "index": 7
+  },
+  {
+   "file": "output/tab_lagged_mlogit.tex",
+   "index": 6
+  },
+  {
+   "file": "output/tab_lagged_mlogit.tex",
+   "index": 7
+  },
+  {
+   "file": "output/tab_mlogit_interact.tex",
+   "index": 6
+  },
+  {
+   "file": "output/tab_mlogit_interact.tex",
+   "index": 7
+  },
+  {
+   "file": "output/tab_mlogit_main.tex",
+   "index": 6
+  },
+  {
+   "file": "output/tab_mlogit_main.tex",
+   "index": 7
+  },
+  {
+   "file": "output/tab_sharing.tex",
+   "index": 6
+  },
+  {
+   "file": "output/tab_sharing.tex",
+   "index": 7
+  }
+ ],
+ "deterministic": false,
+ "numbers_compared": 940,
+ "mismatches": 73,
+ "match_share": 0.9223,
+ "verdict": "partial",
+ "wall_seconds": 500,
+ "hygiene": {
+  "issues": [
+   {
+    "kind": "no_lock_file",
+    "where": null,
+    "detail": "dependencies not declared (no renv.lock, requirements.txt, environment.yml, or Project.toml)"
+   }
+  ]
+ },
+ "env_repair": {
+  "rounds": 0,
+  "missing": {
+   "r": [],
+   "python": []
+  }
+ },
+ "infra_v4i": {
+  "mem_gb": "12",
+  "timeout": 7200,
+  "nproc_extra": 4000
+ },
+ "paper_target": {
+  "paper_source": null,
+  "targets": 0
+ },
+ "infra_v4i2": {
+  "remote_installs": {
+   "github": {
+    "jamesmartherus/anesr": {
+     "ref": "",
+     "installed": true,
+     "resolved": "21a6c66b1467c73d994700ae14ba72fb7d9c11cb",
+     "tail": ""
+    }
+   },
+   "version": {}
+  }
+ },
+ "infra_v4i3": {
+  "x5_cwd": {},
+  "x4_args": {},
+  "x1_substitutions": [],
+  "x1_tool_versions": {}
+ },
+ "infra_v4i4": {
+  "y1_y4_events": [],
+  "y3_rdata_files_compared": []
+ }
+}

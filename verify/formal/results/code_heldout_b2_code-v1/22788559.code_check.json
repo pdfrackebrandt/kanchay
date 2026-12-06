@@ -1,0 +1,426 @@
+{
+ "sandbox": "bwrap: no network, no /work or /home, rlimits",
+ "languages": {
+  "R": 16
+ },
+ "entry": "R",
+ "readme_mentions_restricted_data": false,
+ "runs": [
+  {
+   "cmd": "cd '/work/repro/formal_eval_work/work_22788559/replication package' && /work/repro/renv/bin/Rscript simulation/simulation_single.R",
+   "rc": 1,
+   "tail": "Loaded glmnet 5.2\nError in FUN(X[[i]], ...) : there is no package called \u2018dpm\u2019\nCalls: lapply -> FUN\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in FUN(X[[i]], ...) : there is no package called \u2018dpm\u2019"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd '/work/repro/formal_eval_work/work_22788559/replication package' && /work/repro/renv/bin/Rscript simulation/bash/simulation_single_bash.R",
+   "rc": 1,
+   "tail": "Thread settings:\n  OMP = 1 \n  MKL = 1 \n  OPENBLAS = 1 \n  BLAS = 1 \n  mc.cores = 1 \nError in set.seed(1000 + rep_id) : supplied seed is not a valid integer\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in set.seed(1000 + rep_id) : supplied seed is not a valid integer"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd '/work/repro/formal_eval_work/work_22788559/replication package' && /work/repro/renv/bin/Rscript simulation/Tables_1-2.R",
+   "rc": 1,
+   "tail": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection\nCalls: load -> readChar\nIn addition: Warning message:\nIn readChar(con, 5L, useBytes = TRUE) :\n  cannot open compressed file 'result_1.dat', probable reason 'No such file or directory'\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd '/work/repro/formal_eval_work/work_22788559/replication package' && /work/repro/renv/bin/Rscript simulation/Tables_D2-D3.R",
+   "rc": 1,
+   "tail": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection\nCalls: load -> readChar\nIn addition: Warning message:\nIn readChar(con, 5L, useBytes = TRUE) :\n  cannot open compressed file 'result_1.dat', probable reason 'No such file or directory'\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd '/work/repro/formal_eval_work/work_22788559/replication package' && /work/repro/renv/bin/Rscript data/preprocess.R",
+   "rc": 1,
+   "tail": "\nAttaching package: \u2018dplyr\u2019\n\nThe following objects are masked from \u2018package:data.table\u2019:\n\n    between, first, last\n\nThe following objects are masked from \u2018package:stats\u2019:\n\n    filter, lag\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    intersect, setdiff, setequal, union\n\nError in file(filename, \"r\", encoding = encoding) : \n  cannot open the connection\nCalls: source -> file\nIn addition: Warning message:\nIn file(filename, \"r\", encoding = encoding) :\n  cannot open file '/work/repro/formal_eval_work/replication package/data/countyData.R': No such file or directory\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in file(filename, \"r\", encoding = encoding) : "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd '/work/repro/formal_eval_work/work_22788559/replication package' && /work/repro/renv/bin/Rscript data/countyData.R",
+   "rc": 0,
+   "tail": "********************************************************\nR-core is collecting use cases for 64-bit integers as they explore native support for these vectors.\n\nSee https://stat.ethz.ch/pipermail/r-devel/2026-July/084631.html and reach out to Luke Tierney ([email removed]).\n********************************************************\n\n\nAttaching package: \u2018bit64\u2019\n\nThe following object is masked from \u2018package:utils\u2019:\n\n    hashtab\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    :, %in%, array, as.factor, as.ordered, colSums, factor, intersect,\n    is.double, is.element, match, matrix, order, rank, rowSums,\n    setdiff, setequal, table, union\n\nfatal: not a git repository (or any parent up to mount point /work/repro)\nStopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).\nWarning message:\nIn system(\"git rev-parse --show-toplevel\", intern = TRUE) :\n  running command 'git rev-parse --show-toplevel' had status 128\n"
+  },
+  {
+   "cmd": "cd '/work/repro/formal_eval_work/work_22788559/replication package' && /work/repro/renv/bin/Rscript data/dataprep.R",
+   "rc": 0,
+   "tail": "\u2500\u2500 Attaching core tidyverse packages \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 tidyverse 2.0.0 \u2500\u2500\n\u2714 dplyr     1.2.1     \u2714 readr     2.2.0\n\u2714 forcats   1.0.1     \u2714 stringr   1.6.0\n\u2714 ggplot2   4.0.3     \u2714 tibble    3.3.1\n\u2714 lubridate 1.9.5     \u2714 tidyr     1.3.2\n\u2714 purrr     1.2.2     \n\u2500\u2500 Conflicts \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 tidyverse_conflicts() \u2500\u2500\n\u2716 dplyr::between() masks plm::between()\n\u2716 dplyr::filter()  masks stats::filter()\n\u2716 dplyr::lag()     masks plm::lag(), stats::lag()\n\u2716 dplyr::lead()    masks plm::lead()\n\u2139 Use the conflicted package (<http://conflicted.r-lib.org/>) to force all conflicts to become errors\n\nAttaching package: \u2018data.table\u2019\n\nThe following objects are masked from \u2018package:lubridate\u2019:\n\n    hour, isoweek, isoyear, mday, minute, month, quarter, second, wday,\n    week, yday, year\n\nThe following objects are masked from \u2018package:dplyr\u2019:\n\n    between, first, last\n\nThe following object is masked from \u2018package:purrr\u2019:\n\n    transpose\n\nThe following object is masked from \u2018package:plm\u2019:\n\n    between\n\n\nAttaching package: \u2018zoo\u2019\n\nThe following objects are masked from \u2018package:data.table\u2019:\n\n    yearmon, yearqtr\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    as.Date, as.Date.numeric\n\n"
+  },
+  {
+   "cmd": "cd '/work/repro/formal_eval_work/work_22788559/replication package' && /work/repro/renv/bin/Rscript application/AB-LASSO-SS_application.R",
+   "rc": 1,
+   "tail": "Loading required package: Matrix\nLoaded glmnet 5.2\nError in readChar(con, 5L, useBytes = TRUE) : cannot open the connection\nCalls: load -> readChar\nIn addition: Warning message:\nIn readChar(con, 5L, useBytes = TRUE) :\n  cannot open compressed file 'data_weekly_balanced.Rdata', probable reason 'No such file or directory'\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd '/work/repro/formal_eval_work/work_22788559/replication package' && /work/repro/renv/bin/Rscript application/AB_application.R",
+   "rc": 1,
+   "tail": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection\nCalls: load -> readChar\nIn addition: Warning message:\nIn readChar(con, 5L, useBytes = TRUE) :\n  cannot open compressed file 'data_weekly_balanced.Rdata', probable reason 'No such file or directory'\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd '/work/repro/formal_eval_work/work_22788559/replication package' && /work/repro/renv/bin/Rscript application/DAB_application.R",
+   "rc": 1,
+   "tail": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection\nCalls: load -> readChar\nIn addition: Warning message:\nIn readChar(con, 5L, useBytes = TRUE) :\n  cannot open compressed file 'data_weekly_balanced.Rdata', probable reason 'No such file or directory'\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd '/work/repro/formal_eval_work/work_22788559/replication package' && /work/repro/renv/bin/Rscript application/Table_3.R",
+   "rc": 1,
+   "tail": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection\nCalls: load -> readChar\nIn addition: Warning message:\nIn readChar(con, 5L, useBytes = TRUE) :\n  cannot open compressed file 'ablasso_covid.dat', probable reason 'No such file or directory'\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd '/work/repro/formal_eval_work/work_22788559/replication package' && /work/repro/renv/bin/Rscript calibration/calibration_single.R",
+   "rc": 1,
+   "tail": "[[1]]\n[1] \"mvtnorm\"   \"stats\"     \"graphics\"  \"grDevices\" \"utils\"     \"datasets\" \n[7] \"methods\"   \"base\"     \n\n[[2]]\n[1] \"plm\"       \"mvtnorm\"   \"stats\"     \"graphics\"  \"grDevices\" \"utils\"    \n[7] \"datasets\"  \"methods\"   \"base\"     \n\n[[3]]\n [1] \"hdm\"       \"plm\"       \"mvtnorm\"   \"stats\"     \"graphics\"  \"grDevices\"\n [7] \"utils\"     \"datasets\"  \"methods\"   \"base\"     \n\n[[4]]\n [1] \"glmnet\"    \"Matrix\"    \"hdm\"       \"plm\"       \"mvtnorm\"   \"stats\"    \n [7] \"graphics\"  \"grDevices\" \"utils\"     \"datasets\"  \"methods\"   \"base\"     \n\n[[5]]\n [1] \"matrixStats\" \"glmnet\"      \"Matrix\"      \"hdm\"         \"plm\"        \n [6] \"mvtnorm\"     \"stats\"       \"graphics\"    \"grDevices\"   \"utils\"      \n[11] \"datasets\"    \"methods\"     \"base\"       \n\nLoaded glmnet 5.2\nError in readChar(con, 5L, useBytes = TRUE) : cannot open the connection\nCalls: load -> readChar\nIn addition: Warning message:\nIn readChar(con, 5L, useBytes = TRUE) :\n  cannot open compressed file 'data_weekly_balanced.Rdata', probable reason 'No such file or directory'\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd '/work/repro/formal_eval_work/work_22788559/replication package' && /work/repro/renv/bin/Rscript calibration/bash/calibration_single_bash.R",
+   "rc": 1,
+   "tail": "Thread settings:\n  OMP = 1 \n  MKL = 1 \n  OPENBLAS = 1 \n  BLAS = 1 \n  mc.cores = 1 \nError in set.seed(1000 + rep_id) : supplied seed is not a valid integer\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in set.seed(1000 + rep_id) : supplied seed is not a valid integer"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd '/work/repro/formal_eval_work/work_22788559/replication package' && /work/repro/renv/bin/Rscript calibration/Table_D1.R",
+   "rc": 1,
+   "tail": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection\nCalls: load -> readChar\nIn addition: Warning message:\nIn readChar(con, 5L, useBytes = TRUE) :\n  cannot open compressed file 'application_calibration.dat', probable reason 'No such file or directory'\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd '/work/repro/formal_eval_work/work_22788559/replication package' && /work/repro/renv/bin/Rscript calibration/calibration_setting.R",
+   "rc": 1,
+   "tail": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection\nCalls: load -> readChar\nIn addition: Warning message:\nIn readChar(con, 5L, useBytes = TRUE) :\n  cannot open compressed file 'data_weekly_balanced.Rdata', probable reason 'No such file or directory'\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  }
+ ],
+ "files": [],
+ "entry_rule": "readme",
+ "entry_cwd": "/work/repro/formal_eval_work/work_22788559/replication package",
+ "stata_only": false,
+ "pkg_install": {
+  "r_pkgs": [
+   "bit64",
+   "data.table",
+   "dplyr",
+   "ggthemes",
+   "glmnet",
+   "hdm",
+   "matrixStats",
+   "mvtnorm",
+   "plm",
+   "readxl",
+   "stringr",
+   "tidyverse",
+   "xtable",
+   "zoo"
+  ],
+  "py_pkgs": [],
+  "failed": []
+ },
+ "compat_shims": [
+  "setwd/chdir to a missing path is ignored"
+ ],
+ "hashseed": [
+  "0"
+ ],
+ "run_errors": [
+  {
+   "cmd": "cd '/work/repro/formal_eval_work/work_22788559/replication package' && /work/repro/renv/bin/Rscript simulation/simulation_single.R",
+   "pattern": "Error in",
+   "snippet": "Error in FUN(X[[i]], ...) : there is no package called \u2018dpm\u2019"
+  },
+  {
+   "cmd": "cd '/work/repro/formal_eval_work/work_22788559/replication package' && /work/repro/renv/bin/Rscript simulation/simulation_single.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd '/work/repro/formal_eval_work/work_22788559/replication package' && /work/repro/renv/bin/Rscript simulation/bash/simulation_single_bash.R",
+   "pattern": "Error in",
+   "snippet": "Error in set.seed(1000 + rep_id) : supplied seed is not a valid integer"
+  },
+  {
+   "cmd": "cd '/work/repro/formal_eval_work/work_22788559/replication package' && /work/repro/renv/bin/Rscript simulation/bash/simulation_single_bash.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd '/work/repro/formal_eval_work/work_22788559/replication package' && /work/repro/renv/bin/Rscript simulation/Tables_1-2.R",
+   "pattern": "Error in",
+   "snippet": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection"
+  },
+  {
+   "cmd": "cd '/work/repro/formal_eval_work/work_22788559/replication package' && /work/repro/renv/bin/Rscript simulation/Tables_1-2.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd '/work/repro/formal_eval_work/work_22788559/replication package' && /work/repro/renv/bin/Rscript simulation/Tables_D2-D3.R",
+   "pattern": "Error in",
+   "snippet": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection"
+  },
+  {
+   "cmd": "cd '/work/repro/formal_eval_work/work_22788559/replication package' && /work/repro/renv/bin/Rscript simulation/Tables_D2-D3.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd '/work/repro/formal_eval_work/work_22788559/replication package' && /work/repro/renv/bin/Rscript data/preprocess.R",
+   "pattern": "Error in",
+   "snippet": "Error in file(filename, \"r\", encoding = encoding) : "
+  },
+  {
+   "cmd": "cd '/work/repro/formal_eval_work/work_22788559/replication package' && /work/repro/renv/bin/Rscript data/preprocess.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd '/work/repro/formal_eval_work/work_22788559/replication package' && /work/repro/renv/bin/Rscript application/AB-LASSO-SS_application.R",
+   "pattern": "Error in",
+   "snippet": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection"
+  },
+  {
+   "cmd": "cd '/work/repro/formal_eval_work/work_22788559/replication package' && /work/repro/renv/bin/Rscript application/AB-LASSO-SS_application.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd '/work/repro/formal_eval_work/work_22788559/replication package' && /work/repro/renv/bin/Rscript application/AB_application.R",
+   "pattern": "Error in",
+   "snippet": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection"
+  },
+  {
+   "cmd": "cd '/work/repro/formal_eval_work/work_22788559/replication package' && /work/repro/renv/bin/Rscript application/AB_application.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd '/work/repro/formal_eval_work/work_22788559/replication package' && /work/repro/renv/bin/Rscript application/DAB_application.R",
+   "pattern": "Error in",
+   "snippet": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection"
+  },
+  {
+   "cmd": "cd '/work/repro/formal_eval_work/work_22788559/replication package' && /work/repro/renv/bin/Rscript application/DAB_application.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd '/work/repro/formal_eval_work/work_22788559/replication package' && /work/repro/renv/bin/Rscript application/Table_3.R",
+   "pattern": "Error in",
+   "snippet": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection"
+  },
+  {
+   "cmd": "cd '/work/repro/formal_eval_work/work_22788559/replication package' && /work/repro/renv/bin/Rscript application/Table_3.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd '/work/repro/formal_eval_work/work_22788559/replication package' && /work/repro/renv/bin/Rscript calibration/calibration_single.R",
+   "pattern": "Error in",
+   "snippet": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection"
+  },
+  {
+   "cmd": "cd '/work/repro/formal_eval_work/work_22788559/replication package' && /work/repro/renv/bin/Rscript calibration/calibration_single.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd '/work/repro/formal_eval_work/work_22788559/replication package' && /work/repro/renv/bin/Rscript calibration/bash/calibration_single_bash.R",
+   "pattern": "Error in",
+   "snippet": "Error in set.seed(1000 + rep_id) : supplied seed is not a valid integer"
+  },
+  {
+   "cmd": "cd '/work/repro/formal_eval_work/work_22788559/replication package' && /work/repro/renv/bin/Rscript calibration/bash/calibration_single_bash.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd '/work/repro/formal_eval_work/work_22788559/replication package' && /work/repro/renv/bin/Rscript calibration/Table_D1.R",
+   "pattern": "Error in",
+   "snippet": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection"
+  },
+  {
+   "cmd": "cd '/work/repro/formal_eval_work/work_22788559/replication package' && /work/repro/renv/bin/Rscript calibration/Table_D1.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  },
+  {
+   "cmd": "cd '/work/repro/formal_eval_work/work_22788559/replication package' && /work/repro/renv/bin/Rscript calibration/calibration_setting.R",
+   "pattern": "Error in",
+   "snippet": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection"
+  },
+  {
+   "cmd": "cd '/work/repro/formal_eval_work/work_22788559/replication package' && /work/repro/renv/bin/Rscript calibration/calibration_setting.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  }
+ ],
+ "not_regenerated": [],
+ "numbers_not_regenerated": 0,
+ "numbers_unstable": 0,
+ "unstable_indices": [],
+ "deterministic": true,
+ "numbers_compared": 0,
+ "mismatches": 0,
+ "verdict": "not-runnable",
+ "why": "runs failed and produced nothing comparable",
+ "wall_seconds": 18,
+ "hygiene": {
+  "issues": [
+   {
+    "kind": "no_master_script",
+    "where": null,
+    "detail": "no recognised master or entry script"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "calibration/bash/calibration_single_bash.R",
+    "detail": "s:\\n\")"
+   },
+   {
+    "kind": "backslash_path",
+    "where": "calibration/bash/calibration_single_bash.R",
+    "detail": "s:\\n\")"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "simulation/bash/simulation_single_bash.R",
+    "detail": "s:\\n\")"
+   },
+   {
+    "kind": "backslash_path",
+    "where": "simulation/bash/simulation_single_bash.R",
+    "detail": "s:\\n\")"
+   },
+   {
+    "kind": "no_lock_file",
+    "where": null,
+    "detail": "dependencies not declared (no renv.lock, requirements.txt, environment.yml, or Project.toml)"
+   },
+   {
+    "kind": "no_readme_versions",
+    "where": null,
+    "detail": "no README that names runtime or software versions"
+   }
+  ]
+ }
+}

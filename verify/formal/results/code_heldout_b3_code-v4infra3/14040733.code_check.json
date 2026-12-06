@@ -1,0 +1,146 @@
+{
+ "sandbox": "bwrap: no network, no /work or /home, rlimits",
+ "languages": {
+  "R": 26
+ },
+ "entry": "R",
+ "readme_mentions_restricted_data": false,
+ "runs": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_14040733/replication_v3 && /work/repro/renv/bin/Rscript data/data_management.r",
+   "rc": 0,
+   "tail": ""
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work_v4i3_b3/work_14040733/replication_v3 && /work/repro/renv/bin/Rscript master_script.R",
+   "rc": "timeout",
+   "tail": ""
+  }
+ ],
+ "files": [],
+ "entry_rule": "readme",
+ "entry_cwd": "/work/repro/formal_eval_work_v4i3_b3/work_14040733/replication_v3",
+ "stata_only": false,
+ "pkg_install": {
+  "r_pkgs": [
+   "RSGHB",
+   "ggplot2",
+   "maxLik",
+   "numDeriv",
+   "plyr",
+   "randtoolbox",
+   "rstudioapi",
+   "sandwich",
+   "stargazer",
+   "xtable"
+  ],
+  "py_pkgs": [],
+  "failed": [
+   {
+    "package": "RSGHB",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018RSGHB\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   }
+  ]
+ },
+ "compat_shims": [
+  "setwd/chdir to a missing path is ignored"
+ ],
+ "hashseed": [
+  "0"
+ ],
+ "not_regenerated": [
+  "figures/plot_ind_p_and_q_bayes-1.tex"
+ ],
+ "numbers_not_regenerated": 1127,
+ "numbers_unstable": 0,
+ "unstable_indices": [],
+ "deterministic": true,
+ "numbers_compared": 0,
+ "mismatches": 0,
+ "verdict": "not-runnable",
+ "why": "runs failed and produced nothing comparable",
+ "wall_seconds": 7208,
+ "hygiene": {
+  "issues": [
+   {
+    "kind": "no_master_script",
+    "where": null,
+    "detail": "no recognised master or entry script"
+   },
+   {
+    "kind": "no_lock_file",
+    "where": null,
+    "detail": "dependencies not declared (no renv.lock, requirements.txt, environment.yml, or Project.toml)"
+   },
+   {
+    "kind": "no_readme_versions",
+    "where": "instructions_and_questionnaires/readme.txt",
+    "detail": "README does not name a runtime or software version"
+   }
+  ]
+ },
+ "env_repair": {
+  "rounds": 0,
+  "missing": {
+   "r": [],
+   "python": []
+  }
+ },
+ "infra_v4i": {
+  "mem_gb": "12",
+  "timeout": 7200,
+  "nproc_extra": 4000
+ },
+ "paper_target": {
+  "paper_source": "manifest",
+  "targets": 286,
+  "found": 0,
+  "coverage": 0.0,
+  "chance_rate": 0.0012,
+  "p_value": 1.0
+ },
+ "infra_v4i2": {},
+ "infra_v4i3": {
+  "x5_cwd": {},
+  "x4_args": {},
+  "x1_substitutions": [],
+  "x1_tool_versions": {},
+  "x2": {
+   "trigger": "failed scripts: 24",
+   "pinned": "",
+   "r": {
+    "date": "2024-11-05",
+    "lib": "/work/repro/infra_v4i/x2/r/2024-11-05",
+    "repo": "https://packagemanager.posit.co/cran/2024-11-05",
+    "tail": "also installing the dependencies \u2018SparseM\u2019, \u2018MatrixModels\u2019, \u2018survival\u2019, \u2018coda\u2019, \u2018mcmc\u2019, \u2018quantreg\u2019, \u2018Matrix\u2019, \u2018MCMCpack\u2019, \u2018mgcv\u2019, \u2018rngWELL\u2019\n\n",
+    "installed": [
+     "MCMCpack",
+     "Matrix",
+     "MatrixModels",
+     "RSGHB",
+     "SparseM",
+     "coda",
+     "ggplot2",
+     "maxLik",
+     "mcmc",
+     "mgcv",
+     "numDeriv",
+     "plyr",
+     "quantreg",
+     "randtoolbox",
+     "rngWELL",
+     "rstudioapi",
+     "sandwich",
+     "stargazer",
+     "survival",
+     "xtable"
+    ],
+    "missing": []
+   },
+   "date": "2024-11-05",
+   "applied": true,
+   "default_verdict": "not-runnable"
+  }
+ }
+}

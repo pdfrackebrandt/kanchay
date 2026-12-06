@@ -1,0 +1,160 @@
+{
+ "sandbox": "bwrap: no network, no /work or /home, rlimits",
+ "languages": {
+  "R": 11
+ },
+ "entry": "R",
+ "readme_mentions_restricted_data": false,
+ "runs": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_24317267 && /work/repro/renv/bin/Rscript code/00_run_all.R",
+   "rc": 1,
+   "tail": "Error: No code/ folder in project_root. Check the path at the top of this file:\n  C:/Users/lb0041/OneDrive - University of Surrey/RefDep2018/2026/AcceptReports/Final/Replication_QE\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error:",
+     "snippet": "Error: No code/ folder in project_root. Check the path at the top of this file:"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  }
+ ],
+ "files": [],
+ "entry_rule": "readme",
+ "entry_cwd": "/work/repro/formal_eval_work/work_24317267",
+ "stata_only": false,
+ "pkg_install": {
+  "r_pkgs": [
+   "fmsb",
+   "foreign",
+   "lpSolve",
+   "lubridate"
+  ],
+  "py_pkgs": [],
+  "failed": []
+ },
+ "compat_shims": [
+  "setwd/chdir to a missing path is ignored"
+ ],
+ "hashseed": [
+  "0"
+ ],
+ "run_errors": [
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_24317267 && /work/repro/renv/bin/Rscript code/00_run_all.R",
+   "pattern": "Error:",
+   "snippet": "Error: No code/ folder in project_root. Check the path at the top of this file:"
+  },
+  {
+   "cmd": "cd /work/repro/formal_eval_work/work_24317267 && /work/repro/renv/bin/Rscript code/00_run_all.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  }
+ ],
+ "not_regenerated": [
+  "data_raw/CPI.NY.NJ.PA.Urban.All.Items.csv",
+  "output/run_all_log.txt",
+  "output/sessionInfo.txt"
+ ],
+ "numbers_not_regenerated": 1672,
+ "numbers_unstable": 0,
+ "unstable_indices": [],
+ "deterministic": true,
+ "numbers_compared": 0,
+ "mismatches": 0,
+ "verdict": "not-runnable",
+ "why": "runs failed and produced nothing comparable",
+ "wall_seconds": 7,
+ "hygiene": {
+  "issues": [
+   {
+    "kind": "no_master_script",
+    "where": null,
+    "detail": "no recognised master or entry script"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "code/05_tables_A2_A3.R",
+    "detail": "C:/Users/lb0041/OneDrive - University of Surrey/RefDep2018/2026/AcceptReports/Final/Replication_QE\""
+   },
+   {
+    "kind": "absolute_path",
+    "where": "code/08_table_A5.R",
+    "detail": "C:/Users/lb0041/OneDrive - University of Surrey/RefDep2018/2026/AcceptReports/Final/Replication_QE\""
+   },
+   {
+    "kind": "absolute_path",
+    "where": "code/04_figures_A4_A13.R",
+    "detail": "C:/Users/lb0041/OneDrive - University of Surrey/RefDep2018/2026/AcceptReports/Final/Replication_QE\""
+   },
+   {
+    "kind": "absolute_path",
+    "where": "code/09_driver_8.R",
+    "detail": "C:/Users/lb0041/OneDrive - University of Surrey/RefDep2018/2026/AcceptReports/Final/Replication_QE\""
+   },
+   {
+    "kind": "absolute_path",
+    "where": "code/01_estimation.R",
+    "detail": "C:/Users/lb0041/OneDrive - University of Surrey/RefDep2018/2026/AcceptReports/Final/Replication_QE\""
+   },
+   {
+    "kind": "absolute_path",
+    "where": "code/02_table_A1.R",
+    "detail": "C:/Users/lb0041/OneDrive - University of Surrey/RefDep2018/2026/AcceptReports/Final/Replication_QE\""
+   },
+   {
+    "kind": "absolute_path",
+    "where": "code/06_table_A4_figures_A14_A15.R",
+    "detail": "C:/Users/lb0041/OneDrive - University of Surrey/RefDep2018/2026/AcceptReports/Final/Replication_QE\""
+   },
+   {
+    "kind": "backslash_path",
+    "where": "code/06_table_A4_figures_A14_A15.R",
+    "detail": "o:\\n  \", pics_dir, \"\\n\")"
+   },
+   {
+    "kind": "absolute_path",
+    "where": "code/00_run_all.R",
+    "detail": "C:/Users/lb0041/OneDrive - University of Surrey/RefDep2018/2026/AcceptReports/Final/Replication_QE\""
+   },
+   {
+    "kind": "backslash_path",
+    "where": "code/00_run_all.R",
+    "detail": "e:\\n  \","
+   },
+   {
+    "kind": "absolute_path",
+    "where": "code/03_figures_6_9.R",
+    "detail": "C:/Users/lb0041/OneDrive - University of Surrey/RefDep2018/2026/AcceptReports/Final/Replication_QE\""
+   },
+   {
+    "kind": "absolute_path",
+    "where": "code/10_figure_A3.R",
+    "detail": "C:/Users/lb0041/OneDrive - University of Surrey/RefDep2018/2026/AcceptReports/Final/Replication_QE\""
+   },
+   {
+    "kind": "absolute_path",
+    "where": "code/07_sections_5_5_5_6.R",
+    "detail": "C:/Users/lb0041/OneDrive - University of Surrey/RefDep2018/2026/AcceptReports/Final/Replication_QE\""
+   },
+   {
+    "kind": "backslash_path",
+    "where": "code/07_sections_5_5_5_6.R",
+    "detail": "loose.\\n\\n\", sep = \"\")"
+   },
+   {
+    "kind": "no_lock_file",
+    "where": null,
+    "detail": "dependencies not declared (no renv.lock, requirements.txt, environment.yml, or Project.toml)"
+   },
+   {
+    "kind": "no_readme_versions",
+    "where": null,
+    "detail": "no README that names runtime or software versions"
+   }
+  ]
+ }
+}

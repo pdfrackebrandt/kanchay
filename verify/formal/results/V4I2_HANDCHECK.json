@@ -1,0 +1,13 @@
+{
+ "14171433": {
+  "official_outcome": "could-not-run (frozen v4i2 rule; unchanged)",
+  "hand_check_label": "near miss (audit only): both paper tables reproduced exactly; figures not run",
+  "full_replication": false,
+  "checked": "2026-11-23 13:25 GMT, one auditor (disclosed), against paper.txt of the frozen manifest; audit re-execution of the three table scripts in the same v4i2 sandbox (lean_eval/runs/audit_14171433)",
+  "paper_table_1": "Weights w_q(alpha, rho): regenerated Table1.csv identical to the shipped Table1.csv in 360/360 cells; 267 of the paper's Table 1 cells parsed from the PDF text all match at 4 decimals, 0 mismatches (rest lost to PDF text layout, not contradicted). In the frozen run the script wrote Table1.csv to the run directory, not Table_1/, so the automated comparison saw 0 shipped numbers.",
+  "paper_table_2": "TennCare (package Table_3/ggn_replication.R), all 5 rows x 6 columns match the paper exactly: delta-hat -0.046 0.025 -0.001 0.026 0.001 0.025; s.e. 0.010 0.011 0.004 0.010 0.007 0.011; one-sided p 0.000 0.019 0.621 0.011 0.453 0.020; bounds printed as rho whose squares give 5.434 1.793 x 2.208 x x and 2.914 0.972 x 1.195 x x (NA = paper 'x'). Audit rerun 13:30 GMT, lean_eval/runs/audit_14171433/ggn_replication.R.out.",
+  "package_Table_2": "ctfp_comparison-tab.R summarises shipped simulation .txt files (not regenerated from scratch) and is a table of the published version, not in this paper text; not counted.",
+  "not_reproduced": "Figures 1-4 failed (Figure 1 and 4: hard-coded macOS pdflatex path for tikzDevice; Figures 2-3: script needs README-documented command-line arguments). Figures carry the paper's simulation evidence, so not a full replication.",
+  "note": "Reported as a hand-checked near miss, not a replication. No rule changed after seeing this result; the two figure failure classes are addressed only by the separately disclosed v4i3 round."
+ }
+}

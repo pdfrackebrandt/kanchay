@@ -1,0 +1,340 @@
+{
+ "sandbox": "bwrap: no network, no /work or /home, rlimits",
+ "languages": {
+  "Python": 2
+ },
+ "entry": "notebooks",
+ "readme_mentions_restricted_data": false,
+ "runs": [
+  {
+   "cmd": "nbconvert Sparse_Network_Asymptotics_Notebook_Empirical_Illustration.ipynb",
+   "rc": 0,
+   "error_cells": 15,
+   "tail": "[NbConvertApp] Converting notebook /work/repro/formal_eval_work_v4i3_b3/work_12811612/Sparse_Network_Asymptotics_Notebook_Empirical_Illustration.ipynb to notebook\n[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.\n[NbConvertApp] Writing 48132 bytes to /work/repro/formal_eval_work_v4i3_b3/work_12811612_executed/Sparse_Network_Asymptotics_Notebook_Empirical_Illustration.ipynb\n",
+   "errors": [
+    "ModuleNotFoundError: No module named 'geopy'",
+    "ModuleNotFoundError: No module named 'ipt'",
+    "NameError: name 'Y' is not defined",
+    "NameError: name 'Z' is not defined",
+    "NameError: name 'bank_firm' is not defined",
+    "NameError: name 'data' is not defined",
+    "NameError: name 'firms' is not defined",
+    "NameError: name 'geopy' is not defined"
+   ]
+  },
+  {
+   "cmd": "nbconvert Sparse_Network_Asymptotics_Notebook_Monte_Carlo.ipynb",
+   "rc": 0,
+   "error_cells": 2,
+   "tail": "[NbConvertApp] Converting notebook /work/repro/formal_eval_work_v4i3_b3/work_12811612/Sparse_Network_Asymptotics_Notebook_Monte_Carlo.ipynb to notebook\n[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.\n[NbConvertApp] Writing 45841 bytes to /work/repro/formal_eval_work_v4i3_b3/work_12811612_executed/Sparse_Network_Asymptotics_Notebook_Monte_Carlo.ipynb\n",
+   "errors": [
+    "ModuleNotFoundError: No module named 'ipt'",
+    "NameError: name 'netrics' is not defined"
+   ]
+  }
+ ],
+ "files": [
+  {
+   "file": "Sparse_Network_Asymptotics_Notebook_Empirical_Illustration.ipynb (cell outputs)",
+   "n_orig": 526,
+   "n_rerun": 21,
+   "n_compared": 21,
+   "n_mismatch": 7,
+   "not_checked": 505,
+   "not_checked_why": {
+    "depends on an earlier cell that failed": 505
+   },
+   "cells": [
+    {
+     "cell": 1,
+     "not_checked": 17,
+     "why": "depends on an earlier cell that failed"
+    },
+    {
+     "cell": 6,
+     "not_checked": 31,
+     "why": "depends on an earlier cell that failed"
+    },
+    {
+     "cell": 7,
+     "not_checked": 4,
+     "why": "depends on an earlier cell that failed"
+    },
+    {
+     "cell": 8,
+     "not_checked": 31,
+     "why": "depends on an earlier cell that failed"
+    },
+    {
+     "cell": 9,
+     "not_checked": 46,
+     "why": "depends on an earlier cell that failed"
+    },
+    {
+     "cell": 10,
+     "not_checked": 5,
+     "why": "depends on an earlier cell that failed"
+    },
+    {
+     "cell": 11,
+     "not_checked": 176,
+     "why": "depends on an earlier cell that failed"
+    },
+    {
+     "cell": 12,
+     "not_checked": 80,
+     "why": "depends on an earlier cell that failed"
+    },
+    {
+     "cell": 13,
+     "not_checked": 96,
+     "why": "depends on an earlier cell that failed"
+    },
+    {
+     "cell": 14,
+     "not_checked": 19,
+     "why": "depends on an earlier cell that failed"
+    },
+    {
+     "cell": 15,
+     "compared": 12,
+     "mismatch": 6,
+     "first": [
+      [
+       0,
+       0.5256,
+       0.0
+      ],
+      [
+       1,
+       0.5266,
+       0.0
+      ],
+      [
+       2,
+       0.5052,
+       0.0
+      ]
+     ]
+    },
+    {
+     "cell": 17,
+     "compared": 1,
+     "mismatch": 1,
+     "first": [
+      [
+       0,
+       1.0180989336990334,
+       0.9856185785557827
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "file": "Sparse_Network_Asymptotics_Notebook_Monte_Carlo.ipynb (cell outputs)",
+   "n_orig": 345,
+   "n_rerun": 160,
+   "n_compared": 160,
+   "n_mismatch": 80,
+   "not_checked": 185,
+   "not_checked_why": {
+    "depends on an earlier cell that failed": 185
+   },
+   "cells": [
+    {
+     "cell": 3,
+     "not_checked": 185,
+     "why": "depends on an earlier cell that failed"
+    },
+    {
+     "cell": 4,
+     "compared": 27,
+     "mismatch": 25,
+     "first": [
+      [
+       3,
+       null,
+       -1.38629
+      ],
+      [
+       4,
+       null,
+       -1.38629
+      ],
+      [
+       5,
+       null,
+       -1.38629
+      ]
+     ]
+    },
+    {
+     "cell": 5,
+     "compared": 26,
+     "mismatch": 30,
+     "first": [
+      [
+       0,
+       null,
+       0.0
+      ],
+      [
+       1,
+       null,
+       0.0
+      ],
+      [
+       2,
+       null,
+       0.0
+      ]
+     ]
+    },
+    {
+     "cell": 6,
+     "compared": 23,
+     "mismatch": 13,
+     "first": [
+      [
+       0,
+       0.17713,
+       null
+      ],
+      [
+       1,
+       0.10932,
+       null
+      ],
+      [
+       2,
+       0.07399,
+       null
+      ]
+     ]
+    },
+    {
+     "cell": 7,
+     "compared": 84,
+     "mismatch": 12,
+     "first": [
+      [
+       14,
+       5.2165,
+       null
+      ],
+      [
+       15,
+       3.84598,
+       null
+      ],
+      [
+       17,
+       3.61217,
+       0.0
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "entry_rule": "notebooks",
+ "entry_cwd": "/work/repro/formal_eval_work_v4i3_b3/work_12811612",
+ "stata_only": false,
+ "pkg_install": {
+  "r_pkgs": [],
+  "py_pkgs": [],
+  "failed": []
+ },
+ "compat_shims": [
+  "random.sample(set) restored as in Python <= 3.10 (tuple(set)); set-order-dependent results may still differ",
+  "setwd/chdir to a missing path is ignored"
+ ],
+ "hashseed": [
+  "0"
+ ],
+ "not_regenerated": [
+  "200306.csv",
+  "Explanation of variables.csv"
+ ],
+ "numbers_not_regenerated": 8870,
+ "numbers_not_checked": 690,
+ "not_checked_why": {
+  "depends on an earlier cell that failed": 690
+ },
+ "numbers_unstable": 0,
+ "unstable_indices": [],
+ "deterministic": true,
+ "numbers_compared": 181,
+ "mismatches": 87,
+ "match_share": 0.5193,
+ "verdict": "failed",
+ "wall_seconds": 17,
+ "hygiene": {
+  "issues": [
+   {
+    "kind": "absolute_path",
+    "where": "Sparse_Network_Asymptotics_Notebook_Monte_Carlo.ipynb",
+    "detail": "s://www.continuum.io/downloads, comes bundled with all the scientific computing packages used in this notebook. The notebook additionally uses the _ipt_ and _ne"
+   },
+   {
+    "kind": "backslash_path",
+    "where": "Sparse_Network_Asymptotics_Notebook_Monte_Carlo.ipynb",
+    "detail": "d:\\n\","
+   },
+   {
+    "kind": "absolute_path",
+    "where": "Sparse_Network_Asymptotics_Notebook_Empirical_Illustration.ipynb",
+    "detail": "s://www.continuum.io/downloads, comes bundled with all the scientific computing packages used in this notebook (except for the _geopy_ package which users can i"
+   },
+   {
+    "kind": "backslash_path",
+    "where": "Sparse_Network_Asymptotics_Notebook_Empirical_Illustration.ipynb",
+    "detail": "d:\\n\","
+   },
+   {
+    "kind": "no_lock_file",
+    "where": null,
+    "detail": "dependencies not declared (no renv.lock, requirements.txt, environment.yml, or Project.toml)"
+   },
+   {
+    "kind": "no_readme_versions",
+    "where": null,
+    "detail": "no README that names runtime or software versions"
+   }
+  ]
+ },
+ "env_repair": {
+  "rounds": 0,
+  "missing": {
+   "r": [],
+   "python": []
+  }
+ },
+ "infra_v4i": {
+  "mem_gb": "12",
+  "timeout": 7200,
+  "nproc_extra": 4000
+ },
+ "paper_target": {
+  "paper_source": "manifest",
+  "targets": 0,
+  "found": 0,
+  "coverage": 0.0,
+  "chance_rate": 0.0,
+  "p_value": 1.0
+ },
+ "infra_v4i2": {},
+ "infra_v4i3": {
+  "x5_cwd": {},
+  "x4_args": {},
+  "x1_substitutions": [],
+  "x1_tool_versions": {},
+  "x2": {
+   "trigger": "failed scripts: 2",
+   "pinned": "",
+   "date": "2024-07-24",
+   "applied": false
+  }
+ }
+}

@@ -1,0 +1,119 @@
+{
+ "sandbox": "bwrap: no network, no /work or /home, rlimits",
+ "languages": {
+  "Python": 1
+ },
+ "entry": "notebooks",
+ "readme_mentions_restricted_data": false,
+ "runs": [
+  {
+   "cmd": "nbconvert tempered_exp3.ipynb",
+   "rc": 0,
+   "error_cells": 0,
+   "tail": "[NbConvertApp] Converting notebook /work/repro/formal_eval_work_v4i3_b3/work_15042114/tempered_exp3.ipynb to notebook\n[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.\n[NbConvertApp] Writing 154551 bytes to /work/repro/formal_eval_work_v4i3_b3/work_15042114_executed/tempered_exp3.ipynb\n"
+  }
+ ],
+ "files": [
+  {
+   "file": "tempered_exp3.ipynb (cell outputs)",
+   "n_orig": 0,
+   "n_rerun": 0,
+   "n_compared": 0,
+   "n_mismatch": 0,
+   "not_checked": 0,
+   "not_checked_why": {},
+   "cells": []
+  }
+ ],
+ "entry_rule": "notebooks",
+ "entry_cwd": "/work/repro/formal_eval_work_v4i3_b3/work_15042114",
+ "stata_only": false,
+ "pkg_install": {
+  "r_pkgs": [],
+  "py_pkgs": [
+   "jupyterlab",
+   "matplotlib",
+   "multiprocess",
+   "numpy",
+   "scipy"
+  ],
+  "failed": []
+ },
+ "compat_shims": [
+  "random.sample(set) restored as in Python <= 3.10 (tuple(set)); set-order-dependent results may still differ",
+  "setwd/chdir to a missing path is ignored"
+ ],
+ "hashseed": [
+  "0"
+ ],
+ "not_regenerated": [
+  "requirements.txt"
+ ],
+ "numbers_not_regenerated": 10,
+ "numbers_not_checked": 0,
+ "not_checked_why": {},
+ "numbers_unstable": 0,
+ "unstable_indices": [],
+ "deterministic": true,
+ "numbers_compared": 0,
+ "mismatches": 0,
+ "verdict": "partial",
+ "why": "ran cleanly but rewrote none of the shipped outputs",
+ "wall_seconds": 402,
+ "hygiene": {
+  "issues": [
+   {
+    "kind": "absolute_path",
+    "where": "tempered_exp3.ipynb",
+    "detail": "s:\\n\","
+   },
+   {
+    "kind": "backslash_path",
+    "where": "tempered_exp3.ipynb",
+    "detail": "s:\\n\","
+   },
+   {
+    "kind": "no_readme_versions",
+    "where": null,
+    "detail": "no README that names runtime or software versions"
+   }
+  ]
+ },
+ "env_repair": {
+  "rounds": 0,
+  "missing": {
+   "r": [],
+   "python": []
+  }
+ },
+ "infra_v4i": {
+  "mem_gb": "12",
+  "timeout": 7200,
+  "nproc_extra": 4000,
+  "pins": {
+   "pinned": {
+    "numpy": "1.26.4",
+    "matplotlib": "3.10.0",
+    "scipy": "1.15.1",
+    "multiprocess": "0.70.15",
+    "jupyterlab": "4.2.5"
+   },
+   "differs": {}
+  }
+ },
+ "paper_target": {
+  "paper_source": "paper_fetch:b3",
+  "targets": 0,
+  "found": 0,
+  "coverage": 0.0,
+  "chance_rate": 0.0,
+  "p_value": 1.0
+ },
+ "infra_v4i2": {},
+ "infra_v4i3": {
+  "x5_cwd": {},
+  "x4_args": {},
+  "x1_substitutions": [],
+  "x1_tool_versions": {}
+ }
+}
