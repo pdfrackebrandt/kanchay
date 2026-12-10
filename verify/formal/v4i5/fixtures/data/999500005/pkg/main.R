@@ -1,0 +1,5 @@
+pkgs <- c("zoo", "Formula")
+invisible(lapply(pkgs, library, character.only = TRUE))
+d <- read.csv("C:/Users/author/Dropbox/project/replication/data/in.csv")
+r <- zoo::rollmean(d$y, 2)
+cat(sprintf("%.4f\n", r), file = "result.txt")

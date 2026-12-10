@@ -1,0 +1,7 @@
+setwd(dirname(sys.frame(1)$ofile))
+library(xtable)
+set.seed(1)
+x <- matrix(round(rnorm(6), 4), 2)
+print(xtable(x, digits = 4), file = "../out/table.tex")
+plot(1:3)
+dev.copy2pdf(file = "../out/fig.pdf")
