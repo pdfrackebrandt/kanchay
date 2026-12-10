@@ -1,4 +1,28 @@
-# Kanchay: rerun a paper's code, check its maths, report honestly
+<div align="center">
+
+<p><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/logo-dark.png">
+  <img src="docs/logo-light.png" alt="Kanchay" width="453">
+</picture></p>
+
+**Rerun a paper's code, check its maths, report honestly.**
+
+[![Kanchay's page](https://img.shields.io/badge/page-rackebrandt.pe%2Fkanchay-5B3E8E)](https://rackebrandt.pe/kanchay/)
+[![License: Apache 2.0](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
+[![Last commit](https://img.shields.io/github/last-commit/pdfrackebrandt/kanchay)](https://github.com/pdfrackebrandt/kanchay/commits/main)
+[![GitHub stars](https://img.shields.io/github/stars/pdfrackebrandt/kanchay?style=social)](https://github.com/pdfrackebrandt/kanchay/stargazers)
+
+[Kanchay's page](https://rackebrandt.pe/kanchay/) ·
+[Quickstart](#quickstart-one-command-under-a-minute) ·
+[Results](#honest-status) ·
+[Integration guide](INTEGRATION.md) ·
+[Report a bug](https://github.com/pdfrackebrandt/kanchay/issues/new)
+
+| *Measuring Markets for Network Goods* (development) | Held-out code, 40 packages | Lean, 195 held-out claims |
+|:-:|:-:|:-:|
+| **492 / 492** numbers reproduced | **0 / 40** fully replicated | **0 / 195** proved |
+
+</div>
 
 Kanchay takes a research paper (PDF) and, optionally, its replication package. It returns a mechanical report:
 
@@ -6,7 +30,7 @@ Kanchay takes a research paper (PDF) and, optionally, its replication package. I
 - **Maths.** It extracts theorems and propositions, checks symbolic claims with sympy, and attempts Lean 4 + Mathlib statements and proofs for a few core claims. A statement is only reported as proved if the Lean statement is also judged faithful to the paper.
 - **AI opinion (optional, uncalibrated).** Free open models read a blinded copy and give scores. These are labelled opinion, not forecasts.
 
-Licence: Apache-2.0 (see `LICENSE`, `NOTICE`). Integration guide (HTTP API, Docker, badge spec): `INTEGRATION.md`.
+Licence: Apache-2.0 (see [`LICENSE`](LICENSE), [`NOTICE`](NOTICE)). Integration guide (HTTP API, Docker, badge spec): [`INTEGRATION.md`](INTEGRATION.md).
 
 ## Quickstart (one command, under a minute)
 
