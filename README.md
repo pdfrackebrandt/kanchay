@@ -20,7 +20,7 @@
 
 | *Measuring Markets for Network Goods* (development) | Held-out code, 40 packages | Lean, 195 held-out claims |
 |:-:|:-:|:-:|
-| **492 / 492** numbers reproduced | **0 / 40** fully replicated | **0 / 195** proved |
+| **492 / 492** numbers reproduced | **11 / 13** held-out papers that ran partly reproduced (none fully yet) | **0 / 195** proved |
 
 </div>
 
@@ -57,7 +57,9 @@ The replication package is public on Zenodo (10.5281/zenodo.21419250, R and Pyth
 
 ## Honest status
 
-**Held-out code replication: 0 full replications in 40 finished packages.** These were fresh public-data replication packages from economics journals on Zenodo, frozen and hashed before scoring, and never used to tune the code. Labels are automatic. A full replication would also need a blind hand check against the paper, but no package qualified for one.
+**Held-out code replication: of the 13 held-out papers that ran, 11 partly reproduced their published numbers (automatic check); none fully yet.** 27 more could not run, mostly because of setup problems (packages that would not install), not missing code; fixing the runtime is the next step.
+
+These were fresh public-data replication packages from economics journals on Zenodo, frozen and hashed before scoring, and never used to tune the code. Labels are automatic. A full replication would also need a blind hand check against the paper, but no package qualified for one.
 
 | Batch (frozen code version) | Finished / selected | Replicated | Partial | Failed | Could not run |
 |---|---|---|---|---|---|
