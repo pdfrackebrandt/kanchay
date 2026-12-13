@@ -1,0 +1,29 @@
+{
+ "version": "code-v4infra5b",
+ "id": 10601297,
+ "title": "Inference for Matched Tuples and Fully Blocked Factorial Designs",
+ "paper_text": true,
+ "outcome": "failed",
+ "reason": "match share 0.5 against shipped outputs",
+ "evidence": {
+  "code_check_verdict": "failed",
+  "numbers_compared_to_shipped": 216,
+  "mismatches": 108,
+  "runs": 1,
+  "failed_runs": 1,
+  "paper_decimals_found": 61,
+  "paper_decimals_of": 315,
+  "paper_match_min_p": 1.57e-07,
+  "matches_paper": false,
+  "paper_target": {
+   "paper_source": "manifest",
+   "targets": 502,
+   "found": 21,
+   "coverage": 0.0418,
+   "chance_rate": 0.0508,
+   "p_value": 0.846
+  },
+  "paper_target_pass": false
+ },
+ "seconds": 12313
+}

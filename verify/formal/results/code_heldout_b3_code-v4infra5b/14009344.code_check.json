@@ -1,0 +1,101 @@
+{
+ "sandbox": "bwrap: no network, no /work or /home, rlimits",
+ "languages": {
+  "R": 1
+ },
+ "entry": "R",
+ "readme_mentions_restricted_data": false,
+ "runs": [
+  {
+   "cmd": "cd /work/repro/fe_work_v4i5b_b3/work_14009344 && /work/repro/renv/bin/Rscript cate_eval_simu_fixed_nthread.R",
+   "rc": 0,
+   "tail": "   user  system elapsed \n  0.910   0.104   4.979 \n   user  system elapsed \n190.811  10.499 314.033 \n"
+  }
+ ],
+ "files": [],
+ "entry_rule": "single",
+ "entry_cwd": "/work/repro/fe_work_v4i5b_b3/work_14009344",
+ "stata_only": false,
+ "pkg_install": {
+  "r_pkgs": [
+   "grf",
+   "sandwich"
+  ],
+  "py_pkgs": [],
+  "failed": []
+ },
+ "compat_shims": [
+  "setwd/chdir to a missing path is ignored"
+ ],
+ "hashseed": [
+  "0"
+ ],
+ "not_regenerated": [],
+ "numbers_not_regenerated": 0,
+ "numbers_unstable": 0,
+ "unstable_indices": [],
+ "deterministic": true,
+ "numbers_compared": 0,
+ "mismatches": 0,
+ "verdict": "partial",
+ "why": "no shipped outputs to compare against",
+ "wall_seconds": 319,
+ "hygiene": {
+  "issues": [
+   {
+    "kind": "no_master_script",
+    "where": null,
+    "detail": "no recognised master or entry script"
+   },
+   {
+    "kind": "no_lock_file",
+    "where": null,
+    "detail": "dependencies not declared (no renv.lock, requirements.txt, environment.yml, or Project.toml)"
+   }
+  ]
+ },
+ "env_repair": {
+  "rounds": 0,
+  "missing": {
+   "r": [],
+   "python": []
+  }
+ },
+ "infra_v4i": {
+  "mem_gb": "12",
+  "timeout": 7200,
+  "nproc_extra": 4000
+ },
+ "paper_target": {
+  "paper_source": "manifest",
+  "targets": 490,
+  "found": 0,
+  "coverage": 0.0,
+  "chance_rate": 0.0,
+  "p_value": 1.0
+ },
+ "infra_v4i2": {},
+ "infra_v4i3": {
+  "x5_cwd": {},
+  "x4_args": {},
+  "x1_substitutions": [],
+  "x1_tool_versions": {}
+ },
+ "infra_v4i4": {
+  "y1_y4_events": [],
+  "y3_rdata_files_compared": []
+ },
+ "infra_v4i5": {
+  "z7_installed_now": [],
+  "z8b_cuda_dirs_cache": [],
+  "z11_removed": 2,
+  "rpkg": {
+   "load_check": [
+    {
+     "bad": {}
+    }
+   ]
+  },
+  "z_events": []
+ }
+}

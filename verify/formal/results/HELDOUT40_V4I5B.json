@@ -1,0 +1,735 @@
+{
+ "n": 40,
+ "old": {
+  "replicated": 0,
+  "partial": 11,
+  "failed": 2,
+  "could-not-run": 27,
+  "pending": 0
+ },
+ "new_raw": {
+  "replicated": 1,
+  "partial": 13,
+  "failed": 3,
+  "could-not-run": 23,
+  "pending": 0
+ },
+ "new_headline": {
+  "replicated": 0,
+  "partial": 14,
+  "failed": 3,
+  "could-not-run": 23,
+  "pending": 0
+ },
+ "replicated_flagged": [
+  {
+   "batch": "b5",
+   "id": "24358451",
+   "old": "partial",
+   "new": "replicated",
+   "new_headline": "partial",
+   "reason": "all 2239 regenerated numbers match the shipped outputs",
+   "flags": {
+    "z11_only": true,
+    "z10_substitution": false,
+    "z1_departure": [],
+    "z2_overlay": [],
+    "z11_removed": 4,
+    "z8b_disk_skip": false,
+    "z8b_torch_no_date_cap": false
+   }
+  }
+ ],
+ "rows": [
+  {
+   "batch": "b3",
+   "id": "10601297",
+   "old": "could-not-run",
+   "new": "failed",
+   "new_headline": "failed",
+   "reason": "match share 0.5 against shipped outputs",
+   "flags": {
+    "z11_only": false,
+    "z10_substitution": false,
+    "z1_departure": [],
+    "z2_overlay": [],
+    "z11_removed": 0,
+    "z8b_disk_skip": false,
+    "z8b_torch_no_date_cap": false
+   }
+  },
+  {
+   "batch": "b3",
+   "id": "10724847",
+   "old": "could-not-run",
+   "new": "could-not-run",
+   "new_headline": "could-not-run",
+   "reason": "runs failed and produced nothing comparable",
+   "flags": {
+    "z11_only": false,
+    "z10_substitution": false,
+    "z1_departure": [],
+    "z2_overlay": [],
+    "z11_removed": 20,
+    "z8b_disk_skip": false,
+    "z8b_torch_no_date_cap": false
+   }
+  },
+  {
+   "batch": "b3",
+   "id": "10871241",
+   "old": "could-not-run",
+   "new": "could-not-run",
+   "new_headline": "could-not-run",
+   "reason": "runs failed and produced nothing comparable",
+   "flags": {
+    "z11_only": false,
+    "z10_substitution": false,
+    "z1_departure": [],
+    "z2_overlay": [],
+    "z11_removed": 78,
+    "z8b_disk_skip": false,
+    "z8b_torch_no_date_cap": false
+   }
+  },
+  {
+   "batch": "b3",
+   "id": "10957107",
+   "old": "could-not-run",
+   "new": "could-not-run",
+   "new_headline": "could-not-run",
+   "reason": "runs failed and produced nothing comparable",
+   "flags": {
+    "z11_only": false,
+    "z10_substitution": false,
+    "z1_departure": [],
+    "z2_overlay": [],
+    "z11_removed": 2,
+    "z8b_disk_skip": false,
+    "z8b_torch_no_date_cap": false
+   }
+  },
+  {
+   "batch": "b3",
+   "id": "12637091",
+   "old": "could-not-run",
+   "new": "could-not-run",
+   "new_headline": "could-not-run",
+   "reason": "runs failed and produced nothing comparable",
+   "flags": {
+    "z11_only": false,
+    "z10_substitution": false,
+    "z1_departure": [],
+    "z2_overlay": [
+     "dplyr"
+    ],
+    "z11_removed": 0,
+    "z8b_disk_skip": false,
+    "z8b_torch_no_date_cap": false
+   }
+  },
+  {
+   "batch": "b3",
+   "id": "12674972",
+   "old": "could-not-run",
+   "new": "could-not-run",
+   "new_headline": "could-not-run",
+   "reason": "runs failed and produced nothing comparable",
+   "flags": {
+    "z11_only": false,
+    "z10_substitution": false,
+    "z1_departure": [],
+    "z2_overlay": [],
+    "z11_removed": 0,
+    "z8b_disk_skip": false,
+    "z8b_torch_no_date_cap": false
+   }
+  },
+  {
+   "batch": "b3",
+   "id": "12789158",
+   "old": "could-not-run",
+   "new": "could-not-run",
+   "new_headline": "could-not-run",
+   "reason": "runs failed and produced nothing comparable",
+   "flags": {
+    "z11_only": false,
+    "z10_substitution": false,
+    "z1_departure": [],
+    "z2_overlay": [],
+    "z11_removed": 0,
+    "z8b_disk_skip": false,
+    "z8b_torch_no_date_cap": false
+   }
+  },
+  {
+   "batch": "b3",
+   "id": "12811612",
+   "old": "failed",
+   "new": "failed",
+   "new_headline": "failed",
+   "reason": "match share 0.5193 against shipped outputs",
+   "flags": {
+    "z11_only": false,
+    "z10_substitution": false,
+    "z1_departure": [],
+    "z2_overlay": [],
+    "z11_removed": 104,
+    "z8b_disk_skip": false,
+    "z8b_torch_no_date_cap": false
+   }
+  },
+  {
+   "batch": "b3",
+   "id": "13323460",
+   "old": "could-not-run",
+   "new": "could-not-run",
+   "new_headline": "could-not-run",
+   "reason": "runs failed and produced nothing comparable",
+   "flags": {
+    "z11_only": false,
+    "z10_substitution": false,
+    "z1_departure": [],
+    "z2_overlay": [],
+    "z11_removed": 2,
+    "z8b_disk_skip": false,
+    "z8b_torch_no_date_cap": false
+   }
+  },
+  {
+   "batch": "b3",
+   "id": "13350919",
+   "old": "could-not-run",
+   "new": "could-not-run",
+   "new_headline": "could-not-run",
+   "reason": "runs failed and produced nothing comparable",
+   "flags": {
+    "z11_only": false,
+    "z10_substitution": false,
+    "z1_departure": [],
+    "z2_overlay": [],
+    "z11_removed": 0,
+    "z8b_disk_skip": false,
+    "z8b_torch_no_date_cap": false
+   }
+  },
+  {
+   "batch": "b3",
+   "id": "14009344",
+   "old": "partial",
+   "new": "partial",
+   "new_headline": "partial",
+   "reason": "ran, but 0 of 0 regenerated decimals found in the paper text (no shipped outputs)",
+   "flags": {
+    "z11_only": false,
+    "z10_substitution": false,
+    "z1_departure": [],
+    "z2_overlay": [],
+    "z11_removed": 2,
+    "z8b_disk_skip": false,
+    "z8b_torch_no_date_cap": false
+   }
+  },
+  {
+   "batch": "b3",
+   "id": "14040733",
+   "old": "could-not-run",
+   "new": "could-not-run",
+   "new_headline": "could-not-run",
+   "reason": "runs failed and produced nothing comparable",
+   "flags": {
+    "z11_only": false,
+    "z10_substitution": false,
+    "z1_departure": [],
+    "z2_overlay": [],
+    "z11_removed": 2,
+    "z8b_disk_skip": false,
+    "z8b_torch_no_date_cap": false
+   }
+  },
+  {
+   "batch": "b3",
+   "id": "14946864",
+   "old": "could-not-run",
+   "new": "could-not-run",
+   "new_headline": "could-not-run",
+   "reason": "runs failed and produced nothing comparable",
+   "flags": {
+    "z11_only": false,
+    "z10_substitution": false,
+    "z1_departure": [],
+    "z2_overlay": [],
+    "z11_removed": 0,
+    "z8b_disk_skip": false,
+    "z8b_torch_no_date_cap": false
+   }
+  },
+  {
+   "batch": "b3",
+   "id": "15042114",
+   "old": "partial",
+   "new": "partial",
+   "new_headline": "partial",
+   "reason": "ran, but 0 of 0 regenerated decimals found in the paper text (no shipped outputs)",
+   "flags": {
+    "z11_only": false,
+    "z10_substitution": false,
+    "z1_departure": [],
+    "z2_overlay": [],
+    "z11_removed": 61,
+    "z8b_disk_skip": false,
+    "z8b_torch_no_date_cap": false
+   }
+  },
+  {
+   "batch": "b3",
+   "id": "15171317",
+   "old": "could-not-run",
+   "new": "could-not-run",
+   "new_headline": "could-not-run",
+   "reason": "runs failed and produced nothing comparable",
+   "flags": {
+    "z11_only": false,
+    "z10_substitution": false,
+    "z1_departure": [],
+    "z2_overlay": [],
+    "z11_removed": 6,
+    "z8b_disk_skip": false,
+    "z8b_torch_no_date_cap": false
+   }
+  },
+  {
+   "batch": "b3",
+   "id": "15597345",
+   "old": "could-not-run",
+   "new": "could-not-run",
+   "new_headline": "could-not-run",
+   "reason": "runs failed and produced nothing comparable",
+   "flags": {
+    "z11_only": false,
+    "z10_substitution": false,
+    "z1_departure": [],
+    "z2_overlay": [],
+    "z11_removed": 4,
+    "z8b_disk_skip": false,
+    "z8b_torch_no_date_cap": false
+   }
+  },
+  {
+   "batch": "b3",
+   "id": "15851727",
+   "old": "partial",
+   "new": "partial",
+   "new_headline": "partial",
+   "reason": "ran, but 0 of 0 regenerated decimals found in the paper text (no shipped outputs)",
+   "flags": {
+    "z11_only": false,
+    "z10_substitution": false,
+    "z1_departure": [],
+    "z2_overlay": [],
+    "z11_removed": 0,
+    "z8b_disk_skip": false,
+    "z8b_torch_no_date_cap": false
+   }
+  },
+  {
+   "batch": "b3",
+   "id": "16963156",
+   "old": "could-not-run",
+   "new": "could-not-run",
+   "new_headline": "could-not-run",
+   "reason": "runs failed and produced nothing comparable",
+   "flags": {
+    "z11_only": false,
+    "z10_substitution": false,
+    "z1_departure": [],
+    "z2_overlay": [],
+    "z11_removed": 0,
+    "z8b_disk_skip": false,
+    "z8b_torch_no_date_cap": false
+   }
+  },
+  {
+   "batch": "b3",
+   "id": "18967487",
+   "old": "could-not-run",
+   "new": "could-not-run",
+   "new_headline": "could-not-run",
+   "reason": "runs failed and produced nothing comparable",
+   "flags": {
+    "z11_only": false,
+    "z10_substitution": false,
+    "z1_departure": [],
+    "z2_overlay": [],
+    "z11_removed": 575,
+    "z8b_disk_skip": false,
+    "z8b_torch_no_date_cap": false
+   }
+  },
+  {
+   "batch": "b3",
+   "id": "8423395",
+   "old": "could-not-run",
+   "new": "could-not-run",
+   "new_headline": "could-not-run",
+   "reason": "runs failed and produced nothing comparable",
+   "flags": {
+    "z11_only": false,
+    "z10_substitution": false,
+    "z1_departure": [],
+    "z2_overlay": [],
+    "z11_removed": 4,
+    "z8b_disk_skip": false,
+    "z8b_torch_no_date_cap": false
+   }
+  },
+  {
+   "batch": "b4",
+   "id": "13742789",
+   "old": "could-not-run",
+   "new": "could-not-run",
+   "new_headline": "could-not-run",
+   "reason": "runs failed and produced nothing comparable",
+   "flags": {
+    "z11_only": false,
+    "z10_substitution": false,
+    "z1_departure": [],
+    "z2_overlay": [],
+    "z11_removed": 0,
+    "z8b_disk_skip": false,
+    "z8b_torch_no_date_cap": false
+   }
+  },
+  {
+   "batch": "b4",
+   "id": "15349753",
+   "old": "could-not-run",
+   "new": "partial",
+   "new_headline": "partial",
+   "reason": "ran, but 0 of 11087 regenerated decimals found in the paper text (no shipped outputs)",
+   "flags": {
+    "z11_only": false,
+    "z10_substitution": false,
+    "z1_departure": [],
+    "z2_overlay": [
+     "dplyr"
+    ],
+    "z11_removed": 4,
+    "z8b_disk_skip": false,
+    "z8b_torch_no_date_cap": false
+   }
+  },
+  {
+   "batch": "b4",
+   "id": "15698351",
+   "old": "partial",
+   "new": "partial",
+   "new_headline": "partial",
+   "reason": "ran, but 0 of 0 regenerated decimals found in the paper text (no shipped outputs)",
+   "flags": {
+    "z11_only": false,
+    "z10_substitution": false,
+    "z1_departure": [],
+    "z2_overlay": [],
+    "z11_removed": 0,
+    "z8b_disk_skip": false,
+    "z8b_torch_no_date_cap": false
+   }
+  },
+  {
+   "batch": "b4",
+   "id": "18420142",
+   "old": "could-not-run",
+   "new": "could-not-run",
+   "new_headline": "could-not-run",
+   "reason": "runs failed and produced nothing comparable",
+   "flags": {
+    "z11_only": false,
+    "z10_substitution": false,
+    "z1_departure": [],
+    "z2_overlay": [
+     "dplyr"
+    ],
+    "z11_removed": 0,
+    "z8b_disk_skip": false,
+    "z8b_torch_no_date_cap": false
+   }
+  },
+  {
+   "batch": "b4",
+   "id": "19670063",
+   "old": "partial",
+   "new": "partial",
+   "new_headline": "partial",
+   "reason": "match share 0.959",
+   "flags": {
+    "z11_only": false,
+    "z10_substitution": false,
+    "z1_departure": [],
+    "z2_overlay": [],
+    "z11_removed": 56,
+    "z8b_disk_skip": false,
+    "z8b_torch_no_date_cap": false
+   }
+  },
+  {
+   "batch": "b4",
+   "id": "20079094",
+   "old": "could-not-run",
+   "new": "could-not-run",
+   "new_headline": "could-not-run",
+   "reason": "runs failed and produced nothing comparable",
+   "flags": {
+    "z11_only": false,
+    "z10_substitution": true,
+    "z1_departure": [],
+    "z2_overlay": [],
+    "z11_removed": 9219,
+    "z8b_disk_skip": false,
+    "z8b_torch_no_date_cap": false
+   }
+  },
+  {
+   "batch": "b4",
+   "id": "20079600",
+   "old": "failed",
+   "new": "failed",
+   "new_headline": "failed",
+   "reason": "match share -0.9689 against shipped outputs",
+   "flags": {
+    "z11_only": false,
+    "z10_substitution": false,
+    "z1_departure": [],
+    "z2_overlay": [],
+    "z11_removed": 9896,
+    "z8b_disk_skip": false,
+    "z8b_torch_no_date_cap": false
+   }
+  },
+  {
+   "batch": "b4",
+   "id": "21486584",
+   "old": "partial",
+   "new": "partial",
+   "new_headline": "partial",
+   "reason": "match share 0.9798",
+   "flags": {
+    "z11_only": false,
+    "z10_substitution": false,
+    "z1_departure": [],
+    "z2_overlay": [],
+    "z11_removed": 2786,
+    "z8b_disk_skip": false,
+    "z8b_torch_no_date_cap": false
+   }
+  },
+  {
+   "batch": "b4",
+   "id": "8095574",
+   "old": "partial",
+   "new": "partial",
+   "new_headline": "partial",
+   "reason": "match share 1.0",
+   "flags": {
+    "z11_only": false,
+    "z10_substitution": true,
+    "z1_departure": [],
+    "z2_overlay": [],
+    "z11_removed": 40,
+    "z8b_disk_skip": false,
+    "z8b_torch_no_date_cap": false
+   }
+  },
+  {
+   "batch": "b4",
+   "id": "8170048",
+   "old": "partial",
+   "new": "partial",
+   "new_headline": "partial",
+   "reason": "ran, but 0 of 0 regenerated decimals found in the paper text (no shipped outputs)",
+   "flags": {
+    "z11_only": false,
+    "z10_substitution": false,
+    "z1_departure": [],
+    "z2_overlay": [],
+    "z11_removed": 0,
+    "z8b_disk_skip": false,
+    "z8b_torch_no_date_cap": false
+   }
+  },
+  {
+   "batch": "b4",
+   "id": "8170197",
+   "old": "could-not-run",
+   "new": "partial",
+   "new_headline": "partial",
+   "reason": "ran, but 0 of 81 regenerated decimals found in the paper text (no shipped outputs)",
+   "flags": {
+    "z11_only": false,
+    "z10_substitution": false,
+    "z1_departure": [],
+    "z2_overlay": [],
+    "z11_removed": 0,
+    "z8b_disk_skip": false,
+    "z8b_torch_no_date_cap": false
+   }
+  },
+  {
+   "batch": "b4",
+   "id": "8372384",
+   "old": "could-not-run",
+   "new": "could-not-run",
+   "new_headline": "could-not-run",
+   "reason": "runs failed and produced nothing comparable",
+   "flags": {
+    "z11_only": false,
+    "z10_substitution": false,
+    "z1_departure": [],
+    "z2_overlay": [],
+    "z11_removed": 0,
+    "z8b_disk_skip": false,
+    "z8b_torch_no_date_cap": false
+   }
+  },
+  {
+   "batch": "b5",
+   "id": "16270303",
+   "old": "could-not-run",
+   "new": "could-not-run",
+   "new_headline": "could-not-run",
+   "reason": "runs failed and produced nothing comparable",
+   "flags": {
+    "z11_only": false,
+    "z10_substitution": false,
+    "z1_departure": [],
+    "z2_overlay": [],
+    "z11_removed": 0,
+    "z8b_disk_skip": false,
+    "z8b_torch_no_date_cap": false
+   }
+  },
+  {
+   "batch": "b5",
+   "id": "16761115",
+   "old": "could-not-run",
+   "new": "partial",
+   "new_headline": "partial",
+   "reason": "ran, but 0 of 0 regenerated decimals found in the paper text (no shipped outputs)",
+   "flags": {
+    "z11_only": false,
+    "z10_substitution": false,
+    "z1_departure": [
+     "wildrwolf"
+    ],
+    "z2_overlay": [
+     "dplyr"
+    ],
+    "z11_removed": 0,
+    "z8b_disk_skip": false,
+    "z8b_torch_no_date_cap": false
+   }
+  },
+  {
+   "batch": "b5",
+   "id": "16924797",
+   "old": "could-not-run",
+   "new": "could-not-run",
+   "new_headline": "could-not-run",
+   "reason": "runs failed and produced nothing comparable",
+   "flags": {
+    "z11_only": false,
+    "z10_substitution": false,
+    "z1_departure": [],
+    "z2_overlay": [],
+    "z11_removed": 0,
+    "z8b_disk_skip": false,
+    "z8b_torch_no_date_cap": false
+   }
+  },
+  {
+   "batch": "b5",
+   "id": "17490923",
+   "old": "partial",
+   "new": "partial",
+   "new_headline": "partial",
+   "reason": "ran, but 0 of 0 regenerated decimals found in the paper text (no shipped outputs)",
+   "flags": {
+    "z11_only": false,
+    "z10_substitution": false,
+    "z1_departure": [],
+    "z2_overlay": [],
+    "z11_removed": 0,
+    "z8b_disk_skip": false,
+    "z8b_torch_no_date_cap": false
+   }
+  },
+  {
+   "batch": "b5",
+   "id": "18348137",
+   "old": "partial",
+   "new": "partial",
+   "new_headline": "partial",
+   "reason": "ran, but 0 of 0 regenerated decimals found in the paper text (no shipped outputs)",
+   "flags": {
+    "z11_only": false,
+    "z10_substitution": false,
+    "z1_departure": [],
+    "z2_overlay": [],
+    "z11_removed": 1,
+    "z8b_disk_skip": false,
+    "z8b_torch_no_date_cap": false
+   }
+  },
+  {
+   "batch": "b5",
+   "id": "18890696",
+   "old": "could-not-run",
+   "new": "could-not-run",
+   "new_headline": "could-not-run",
+   "reason": "runs failed and produced nothing comparable",
+   "flags": {
+    "z11_only": false,
+    "z10_substitution": true,
+    "z1_departure": [],
+    "z2_overlay": [],
+    "z11_removed": 2,
+    "z8b_disk_skip": false,
+    "z8b_torch_no_date_cap": false
+   }
+  },
+  {
+   "batch": "b5",
+   "id": "22643167",
+   "old": "could-not-run",
+   "new": "could-not-run",
+   "new_headline": "could-not-run",
+   "reason": "runs failed and produced nothing comparable",
+   "flags": {
+    "z11_only": false,
+    "z10_substitution": false,
+    "z1_departure": [],
+    "z2_overlay": [],
+    "z11_removed": 0,
+    "z8b_disk_skip": false,
+    "z8b_torch_no_date_cap": false
+   }
+  },
+  {
+   "batch": "b5",
+   "id": "24358451",
+   "old": "partial",
+   "new": "replicated",
+   "new_headline": "partial",
+   "reason": "all 2239 regenerated numbers match the shipped outputs",
+   "flags": {
+    "z11_only": true,
+    "z10_substitution": false,
+    "z1_departure": [],
+    "z2_overlay": [],
+    "z11_removed": 4,
+    "z8b_disk_skip": false,
+    "z8b_torch_no_date_cap": false
+   }
+  }
+ ]
+}

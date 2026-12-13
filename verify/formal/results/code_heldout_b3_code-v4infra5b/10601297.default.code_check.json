@@ -1,0 +1,131 @@
+{
+ "sandbox": "bwrap: no network, no /work or /home, rlimits",
+ "languages": {
+  "Python": 13
+ },
+ "entry": "python",
+ "readme_mentions_restricted_data": false,
+ "runs": [
+  {
+   "cmd": "cd '/work/repro/fe_work_v4i5b_b3/work_10601297/Matched_Tuple_Replication copy' && /work/repro/pyenv/bin/python main.py",
+   "rc": 1,
+   "tail": "Traceback (most recent call last):\n  File \"/work/repro/fe_work_v4i5b_b3/work_10601297/Matched_Tuple_Replication copy/main.py\", line 2, in <module>\n    from sim2 import get_table5, get_table6, get_table10\n  File \"/work/repro/fe_work_v4i5b_b3/work_10601297/Matched_Tuple_Replication copy/sim2.py\", line 3, in <module>\n    from multiple_factor import DGP2, Inferece2\n  File \"/work/repro/fe_work_v4i5b_b3/work_10601297/Matched_Tuple_Replication copy/multiple_factor.py\", line 6, in <module>\n    from nbpmatching import match_tuple\n  File \"/work/repro/fe_work_v4i5b_b3/work_10601297/Matched_Tuple_Replication copy/nbpmatching.py\", line 5, in <module>\n    from rpy2 import robjects\nModuleNotFoundError: No module named 'rpy2'\n",
+   "run_errors": [
+    {
+     "pattern": "Traceback (most recent call last)",
+     "snippet": "Traceback (most recent call last):"
+    }
+   ]
+  }
+ ],
+ "files": [],
+ "entry_rule": "classic_py",
+ "entry_cwd": "/work/repro/fe_work_v4i5b_b3/work_10601297/Matched_Tuple_Replication copy",
+ "stata_only": false,
+ "pkg_install": {
+  "r_pkgs": [],
+  "py_pkgs": [
+   "joblib",
+   "numpy",
+   "pandas",
+   "rpy2",
+   "scipy",
+   "statsmodels"
+  ],
+  "failed": [
+   {
+    "package": "rpy2",
+    "lang": "python",
+    "tail": "fferprotocol.c', '-o', 'build/temp.linux-x86_64-cpython-313/src/rpy2/rinterface_lib/_bufferprotocol.o']' returned non-zero exit status 1.\n      [end of output]\n  \n  note: This error originates from a subprocess, and is likely not a problem with pip.\n  ERROR: Failed building wheel for rpy2-rinterface\nERROR: Failed to build installable wheels for some pyproject.toml based projects (rpy2-rinterface)\n"
+   }
+  ]
+ },
+ "compat_shims": [
+  "random.sample(set) restored as in Python <= 3.10 (tuple(set)); set-order-dependent results may still differ",
+  "setwd/chdir to a missing path is ignored"
+ ],
+ "hashseed": [
+  "0"
+ ],
+ "run_errors": [
+  {
+   "cmd": "cd '/work/repro/fe_work_v4i5b_b3/work_10601297/Matched_Tuple_Replication copy' && /work/repro/pyenv/bin/python main.py",
+   "pattern": "Traceback (most recent call last)",
+   "snippet": "Traceback (most recent call last):"
+  }
+ ],
+ "not_regenerated": [
+  "FactorialData/educationData2008.csv",
+  "GHA_2008_MGFERE_v01_M_Stata8/r7tomerge.csv",
+  "Table10.txt",
+  "Table11.txt",
+  "Table3.txt",
+  "Table4_part1.txt",
+  "Table4_part2.txt",
+  "Table5.txt",
+  "Table6_part1.txt",
+  "Table6_part2.txt",
+  "Table7.txt",
+  "Table8_part1.csv",
+  "Table8_part2.csv",
+  "Table9.txt",
+  "small example for sec 4.3/Table5.txt",
+  "small example for sec 4.3/Table6_part1.txt",
+  "small example for sec 4.3/Table6_part2.txt"
+ ],
+ "numbers_not_regenerated": 70116,
+ "numbers_unstable": 0,
+ "unstable_indices": [],
+ "deterministic": true,
+ "numbers_compared": 0,
+ "mismatches": 0,
+ "verdict": "not-runnable",
+ "why": "runs failed and produced nothing comparable",
+ "wall_seconds": 8,
+ "hygiene": {
+  "issues": [
+   {
+    "kind": "no_lock_file",
+    "where": null,
+    "detail": "dependencies not declared (no renv.lock, requirements.txt, environment.yml, or Project.toml)"
+   },
+   {
+    "kind": "no_readme_versions",
+    "where": null,
+    "detail": "no README that names runtime or software versions"
+   }
+  ]
+ },
+ "env_repair": {
+  "rounds": 0,
+  "missing": {
+   "r": [],
+   "python": [
+    "rpy2"
+   ]
+  },
+  "install_failed": [
+   "rpy2"
+  ]
+ },
+ "infra_v4i": {
+  "mem_gb": "12",
+  "timeout": 7200,
+  "nproc_extra": 4000
+ },
+ "paper_target": {
+  "paper_source": "manifest",
+  "targets": 502,
+  "found": 5,
+  "coverage": 0.01,
+  "chance_rate": 0.0119,
+  "p_value": 0.71
+ },
+ "infra_v4i2": {},
+ "infra_v4i3": {
+  "x5_cwd": {},
+  "x4_args": {},
+  "x1_substitutions": [],
+  "x1_tool_versions": {}
+ }
+}

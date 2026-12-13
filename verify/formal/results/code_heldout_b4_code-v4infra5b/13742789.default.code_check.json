@@ -1,0 +1,195 @@
+{
+ "sandbox": "bwrap: no network, no /work or /home, rlimits",
+ "languages": {
+  "R": 6
+ },
+ "entry": "R",
+ "readme_mentions_restricted_data": false,
+ "runs": [
+  {
+   "cmd": "cd /work/repro/fe_work_v4i5b_b4/work_13742789/3-replication-package && /work/repro/renv/bin/Rscript Data.R",
+   "rc": 0,
+   "tail": "Loading required package: Hmisc\n\nAttaching package: \u2018Hmisc\u2019\n\nThe following objects are masked from \u2018package:plyr\u2019:\n\n    is.discrete, summarize\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    format.pval, units\n\nLoading required package: pracma\n\nAttaching package: \u2018pracma\u2019\n\nThe following object is masked from \u2018package:Hmisc\u2019:\n\n    ceil\n\nLoading required package: sp\n[v4i5-Z4] sys.frame(1)$ofile -> /work/repro/fe_work_v4i5b_b4/work_13742789/3-replication-package/Data.R\nWarning message:\nNAs introduced by coercion \n[v4i5-Z4] sys.frame(1)$ofile -> Data.R\n"
+  },
+  {
+   "cmd": "cd /work/repro/fe_work_v4i5b_b4/work_13742789/3-replication-package && /work/repro/renv/bin/Rscript Main.R",
+   "rc": 1,
+   "tail": "package/Main.R\nLoading required package: stratEst\nLoading required package: multiwayvcov\nLoading required package: scatterplot3d\nLoading required package: lattice\nLoading required package: latticeExtra\nLoading required package: mfx\nLoading required package: sandwich\nLoading required package: lmtest\nLoading required package: zoo\n\nAttaching package: \u2018zoo\u2019\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    as.Date, as.Date.numeric\n\nLoading required package: MASS\nLoading required package: betareg\nLoading required package: mlogit\nLoading required package: foreach\nLoading required package: doParallel\nLoading required package: iterators\nLoading required package: parallel\nLoading required package: scales\nLoading required package: latex2exp\nLoading required package: xtable\n\nAttaching package: \u2018xtable\u2019\n\nThe following objects are masked from \u2018package:Hmisc\u2019:\n\n    label, label<-\n\nLoading required package: ggplot2\n\nAttaching package: \u2018ggplot2\u2019\n\nThe following object is masked from \u2018package:latticeExtra\u2019:\n\n    layer\n\nLoading required package: reshape\n\nAttaching package: \u2018reshape\u2019\n\nThe following objects are masked from \u2018package:plyr\u2019:\n\n    rename, round_any\n\nLoading required package: doRNG\nLoading required package: rngtools\nError in dirname(sys.frame(1)$ofile) : \n  a character vector argument expected\nCalls: source ... tryCatchList -> tryCatchOne -> <Anonymous> -> dirname\nIn addition: Warning message:\nIn value[[3L]](cond) : restarting interrupted promise evaluation\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error in",
+     "snippet": "Error in dirname(sys.frame(1)$ofile) : "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/fe_work_v4i5b_b4/work_13742789/3-replication-package && /work/repro/renv/bin/Rscript Theory.R",
+   "rc": 0,
+   "tail": "null device \n          1 \nnull device \n          1 \n\nAttaching package: \u2018Hmisc\u2019\n\nThe following objects are masked from \u2018package:plyr\u2019:\n\n    is.discrete, summarize\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    format.pval, units\n\n\nAttaching package: \u2018pracma\u2019\n\nThe following object is masked from \u2018package:Hmisc\u2019:\n\n    ceil\n\n\nAttaching package: \u2018reshape\u2019\n\nThe following objects are masked from \u2018package:plyr\u2019:\n\n    rename, round_any\n\n[v4i5-Z4] sys.frame(1)$ofile -> /work/repro/fe_work_v4i5b_b4/work_13742789/3-replication-package/Theory.R\nIgnoring unknown labels:\n\u2022 colour : \"name1\"\n\u2022 shape : \"name2\"\n"
+  },
+  {
+   "cmd": "cd /work/repro/fe_work_v4i5b_b4/work_13742789/3-replication-package && /work/repro/renv/bin/Rscript Analysis_Exp1.R",
+   "rc": 137,
+   "tail": " &   2 &   2 &   2 &   2 &   2 &   2 &   2 &   2 &   2 &   2 &   2 &   2 &   2 &   2 &   2 &   2 \\\\ \n  Participants &  54 &  51 &  45 &  54 &  51 &  39 &  60 &  42 &  54 &  51 &  45 &  54 &  51 &  39 &  60 &  42 \\\\ \n  Groups &  18 &  17 &  15 &  18 &  17 &  13 &  20 &  14 &  18 &  17 &  15 &  18 &  17 &  13 &  20 &  14 \\\\ \n  Informed choices & 540 & 510 & 450 & 540 & 510 & 390 & 600 & 420 & 540 & 510 & 450 & 540 & 510 & 390 & 600 & 420 \\\\ \n  Evaluations & 1620 & 1530 & 1350 & 1620 & 1530 & 1170 & 1800 & 1260 & 1620 & 1530 & 1350 & 1620 & 1530 & 1170 & 1800 & 1260 \\\\ \n   \\hline\n\\end{tabular}\n\\end{table}\n\nAttaching package: \u2018Hmisc\u2019\n\nThe following objects are masked from \u2018package:plyr\u2019:\n\n    is.discrete, summarize\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    format.pval, units\n\n\nAttaching package: \u2018pracma\u2019\n\nThe following object is masked from \u2018package:Hmisc\u2019:\n\n    ceil\n\nLoading required package: iterators\nLoading required package: parallel\nLoading required package: sandwich\nLoading required package: lmtest\nLoading required package: zoo\n\nAttaching package: \u2018zoo\u2019\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    as.Date, as.Date.numeric\n\nLoading required package: MASS\nLoading required package: betareg\n\nAttaching package: \u2018xtable\u2019\n\nThe following objects are masked from \u2018package:Hmisc\u2019:\n\n    label, label<-\n\nLoading required package: rngtools\n[v4i5-Z4] sys.frame(1)$ofile -> /work/repro/fe_work_v4i5b_b4/work_13742789/3-replication-package/Analysis_Exp1.R\n"
+  },
+  {
+   "cmd": "cd /work/repro/fe_work_v4i5b_b4/work_13742789/3-replication-package && /work/repro/renv/bin/Rscript Analysis_Exp2.R",
+   "rc": 137,
+   "tail": "% latex table generated in R 4.4.3 by xtable 1.8-8 package\n% Thu Dec 10 18:18:56 2026\n\\begin{table}[ht]\n\\centering\n\\begin{tabular}{rrrrr}\n  \\hline\n & Reward S0 & Reward S1 & Punishment S0 & Punishment S1 \\\\ \n  \\hline\nSessions &   4 &   4 &   4 &   4 \\\\ \n  Participants & 115 & 120 & 120 & 120 \\\\ \n  Groups &  23 &  20 &  24 &  20 \\\\ \n  Informed choices & 736 & 640 & 768 & 640 \\\\ \n  Evaluations & 184 & 320 & 192 & 320 \\\\ \n   \\hline\n\\end{tabular}\n\\end{table}\n\nAttaching package: \u2018Hmisc\u2019\n\nThe following objects are masked from \u2018package:plyr\u2019:\n\n    is.discrete, summarize\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    format.pval, units\n\n\nAttaching package: \u2018pracma\u2019\n\nThe following object is masked from \u2018package:Hmisc\u2019:\n\n    ceil\n\n\nAttaching package: \u2018zoo\u2019\n\nThe following objects are masked from \u2018package:base\u2019:\n\n    as.Date, as.Date.numeric\n\n\nAttaching package: \u2018latticeExtra\u2019\n\nThe following object is masked from \u2018package:ggplot2\u2019:\n\n    layer\n\n[v4i5-Z4] sys.frame(1)$ofile -> /work/repro/fe_work_v4i5b_b4/work_13742789/3-replication-package/Analysis_Exp2.R\nThe following object is masked from package:ggplot2:\n\n    Position\n\n"
+  }
+ ],
+ "files": [],
+ "entry_rule": "readme",
+ "entry_cwd": "/work/repro/fe_work_v4i5b_b4/work_13742789/3-replication-package",
+ "stata_only": false,
+ "pkg_install": {
+  "r_pkgs": [
+   "Control",
+   "Hmisc",
+   "PQ",
+   "Punishment",
+   "QP",
+   "Reward",
+   "S0",
+   "S1",
+   "S2",
+   "colorscience",
+   "doParallel",
+   "doRNG",
+   "foreach",
+   "ggplot2",
+   "latex2exp",
+   "lattice",
+   "latticeExtra",
+   "mfx",
+   "mlogit",
+   "multiwayvcov",
+   "plyr",
+   "reshape",
+   "scales",
+   "scatterplot3d",
+   "stratEst",
+   "x",
+   "xtable"
+  ],
+  "py_pkgs": [],
+  "failed": [
+   {
+    "package": "Control",
+    "lang": "R",
+    "tail": "Warning messages:\n1: package \u2018Control\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n2: Perhaps you meant \u2018control\u2019 ? \n"
+   },
+   {
+    "package": "PQ",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018PQ\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "Punishment",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018Punishment\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "QP",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018QP\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "Reward",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018Reward\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "S0",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018S0\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "S1",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018S1\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   },
+   {
+    "package": "S2",
+    "lang": "R",
+    "tail": "Warning messages:\n1: package \u2018S2\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n2: Perhaps you meant \u2018s2\u2019 ? \n"
+   },
+   {
+    "package": "x",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018x\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   }
+  ]
+ },
+ "compat_shims": [
+  "setwd/chdir to a missing path is ignored"
+ ],
+ "hashseed": [
+  "0"
+ ],
+ "run_errors": [
+  {
+   "cmd": "cd /work/repro/fe_work_v4i5b_b4/work_13742789/3-replication-package && /work/repro/renv/bin/Rscript Main.R",
+   "pattern": "Error in",
+   "snippet": "Error in dirname(sys.frame(1)$ofile) : "
+  },
+  {
+   "cmd": "cd /work/repro/fe_work_v4i5b_b4/work_13742789/3-replication-package && /work/repro/renv/bin/Rscript Main.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  }
+ ],
+ "not_regenerated": [
+  "DICTIONARY.txt"
+ ],
+ "numbers_not_regenerated": 17,
+ "numbers_unstable": 0,
+ "unstable_indices": [],
+ "deterministic": true,
+ "numbers_compared": 0,
+ "mismatches": 0,
+ "verdict": "not-runnable",
+ "why": "runs failed and produced nothing comparable",
+ "wall_seconds": 5052,
+ "hygiene": {
+  "issues": [
+   {
+    "kind": "no_master_script",
+    "where": null,
+    "detail": "no recognised master or entry script"
+   },
+   {
+    "kind": "no_lock_file",
+    "where": null,
+    "detail": "dependencies not declared (no renv.lock, requirements.txt, environment.yml, or Project.toml)"
+   }
+  ]
+ },
+ "env_repair": {
+  "rounds": 0,
+  "missing": {
+   "r": [],
+   "python": []
+  }
+ },
+ "infra_v4i": {
+  "mem_gb": "12",
+  "timeout": 7200,
+  "nproc_extra": 4000
+ },
+ "paper_target": {
+  "paper_source": null,
+  "targets": 0
+ },
+ "infra_v4i2": {},
+ "infra_v4i3": {
+  "x5_cwd": {},
+  "x4_args": {},
+  "x1_substitutions": [],
+  "x1_tool_versions": {}
+ }
+}

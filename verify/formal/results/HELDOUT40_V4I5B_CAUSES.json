@@ -1,0 +1,374 @@
+{
+ "rows": [
+  {
+   "id": "10601297",
+   "batch": "b3",
+   "frozen": "could-not-run",
+   "v4i5b": "failed",
+   "root_cause": "compute",
+   "solvable": "compute",
+   "note": "Python run hit the time limit; the partial outputs it did write match only 50%"
+  },
+  {
+   "id": "10724847",
+   "batch": "b3",
+   "frozen": "could-not-run",
+   "v4i5b": "could-not-run",
+   "root_cause": "compute",
+   "solvable": "compute",
+   "note": "OOM kill (rc 137) at 12 GB and a GitHub-only package (FRD) missing; scripts also download data at run time"
+  },
+  {
+   "id": "10871241",
+   "batch": "b3",
+   "frozen": "could-not-run",
+   "v4i5b": "could-not-run",
+   "root_cause": "R runtime",
+   "solvable": "engineering",
+   "note": "archived CRAN packages (dummies, lettercase) not installed; parallel (PSOCK) workers die in the sandbox"
+  },
+  {
+   "id": "10957107",
+   "batch": "b3",
+   "frozen": "could-not-run",
+   "v4i5b": "could-not-run",
+   "root_cause": "compute",
+   "solvable": "compute",
+   "note": "forked parallel worker killed (OOM) after 6,500 s"
+  },
+  {
+   "id": "12637091",
+   "batch": "b3",
+   "frozen": "could-not-run",
+   "v4i5b": "could-not-run",
+   "root_cause": "R runtime",
+   "solvable": "engineering",
+   "note": "ggplot2 too new for the author code (panelView/theme error); GitHub-only package ripw missing"
+  },
+  {
+   "id": "12674972",
+   "batch": "b3",
+   "frozen": "could-not-run",
+   "v4i5b": "could-not-run",
+   "root_cause": "Python runtime",
+   "solvable": "engineering",
+   "note": "sklearn too new (loguniform import); needs deposit-date library pins"
+  },
+  {
+   "id": "12789158",
+   "batch": "b3",
+   "frozen": "could-not-run",
+   "v4i5b": "could-not-run",
+   "root_cause": "R runtime",
+   "solvable": "engineering",
+   "note": "GitHub-only package aciccomp2016 not resolved"
+  },
+  {
+   "id": "12811612",
+   "batch": "b3",
+   "frozen": "failed",
+   "v4i5b": "failed",
+   "root_cause": "comparator / randomness",
+   "solvable": "needs inspection",
+   "note": "ran cleanly (2 scripts) but 52% of numbers match: possibly seeds / ordering / tolerance, possibly real differences"
+  },
+  {
+   "id": "13323460",
+   "batch": "b3",
+   "frozen": "could-not-run",
+   "v4i5b": "could-not-run",
+   "root_cause": "compute",
+   "solvable": "compute",
+   "note": "27 R scripts, last one hit the time limit after about 13 h wall"
+  },
+  {
+   "id": "13350919",
+   "batch": "b3",
+   "frozen": "could-not-run",
+   "v4i5b": "could-not-run",
+   "root_cause": "Python runtime",
+   "solvable": "engineering",
+   "note": "JAX traceback on a contracting example; cause not diagnosed (probably library version)"
+  },
+  {
+   "id": "14009344",
+   "batch": "b3",
+   "frozen": "partial",
+   "v4i5b": "partial",
+   "root_cause": "ran, nothing to compare against",
+   "solvable": "comparator",
+   "note": "package ships no output files; paper text not available to the checker (or no decimals found)"
+  },
+  {
+   "id": "14040733",
+   "batch": "b3",
+   "frozen": "could-not-run",
+   "v4i5b": "could-not-run",
+   "root_cause": "compute",
+   "solvable": "compute",
+   "note": "R script hit the time limit; RSGHB failed to install"
+  },
+  {
+   "id": "14946864",
+   "batch": "b3",
+   "frozen": "could-not-run",
+   "v4i5b": "could-not-run",
+   "root_cause": "compute",
+   "solvable": "compute",
+   "note": "single R script hit the 2 h limit (about 7.8 h wall incl. retries)"
+  },
+  {
+   "id": "15042114",
+   "batch": "b3",
+   "frozen": "partial",
+   "v4i5b": "partial",
+   "root_cause": "ran, nothing to compare against",
+   "solvable": "comparator",
+   "note": "package ships no output files; paper text not available to the checker (or no decimals found)"
+  },
+  {
+   "id": "15171317",
+   "batch": "b3",
+   "frozen": "could-not-run",
+   "v4i5b": "could-not-run",
+   "root_cause": "compute",
+   "solvable": "compute",
+   "note": "R script hit the time limit (about 13 h wall); parallel workers also die"
+  },
+  {
+   "id": "15597345",
+   "batch": "b3",
+   "frozen": "could-not-run",
+   "v4i5b": "could-not-run",
+   "root_cause": "data not shipped",
+   "solvable": "unsolvable without data",
+   "note": "script reads sample_data.csv which is not in the package"
+  },
+  {
+   "id": "15851727",
+   "batch": "b3",
+   "frozen": "partial",
+   "v4i5b": "partial",
+   "root_cause": "ran, nothing to compare against",
+   "solvable": "comparator",
+   "note": "package ships no output files; paper text not available to the checker (or no decimals found)"
+  },
+  {
+   "id": "16963156",
+   "batch": "b3",
+   "frozen": "could-not-run",
+   "v4i5b": "could-not-run",
+   "root_cause": "Python runtime",
+   "solvable": "engineering",
+   "note": "pandas too new (categorical groupby error); quantum-solver package dwave not installable (may need an account for that step)"
+  },
+  {
+   "id": "18967487",
+   "batch": "b3",
+   "frozen": "could-not-run",
+   "v4i5b": "could-not-run",
+   "root_cause": "R runtime",
+   "solvable": "engineering",
+   "note": "CRAN-archived package hdi not installed for this R"
+  },
+  {
+   "id": "8423395",
+   "batch": "b3",
+   "frozen": "could-not-run",
+   "v4i5b": "could-not-run",
+   "root_cause": "Python runtime",
+   "solvable": "engineering",
+   "note": "pyreadr missing from the per-package Python environment"
+  },
+  {
+   "id": "13742789",
+   "batch": "b4",
+   "frozen": "could-not-run",
+   "v4i5b": "could-not-run",
+   "root_cause": "R runtime",
+   "solvable": "engineering",
+   "note": "sys.frame ofile edge case still not handled (Z4 gap), 2 scripts also OOM-killed; GitHub-only packages unresolved"
+  },
+  {
+   "id": "15349753",
+   "batch": "b4",
+   "frozen": "could-not-run",
+   "v4i5b": "partial",
+   "root_cause": "ran, nothing to compare against",
+   "solvable": "comparator",
+   "note": "package ships no output files; paper text not available to the checker (or no decimals found)"
+  },
+  {
+   "id": "15698351",
+   "batch": "b4",
+   "frozen": "partial",
+   "v4i5b": "partial",
+   "root_cause": "ran, nothing to compare against",
+   "solvable": "comparator",
+   "note": "package ships no output files; paper text not available to the checker (or no decimals found)"
+  },
+  {
+   "id": "18420142",
+   "batch": "b4",
+   "frozen": "could-not-run",
+   "v4i5b": "could-not-run",
+   "root_cause": "data not shipped",
+   "solvable": "unsolvable without data",
+   "note": "script reads Data/IVR_Data.dta which is not in the package"
+  },
+  {
+   "id": "19670063",
+   "batch": "b4",
+   "frozen": "partial",
+   "v4i5b": "partial",
+   "root_cause": "compared to shipped outputs, not full",
+   "solvable": "comparator",
+   "note": "96-98% of numbers match; the rest need triage (tolerance, formatting, version drift) and a blind hand check"
+  },
+  {
+   "id": "20079094",
+   "batch": "b4",
+   "frozen": "could-not-run",
+   "v4i5b": "could-not-run",
+   "root_cause": "R runtime",
+   "solvable": "engineering",
+   "note": "ggsave to a folder that does not exist (newer ggplot2 errors); needs create-dir shim or ggplot2 date pin"
+  },
+  {
+   "id": "20079600",
+   "batch": "b4",
+   "frozen": "failed",
+   "v4i5b": "failed",
+   "root_cause": "comparator / randomness",
+   "solvable": "needs inspection",
+   "note": "ran cleanly but numbers do not line up with the shipped outputs (mismatches outnumber compared)"
+  },
+  {
+   "id": "21486584",
+   "batch": "b4",
+   "frozen": "partial",
+   "v4i5b": "partial",
+   "root_cause": "compared to shipped outputs, not full",
+   "solvable": "comparator",
+   "note": "96-98% of numbers match; the rest need triage (tolerance, formatting, version drift) and a blind hand check"
+  },
+  {
+   "id": "8095574",
+   "batch": "b4",
+   "frozen": "partial",
+   "v4i5b": "partial",
+   "root_cause": "compared to shipped outputs, not full",
+   "solvable": "engineering",
+   "note": "198/198 shipped numbers match, but 11 of 13 scripts failed so most of the package was not exercised"
+  },
+  {
+   "id": "8170048",
+   "batch": "b4",
+   "frozen": "partial",
+   "v4i5b": "partial",
+   "root_cause": "ran, nothing to compare against",
+   "solvable": "comparator",
+   "note": "ships no outputs; paper-cell lookup found 213 of 317 published cells in the regenerated output (chance 34%) but this is not part of the label"
+  },
+  {
+   "id": "8170197",
+   "batch": "b4",
+   "frozen": "could-not-run",
+   "v4i5b": "partial",
+   "root_cause": "ran, nothing to compare against",
+   "solvable": "comparator",
+   "note": "package ships no output files; paper text not available to the checker (or no decimals found)"
+  },
+  {
+   "id": "8372384",
+   "batch": "b4",
+   "frozen": "could-not-run",
+   "v4i5b": "could-not-run",
+   "root_cause": "R runtime",
+   "solvable": "engineering",
+   "note": "old stargazer breaks on current R (\"condition has length > 1\"); genderizeR missing"
+  },
+  {
+   "id": "16270303",
+   "batch": "b5",
+   "frozen": "could-not-run",
+   "v4i5b": "could-not-run",
+   "root_cause": "data not shipped",
+   "solvable": "unsolvable without data",
+   "note": "pipeline needs intermediate .RDS results from an earlier simulation stage that are not shipped"
+  },
+  {
+   "id": "16761115",
+   "batch": "b5",
+   "frozen": "could-not-run",
+   "v4i5b": "partial",
+   "root_cause": "ran, nothing to compare against",
+   "solvable": "comparator",
+   "note": "package ships no output files; paper text not available to the checker (or no decimals found)"
+  },
+  {
+   "id": "16924797",
+   "batch": "b5",
+   "frozen": "could-not-run",
+   "v4i5b": "could-not-run",
+   "root_cause": "R runtime",
+   "solvable": "engineering",
+   "note": "Java library (libjvm) missing for xlsx/rJava; Rmd render stops"
+  },
+  {
+   "id": "17490923",
+   "batch": "b5",
+   "frozen": "partial",
+   "v4i5b": "partial",
+   "root_cause": "ran, nothing to compare against",
+   "solvable": "comparator",
+   "note": "ships no outputs; 11 of 35 published cells found (chance 2%), not part of the label"
+  },
+  {
+   "id": "18348137",
+   "batch": "b5",
+   "frozen": "partial",
+   "v4i5b": "partial",
+   "root_cause": "ran, nothing to compare against",
+   "solvable": "comparator",
+   "note": "package ships no output files; paper text not available to the checker (or no decimals found)"
+  },
+  {
+   "id": "18890696",
+   "batch": "b5",
+   "frozen": "could-not-run",
+   "v4i5b": "could-not-run",
+   "root_cause": "compute",
+   "solvable": "compute",
+   "note": "61 R scripts, several time out; author-side bug (object vES.ind not found) and MQX package missing"
+  },
+  {
+   "id": "22643167",
+   "batch": "b5",
+   "frozen": "could-not-run",
+   "v4i5b": "could-not-run",
+   "root_cause": "compute",
+   "solvable": "compute",
+   "note": "single R script hit the 2 h limit"
+  },
+  {
+   "id": "24358451",
+   "batch": "b5",
+   "frozen": "partial",
+   "v4i5b": "partial",
+   "root_cause": "compared to shipped outputs, not full",
+   "solvable": "hand check",
+   "note": "2239/2239 match after ignoring 4 volatile run-time values (Z11), so it counts partial until a blind hand check"
+  }
+ ],
+ "counts": {
+  "failed|compute": 1,
+  "could-not-run|compute": 8,
+  "could-not-run|engineering": 12,
+  "failed|needs inspection": 2,
+  "partial|comparator": 12,
+  "could-not-run|unsolvable without data": 3,
+  "partial|engineering": 1,
+  "partial|hand check": 1
+ }
+}

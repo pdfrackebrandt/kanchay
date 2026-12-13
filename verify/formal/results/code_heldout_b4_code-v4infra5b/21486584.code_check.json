@@ -1,0 +1,1687 @@
+{
+ "sandbox": "bwrap: no network, no /work or /home, rlimits",
+ "languages": {
+  "R": 3
+ },
+ "entry": "R",
+ "readme_mentions_restricted_data": false,
+ "runs": [
+  {
+   "cmd": "cd /work/repro/fe_work_v4i5b_b4/work_21486584 && /work/repro/renv/bin/Rscript 0_helpers.R",
+   "rc": 0,
+   "tail": "         used (Mb) gc trigger (Mb) max used (Mb)\nNcells 313953 16.8     705820 37.7   541893   29\nVcells 553532  4.3    8388608 64.0  1962394   15\n[1] \"\"\nWarning message:\nIn Sys.setlocale(\"LC_ALL\", \"en_US.UTF-8\") :\n  OS reports request to set locale to \"en_US.UTF-8\" cannot be honored\n"
+  },
+  {
+   "cmd": "cd /work/repro/fe_work_v4i5b_b4/work_21486584 && /work/repro/renv/bin/Rscript 1_analysis_youth.R",
+   "rc": 0,
+   "tail": "citation(\"texreg\").\n------------------------------------------------------------------------------\nYou have loaded plyr after dplyr - this is likely to cause problems.\nIf you need functions from both plyr and dplyr, please load plyr first, then dplyr:\nlibrary(plyr); library(dplyr)\n------------------------------------------------------------------------------\nWarning message:\nIn Sys.setlocale(\"LC_ALL\", \"en_US.UTF-8\") :\n  OS reports request to set locale to \"en_US.UTF-8\" cannot be honored\n`summarise()` has grouped output by 'var', 'val'. You can override using the\n`.groups` argument.\nWarning message:\n`position_dodge()` requires non-overlapping x intervals. \nSome coefficients are collinear with other regressors and were dropped, and are returned as NA: lebanese:outgr_friends_larger0, treat_contact:lebanese:outgr_friends_larger0, treat_curriculum:lebanese:outgr_friends_larger0, treat_contact:treat_curriculum:lebanese:outgr_friends_larger0.\nThere were 50 or more warnings (use warnings() to see the first 50)\nThere were 32 warnings (use warnings() to see them)\nWarning messages:\n1: `position_dodge()` requires non-overlapping x intervals. \n2: `position_dodge()` requires non-overlapping x intervals. \nWarning message:\n`position_dodge()` requires non-overlapping x intervals. \nWarning messages:\n1: `position_dodge()` requires non-overlapping x intervals. \n2: `position_dodge()` requires non-overlapping x intervals. \nWarning message:\n`position_dodge()` requires non-overlapping x intervals. \n"
+  },
+  {
+   "cmd": "cd /work/repro/fe_work_v4i5b_b4/work_21486584 && /work/repro/renv/bin/Rscript 2_analysis_parents.R",
+   "rc": 0,
+   "tail": " set locale to \"en_US.UTF-8\" cannot be honored\nWarning message:\nIn ifelse(hh_size_t0 == \"8 or more\", 8, as.numeric(hh_size_t0)) :\n  NAs introduced by coercion\nWarning message:\n`position_dodge()` requires non-overlapping x intervals. \nSome coefficients are collinear with other regressors and were dropped, and are returned as NA: treat_curriculum:lebanese:tomato_t0, treat_contact:treat_curriculum:lebanese:tomato_t0. treat_curriculum:lebanese:tomato_t0 is a linear combination of treat_contact, treat_curriculum, treat_contact:lebanese, treat_curriculum:lebanese, treat_contact:tomato_t0, treat_curriculum:tomato_t0, and treat_contact:lebanese:tomato_t0; treat_contact:treat_curriculum:lebanese:tomato_t0 is a linear combination of treat_contact, treat_contact:treat_curriculum, treat_contact:lebanese, treat_contact:tomato_t0, treat_contact:treat_curriculum:lebanese, treat_contact:treat_curriculum:tomato_t0, and treat_contact:lebanese:tomato_t0.\nThere were 50 or more warnings (use warnings() to see the first 50)\nThere were 18 warnings (use warnings() to see them)\nWarning messages:\n1: `position_dodge()` requires non-overlapping x intervals. \n2: `position_dodge()` requires non-overlapping x intervals. \nWarning messages:\n1: `position_dodge()` requires non-overlapping x intervals. \n2: `position_dodge()` requires non-overlapping x intervals. \nWarning message:\n`position_dodge()` requires non-overlapping x intervals. \nWarning message:\n`position_dodge()` requires non-overlapping x intervals. \n"
+  }
+ ],
+ "files": [
+  {
+   "n_orig": 4,
+   "n_rerun": 4,
+   "n_compared": 4,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "Tables/attrition_parents.tex",
+   "decimals_in_output": 0,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 0,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 7,
+   "n_rerun": 7,
+   "n_compared": 7,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "Tables/attrition_youth.tex",
+   "decimals_in_output": 0,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 0,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 20,
+   "n_rerun": 20,
+   "n_compared": 20,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "Tables/parents-recommend_natio.tex",
+   "decimals_in_output": 15,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 9,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 46,
+   "n_rerun": 46,
+   "n_compared": 46,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "Tables/parents.tex",
+   "decimals_in_output": 39,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 20,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 114,
+   "n_rerun": 114,
+   "n_compared": 114,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "Tables/parents_descriptives.tex",
+   "decimals_in_output": 32,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 15,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 89,
+   "n_rerun": 89,
+   "n_compared": 89,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "Tables/parents_natio.tex",
+   "decimals_in_output": 75,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 47,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 46,
+   "n_rerun": 46,
+   "n_compared": 46,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "Tables/reg_results_parents_behav.tex",
+   "decimals_in_output": 37,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 0,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 90,
+   "n_rerun": 90,
+   "n_compared": 90,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "Tables/reg_results_parents_survey.tex",
+   "decimals_in_output": 77,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 0,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 56,
+   "n_rerun": 56,
+   "n_compared": 56,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "Tables/reg_results_youth_behav.tex",
+   "decimals_in_output": 45,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 0,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 111,
+   "n_rerun": 119,
+   "n_compared": 111,
+   "n_mismatch": 8,
+   "count_equal": false,
+   "first_mismatches": [
+    [
+     105,
+     null,
+     0.82
+    ],
+    [
+     106,
+     null,
+     0.91
+    ],
+    [
+     107,
+     null,
+     0.9
+    ],
+    [
+     108,
+     null,
+     0.87
+    ],
+    [
+     109,
+     null,
+     88.0
+    ],
+    [
+     110,
+     null,
+     88.0
+    ],
+    [
+     111,
+     null,
+     88.0
+    ],
+    [
+     112,
+     null,
+     88.0
+    ]
+   ],
+   "all_mismatches": [
+    [
+     105,
+     null,
+     0.82
+    ],
+    [
+     106,
+     null,
+     0.91
+    ],
+    [
+     107,
+     null,
+     0.9
+    ],
+    [
+     108,
+     null,
+     0.87
+    ],
+    [
+     109,
+     null,
+     88.0
+    ],
+    [
+     110,
+     null,
+     88.0
+    ],
+    [
+     111,
+     null,
+     88.0
+    ],
+    [
+     112,
+     null,
+     88.0
+    ]
+   ],
+   "file": "Tables/reg_results_youth_survey.tex",
+   "decimals_in_output": 103,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 0,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 21,
+   "n_rerun": 21,
+   "n_compared": 21,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "Tables/youth-recommend_natio.tex",
+   "decimals_in_output": 15,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 8,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 47,
+   "n_rerun": 47,
+   "n_compared": 47,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "Tables/youth.tex",
+   "decimals_in_output": 39,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 18,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 70,
+   "n_rerun": 70,
+   "n_compared": 70,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "Tables/youth_descriptives.tex",
+   "decimals_in_output": 18,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 5,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 24,
+   "n_rerun": 24,
+   "n_compared": 24,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "Tables/youth_descriptives_treatmentoutcomes_behav.tex",
+   "decimals_in_output": 24,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 0,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 128,
+   "n_rerun": 128,
+   "n_compared": 128,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "Tables/youth_descriptives_treatmentoutcomes_survey.tex",
+   "decimals_in_output": 128,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 41,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 97,
+   "n_rerun": 97,
+   "n_compared": 97,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "Tables/youth_natio.tex",
+   "decimals_in_output": 81,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 57,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 1818,
+   "n_rerun": 1818,
+   "n_compared": 1818,
+   "n_mismatch": 42,
+   "count_equal": true,
+   "first_mismatches": [
+    [
+     10,
+     -0.003625689,
+     -0.003625668
+    ],
+    [
+     43,
+     0.02225719,
+     0.02225722
+    ],
+    [
+     105,
+     0.0460793,
+     0.0460794
+    ],
+    [
+     111,
+     0.0599505,
+     0.05995038
+    ],
+    [
+     152,
+     -0.03333197,
+     -0.03333204
+    ],
+    [
+     153,
+     -0.03333197,
+     -0.03333204
+    ],
+    [
+     230,
+     0.00640048,
+     0.006400464
+    ],
+    [
+     231,
+     0.00640048,
+     0.006400464
+    ],
+    [
+     249,
+     0.0002245051,
+     0.0002245072
+    ],
+    [
+     284,
+     0.0009274997,
+     0.0009275062
+    ]
+   ],
+   "all_mismatches": [
+    [
+     10,
+     -0.003625689,
+     -0.003625668
+    ],
+    [
+     43,
+     0.02225719,
+     0.02225722
+    ],
+    [
+     105,
+     0.0460793,
+     0.0460794
+    ],
+    [
+     111,
+     0.0599505,
+     0.05995038
+    ],
+    [
+     152,
+     -0.03333197,
+     -0.03333204
+    ],
+    [
+     153,
+     -0.03333197,
+     -0.03333204
+    ],
+    [
+     230,
+     0.00640048,
+     0.006400464
+    ],
+    [
+     231,
+     0.00640048,
+     0.006400464
+    ],
+    [
+     249,
+     0.0002245051,
+     0.0002245072
+    ],
+    [
+     284,
+     0.0009274997,
+     0.0009275062
+    ],
+    [
+     285,
+     0.0009274997,
+     0.0009275062
+    ],
+    [
+     393,
+     3.442188e-08,
+     3.442195e-08
+    ],
+    [
+     428,
+     9.240424e-08,
+     9.240445e-08
+    ],
+    [
+     429,
+     9.240424e-08,
+     9.240445e-08
+    ],
+    [
+     466,
+     0.04949506,
+     0.04949501
+    ],
+    [
+     516,
+     -0.02183629,
+     -0.02183626
+    ],
+    [
+     517,
+     -0.02183629,
+     -0.02183626
+    ],
+    [
+     537,
+     0.0001544329,
+     0.0001544319
+    ],
+    [
+     656,
+     -0.003011554,
+     -0.003011611
+    ],
+    [
+     657,
+     -0.003011554,
+     -0.003011611
+    ],
+    [
+     680,
+     0.07489748,
+     0.07489734
+    ],
+    [
+     687,
+     -0.1429735,
+     -0.1429737
+    ],
+    [
+     692,
+     -0.02150541,
+     -0.02150554
+    ],
+    [
+     728,
+     -0.007671686,
+     -0.007671718
+    ],
+    [
+     729,
+     -0.007671686,
+     -0.007671718
+    ],
+    [
+     930,
+     0.003626815,
+     0.003626811
+    ],
+    [
+     931,
+     0.003626815,
+     0.003626811
+    ],
+    [
+     972,
+     0.007660752,
+     0.007660737
+    ],
+    [
+     1044,
+     -0.004193919,
+     -0.004193936
+    ],
+    [
+     1092,
+     0.004045242,
+     0.004045269
+    ],
+    [
+     1093,
+     0.004045242,
+     0.004045269
+    ],
+    [
+     1160,
+     -0.04043116,
+     -0.04043121
+    ],
+    [
+     1161,
+     -0.04043116,
+     -0.04043121
+    ],
+    [
+     1198,
+     -0.02972085,
+     -0.02972088
+    ],
+    [
+     1256,
+     7.123381e-08,
+     7.123389e-08
+    ],
+    [
+     1292,
+     9.545098e-06,
+     9.545172e-06
+    ],
+    [
+     1293,
+     9.545098e-06,
+     9.545172e-06
+    ],
+    [
+     1401,
+     0.03850381,
+     0.03850386
+    ],
+    [
+     1544,
+     0.04971427,
+     0.04971418
+    ],
+    [
+     1556,
+     -0.05120801,
+     -0.05120812
+    ],
+    [
+     1812,
+     -0.02426543,
+     -0.02426539
+    ],
+    [
+     1813,
+     -0.02426543,
+     -0.02426539
+    ]
+   ],
+   "file": "intermediary_objects/me_parents_results.rds",
+   "decimals_in_output": 1818,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 1818,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 288,
+   "n_rerun": 288,
+   "n_compared": 288,
+   "n_mismatch": 6,
+   "count_equal": true,
+   "first_mismatches": [
+    [
+     159,
+     0.06022493,
+     0.06022505
+    ],
+    [
+     165,
+     0.03672214,
+     0.03672201
+    ],
+    [
+     194,
+     0.06941804,
+     0.06941817
+    ],
+    [
+     195,
+     0.06941804,
+     0.06941817
+    ],
+    [
+     206,
+     0.03401245,
+     0.03401231
+    ],
+    [
+     207,
+     0.03401245,
+     0.03401231
+    ]
+   ],
+   "all_mismatches": [
+    [
+     159,
+     0.06022493,
+     0.06022505
+    ],
+    [
+     165,
+     0.03672214,
+     0.03672201
+    ],
+    [
+     194,
+     0.06941804,
+     0.06941817
+    ],
+    [
+     195,
+     0.06941804,
+     0.06941817
+    ],
+    [
+     206,
+     0.03401245,
+     0.03401231
+    ],
+    [
+     207,
+     0.03401245,
+     0.03401231
+    ]
+   ],
+   "file": "intermediary_objects/me_parents_results_integ.rds",
+   "decimals_in_output": 288,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 288,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 150,
+   "n_rerun": 150,
+   "n_compared": 150,
+   "n_mismatch": 12,
+   "count_equal": true,
+   "first_mismatches": [
+    [
+     13,
+     0.02225719,
+     0.02225722
+    ],
+    [
+     30,
+     0.01974496,
+     0.01666654
+    ],
+    [
+     31,
+     -0.2256883,
+     -0.2572335
+    ],
+    [
+     33,
+     0.07859132,
+     0.08382365
+    ],
+    [
+     34,
+     0.09667312,
+     0.1011419
+    ],
+    [
+     36,
+     0.8016317,
+     0.8423968
+    ],
+    [
+     37,
+     0.01956691,
+     0.01098132
+    ],
+    [
+     39,
+     -0.1095263,
+     -0.1212111
+    ],
+    [
+     40,
+     -0.3847014,
+     -0.4235971
+    ],
+    [
+     42,
+     0.1490162,
+     0.1545442
+    ]
+   ],
+   "all_mismatches": [
+    [
+     13,
+     0.02225719,
+     0.02225722
+    ],
+    [
+     30,
+     0.01974496,
+     0.01666654
+    ],
+    [
+     31,
+     -0.2256883,
+     -0.2572335
+    ],
+    [
+     33,
+     0.07859132,
+     0.08382365
+    ],
+    [
+     34,
+     0.09667312,
+     0.1011419
+    ],
+    [
+     36,
+     0.8016317,
+     0.8423968
+    ],
+    [
+     37,
+     0.01956691,
+     0.01098132
+    ],
+    [
+     39,
+     -0.1095263,
+     -0.1212111
+    ],
+    [
+     40,
+     -0.3847014,
+     -0.4235971
+    ],
+    [
+     42,
+     0.1490162,
+     0.1545442
+    ],
+    [
+     43,
+     -0.06667517,
+     -0.09086983
+    ],
+    [
+     67,
+     0.01686073,
+     0.01686069
+    ]
+   ],
+   "file": "intermediary_objects/me_parents_results_items.rds",
+   "decimals_in_output": 150,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 150,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 15,
+   "n_rerun": 15,
+   "n_compared": 15,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "intermediary_objects/me_parents_results_mental.rds",
+   "decimals_in_output": 15,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 15,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 72,
+   "n_rerun": 72,
+   "n_compared": 72,
+   "n_mismatch": 4,
+   "count_equal": true,
+   "first_mismatches": [
+    [
+     50,
+     0.02505198,
+     0.02505203
+    ],
+    [
+     51,
+     0.02505198,
+     0.02505203
+    ],
+    [
+     62,
+     0.1816787,
+     0.1816785
+    ],
+    [
+     63,
+     0.1816787,
+     0.1816785
+    ]
+   ],
+   "all_mismatches": [
+    [
+     50,
+     0.02505198,
+     0.02505203
+    ],
+    [
+     51,
+     0.02505198,
+     0.02505203
+    ],
+    [
+     62,
+     0.1816787,
+     0.1816785
+    ],
+    [
+     63,
+     0.1816787,
+     0.1816785
+    ]
+   ],
+   "file": "intermediary_objects/me_parents_results_recom.rds",
+   "decimals_in_output": 72,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 72,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 3415,
+   "n_rerun": 3415,
+   "n_compared": 3415,
+   "n_mismatch": 57,
+   "count_equal": true,
+   "first_mismatches": [
+    [
+     28,
+     -0.002304599,
+     -0.002304616
+    ],
+    [
+     44,
+     0.002716654,
+     0.002716657
+    ],
+    [
+     67,
+     0.0001219993,
+     0.0001219991
+    ],
+    [
+     191,
+     0.001653718,
+     0.001653711
+    ],
+    [
+     247,
+     0.001506021,
+     0.001506016
+    ],
+    [
+     249,
+     2.670856e-08,
+     2.670824e-08
+    ],
+    [
+     284,
+     0.0002013103,
+     0.0002013099
+    ],
+    [
+     285,
+     0.0002013103,
+     0.0002013099
+    ],
+    [
+     464,
+     0.01535036,
+     0.01535038
+    ],
+    [
+     465,
+     0.000102161,
+     0.0001021601
+    ]
+   ],
+   "all_mismatches": [
+    [
+     28,
+     -0.002304599,
+     -0.002304616
+    ],
+    [
+     44,
+     0.002716654,
+     0.002716657
+    ],
+    [
+     67,
+     0.0001219993,
+     0.0001219991
+    ],
+    [
+     191,
+     0.001653718,
+     0.001653711
+    ],
+    [
+     247,
+     0.001506021,
+     0.001506016
+    ],
+    [
+     249,
+     2.670856e-08,
+     2.670824e-08
+    ],
+    [
+     284,
+     0.0002013103,
+     0.0002013099
+    ],
+    [
+     285,
+     0.0002013103,
+     0.0002013099
+    ],
+    [
+     464,
+     0.01535036,
+     0.01535038
+    ],
+    [
+     465,
+     0.000102161,
+     0.0001021601
+    ],
+    [
+     472,
+     -0.01245536,
+     -0.01245539
+    ],
+    [
+     839,
+     1.070733e-06,
+     1.070729e-06
+    ],
+    [
+     911,
+     7.754038e-05,
+     7.754061e-05
+    ],
+    [
+     912,
+     0.001241818,
+     0.001241821
+    ],
+    [
+     967,
+     0.009442256,
+     0.009442266
+    ],
+    [
+     968,
+     0.009442256,
+     0.009442266
+    ],
+    [
+     983,
+     1.370736e-05,
+     1.370744e-05
+    ],
+    [
+     986,
+     0.07693773,
+     0.07693781
+    ],
+    [
+     992,
+     0.01761174,
+     0.01761168
+    ],
+    [
+     1271,
+     0.001524422,
+     0.001524419
+    ],
+    [
+     1343,
+     9.856429e-07,
+     9.85644e-07
+    ],
+    [
+     1347,
+     -0.006759612,
+     -0.00675963
+    ],
+    [
+     1416,
+     0.005249057,
+     0.005249075
+    ],
+    [
+     1749,
+     0.02561721,
+     0.02561718
+    ],
+    [
+     1750,
+     0.02561721,
+     0.02561718
+    ],
+    [
+     1825,
+     -0.009678898,
+     -0.009678867
+    ],
+    [
+     1826,
+     -0.009678898,
+     -0.009678867
+    ],
+    [
+     1920,
+     3.424542e-05,
+     3.424547e-05
+    ],
+    [
+     1998,
+     0.02317191,
+     0.02317188
+    ],
+    [
+     2068,
+     -0.002272581,
+     -0.002272565
+    ],
+    [
+     2077,
+     0.001487678,
+     0.001487681
+    ],
+    [
+     2097,
+     0.003723731,
+     0.003723748
+    ],
+    [
+     2266,
+     -0.001926293,
+     -0.001926291
+    ],
+    [
+     2363,
+     0.005744848,
+     0.005744829
+    ],
+    [
+     2505,
+     -0.002868295,
+     -0.002868312
+    ],
+    [
+     2601,
+     0.002311666,
+     0.002311672
+    ],
+    [
+     2602,
+     0.002311666,
+     0.002311672
+    ],
+    [
+     2637,
+     0.0009781642,
+     0.0009781665
+    ],
+    [
+     2782,
+     0.0004323936,
+     0.0004323947
+    ],
+    [
+     2853,
+     0.0002229881,
+     0.0002229873
+    ],
+    [
+     2854,
+     0.008367989,
+     0.008368001
+    ],
+    [
+     2857,
+     -0.0009787004,
+     -0.0009786983
+    ],
+    [
+     2907,
+     0.04481808,
+     0.04481803
+    ],
+    [
+     2908,
+     0.04481808,
+     0.04481803
+    ],
+    [
+     2933,
+     -0.006607555,
+     -0.006607543
+    ],
+    [
+     2979,
+     0.006464992,
+     0.006464976
+    ],
+    [
+     2980,
+     0.006464992,
+     0.006464976
+    ],
+    [
+     3141,
+     0.001132492,
+     0.001132495
+    ],
+    [
+     3213,
+     7.135007e-07,
+     7.134999e-07
+    ],
+    [
+     3286,
+     0.03107932,
+     0.03107928
+    ],
+    [
+     3339,
+     0.01294444,
+     0.01294441
+    ],
+    [
+     3340,
+     0.01294444,
+     0.01294441
+    ],
+    [
+     3358,
+     0.05052437,
+     0.05052446
+    ],
+    [
+     3359,
+     0.0004225763,
+     0.0004225773
+    ],
+    [
+     3364,
+     0.04891469,
+     0.0489146
+    ],
+    [
+     3393,
+     0.01117425,
+     0.01117427
+    ],
+    [
+     3394,
+     0.01117425,
+     0.01117427
+    ]
+   ],
+   "file": "intermediary_objects/me_youth_results.rds",
+   "decimals_in_output": 3415,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 3415,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 216,
+   "n_rerun": 216,
+   "n_compared": 216,
+   "n_mismatch": 7,
+   "count_equal": true,
+   "first_mismatches": [
+    [
+     14,
+     0.01535036,
+     0.01535038
+    ],
+    [
+     15,
+     2.330805e-09,
+     2.330776e-09
+    ],
+    [
+     22,
+     -0.01306245,
+     -0.01306248
+    ],
+    [
+     62,
+     0.02272838,
+     0.02272841
+    ],
+    [
+     63,
+     0.02272838,
+     0.02272841
+    ],
+    [
+     138,
+     0.04177853,
+     0.04177858
+    ],
+    [
+     139,
+     0.04177853,
+     0.04177858
+    ]
+   ],
+   "all_mismatches": [
+    [
+     14,
+     0.01535036,
+     0.01535038
+    ],
+    [
+     15,
+     2.330805e-09,
+     2.330776e-09
+    ],
+    [
+     22,
+     -0.01306245,
+     -0.01306248
+    ],
+    [
+     62,
+     0.02272838,
+     0.02272841
+    ],
+    [
+     63,
+     0.02272838,
+     0.02272841
+    ],
+    [
+     138,
+     0.04177853,
+     0.04177858
+    ],
+    [
+     139,
+     0.04177853,
+     0.04177858
+    ]
+   ],
+   "file": "intermediary_objects/me_youth_results_events.rds",
+   "decimals_in_output": 216,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 216,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 150,
+   "n_rerun": 150,
+   "n_compared": 150,
+   "n_mismatch": 5,
+   "count_equal": true,
+   "first_mismatches": [
+    [
+     37,
+     0.1575311,
+     0.1575309
+    ],
+    [
+     40,
+     -0.01856596,
+     -0.01856593
+    ],
+    [
+     67,
+     0.000749343,
+     0.0007493377
+    ],
+    [
+     88,
+     -0.002304599,
+     -0.002304616
+    ],
+    [
+     104,
+     0.002716654,
+     0.002716657
+    ]
+   ],
+   "all_mismatches": [
+    [
+     37,
+     0.1575311,
+     0.1575309
+    ],
+    [
+     40,
+     -0.01856596,
+     -0.01856593
+    ],
+    [
+     67,
+     0.000749343,
+     0.0007493377
+    ],
+    [
+     88,
+     -0.002304599,
+     -0.002304616
+    ],
+    [
+     104,
+     0.002716654,
+     0.002716657
+    ]
+   ],
+   "file": "intermediary_objects/me_youth_results_items.rds",
+   "decimals_in_output": 150,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 150,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 72,
+   "n_rerun": 72,
+   "n_compared": 72,
+   "n_mismatch": 4,
+   "count_equal": true,
+   "first_mismatches": [
+    [
+     13,
+     0.007975356,
+     0.00797532
+    ],
+    [
+     15,
+     1.852288e-12,
+     1.85226e-12
+    ],
+    [
+     62,
+     -0.004539355,
+     -0.004539393
+    ],
+    [
+     63,
+     -0.004539355,
+     -0.004539393
+    ]
+   ],
+   "all_mismatches": [
+    [
+     13,
+     0.007975356,
+     0.00797532
+    ],
+    [
+     15,
+     1.852288e-12,
+     1.85226e-12
+    ],
+    [
+     62,
+     -0.004539355,
+     -0.004539393
+    ],
+    [
+     63,
+     -0.004539355,
+     -0.004539393
+    ]
+   ],
+   "file": "intermediary_objects/me_youth_results_recom.rds",
+   "decimals_in_output": 72,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 72,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  },
+  {
+   "n_orig": 15,
+   "n_rerun": 15,
+   "n_compared": 15,
+   "n_mismatch": 0,
+   "count_equal": true,
+   "first_mismatches": [],
+   "all_mismatches": [],
+   "file": "intermediary_objects/me_youth_results_sad.rds",
+   "decimals_in_output": 15,
+   "decimals_found_in_paper": 0,
+   "paper_match": {
+    "found": 0,
+    "of": 15,
+    "chance_rate": 0.0,
+    "p_value": 1.0
+   }
+  }
+ ],
+ "entry_rule": "numbered",
+ "entry_cwd": "/work/repro/fe_work_v4i5b_b4/work_21486584",
+ "stata_only": false,
+ "pkg_install": {
+  "r_pkgs": [
+   "ClustOfVar",
+   "dplyr",
+   "estimatr",
+   "gridExtra",
+   "kableExtra",
+   "knitr",
+   "ltm",
+   "marginaleffects",
+   "pacman",
+   "plyr",
+   "readxl",
+   "stringr",
+   "texreg",
+   "tidyverse"
+  ],
+  "py_pkgs": [],
+  "failed": []
+ },
+ "compat_shims": [
+  "setwd/chdir to a missing path is ignored"
+ ],
+ "hashseed": [
+  "0",
+  "1"
+ ],
+ "not_regenerated": [
+  "data_parents.csv"
+ ],
+ "numbers_not_regenerated": 53368,
+ "numbers_unstable": 0,
+ "unstable_indices": [],
+ "deterministic": true,
+ "numbers_compared": 7181,
+ "mismatches": 145,
+ "match_share": 0.9798,
+ "verdict": "partial",
+ "wall_seconds": 6612,
+ "hygiene": {
+  "issues": [
+   {
+    "kind": "no_master_script",
+    "where": null,
+    "detail": "no recognised master or entry script"
+   },
+   {
+    "kind": "backslash_path",
+    "where": "2_analysis_parents.R",
+    "detail": "Outgroup\\nevent\\nRSVP\" = \"outgr_event_rsvp\","
+   },
+   {
+    "kind": "backslash_path",
+    "where": "1_analysis_youth.R",
+    "detail": "Outgroup\\nevent\\nRSVP\"       = \"outgr_event_rsvp\","
+   },
+   {
+    "kind": "no_lock_file",
+    "where": null,
+    "detail": "dependencies not declared (no renv.lock, requirements.txt, environment.yml, or Project.toml)"
+   },
+   {
+    "kind": "no_readme_versions",
+    "where": null,
+    "detail": "no README that names runtime or software versions"
+   }
+  ]
+ },
+ "env_repair": {
+  "rounds": 0,
+  "missing": {
+   "r": [],
+   "python": []
+  }
+ },
+ "infra_v4i": {
+  "mem_gb": "12",
+  "timeout": 7200,
+  "nproc_extra": 4000
+ },
+ "paper_target": {
+  "paper_source": null,
+  "targets": 0
+ },
+ "infra_v4i2": {},
+ "infra_v4i3": {
+  "x5_cwd": {},
+  "x4_args": {},
+  "x1_substitutions": [],
+  "x1_tool_versions": {}
+ },
+ "infra_v4i4": {
+  "y1_y4_events": [],
+  "y3_rdata_files_compared": [
+   "intermediary_objects/me_parents_results.rds",
+   "intermediary_objects/me_parents_results_integ.rds",
+   "intermediary_objects/me_parents_results_items.rds",
+   "intermediary_objects/me_parents_results_mental.rds",
+   "intermediary_objects/me_parents_results_recom.rds",
+   "intermediary_objects/me_youth_results.rds",
+   "intermediary_objects/me_youth_results_events.rds",
+   "intermediary_objects/me_youth_results_items.rds",
+   "intermediary_objects/me_youth_results_recom.rds",
+   "intermediary_objects/me_youth_results_sad.rds"
+  ]
+ },
+ "infra_v4i5": {
+  "z7_installed_now": [],
+  "z8b_cuda_dirs_cache": [],
+  "z11_removed": 2786,
+  "rpkg": {
+   "z5_binary": {
+    "latest": [
+     "ClustOfVar",
+     "ltm",
+     "marginaleffects"
+    ]
+   },
+   "load_check": [
+    {
+     "bad": {}
+    }
+   ]
+  },
+  "z_events": []
+ }
+}

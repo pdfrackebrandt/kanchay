@@ -1,0 +1,29 @@
+{
+ "version": "code-v4infra5b",
+ "id": 8095574,
+ "title": "Catholic Censorship and the Demise of Knowledge Production in Early Modern Italy",
+ "paper_text": true,
+ "outcome": "partial",
+ "reason": "match share 1.0",
+ "evidence": {
+  "code_check_verdict": "partial",
+  "numbers_compared_to_shipped": 198,
+  "mismatches": 0,
+  "runs": 13,
+  "failed_runs": 11,
+  "paper_decimals_found": 7,
+  "paper_decimals_of": 25111,
+  "paper_match_min_p": 3.06e-45,
+  "matches_paper": false,
+  "paper_target": {
+   "paper_source": "manifest",
+   "targets": 52,
+   "found": 43,
+   "coverage": 0.8269,
+   "chance_rate": 0.7404,
+   "p_value": 0.0995
+  },
+  "paper_target_pass": false
+ },
+ "seconds": 1206
+}

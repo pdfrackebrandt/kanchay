@@ -1,0 +1,118 @@
+{
+ "sandbox": "bwrap: no network, no /work or /home, rlimits",
+ "languages": {
+  "R": 2
+ },
+ "entry": "R",
+ "readme_mentions_restricted_data": false,
+ "runs": [
+  {
+   "cmd": "cd '/work/repro/fe_work_v4i5b_b4/work_8170048/3 replication package' && /work/repro/renv/bin/Rscript 'analysis and figures for SOM.R'",
+   "rc": 0,
+   "tail": "paste(\"Human \\nn = \", format(sum(datanoaligned$advice.coded ==  :\n  \"y\" is not a graphical parameter\nWarning messages:\n1: In mtext(x = 3.5, y = 0.4, cex = 0.7, paste(\"AI \\nn = \", format(sum(datanoaligned$advice.coded ==  :\n  \"x\" is not a graphical parameter\n2: In mtext(x = 3.5, y = 0.4, cex = 0.7, paste(\"AI \\nn = \", format(sum(datanoaligned$advice.coded ==  :\n  \"y\" is not a graphical parameter\nWarning messages:\n1: In mtext(x = 3.5, y = 0.4, cex = 0.7, paste(\"Human \\nn = \", format(sum(datanoaligned$advice.coded ==  :\n  \"x\" is not a graphical parameter\n2: In mtext(x = 3.5, y = 0.4, cex = 0.7, paste(\"Human \\nn = \", format(sum(datanoaligned$advice.coded ==  :\n  \"y\" is not a graphical parameter\nWarning messages:\n1: In mtext(x = 3.5, y = 0.4, cex = 0.7, paste(\"AI \\nn = \", format(sum(datanoaligned$advice.coded ==  :\n  \"x\" is not a graphical parameter\n2: In mtext(x = 3.5, y = 0.4, cex = 0.7, paste(\"AI \\nn = \", format(sum(datanoaligned$advice.coded ==  :\n  \"y\" is not a graphical parameter\nWarning messages:\n1: In mtext(x = 3.5, y = 0.4, cex = 0.7, paste(\"No advice \\nn = \",  :\n  \"x\" is not a graphical parameter\n2: In mtext(x = 3.5, y = 0.4, cex = 0.7, paste(\"No advice \\nn = \",  :\n  \"y\" is not a graphical parameter\nLoading required package: coda\nLoading required package: Matrix\n************\nWelcome to BayesFactor 0.9.12-4.8. If you have questions, please contact Richard Morey (<email>).\n\nType BFManual() to open the manual.\n************\nWaiting for profiling to be done...\n"
+  },
+  {
+   "cmd": "cd '/work/repro/fe_work_v4i5b_b4/work_8170048/3 replication package' && /work/repro/renv/bin/Rscript 'analysis and figures for the main paper.R'",
+   "rc": 0,
+   "tail": "**\u2019 0.001 \u2018**\u2019 0.01 \u2018*\u2019 0.05 \u2018.\u2019 0.1 \u2018 \u2019 1\n\nResidual standard error: 1.468 on 781 degrees of freedom\nMultiple R-squared:  0.1054,\tAdjusted R-squared:  0.09166 \nF-statistic: 7.668 on 12 and 781 DF,  p-value: 1.474e-13\n\n[1] 794  47\nRows: 2610 Columns: 42\n\u2500\u2500 Column specification \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\nDelimiter: \",\"\nchr (14): Control Q1.try1, Control Q1.try2, Control Q2.try1, Control Q2.try2...\ndbl (28): Progress, Duration (in seconds), completed.die.roll, completed.die...\n\n\u2139 Use `spec()` to retrieve the full column specification for this data.\n\u2139 Specify the column types or set `show_col_types = FALSE` to quiet this message.\nRows: 120 Columns: 8\n\u2500\u2500 Column specification \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\nDelimiter: \",\"\nchr (5): ID, Source, Group/Treatment, Text, what does the advice promote? (f...\ndbl (3): Grammarly, text number (like in qualtrics), read\n\n\u2139 Use `spec()` to retrieve the full column specification for this data.\n\u2139 Specify the column types or set `show_col_types = FALSE` to quiet this message.\nWarning message:\nUnknown or uninitialised column: `typecodeforgramerly`. \nWaiting for profiling to be done...\nWaiting for profiling to be done...\nWaiting for profiling to be done...\nWaiting for profiling to be done...\nWaiting for profiling to be done...\nWaiting for profiling to be done...\nWaiting for profiling to be done...\nWaiting for profiling to be done...\nWarning message:\nUnknown or uninitialised column: `newcoding`. \n"
+  }
+ ],
+ "files": [],
+ "entry_rule": "llm_readme",
+ "entry_cwd": ".",
+ "stata_only": false,
+ "pkg_install": {
+  "r_pkgs": [
+   "BayesFactor",
+   "readr"
+  ],
+  "py_pkgs": [],
+  "failed": []
+ },
+ "compat_shims": [
+  "setwd/chdir to a missing path is ignored"
+ ],
+ "hashseed": [
+  "0"
+ ],
+ "not_regenerated": [
+  "Final advice set (120 - 20x2x3).csv",
+  "data.csv"
+ ],
+ "numbers_not_regenerated": 66751,
+ "numbers_unstable": 0,
+ "unstable_indices": [],
+ "deterministic": true,
+ "numbers_compared": 0,
+ "mismatches": 0,
+ "verdict": "partial",
+ "why": "ran cleanly but rewrote none of the shipped outputs",
+ "wall_seconds": 87,
+ "hygiene": {
+  "issues": [
+   {
+    "kind": "no_master_script",
+    "where": null,
+    "detail": "no recognised master or entry script"
+   },
+   {
+    "kind": "no_lock_file",
+    "where": null,
+    "detail": "dependencies not declared (no renv.lock, requirements.txt, environment.yml, or Project.toml)"
+   },
+   {
+    "kind": "no_readme_versions",
+    "where": null,
+    "detail": "no README that names runtime or software versions"
+   }
+  ]
+ },
+ "env_repair": {
+  "rounds": 0,
+  "missing": {
+   "r": [],
+   "python": []
+  }
+ },
+ "infra_v4i": {
+  "mem_gb": "12",
+  "timeout": 7200,
+  "nproc_extra": 4000
+ },
+ "paper_target": {
+  "paper_source": null,
+  "targets": 317,
+  "found": 213,
+  "coverage": 0.6719,
+  "chance_rate": 0.344,
+  "p_value": 1.48e-32
+ },
+ "infra_v4i2": {},
+ "infra_v4i3": {
+  "x5_cwd": {},
+  "x4_args": {},
+  "x1_substitutions": [],
+  "x1_tool_versions": {}
+ },
+ "infra_v4i4": {
+  "y1_y4_events": [],
+  "y3_rdata_files_compared": []
+ },
+ "infra_v4i5": {
+  "z7_installed_now": [],
+  "z8b_cuda_dirs_cache": [],
+  "rpkg": {
+   "z5_binary": {
+    "latest": [
+     "BayesFactor"
+    ]
+   },
+   "load_check": [
+    {
+     "bad": {}
+    }
+   ]
+  },
+  "z_events": []
+ }
+}

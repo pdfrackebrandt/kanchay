@@ -1,0 +1,29 @@
+{
+ "version": "code-v4infra5b",
+ "id": 8170197,
+ "title": "Decision Times Reveal Private Information in Strategic Settings: Evidence from Bargaining Experiments",
+ "paper_text": false,
+ "outcome": "partial",
+ "reason": "ran, but 0 of 81 regenerated decimals found in the paper text (no shipped outputs)",
+ "evidence": {
+  "code_check_verdict": "partial",
+  "numbers_compared_to_shipped": 0,
+  "mismatches": 0,
+  "runs": 1,
+  "failed_runs": 0,
+  "paper_decimals_found": 0,
+  "paper_decimals_of": 81,
+  "paper_match_min_p": 1.0,
+  "matches_paper": false,
+  "paper_target": {
+   "paper_source": null,
+   "targets": 0,
+   "found": null,
+   "coverage": null,
+   "chance_rate": null,
+   "p_value": null
+  },
+  "paper_target_pass": false
+ },
+ "seconds": 41
+}

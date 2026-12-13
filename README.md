@@ -20,7 +20,7 @@
 
 | *Measuring Markets for Network Goods* (development) | Held-out code, 40 packages | Lean, 195 held-out claims |
 |:-:|:-:|:-:|
-| **492 / 492** numbers reproduced | **11 / 13** held-out papers that ran partly reproduced (none fully yet) | **0 / 195** proved |
+| **492 / 492** numbers reproduced | **17 / 40** packages now produce results (13 before); none confirmed fully yet | **0 / 195** proved |
 
 </div>
 
@@ -57,23 +57,31 @@ The replication package is public on Zenodo (10.5281/zenodo.21419250, R and Pyth
 
 ## Honest status
 
-**Held-out code replication: of the 13 held-out papers that ran, 11 partly reproduced their published numbers (automatic check); none fully yet.** 27 more could not run, mostly because of setup problems (packages that would not install), not missing code; fixing the runtime is the next step.
+**Held-out code replication, after the runtime fixes (rerun of 13 Dec 2026): 17 of the 40 held-out packages now produce results, up from 13. None is a confirmed full replication yet.** 23 still could not run.
 
-These were fresh public-data replication packages from economics journals on Zenodo, frozen and hashed before scoring, and never used to tune the code. Labels are automatic. A full replication would also need a blind hand check against the paper, but no package qualified for one.
+What the 17 look like:
+- **4 shipped outputs we could compare, and mostly match.** 8095574 matches 198 of 198 numbers (but 11 of its 13 scripts failed). 21486584 matches 98% of 7,181. 19670063 matches 96% of 877. 24358451 matches all 2,239, but only after ignoring 4 values that change on every run (such as timestamps), so it counts as partial until a blind hand check against the paper.
+- **10 ran, but the package ships no output files**, so the checker had nothing to compare. These are "ran, not verified", not "partly reproduced". The earlier wording ("11 of 13 partly reproduced") was too generous: 7 of those 11 were this kind.
+- **3 disagree with the shipped outputs** (about half the numbers match, or the outputs do not line up), or hit the time limit part-way.
 
-| Batch (frozen code version) | Finished / selected | Replicated | Partial | Failed | Could not run |
+This is a rerun of the same 40 held-out packages with a fixed runtime (code version v4infra5b). We chose the fix classes after seeing why these packages failed, so it is not an out-of-sample estimate. We never tuned on them: the fixes were validated on development packages, and the code and scorer were hashed before the rerun. The old results stay in this repo, and the two are not pooled. A full replication also needs a blind hand check against the paper, and no package has had one yet.
+
+| Batch | Finished / selected | Replicated | Partial | Failed | Could not run |
 |---|---|---|---|---|---|
-| b3 (v4infra3) | 20 / 21 | 0 | 3 | 1 | 16 |
-| b4 (v4infra4) | 12 / 15 | 0 | 5 | 1 | 6 |
-| b5 (v4infra4, journals with pre-publication reproducibility checks) | 8 / 9 | 0 | 3 | 0 | 5 |
-| **Total** | **40 / 45** | **0** | **11** | **2** | **27** |
+| b3 | 20 / 21 | 0 → 0 | 3 → 3 | 1 → 2 | 16 → 15 |
+| b4 | 12 / 15 | 0 → 0 | 5 → 7 | 1 → 1 | 6 → 4 |
+| b5 (journals with pre-publication reproducibility checks) | 8 / 9 | 0 → 0 | 3 → 4 | 0 → 0 | 5 → 4 |
+| **Total** | **40 / 45** | **0 → 0** | **11 → 14** | **2 → 3** | **27 → 23** |
 
-The runs were stopped on 24 Nov 2026 with 5 packages unfinished. "Partial" means some regenerated numbers matched the shipped outputs. A full replication means the whole package reran and its numbers matched the paper's own tables. No package met that bar. The closest case is described below: two tables reproduced exactly, but other scripts in the package failed.
+Each cell is before → after (frozen v4infra3/v4infra4 results, then v4infra5b). Full table: `verify/formal/results/HELDOUT40_V4I5B.md`. The earlier runs were stopped on 24 Nov 2026 with 5 of the 45 selected packages unfinished. "Partial" means the package ran and some numbers matched, or it ran and nothing could be compared. A full replication means the whole package reran and its numbers matched the paper's own tables.
 
-Why so many could not run (diagnosis of b3 in `verify/formal/results/B3_CNR_DIAGNOSIS.md`):
-- **Environment and installation:** most failures. Examples are R packages that exist only on GitHub, packages that need system libraries, archived CRAN versions, a missing Python–R bridge, and parallel workers dying inside the sandbox.
-- **Author-side problems:** data not shipped, file paths that only work on the authors' machines, and missing tools such as Stata.
-- **Compute:** script time limits (up to 2 h per script) and out-of-memory kills on a 15 GB machine. Killed packages were not counted as failures.
+What changed (generic runtime fixes, listed in `verify/formal/results/HELDOUT40_CAUSES_10dec.md`): R packages installed as binaries from the snapshot dated at deposit time, GitHub-only and archived R packages found, system libraries installed, CPU-only PyTorch, author file paths remapped, and run-time values ignored when comparing. Scoring rules were set before the rerun: a flip that depends only on ignoring run-time values counts as partial, and a disk-guard skip never counts as a replication. The first rule applied once (24358451, above). The disk-guard rule never fired, and no PyTorch install ignored its date cap.
+
+What still blocks the other 23 (`verify/formal/results/HELDOUT40_V4I5B_CAUSES.md`, read from run logs):
+- **Runtime problems we can fix: 12.** Libraries too new for old code (sklearn, pandas, ggplot2), archived or GitHub-only packages not resolved, a missing Java library, a missing Python module in the per-package environment, and one unhandled script-path pattern.
+- **Needs more time, memory or cores: 8.** Scripts that hit the 2 h limit or the 12 GB memory limit.
+- **The package does not ship the data the scripts read: 3.**
+- None of the 23 is Stata-only, MATLAB-only or flagged as restricted data.
 
 **What does work:**
 - **The honest checker.** On the planted-fault fixtures (`verify/fixtures/known_truth`, `verify/fixtures/mutations`), packages that only reproduce their own outputs are not given a clean top tier.

@@ -1,0 +1,231 @@
+{
+ "sandbox": "bwrap: no network, no /work or /home, rlimits",
+ "languages": {},
+ "entry": "R",
+ "readme_mentions_restricted_data": false,
+ "runs": [
+  {
+   "cmd": "cd '/work/repro/fe_work_v4i5b_b5/work_16924797/Final package' && /work/repro/renv/bin/Rscript -e 'rmarkdown::render(\"Replication-Script.Rmd\")'",
+   "rc": 1,
+   "tail": "1/71                   \n2/71 [setup]           \n3/71                   \n4/71 [unnamed-chunk-1] \n\n\nprocessing file: Replication-Script.Rmd\nError:\n! package or namespace load failed for 'xlsx':\n .onLoad failed in loadNamespace() for 'rJava', details:\n  call: dyn.load(file, DLLpath = DLLpath, ...)\n  error: unable to load shared object '/work/repro/infra_v4i/x2/r/2025-08-22/rJava/libs/rJava.so':\n  libjvm.so: cannot open shared object file: No such file or directory\nBacktrace:\n    \u2586\n 1. \u2514\u2500base::library(xlsx)\n 2.   \u2514\u2500base::tryCatch(...)\n 3.     \u2514\u2500base (local) tryCatchList(expr, classes, parentenv, handlers)\n 4.       \u2514\u2500base (local) tryCatchOne(expr, names, parentenv, handlers[[1L]])\n 5.         \u2514\u2500value[[3L]](cond)\n\nQuitting from Replication-Script.Rmd:14-33 [unnamed-chunk-1]\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error:",
+     "snippet": "Error:"
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  }
+ ],
+ "files": [],
+ "entry_rule": "rmd",
+ "entry_cwd": "/work/repro/fe_work_v4i5b_b5/work_16924797/Final package",
+ "stata_only": false,
+ "pkg_install": {
+  "r_pkgs": [
+   "boot",
+   "car",
+   "data.table",
+   "dplyr",
+   "ggplot2",
+   "ggthemes",
+   "kableExtra",
+   "knitr",
+   "lfe",
+   "readxl",
+   "rstudioapi",
+   "stargazer",
+   "xlsx"
+  ],
+  "py_pkgs": [],
+  "failed": []
+ },
+ "compat_shims": [
+  "setwd/chdir to a missing path is ignored"
+ ],
+ "hashseed": [
+  "0"
+ ],
+ "run_errors": [
+  {
+   "cmd": "cd '/work/repro/fe_work_v4i5b_b5/work_16924797/Final package' && /work/repro/renv/bin/Rscript -e 'rmarkdown::render(\"Replication-Script.Rmd\")'",
+   "pattern": "Error:",
+   "snippet": "Error:"
+  },
+  {
+   "cmd": "cd '/work/repro/fe_work_v4i5b_b5/work_16924797/Final package' && /work/repro/renv/bin/Rscript -e 'rmarkdown::render(\"Replication-Script.Rmd\")'",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  }
+ ],
+ "not_regenerated": [
+  "Additional_Robustness_Data.RData",
+  "Mediation_Data.RData"
+ ],
+ "numbers_not_regenerated": 0,
+ "numbers_unstable": 0,
+ "unstable_indices": [],
+ "deterministic": true,
+ "numbers_compared": 0,
+ "mismatches": 0,
+ "verdict": "not-runnable",
+ "why": "runs failed and produced nothing comparable",
+ "wall_seconds": 72,
+ "hygiene": {
+  "issues": [
+   {
+    "kind": "no_master_script",
+    "where": null,
+    "detail": "no recognised master or entry script"
+   },
+   {
+    "kind": "no_lock_file",
+    "where": null,
+    "detail": "dependencies not declared (no renv.lock, requirements.txt, environment.yml, or Project.toml)"
+   },
+   {
+    "kind": "no_readme_versions",
+    "where": null,
+    "detail": "no README that names runtime or software versions"
+   }
+  ]
+ },
+ "env_repair": {
+  "rounds": 0,
+  "missing": {
+   "r": [],
+   "python": []
+  }
+ },
+ "infra_v4i": {
+  "mem_gb": "12",
+  "timeout": 7200,
+  "nproc_extra": 4000
+ },
+ "paper_target": {
+  "paper_source": null,
+  "targets": 0
+ },
+ "infra_v4i2": {},
+ "infra_v4i3": {
+  "x5_cwd": {},
+  "x4_args": {},
+  "x1_substitutions": [],
+  "x1_tool_versions": {},
+  "x2": {
+   "trigger": "failed scripts: 1",
+   "pinned": "",
+   "r": {
+    "date": "2025-08-22",
+    "lib": "/work/repro/infra_v4i/x2/r/2025-08-22",
+    "repo": "https://packagemanager.posit.co/cran/2025-08-22",
+    "installed": [
+     "Deriv",
+     "Matrix",
+     "MatrixModels",
+     "RcppEigen",
+     "SparseM",
+     "abind",
+     "boot",
+     "car",
+     "carData",
+     "cowplot",
+     "data.table",
+     "doBy",
+     "dplyr",
+     "ggplot2",
+     "ggthemes",
+     "kableExtra",
+     "knitr",
+     "lfe",
+     "lme4",
+     "mgcv",
+     "microbenchmark",
+     "minqa",
+     "nloptr",
+     "nnet",
+     "pbkrtest",
+     "quantreg",
+     "rJava",
+     "readxl",
+     "reformulas",
+     "rstudioapi",
+     "stargazer",
+     "survival",
+     "svglite",
+     "xlsx",
+     "xlsxjars"
+    ],
+    "missing": [],
+    "z5_binary_first": true
+   },
+   "date": "2025-08-22",
+   "applied": true,
+   "default_verdict": "not-runnable"
+  }
+ },
+ "infra_v4i4": {
+  "y1_y4_events": [],
+  "y3_rdata_files_compared": []
+ },
+ "infra_v4i5": {
+  "z7_installed_now": [],
+  "z8b_cuda_dirs_cache": [],
+  "z6b_apt_update_rc": [
+   0
+  ],
+  "rpkg": {
+   "z5_binary": {
+    "latest": [
+     "xlsx"
+    ],
+    "2025-08-22": [
+     "car",
+     "kableExtra",
+     "xlsx"
+    ]
+   },
+   "z6_sysreqs": {
+    "rJava": {
+     "debs": [
+      "default-jdk",
+      "make"
+     ],
+     "rc": 0,
+     "missing_so": "libjvm.so"
+    }
+   },
+   "load_check": [
+    {
+     "bad": {
+      "xlsx": ".onLoad failed in loadNamespace() for 'rJava', details:   call: dyn.load(file, DLLpath = DLLpath, ...)   error: unable to load shared object '/work/repro/infra_v4i/x2/r/2025-08-22/rJava/libs/rJav"
+     }
+    },
+    {
+     "bad": {
+      "xlsx": ".onLoad failed in loadNamespace() for 'rJava', details:   call: dyn.load(file, DLLpath = DLLpath, ...)   error: unable to load shared object '/work/repro/infra_v4i/x2/r/2025-08-22/rJava/libs/rJav"
+     }
+    },
+    {
+     "bad": {
+      "xlsx": ".onLoad failed in loadNamespace() for 'rJava', details:   call: dyn.load(file, DLLpath = DLLpath, ...)   error: unable to load shared object '/work/repro/infra_v4i/x2/r/2025-08-22/rJava/libs/rJav"
+     }
+    },
+    {
+     "bad": {
+      "xlsx": ".onLoad failed in loadNamespace() for 'rJava', details:   call: dyn.load(file, DLLpath = DLLpath, ...)   error: unable to load shared object '/work/repro/infra_v4i/x2/r/2025-08-22/rJava/libs/rJav"
+     }
+    },
+    {
+     "bad": {
+      "xlsx": ".onLoad failed in loadNamespace() for 'rJava', details:   call: dyn.load(file, DLLpath = DLLpath, ...)   error: unable to load shared object '/work/repro/infra_v4i/x2/r/2025-08-22/rJava/libs/rJav"
+     }
+    }
+   ]
+  },
+  "z_events": []
+ }
+}

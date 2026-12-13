@@ -1,0 +1,201 @@
+{
+ "sandbox": "bwrap: no network, no /work or /home, rlimits",
+ "languages": {
+  "R": 2
+ },
+ "entry": "R",
+ "readme_mentions_restricted_data": false,
+ "runs": [
+  {
+   "cmd": "cd /work/repro/fe_work_v4i5b_b3/work_10957107/Replication_package && /work/repro/renv/bin/Rscript table1_mte.R",
+   "rc": 1,
+   "tail": "                      |   0%\n                                                                               \n\n                                                                               \n\n  |                                                                            \n  |                                                                      |   0%\nProgress interrupted by FutureError condition: Failed to retrieve the result of MulticoreFuture (doFuture2-7) from the forked worker (on localhost; PID 19). Post-mortem diagnostic: No process exists with this PID, i.e. the forked localhost worker is no longer alive. The total size of the 11 globals exported is 29.05 KiB. The three largest globals are \u2018...future.seeds_ii\u2019 (6.56 KiB of class \u2018list\u2019), \u2018get_MTE\u2019 (5.91 KiB of class \u2018function\u2019) and \u2018progress\u2019 (5.38 KiB of class \u2018function\u2019)\nError: Failed to retrieve the result of MulticoreFuture (doFuture2-7) from the forked worker (on localhost; PID 19). Post-mortem diagnostic: No process exists with this PID, i.e. the forked localhost worker is no longer alive. The total size of the 11 globals exported is 29.05 KiB. The three largest globals are \u2018...future.seeds_ii\u2019 (6.56 KiB of class \u2018list\u2019), \u2018get_MTE\u2019 (5.91 KiB of class \u2018function\u2019) and \u2018progress\u2019 (5.38 KiB of class \u2018function\u2019)\nIn addition: Warning message:\nIn mccollect(jobs = jobs, wait = TRUE) :\n  1 parallel job did not deliver a result\n\n                                                                               \nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error:",
+     "snippet": "Error: Failed to retrieve the result of MulticoreFuture (doFuture2-7) from the forked worker (on localhost; PID 19). Post-mortem diagnostic: No process exists with this PID, i.e. the forked localhost "
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  },
+  {
+   "cmd": "cd /work/repro/fe_work_v4i5b_b3/work_10957107/Replication_package && /work/repro/renv/bin/Rscript table2_panelmodel.R",
+   "rc": 137,
+   "tail": "Loading required package: Matrix\nLoading required package: MASS\nLoading required package: biglm\nLoading required package: DBI\nThere were 46 warnings (use warnings() to see them)\n"
+  }
+ ],
+ "files": [],
+ "entry_rule": "llm_readme",
+ "entry_cwd": ".",
+ "stata_only": false,
+ "pkg_install": {
+  "r_pkgs": [
+   "abind",
+   "bife",
+   "bootstrap",
+   "doFuture",
+   "fixest",
+   "foreach",
+   "future",
+   "magrittr",
+   "pbapply",
+   "progressr",
+   "speedglm"
+  ],
+  "py_pkgs": [],
+  "failed": []
+ },
+ "compat_shims": [
+  "setwd/chdir to a missing path is ignored"
+ ],
+ "hashseed": [
+  "0"
+ ],
+ "run_errors": [
+  {
+   "cmd": "cd /work/repro/fe_work_v4i5b_b3/work_10957107/Replication_package && /work/repro/renv/bin/Rscript table1_mte.R",
+   "pattern": "Error:",
+   "snippet": "Error: Failed to retrieve the result of MulticoreFuture (doFuture2-7) from the forked worker (on localhost; PID 19). Post-mortem diagnostic: No process exists with this PID, i.e. the forked localhost "
+  },
+  {
+   "cmd": "cd /work/repro/fe_work_v4i5b_b3/work_10957107/Replication_package && /work/repro/renv/bin/Rscript table1_mte.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  }
+ ],
+ "not_regenerated": [
+  "mte_sims.RData",
+  "psid_panel_sims.Rdata"
+ ],
+ "numbers_not_regenerated": 144,
+ "numbers_unstable": 0,
+ "unstable_indices": [],
+ "deterministic": true,
+ "numbers_compared": 0,
+ "mismatches": 0,
+ "verdict": "not-runnable",
+ "why": "runs failed and produced nothing comparable",
+ "wall_seconds": 6548,
+ "hygiene": {
+  "issues": [
+   {
+    "kind": "no_master_script",
+    "where": null,
+    "detail": "no recognised master or entry script"
+   },
+   {
+    "kind": "no_lock_file",
+    "where": null,
+    "detail": "dependencies not declared (no renv.lock, requirements.txt, environment.yml, or Project.toml)"
+   },
+   {
+    "kind": "no_readme_versions",
+    "where": null,
+    "detail": "no README that names runtime or software versions"
+   }
+  ]
+ },
+ "env_repair": {
+  "rounds": 0,
+  "missing": {
+   "r": [],
+   "python": []
+  }
+ },
+ "infra_v4i": {
+  "mem_gb": "12",
+  "timeout": 7200,
+  "nproc_extra": 4000
+ },
+ "paper_target": {
+  "paper_source": "manifest",
+  "targets": 175,
+  "found": 0,
+  "coverage": 0.0,
+  "chance_rate": 0.0014,
+  "p_value": 1.0
+ },
+ "infra_v4i2": {},
+ "infra_v4i3": {
+  "x5_cwd": {},
+  "x4_args": {},
+  "x1_substitutions": [],
+  "x1_tool_versions": {},
+  "x2": {
+   "trigger": "failed scripts: 1",
+   "pinned": "",
+   "r": {
+    "date": "2024-04-10",
+    "lib": "/work/repro/infra_v4i/x2/r/2024-04-10",
+    "repo": "https://packagemanager.posit.co/cran/2024-04-10",
+    "installed": [
+     "Matrix",
+     "RcppArmadillo",
+     "abind",
+     "bife",
+     "biglm",
+     "bootstrap",
+     "codetools",
+     "doFuture",
+     "fixest",
+     "foreach",
+     "future",
+     "future.apply",
+     "globals",
+     "iterators",
+     "listenv",
+     "magrittr",
+     "parallelly",
+     "pbapply",
+     "progressr",
+     "speedglm"
+    ],
+    "missing": [],
+    "z5_binary_first": true
+   },
+   "date": "2024-04-10",
+   "applied": true,
+   "default_verdict": "not-runnable"
+  }
+ },
+ "infra_v4i4": {
+  "y1_y4_events": [],
+  "y3_rdata_files_compared": []
+ },
+ "infra_v4i5": {
+  "z7_installed_now": [],
+  "z8b_cuda_dirs_cache": [],
+  "z11_removed": 2,
+  "rpkg": {
+   "z5_binary": {
+    "latest": [
+     "bife",
+     "bootstrap",
+     "doFuture"
+    ],
+    "2024-04-10": [
+     "abind",
+     "bife",
+     "bootstrap",
+     "doFuture",
+     "fixest",
+     "foreach",
+     "future",
+     "magrittr",
+     "pbapply",
+     "progressr",
+     "speedglm"
+    ]
+   },
+   "load_check": [
+    {
+     "bad": {}
+    }
+   ]
+  },
+  "z_events": []
+ }
+}

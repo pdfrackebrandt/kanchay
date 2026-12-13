@@ -1,0 +1,121 @@
+{
+ "sandbox": "bwrap: no network, no /work or /home, rlimits",
+ "languages": {
+  "Python": 17
+ },
+ "entry": "python",
+ "readme_mentions_restricted_data": false,
+ "runs": [
+  {
+   "cmd": "cd /work/repro/fe_work_v4i5b_b3/work_13350919/Code && /work/repro/pyenv/bin/python contracting/example.py",
+   "rc": 1,
+   "tail": "ork_13350919/Code/contracting/model/estimation.py\", line 398, in compute_person_likelihoods\n    return jax.vmap(compute_type_likelihoods)(person_types)\n           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^\n  File \"/work/repro/fe_work_v4i5b_b3/work_13350919/Code/contracting/model/estimation.py\", line 396, in compute_type_likelihoods\n    return jax.vmap(compute_padded_likelihood)(person_fills)\n           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^\n  File \"/work/repro/fe_work_v4i5b_b3/work_13350919/Code/contracting/model/estimation.py\", line 394, in compute_padded_likelihood\n    return jnp.where(fill.fill_pad, 1, compute_fill_likelihood())\n                                       ~~~~~~~~~~~~~~~~~~~~~~~^^\n  File \"/work/repro/fe_work_v4i5b_b3/work_13350919/Code/contracting/model/estimation.py\", line 392, in compute_fill_likelihood\n    return compute_probability(fill, delta)\nAssertionError: non-canonical constant of type ndarray: array([[False,  True,  True, ...,  True,  True,  True],\n       [False, False, False, ...,  True,  True,  True],\n       [False, False, False, ...,  True,  True,  True],\n       ...,\n       [False, False, False, ...,  True,  True,  True],\n       [False,  True,  True, ...,  True,  True,  True],\n       [False, False, False, ...,  True,  True,  True]], shape=(200, 44))\n--------------------\nFor simplicity, JAX has removed its internal frames from the traceback of the following exception. Set JAX_TRACEBACK_FILTERING=off to include these.\n",
+   "run_errors": [
+    {
+     "pattern": "Traceback (most recent call last)",
+     "snippet": "Traceback (most recent call last):"
+    }
+   ]
+  }
+ ],
+ "files": [],
+ "entry_rule": "readme",
+ "entry_cwd": "/work/repro/fe_work_v4i5b_b3/work_13350919/Code",
+ "stata_only": false,
+ "pkg_install": {
+  "r_pkgs": [],
+  "py_pkgs": [
+   "jax",
+   "numpy",
+   "pandas",
+   "scipy"
+  ],
+  "failed": []
+ },
+ "compat_shims": [
+  "random.sample(set) restored as in Python <= 3.10 (tuple(set)); set-order-dependent results may still differ",
+  "setwd/chdir to a missing path is ignored"
+ ],
+ "hashseed": [
+  "0"
+ ],
+ "run_errors": [
+  {
+   "cmd": "cd /work/repro/fe_work_v4i5b_b3/work_13350919/Code && /work/repro/pyenv/bin/python contracting/example.py",
+   "pattern": "Traceback (most recent call last)",
+   "snippet": "Traceback (most recent call last):"
+  }
+ ],
+ "not_regenerated": [],
+ "numbers_not_regenerated": 0,
+ "numbers_unstable": 0,
+ "unstable_indices": [],
+ "deterministic": true,
+ "numbers_compared": 0,
+ "mismatches": 0,
+ "verdict": "not-runnable",
+ "why": "runs failed and produced nothing comparable",
+ "wall_seconds": 1565,
+ "hygiene": {
+  "issues": [
+   {
+    "kind": "no_master_script",
+    "where": null,
+    "detail": "no recognised master or entry script"
+   },
+   {
+    "kind": "no_readme_versions",
+    "where": null,
+    "detail": "no README that names runtime or software versions"
+   },
+   {
+    "kind": "no_seed",
+    "where": "contracting/example.py",
+    "detail": "sample/rnorm/np.random/bootstrap appears and no seed is set in the package"
+   }
+  ]
+ },
+ "env_repair": {
+  "rounds": 0,
+  "missing": {
+   "r": [],
+   "python": []
+  }
+ },
+ "infra_v4i": {
+  "mem_gb": "12",
+  "timeout": 7200,
+  "nproc_extra": 4000
+ },
+ "paper_target": {
+  "paper_source": null,
+  "targets": 0
+ },
+ "infra_v4i2": {},
+ "infra_v4i3": {
+  "x5_cwd": {},
+  "x4_args": {},
+  "x1_substitutions": [],
+  "x1_tool_versions": {},
+  "x2": {
+   "trigger": "failed scripts: 1",
+   "pinned": "environment.yml",
+   "applied": false
+  }
+ },
+ "infra_v4i4": {
+  "y7_local_not_installed": [
+   "contracting"
+  ],
+  "y1_y4_events": [
+   "[v4i4-Y5] local module contracting from /work/repro/fe_work_v4i5b_b3/work_13350919/Code"
+  ],
+  "y3_rdata_files_compared": []
+ },
+ "infra_v4i5": {
+  "z7_installed_now": [],
+  "z8b_cuda_dirs_cache": [],
+  "rpkg": {},
+  "z_events": []
+ }
+}

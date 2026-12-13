@@ -1,0 +1,248 @@
+{
+ "sandbox": "bwrap: no network, no /work or /home, rlimits",
+ "languages": {
+  "R": 2
+ },
+ "entry": "R",
+ "readme_mentions_restricted_data": false,
+ "runs": [
+  {
+   "cmd": "cd /work/repro/fe_work_v4i5b_b4/work_18420142/3-replication-package_updated && /work/repro/renv/bin/Rscript Code/telementoring_comment_main.R",
+   "rc": 1,
+   "tail": "Error: '.../Data//IVR_Data.dta' does not exist in current working directory ('/work/repro/fe_work_v4i5b_b4/work_18420142/3-replication-package_updated').\nExecution halted\n",
+   "run_errors": [
+    {
+     "pattern": "Error:",
+     "snippet": "Error: '.../Data//IVR_Data.dta' does not exist in current working directory ('/work/repro/fe_work_v4i5b_b4/work_18420142/3-replication-package_updated')."
+    },
+    {
+     "pattern": "Execution halted",
+     "snippet": "Execution halted"
+    }
+   ]
+  }
+ ],
+ "files": [],
+ "entry_rule": "readme",
+ "entry_cwd": "/work/repro/fe_work_v4i5b_b4/work_18420142/3-replication-package_updated",
+ "stata_only": false,
+ "pkg_install": {
+  "r_pkgs": [
+   "data.table",
+   "dplyr",
+   "ggplot2",
+   "ggpubr",
+   "ggsci",
+   "haven",
+   "here",
+   "labelled",
+   "p",
+   "rstan",
+   "scales"
+  ],
+  "py_pkgs": [],
+  "failed": [
+   {
+    "package": "p",
+    "lang": "R",
+    "tail": "Warning message:\npackage \u2018p\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n"
+   }
+  ]
+ },
+ "compat_shims": [
+  "setwd/chdir to a missing path is ignored"
+ ],
+ "hashseed": [
+  "0"
+ ],
+ "run_errors": [
+  {
+   "cmd": "cd /work/repro/fe_work_v4i5b_b4/work_18420142/3-replication-package_updated && /work/repro/renv/bin/Rscript Code/telementoring_comment_main.R",
+   "pattern": "Error:",
+   "snippet": "Error: '.../Data//IVR_Data.dta' does not exist in current working directory ('/work/repro/fe_work_v4i5b_b4/work_18420142/3-replication-package_updated')."
+  },
+  {
+   "cmd": "cd /work/repro/fe_work_v4i5b_b4/work_18420142/3-replication-package_updated && /work/repro/renv/bin/Rscript Code/telementoring_comment_main.R",
+   "pattern": "Execution halted",
+   "snippet": "Execution halted"
+  }
+ ],
+ "not_regenerated": [],
+ "numbers_not_regenerated": 0,
+ "numbers_unstable": 0,
+ "unstable_indices": [],
+ "deterministic": true,
+ "numbers_compared": 0,
+ "mismatches": 0,
+ "verdict": "not-runnable",
+ "why": "runs failed and produced nothing comparable",
+ "wall_seconds": 15,
+ "hygiene": {
+  "issues": [
+   {
+    "kind": "no_master_script",
+    "where": null,
+    "detail": "no recognised master or entry script"
+   },
+   {
+    "kind": "backslash_path",
+    "where": "Code/sum score analysis replication code.R",
+    "detail": "minutes...\\n\\n\")"
+   },
+   {
+    "kind": "no_lock_file",
+    "where": null,
+    "detail": "dependencies not declared (no renv.lock, requirements.txt, environment.yml, or Project.toml)"
+   },
+   {
+    "kind": "no_readme_versions",
+    "where": null,
+    "detail": "no README that names runtime or software versions"
+   }
+  ]
+ },
+ "env_repair": {
+  "rounds": 0,
+  "missing": {
+   "r": [],
+   "python": []
+  }
+ },
+ "infra_v4i": {
+  "mem_gb": "12",
+  "timeout": 7200,
+  "nproc_extra": 4000
+ },
+ "paper_target": {
+  "paper_source": null,
+  "targets": 0
+ },
+ "infra_v4i2": {},
+ "infra_v4i3": {
+  "x5_cwd": {},
+  "x4_args": {},
+  "x1_substitutions": [],
+  "x1_tool_versions": {},
+  "x2": {
+   "trigger": "failed scripts: 1",
+   "pinned": "",
+   "r": {
+    "date": "2026-01-29",
+    "lib": "/work/repro/infra_v4i/x2/r/2026-01-29",
+    "repo": "https://packagemanager.posit.co/cran/2026-01-29",
+    "tail": "Warning message:\npackage \u2018p\u2019 is not available for this version of R\n\nA version of this package for your version of R might be available elsewhere,\nsee the ideas at\nhttps://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages \n",
+    "installed": [
+     "BH",
+     "Deriv",
+     "Matrix",
+     "MatrixModels",
+     "QuickJSR",
+     "RcppArmadillo",
+     "RcppEigen",
+     "RcppParallel",
+     "SparseM",
+     "StanHeaders",
+     "TTR",
+     "abind",
+     "boot",
+     "car",
+     "carData",
+     "corrplot",
+     "cowplot",
+     "data.table",
+     "desc",
+     "distributional",
+     "doBy",
+     "dplyr",
+     "forecast",
+     "fracdiff",
+     "ggplot2",
+     "ggpubr",
+     "ggrepel",
+     "ggsci",
+     "ggsignif",
+     "gridExtra",
+     "haven",
+     "here",
+     "inline",
+     "labelled",
+     "lme4",
+     "loo",
+     "matrixStats",
+     "mgcv",
+     "microbenchmark",
+     "minqa",
+     "nloptr",
+     "nnet",
+     "pbkrtest",
+     "pkgbuild",
+     "polynom",
+     "posterior",
+     "quadprog",
+     "quantmod",
+     "quantreg",
+     "reformulas",
+     "rprojroot",
+     "rstan",
+     "rstatix",
+     "scales",
+     "survival",
+     "tensorA",
+     "timeDate",
+     "tseries",
+     "urca",
+     "xts"
+    ],
+    "missing": [
+     "p"
+    ],
+    "z5_binary_first": true
+   },
+   "date": "2026-01-29",
+   "applied": true,
+   "default_verdict": "not-runnable"
+  }
+ },
+ "infra_v4i4": {
+  "y1_y4_events": [],
+  "y3_rdata_files_compared": []
+ },
+ "infra_v4i5": {
+  "z7_installed_now": [],
+  "z8b_cuda_dirs_cache": [],
+  "rpkg": {
+   "z5_binary": {
+    "latest": [
+     "rstan"
+    ],
+    "2026-01-29": [
+     "ggpubr",
+     "haven",
+     "labelled"
+    ]
+   },
+   "z1": {
+    "p": {
+     "installed": false,
+     "source": null,
+     "version_departure": false,
+     "tried": []
+    }
+   },
+   "z2_overlay": {
+    "dplyr": {
+     "needed": "1.2.0",
+     "installed": true
+    }
+   },
+   "load_check": [
+    {
+     "bad": {
+      "p": "there is no package called \u2018p\u2019"
+     }
+    }
+   ]
+  },
+  "z_events": []
+ }
+}
