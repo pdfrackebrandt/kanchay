@@ -32,6 +32,16 @@ Kanchay takes a research paper (PDF) and, optionally, its replication package. I
 
 Licence: Apache-2.0 (see [`LICENSE`](LICENSE), [`NOTICE`](NOTICE)). Integration guide (HTTP API, Docker, badge spec): [`INTEGRATION.md`](INTEGRATION.md).
 
+## Latest results (December 2026)
+
+An agent runs a paper's code, and Kanchay checks whether the paper's claims hold.
+
+- **CORE-Bench Hard public test:** with a strong agent runner (Claude Sonnet 5.5), Kanchay's checker got **29/45 = 64.4%** of tasks correct (95% CI 50-77%). Scored once, on frozen code. With the local model Qwen 3.8 27B it got 1/45. On the [HAL leaderboard](https://hal.cs.princeton.edu/corebench_hard), Claude Code with Opus 4.5 has 77.78% and with Sonnet 4.5 has 62.22%. These are not like-for-like setups, and the test answers are public.
+- **Network Goods:** 492/492 shipped output numbers and 126/126 paper-table numbers reproduced (development paper).
+- **Model-agnostic runner:** one provider interface, Claude today, any OpenAI-compatible endpoint by environment variables. Grok has not been tested yet.
+
+Details and caveats: [RESULTS_DEC_2026.md](RESULTS_DEC_2026.md). Project page: [rackebrandt.pe/kanchay](https://rackebrandt.pe/kanchay/).
+
 ## Quickstart (one command, under a minute)
 
 Needs Linux with `python3`, `bubblewrap`, `prlimit` (util-linux) and `poppler-utils`. The first run also needs network access to pip-install numpy and pandas into `.venv`.
