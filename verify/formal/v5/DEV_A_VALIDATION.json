@@ -1,0 +1,198 @@
+{
+ "own": {
+  "21419250": {
+   "found": 126,
+   "coverage": 1.0,
+   "chance_rate": 0.144,
+   "p_value": 9.37e-107,
+   "targets": 126,
+   "label": "paper-full"
+  },
+  "20801242": {
+   "found": 0,
+   "coverage": 0.0,
+   "chance_rate": 0.0061,
+   "p_value": 1.0,
+   "targets": 157,
+   "label": "none"
+  },
+  "19866751": {
+   "found": 1,
+   "coverage": 1.0,
+   "chance_rate": 1.0,
+   "p_value": 1.0,
+   "targets": 1,
+   "label": "none"
+  },
+  "19568729": {
+   "found": 0,
+   "coverage": 0.0,
+   "chance_rate": 0.0,
+   "p_value": 1.0,
+   "targets": 4,
+   "label": "none"
+  }
+ },
+ "neg": [
+  {
+   "found": 10,
+   "coverage": 0.1613,
+   "chance_rate": 0.1782,
+   "p_value": 0.687,
+   "targets": 62,
+   "label": "none",
+   "regen": "21419250",
+   "target_pkg": "16364650"
+  },
+  {
+   "found": 10,
+   "coverage": 0.0637,
+   "chance_rate": 0.058,
+   "p_value": 0.426,
+   "targets": 157,
+   "label": "none",
+   "regen": "21419250",
+   "target_pkg": "20801242"
+  },
+  {
+   "found": 0,
+   "coverage": 0.0,
+   "chance_rate": 0.15,
+   "p_value": 1.0,
+   "targets": 1,
+   "label": "none",
+   "regen": "21419250",
+   "target_pkg": "19866751"
+  },
+  {
+   "found": 2,
+   "coverage": 0.5,
+   "chance_rate": 0.3625,
+   "p_value": 0.459,
+   "targets": 4,
+   "label": "none",
+   "regen": "21419250",
+   "target_pkg": "19568729"
+  },
+  {
+   "found": 0,
+   "coverage": 0.0,
+   "chance_rate": 0.0044,
+   "p_value": 1.0,
+   "targets": 126,
+   "label": "none",
+   "regen": "20801242",
+   "target_pkg": "21419250"
+  },
+  {
+   "found": 1,
+   "coverage": 0.0161,
+   "chance_rate": 0.004,
+   "p_value": 0.222,
+   "targets": 62,
+   "label": "none",
+   "regen": "20801242",
+   "target_pkg": "16364650"
+  },
+  {
+   "found": 0,
+   "coverage": 0.0,
+   "chance_rate": 0.0,
+   "p_value": 1.0,
+   "targets": 1,
+   "label": "none",
+   "regen": "20801242",
+   "target_pkg": "19866751"
+  },
+  {
+   "found": 1,
+   "coverage": 0.25,
+   "chance_rate": 0.05,
+   "p_value": 0.185,
+   "targets": 4,
+   "label": "none",
+   "regen": "20801242",
+   "target_pkg": "19568729"
+  },
+  {
+   "found": 109,
+   "coverage": 0.8651,
+   "chance_rate": 0.8821,
+   "p_value": 0.773,
+   "targets": 126,
+   "label": "none",
+   "regen": "19866751",
+   "target_pkg": "21419250"
+  },
+  {
+   "found": 59,
+   "coverage": 0.9516,
+   "chance_rate": 0.9548,
+   "p_value": 0.693,
+   "targets": 62,
+   "label": "none",
+   "regen": "19866751",
+   "target_pkg": "16364650"
+  },
+  {
+   "found": 157,
+   "coverage": 1.0,
+   "chance_rate": 0.9981,
+   "p_value": 0.741,
+   "targets": 157,
+   "label": "none",
+   "regen": "19866751",
+   "target_pkg": "20801242"
+  },
+  {
+   "found": 4,
+   "coverage": 1.0,
+   "chance_rate": 1.0,
+   "p_value": 1.0,
+   "targets": 4,
+   "label": "none",
+   "regen": "19866751",
+   "target_pkg": "19568729"
+  },
+  {
+   "found": 0,
+   "coverage": 0.0,
+   "chance_rate": 0.0012,
+   "p_value": 1.0,
+   "targets": 126,
+   "label": "none",
+   "regen": "19568729",
+   "target_pkg": "21419250"
+  },
+  {
+   "found": 1,
+   "coverage": 0.0161,
+   "chance_rate": 0.0016,
+   "p_value": 0.0952,
+   "targets": 62,
+   "label": "none",
+   "regen": "19568729",
+   "target_pkg": "16364650"
+  },
+  {
+   "found": 3,
+   "coverage": 0.0191,
+   "chance_rate": 0.0035,
+   "p_value": 0.0182,
+   "targets": 157,
+   "label": "none",
+   "regen": "19568729",
+   "target_pkg": "20801242"
+  },
+  {
+   "found": 0,
+   "coverage": 0.0,
+   "chance_rate": 0.0,
+   "p_value": 1.0,
+   "targets": 1,
+   "label": "none",
+   "regen": "19568729",
+   "target_pkg": "19866751"
+  }
+ ]
+}

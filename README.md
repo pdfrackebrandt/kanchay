@@ -38,9 +38,24 @@ An agent runs a paper's code, and Kanchay checks whether the paper's claims hold
 
 - **CORE-Bench Hard public test:** with a strong agent runner (Claude Sonnet 5.5), Kanchay's checker got **29/45 = 64.4%** of tasks correct (95% CI 50-77%). Scored once, on frozen code. With the local model Qwen 3.8 27B it got 1/45. On the [HAL leaderboard](https://hal.cs.princeton.edu/corebench_hard), Claude Code with Opus 4.5 has 77.78% and with Sonnet 4.5 has 62.22%. These are not like-for-like setups, and the test answers are public.
 - **Network Goods:** 492/492 shipped output numbers and 126/126 paper-table numbers reproduced (development paper).
+- **Replication packages:** a strong runner in front of the checker on 25 Zenodo packages, all finished. Shipped outputs fully matched on 4 packages; paper-table numbers found well above chance on 4 packages. 11 runs were audit-flagged. Details in [RESULTS_DEC_2026.md](RESULTS_DEC_2026.md).
 - **Model-agnostic runner:** one provider interface, Claude today, any OpenAI-compatible endpoint by environment variables. Grok has not been tested yet.
 
 Details and caveats: [RESULTS_DEC_2026.md](RESULTS_DEC_2026.md). Project page: [rackebrandt.pe/kanchay](https://rackebrandt.pe/kanchay/).
+
+## Map of this repository
+
+| Path | What it is |
+|---|---|
+| [`verify/`](verify/) | The checker: code rerun, output comparison, maths checks, sandbox, stress tests. |
+| [`verify/portal/`](verify/portal/) | Upload-to-badge portal (PDF + package in, badge and audit certificate out). |
+| [`verify/formal/`](verify/formal/) | Evaluation code, frozen protocols and hashes. `v5/` is the CORE-Bench runner and checker; `v6/` is the strong-runner arm and the paper check. |
+| [`verify/formal/results/`](verify/formal/results/README.md) | Results. Start with the [index](verify/formal/results/README.md). |
+| [`RESULTS_DEC_2026.md`](RESULTS_DEC_2026.md) | December 2026 results: CORE-Bench Hard, Network Goods, replication packages, caveats. |
+| [`verify/demo/measuring_markets/`](verify/demo/measuring_markets/) | Saved demo report for Network Goods. |
+| [`api/`](api/), [`platform/`](platform/), [`web/`](web/) | HTTP API and the local review-platform prototype. |
+| [`docs/`](docs/) | Specs, plans and reviews. [`AGENTS.md`](AGENTS.md) holds the working rules. |
+| [`INTEGRATION.md`](INTEGRATION.md) | HTTP API, Docker and badge spec. |
 
 ## Quickstart (one command, under a minute)
 
@@ -108,7 +123,7 @@ What still blocks the other 23 (`verify/formal/results/HELDOUT40_V4I5B_CAUSES.md
 ## Layout
 
 - `verify/`: the checker (`run.sh`, `code_check.py`, `math_check.py`, sandbox, metamorphic and known-truth tests).
-- `verify/formal/`: held-out evaluation code, frozen protocols, hashes and results. This is research harness code, kept as it was run. It expects a writable work root (`/work/...` by default; override with the environment variables at the top of each script, e.g. `VERIFY_INFRA_DIR`, `CODE_EVAL_WORK`, `VERIFY_LEAN_PROJECT`). The optional paid Lean translator (`model_fallback.py`) refuses all paid calls unless `KANCHAY_PAID_CAP_USD` is set.
+- `verify/formal/`: held-out evaluation code, frozen protocols, hashes and results. This is research harness code, kept as it was run. It expects a writable work root (the original machine paths by default; override with the environment variables at the top of each script, e.g. `VERIFY_INFRA_DIR`, `CODE_EVAL_WORK`, `VERIFY_LEAN_PROJECT`). The optional paid Lean translator (`model_fallback.py`) refuses all paid calls unless `KANCHAY_PAID_CAP_USD` is set.
 - `api/`: minimal HTTP API (FastAPI).
 - `platform/`, `web/`: local prototype of a review platform. Payments and identity are stubs.
 - `third_party/`: reused code with licences.

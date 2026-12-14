@@ -1,0 +1,57 @@
+{
+ "rule": "PROTOCOL addendum b5 (B5-1..B5-4)",
+ "OMIT": "not included|must be (downloaded|obtained|requested|purchased)|available (up)?on request|upon request|synthetic|simulated data|fake data|publicly shareable|excluded from (the|this) (replication )?package|cannot be (shared|redistributed|made public)|need(s)? to (download|obtain|request)|download (the )?(raw )?data from|confidential",
+ "packages": [
+  {
+   "id": 23377524,
+   "source": "screen_restud-replication.jsonl",
+   "title": "Replication package for: Learning from Viral Information",
+   "access_right": "open",
+   "license": "cc-by-4.0",
+   "files": [
+    {
+     "name": "replication_package.zip",
+     "sha256": "0f7d3b3a1dad97c3a53931a13a95f2c33af10fc55ce773cf063824fc971ab39d",
+     "bytes": 694861
+    },
+    {
+     "name": "README.txt",
+     "sha256": "3fb64212f92e144d828ef707b758766dd45471c071185977fa9ade368154d188",
+     "bytes": 50683
+    }
+   ],
+   "b5_1": true,
+   "b5_3_restricted": true,
+   "b5_3_solver": [],
+   "b5_4_omit_hits": [
+    "simulated data"
+   ],
+   "has_readme": true,
+   "eligible_b5": false
+  },
+  {
+   "id": 20331866,
+   "source": "screen_es-replication-repository.jsonl",
+   "title": "Replication Package for \"From Predictive Algorithms to the Automatic Generation of Anomalies\"",
+   "access_right": "open",
+   "license": "cc-by-4.0",
+   "files": [
+    {
+     "name": "AnomalyGeneration_ECMA_ReplicationFiles.zip",
+     "sha256": "4de88a8b0291ea66a061b12efd66178feb219cbf541e411fe2aba9799b077b4a",
+     "bytes": 178763989
+    }
+   ],
+   "b5_1": true,
+   "b5_3_restricted": true,
+   "b5_3_solver": [],
+   "b5_4_omit_hits": [
+    "not included",
+    "synthetic"
+   ],
+   "has_readme": true,
+   "eligible_b5": false
+  }
+ ],
+ "n_eligible": 0
+}

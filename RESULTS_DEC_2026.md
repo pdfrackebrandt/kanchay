@@ -27,17 +27,17 @@ Caveats:
 
 Rerunning the replication package reproduced **492/492** shipped output numbers and **126/126** numbers from the paper's tables. This paper was used during development, so it shows that the pipeline works, not how accurate it is.
 
-## More replication packages (interim)
+## More replication packages (final, 25 of 25)
 
-A strong runner was also put in front of the checker on 25 Zenodo replication packages. 24 of 25 have finished.
-- Shipped outputs fully matched: 5248/5248, 522/522, 484/484 and 87/87 on four packages; 71/73 on one more (audit-flagged).
-- Paper-table numbers found well above the chance rate: 140/187 (chance about 4%) on two packages, and 23/25 (chance 4%) on one.
-- Many packages produced nothing to compare. They need paid model APIs, data that is not shipped, or have no runnable pipeline.
-
-These counts are interim and will be updated when the last package finishes.
+A strong runner was put in front of the checker on 25 Zenodo replication packages (the b6c set). All 25 finished, one run each. Per-package table: [verify/formal/results/PAPER_CHECK_ARM_C.md](verify/formal/results/PAPER_CHECK_ARM_C.md).
+- Shipped outputs compared on 6 packages. Fully matched on 4: 5248/5248, 522/522 (audit-flagged), 484/484, 87/87. One more matched 71/73 (audit-flagged), and one matched 20,768/25,098 (83%).
+- Paper-table numbers found on at least half the targets, with a chance rate of 10% or less: 4 packages. 140/187 (chance about 4%) on two packages, 23/25 (chance 4%) on one, and 19/31 (chance 2%, audit-flagged) on one.
+- Other packages found paper numbers, but close to or below their chance rate, or at a low share (for example 966/1042 found, but chance 48%).
+- 6 packages produced nothing comparable. They need paid model APIs, data that is not shipped, or have no runnable pipeline.
+- 11 of 25 runs were audit-flagged (copied or touched files, value-writing commands, or code edits adding decimal literals). Read the per-package audit before trusting a flagged row.
 
 ## Models and Grok
 
 The runner is model-agnostic. It uses one provider interface: Claude today, or any OpenAI-compatible endpoint through environment variables. Grok has not been run yet, so its accuracy here is unknown.
 
-The strong-runner code and the full per-task records are not in this repository yet.
+The strong-runner code is in verify/formal/v6/, and the scored CORE-Bench results are in verify/formal/results/COREBENCH_HARD_ARM_C.md. Per-task run logs and the benchmark capsules are not included.

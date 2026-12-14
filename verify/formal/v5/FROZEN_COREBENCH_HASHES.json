@@ -1,0 +1,56 @@
+{
+ "status": "LAUNCH FREEZE 13 Dec 2026 (EG round 6: Qwen 3.8 27B GO; Claude Sonnet GO WITH CONDITIONS, all reporting/disclosure, adopted as A5)",
+ "created_utc": "2026-12-13T15:48:20Z",
+ "sha256": {
+  "run_corebench.py": "789c8fa41eec9c03aad9f42500e7d44979aa26b1e815d9303e54e2dfc415b910",
+  "score_corebench.py": "4a9ed0012a6f287c6eb816178f2ee5107d894c4f31638e947575842a2920506d",
+  "make_blind_tasks.py": "77644d6553b4e7a88b86bbf053905aa491d7d6ec0e6cb79ac5cf969ab24df1aa",
+  "eg_corebench.py": "c2021482d63378ab56d3b4849378cc51a3935f89993b2a5b21b75dc98768d09d",
+  "score_train_subset.py": "2818e37bc40d859c9df9d5086333a25092763d67d5c39f5c6ebd37697a2183d8",
+  "freeze_check_corebench.py": "b67e4bbef8b5bbd1c3de264c88f808227aebc520e9efaa2efc3e4f3553ce29bd",
+  "launch_corebench.sh": "9b97955993ad1ea7272be012beef3db6c5ddeb06c0cfc868ce5dba41c7f20138",
+  "PLAN_COREBENCH.md": "7fea72eb9ff859194139457b19c9873830d320f924d6911b204965a3318c7bc7",
+  "../../llm.py": "71754a239594f918693539c2515a4f431a18494ab269394fa9e0e4a22d893188",
+  "/work/corebench_work/bin/micromamba": "701f39c06f8e6a670a0e186c8479b9e5c0502a2f0cda6cef65d83bdd2875e8bd",
+  "/work/corebench_work/blind_test.json": "f43257152fdf817fa977ca796720536d68da0b92f7f9e17dc186e6dc45877259",
+  "/work/corebench_work/core_test.json.gpg": "49f612370e09faede20ecdc727d978f811c2485c6b22bcfa2605fcd262a83c14",
+  "/work/corebench_work/capsule_sizes.json": "57a2263dcdbf17145ca487ad7c6adcf89131f002420f7f111d4485a8fb3db31e"
+ },
+ "set_sha256": "f96c5b761750af5a5d333a4d2749b22debf5a904051b6a72b0af081a67183d86",
+ "models": {
+  "local": "Qwen 3.8 27B",
+  "claude": [
+   "claude-sonnet-5-5",
+   "claude-opus-5-5"
+  ]
+ },
+ "price_usd_per_mtok": {
+  "claude-sonnet-5-5": [
+   3,
+   15
+  ],
+  "claude-opus-5-5": [
+   15,
+   75
+  ],
+  "claude-haiku-5-5": [
+   1,
+   5
+  ]
+ },
+ "limits": {
+  "repair_ladder": [
+   "Qwen 3.8 27B",
+   "Qwen 3.8 27B",
+   "claude-sonnet-5-5",
+   "claude-opus-5-5"
+  ],
+  "task_wall_min": 45,
+  "stop_usd": 250,
+  "cap_usd": 270,
+  "disk_floor_gb": 6,
+  "lanes": 2,
+  "order": "ascending compressed size",
+  "arms": "B then A"
+ }
+}

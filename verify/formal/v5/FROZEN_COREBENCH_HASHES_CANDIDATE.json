@@ -1,0 +1,34 @@
+{
+ "status": "CANDIDATE (pre-freeze) 13 Dec 2026 - NOT a launch freeze: EG Sonnet GO WITH CONDITIONS; env fix (old Python / binary R) and conditions 1-11 open",
+ "created_utc": "2026-12-13T14:44:21Z",
+ "sha256": {
+  "run_corebench.py": "5a898b398eae8331ab2083b97c8ad943c545357bb0550bf32c1bc1c4281b602c",
+  "score_corebench.py": "4a9ed0012a6f287c6eb816178f2ee5107d894c4f31638e947575842a2920506d",
+  "make_blind_tasks.py": "77644d6553b4e7a88b86bbf053905aa491d7d6ec0e6cb79ac5cf969ab24df1aa",
+  "eg_corebench.py": "025f4021eda4e60ba1f427d2fdff6617cd2a38a0ef14767be6b82669d4978e90",
+  "score_train_subset.py": "2818e37bc40d859c9df9d5086333a25092763d67d5c39f5c6ebd37697a2183d8",
+  "PLAN_COREBENCH.md": "a9e007284e35ce80eae1f44eeb6522bbde24b297dd877ebf21adbd57d7249bef",
+  "/work/corebench_work/blind_test.json": "f43257152fdf817fa977ca796720536d68da0b92f7f9e17dc186e6dc45877259",
+  "/work/corebench_work/core_test.json.gpg": "49f612370e09faede20ecdc727d978f811c2485c6b22bcfa2605fcd262a83c14"
+ },
+ "limits": {
+  "repair_ladder": [
+   "Qwen 3.8 27B",
+   "Qwen 3.8 27B",
+   "claude-sonnet-5-5",
+   "claude-opus-5-5"
+  ],
+  "task_wall_min": 45,
+  "stop_usd": 250,
+  "cap_usd": 270
+ },
+ "smoke_train": {
+  "ids": [
+   "capsule-2916503",
+   "capsule-9168639",
+   "capsule-3497606"
+  ],
+  "score": "1/3",
+  "claude_usd_phaseD_total": 1.28
+ }
+}

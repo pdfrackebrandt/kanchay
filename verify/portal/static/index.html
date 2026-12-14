@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kanchay — Verified Replication</title><link rel="stylesheet" href="/static/style.css"></head>
+<body>
+<header class="top"><div class="wrap bar">
+  <a class="brand" href="/"><span class="mark">K</span><span><b>Kanchay</b><i>Verified Replication</i></span></a>
+  <nav><a href="/upload" data-tab="upload">Submit</a><a href="/archive" data-tab="archive">Verified Archive</a><a href="#method" data-tab="method">Method</a></nav>
+</div></header>
+<main class="wrap">
+<section id="upload" class="tab">
+  <div class="hero"><p class="kicker">Journal verification · Kanchay v5.2</p>
+  <h1>Upload a paper and its code.<br><em>Get a verifiable badge.</em></h1>
+  <p class="lede">The replication package runs in a locked sandbox with no network. Regenerated numbers are checked against the
+  package's own shipped outputs and, separately, against the tables printed in the paper. Every result carries SHA-256
+  fingerprints and a downloadable audit certificate.</p></div>
+  <form id="form" class="card form" autocomplete="off">
+    <div class="drops">
+      <label class="drop" id="drop-paper"><input type="file" id="f-paper" accept="application/pdf,.pdf">
+        <span class="dt">Paper PDF</span><span class="dd">Optional · enables published-table verification</span><span class="fn" data-for="paper">Drop PDF or click to choose</span></label>
+      <label class="drop" id="drop-package"><input type="file" id="f-package" accept=".zip,application/zip">
+        <span class="dt">Replication package <b class="req">required</b></span><span class="dd">.zip with code, data and any shipped outputs</span><span class="fn" data-for="package">Drop .zip or click to choose</span></label>
+    </div>
+    <div class="fields">
+      <label>Paper title <input id="title" maxlength="300" placeholder="As published"></label>
+      <label>DOI <input id="doi" maxlength="200" placeholder="10.xxxx/…"></label>
+    </div>
+    <label class="toggle"><input type="checkbox" id="repair" checked><span class="sw"></span>
+      <span><b>Enable blinded repair agent</b> (<code>Qwen 3.8 27B</code>, runs locally). If a script fails, the agent may install missing
+      packages or fix paths — it sees file names, the README and error messages only, never outputs, the paper or the target numbers.</span></label>
+    <div class="actions"><button type="submit" id="go" class="btn">Verify package</button><span id="formmsg" class="msg"></span></div>
+  </form>
+  <div id="job" class="hidden"></div>
+</section>
+<section id="archive" class="tab hidden">
+  <div class="hero sm"><p class="kicker">Verified Archive</p><h1>Every result, including the failures.</h1>
+  <p class="lede">Real Kanchay runs on held-out Zenodo replication packages, read directly from the run artefacts. Nothing is curated out:
+  most real packages still do not run end-to-end, and the archive shows that.</p></div>
+  <div id="counts" class="counts"></div>
+  <div class="filters" id="filters"></div>
+  <div id="list" class="list"></div>
+</section>
+<section id="method" class="tab hidden">
+  <div class="hero sm"><p class="kicker">Method</p><h1>What a badge means.</h1></div>
+  <div class="card prose">
+  <dl class="defs">
+   <dt><span class="pill t-KANCHAY-VERIFIED">KANCHAY VERIFIED</span></dt><dd>All scripts ran without error and every regenerated number matches the outputs shipped in the package.</dd>
+   <dt><span class="pill t-PAPER-VERIFIED">PAPER-VERIFIED</span></dt><dd>No shipped outputs to compare, but ≥ 30 published table numbers were frozen, ≥ 80% were regenerated, far above the chance rate (margin ≥ 0.5, p &lt; 10⁻⁶), with no failed script.</dd>
+   <dt><span class="pill t-PARTIAL">PARTIAL</span></dt><dd>The code ran, but evidence is incomplete: some scripts failed, nothing could be compared, or only part of the numbers matched.</dd>
+   <dt><span class="pill t-FAILED">FAILED</span></dt><dd>The code ran and its numbers disagree with the shipped outputs.</dd>
+   <dt><span class="pill t-COULD-NOT-RUN">COULD NOT RUN</span></dt><dd>The package could not be executed in the sandbox (missing data, crash, timeout or no entry point).</dd>
+  </dl>
+  <h3>Pipeline</h3>
+  <ol><li><b>SHA-256 fingerprint</b> of the package and the paper, checked again before the run.</li>
+  <li><b>Targets frozen first.</b> Table numbers (≥ 3 significant digits, inside “Table N” blocks) are extracted from the PDF and hashed before any code runs. They are never shown to the runner or the repair agent.</li>
+  <li><b>Sandboxed run</b> (bubblewrap: no network, no host files, resource limits) with R and Python toolchains.</li>
+  <li><b>Blinded repair</b> (optional, up to 3 rounds): environment-only actions; no package source file is edited.</li>
+  <li><b>Two separate checks</b>: shipped-output matches and published-table matches are reported separately and never merged. Published-table matches are tested against a decoy chance rate with a binomial p-value.</li>
+  <li><b>Badge + certificate</b>: the audit JSON carries its own SHA-256 and the hashes of the engine files that produced it.</li></ol>
+  </div>
+</section>
+</main>
+<footer class="wrap foot">Kanchay · ecc research · engine v5.2 · results are produced by the pipeline, never edited by hand</footer>
+<script src="/static/app.js"></script>
+</body></html>

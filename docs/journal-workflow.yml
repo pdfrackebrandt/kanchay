@@ -1,0 +1,48 @@
+name: journal
+
+on:
+  push:
+    paths: ["ecc/journal/**", ".github/workflows/journal.yml"]
+  pull_request:
+    paths: ["ecc/journal/**", ".github/workflows/journal.yml"]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r ecc/journal/requirements.txt
+      # The package sandbox fails closed without bwrap; install it so its tests run here, not skip.
+      - name: Sandbox runtime (bubblewrap)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq bubblewrap
+          # Ubuntu 24.04 restricts unprivileged user namespaces through AppArmor; bwrap needs them.
+          sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0 || true
+          bwrap --unshare-net --ro-bind / / true
+      - name: Tests
+        working-directory: ecc
+        run: python -m pytest journal/tests -q
+      - name: Ledger is append only
+        run: |
+          GIT_L=ecc/journal/ledger/ledger.jsonl
+          L=journal/ledger/ledger.jsonl
+          if [ ! -f "ecc/$L" ]; then echo "no ledger yet"; exit 0; fi
+          BASE="${{ github.event.before }}"
+          if [ "${{ github.event_name }}" = "pull_request" ]; then BASE="${{ github.event.pull_request.base.sha }}"; fi
+          if [ -z "$BASE" ] || [ "$BASE" = "0000000000000000000000000000000000000000" ]; then BASE=$(git rev-parse HEAD~1 2>/dev/null || true); fi
+          if [ -n "$BASE" ] && git cat-file -e "$BASE:$GIT_L" 2>/dev/null; then
+            git show "$BASE:$GIT_L" > /tmp/ledger_old.jsonl
+          else
+            : > /tmp/ledger_old.jsonl
+          fi
+          (cd ecc && python -m journal.ledger check-append-only /tmp/ledger_old.jsonl "$L")

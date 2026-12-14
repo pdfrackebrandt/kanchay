@@ -1,0 +1,1230 @@
+{
+ "rule": "PROTOCOL addendum b5 (B5-1..B5-4)",
+ "OMIT": "not included|must be (downloaded|obtained|requested|purchased)|available (up)?on request|upon request|synthetic|simulated data|fake data|publicly shareable|excluded from (the|this) (replication )?package|cannot be (shared|redistributed|made public)|need(s)? to (download|obtain|request)|download (the )?(raw )?data from|confidential",
+ "packages": [
+  {
+   "id": 25138304,
+   "source": "screen_b6b.jsonl",
+   "title": "Replication package for: From Tool Adoption to Organisational Design: A Mixed-Methods Study of AI Integration in Agile Software Development",
+   "access_right": "open",
+   "license": "cc-by-4.0",
+   "files": [
+    {
+     "name": "AI-Dev-Systems_replication_package.zip",
+     "sha256": "2b5ad26f3513b6d8b5219537fa102b160f905629f5a8de8b858bc40d018129d9",
+     "bytes": 64897
+    }
+   ],
+   "b5_1": true,
+   "b5_3_restricted": false,
+   "b5_3_solver": [],
+   "b5_4_omit_hits": [],
+   "has_readme": true,
+   "eligible_b5": true
+  },
+  {
+   "id": 25122484,
+   "source": "screen_b6b.jsonl",
+   "title": "Replication Package: Does Trust in the Rule of Law Foster Openness to Collective Energy Action? Evidence from the European Union",
+   "access_right": "open",
+   "license": "mit-license",
+   "files": [
+    {
+     "name": "replication_package_v1.0.0.zip",
+     "sha256": "9454d98f5c074659e60debc63a5c1e02e6550735375cd97523edc261cc88474c",
+     "bytes": 778401
+    }
+   ],
+   "b5_1": true,
+   "b5_3_restricted": false,
+   "b5_3_solver": [],
+   "b5_4_omit_hits": [
+    "cannot be redistributed",
+    "not included"
+   ],
+   "has_readme": true,
+   "eligible_b5": false
+  },
+  {
+   "id": 25124240,
+   "source": "screen_b6b.jsonl",
+   "title": "Daylight-Saving Time in Europe: Energy Implications and Legal Time Settings \u2014 Replication Package",
+   "access_right": "open",
+   "license": "cc-by-4.0",
+   "files": [
+    {
+     "name": "DST_Replication_Package_V2_3_Public_DOI.zip",
+     "sha256": "95da1231eb172781fbf2e0ca52bf3eda445dc0c5d4d35076da9d2c1b7af8742c",
+     "bytes": 1757394
+    }
+   ],
+   "b5_1": true,
+   "b5_3_restricted": false,
+   "b5_3_solver": [],
+   "b5_4_omit_hits": [
+    "synthetic"
+   ],
+   "has_readme": true,
+   "eligible_b5": false
+  },
+  {
+   "id": 25049639,
+   "source": "screen_b6b.jsonl",
+   "title": "Replication package: Correlated activity durations change the risk, not the schedule",
+   "access_right": "open",
+   "license": "cc-by-4.0",
+   "files": [
+    {
+     "name": "correlated-activity-durations-replication-v1.0.0.zip",
+     "sha256": "ac1520c3e07618da1443e434b1eaaa72a65cb950dc1168ac3456cb6d4934707a",
+     "bytes": 5508113
+    }
+   ],
+   "b5_1": true,
+   "b5_3_restricted": false,
+   "b5_3_solver": [],
+   "b5_4_omit_hits": [
+    "not included"
+   ],
+   "has_readme": true,
+   "eligible_b5": false
+  },
+  {
+   "id": 25046806,
+   "source": "screen_b6b.jsonl",
+   "title": "Replication package for \"The three dividends of American energy dominance: Economic, consumer, and strategic returns to the U.S. energy boom, with a forecast to 2027\"",
+   "access_right": "open",
+   "license": "mit-license",
+   "files": [
+    {
+     "name": "ESB_265806235_replication_package.zip",
+     "sha256": "576868a3d36c37e6bcd57c579c80774e9a11cf01ee8a9b044618bec7782ddd4a",
+     "bytes": 515653
+    }
+   ],
+   "b5_1": true,
+   "b5_3_restricted": false,
+   "b5_3_solver": [],
+   "b5_4_omit_hits": [],
+   "has_readme": true,
+   "eligible_b5": true
+  },
+  {
+   "id": 24995350,
+   "source": "screen_b6b.jsonl",
+   "title": "Replication Package for \"Recalibration vs. Retraining for Just-in-Time Defect Prediction under Limited and Delayed Labels: A Multi-Source Empirical Study\"",
+   "access_right": "open",
+   "license": "cc-by-4.0",
+   "files": [
+    {
+     "name": "replication_package_jit_v2.zip",
+     "sha256": "0d3aee8718c884221d86b3d7ca9e63fbcbe2b42164ea05de78aa839972b66c90",
+     "bytes": 10173984
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "sha256": "96b94ee5933ccc6e1828007ec72ba5de2c9412feb8605bec08726e5bed7ef515",
+     "bytes": 97
+    },
+    {
+     "name": "README.md",
+     "sha256": "105601b7b1f650adaef95fa0316a9a3a4f1aa0e6693129c98bacd9edb85f5ad6",
+     "bytes": 10581
+    }
+   ],
+   "b5_1": true,
+   "b5_3_restricted": false,
+   "b5_3_solver": [],
+   "b5_4_omit_hits": [],
+   "has_readme": true,
+   "eligible_b5": true
+  },
+  {
+   "id": 24990217,
+   "source": "screen_b6b.jsonl",
+   "title": "Replication package: Judicial Removal of Mayors and Municipal Social Assistance in Brazil",
+   "access_right": "open",
+   "license": "cc-by-4.0",
+   "files": [
+    {
+     "name": "replication_package.zip",
+     "sha256": "ec843f9f3b1779f88ebc5cb185f1c61a53b4f45145195e97acb89bb3ca5d6173",
+     "bytes": 114956057
+    }
+   ],
+   "b5_1": true,
+   "b5_3_restricted": false,
+   "b5_3_solver": [],
+   "b5_4_omit_hits": [
+    "available on request",
+    "not included"
+   ],
+   "has_readme": true,
+   "eligible_b5": false
+  },
+  {
+   "id": 24914934,
+   "source": "screen_b6b.jsonl",
+   "title": "Replication package for \"Local Evidence Suppression: Entry, Selection and Reception in Municipal Climate Chatbots\"",
+   "access_right": "open",
+   "license": "cc-by-4.0",
+   "files": [
+    {
+     "name": "local-evidence-suppression-replication.zip",
+     "sha256": "103e30aa16a8e3ea1420b33c43240bb89ebf4ddcde0f219c028d3a24c318eb77",
+     "bytes": 74707149
+    }
+   ],
+   "b5_1": true,
+   "b5_3_restricted": false,
+   "b5_3_solver": [],
+   "b5_4_omit_hits": [
+    "not included"
+   ],
+   "has_readme": true,
+   "eligible_b5": false
+  },
+  {
+   "id": 24872640,
+   "source": "screen_b6b.jsonl",
+   "title": "Replication package for \"Decomposing the decline in road traffic deaths: a regional LMDI analysis of crash frequency and lethality in Saudi Arabia\"",
+   "access_right": "open",
+   "license": "cc-by-4.0",
+   "files": [
+    {
+     "name": "rts2025_extract.csv",
+     "sha256": "5fa7ac5235f424995eb59c92ef96e85e2dbdf048184b298556f71ff4a5c4e545",
+     "bytes": 1272
+    },
+    {
+     "name": "CHANGELOG_v1.1.0.md",
+     "sha256": "b1694fcc9aeef744ab9cb13bd02053e7ab3df878a459e6514bcc70f832cca7d7",
+     "bytes": 958
+    },
+    {
+     "name": "paperC_zenodo_v1.0.0.zip",
+     "sha256": "cf0a36b15bfead19259925383a9fae0139ce3d3a589cf7a863353709493a9583",
+     "bytes": 3044528
+    },
+    {
+     "name": "national_series.csv",
+     "sha256": "03015e5f0b55f639f227c6da8cd80d4e48c8edafd08cfb776e35e7561baf5fdc",
+     "bytes": 810
+    },
+    {
+     "name": "exposure_2025.json",
+     "sha256": "942dcc683ab3249a5c4d4103e307dc41e9136edb7a280c1695a91c6625aa2369",
+     "bytes": 15264
+    },
+    {
+     "name": "exposure_2025.py",
+     "sha256": "e7d8e0a41858672585b337a1cc6d26f1fdb0511b49a040f92de3084438183583",
+     "bytes": 7228
+    }
+   ],
+   "b5_1": true,
+   "b5_3_restricted": false,
+   "b5_3_solver": [],
+   "b5_4_omit_hits": [],
+   "has_readme": true,
+   "eligible_b5": true
+  },
+  {
+   "id": 23453226,
+   "source": "screen_b6b.jsonl",
+   "title": "When Domestic Risk Rises: Shock Source and Crisis-Time Home Bias \u2014 Experimental Data and Replication Code",
+   "access_right": "open",
+   "license": "cc-by-4.0",
+   "files": [
+    {
+     "name": "home_bias_replication.zip",
+     "sha256": "4992b329bb4067b4fbf0c0e3ff5e927976dd61ef9aa503843688c7a4286a6bff",
+     "bytes": 24926253
+    }
+   ],
+   "b5_1": true,
+   "b5_3_restricted": false,
+   "b5_3_solver": [],
+   "b5_4_omit_hits": [
+    "not included"
+   ],
+   "has_readme": true,
+   "eligible_b5": false
+  },
+  {
+   "id": 24800363,
+   "source": "screen_b6b.jsonl",
+   "title": "BlockGuard: Privacy as a Policy for Serverless Federated Aggregation (replication package)",
+   "access_right": "open",
+   "license": "cc-by-4.0",
+   "files": [
+    {
+     "name": "BlockGuard-TCC-extension-replication.zip",
+     "sha256": "6d0882ad99bbe628b61cb7064893b616ee9c5cc677471bb9123e7ceb2af0625a",
+     "bytes": 33321117
+    }
+   ],
+   "b5_1": true,
+   "b5_3_restricted": false,
+   "b5_3_solver": [],
+   "b5_4_omit_hits": [
+    "not included"
+   ],
+   "has_readme": true,
+   "eligible_b5": false
+  },
+  {
+   "id": 24774413,
+   "source": "screen_b6b.jsonl",
+   "title": "JML-BugDB Dataset & JavaMLBugDetective Replication Package",
+   "access_right": "open",
+   "license": "cc-by-4.0",
+   "files": [
+    {
+     "name": "JML-BugDB-Replication-Package-v7.zip",
+     "sha256": "620c1985d402f18b0e00737d9d5aadf3234f9fef30286ae6db17f38ef0d49227",
+     "bytes": 20082401
+    }
+   ],
+   "b5_1": true,
+   "b5_3_restricted": false,
+   "b5_3_solver": [],
+   "b5_4_omit_hits": [
+    "not included",
+    "synthetic"
+   ],
+   "has_readme": true,
+   "eligible_b5": false
+  },
+  {
+   "id": 24766242,
+   "source": "screen_b6b.jsonl",
+   "title": "ustai-quality-audit: replication package for :Label Construction and Source Leakage in Automated User-Story Quality Prediction: An Empirical Audit on UStAI",
+   "access_right": "open",
+   "license": "mit-license",
+   "files": [
+    {
+     "name": "ustai-quality-audit-v1.1.0.zip",
+     "sha256": "c5b805612fc81bb8cb7900f6a96c06d014d2e4b52c385b8f7e44355b915dcfed",
+     "bytes": 13806614
+    }
+   ],
+   "b5_1": true,
+   "b5_3_restricted": false,
+   "b5_3_solver": [],
+   "b5_4_omit_hits": [],
+   "has_readme": true,
+   "eligible_b5": true
+  },
+  {
+   "id": 24604720,
+   "source": "screen_b6b.jsonl",
+   "title": "Replication package: When do benchmark subsets reverse quantum software testing comparisons?",
+   "access_right": "open",
+   "license": "mit-license",
+   "files": [
+    {
+     "name": "qbenchbias-replication-v1.0.0.zip",
+     "sha256": "d9425ddf4bae005c6d94fb047510d824d11c03a07c57c5e6a6b97f0fd3572dd0",
+     "bytes": 39462149
+    }
+   ],
+   "b5_1": true,
+   "b5_3_restricted": false,
+   "b5_3_solver": [],
+   "b5_4_omit_hits": [
+    "not included"
+   ],
+   "has_readme": true,
+   "eligible_b5": false
+  },
+  {
+   "id": 24718532,
+   "source": "screen_b6b.jsonl",
+   "title": "ORACLE: replication package for \"From Just-In-Time Risk Scores to Execution-Grounded Explanations",
+   "access_right": "open",
+   "license": "cc-by-4.0",
+   "files": [
+    {
+     "name": "oracle-v1.0.zip",
+     "sha256": "9b449cffa3e9d38e776f7ae10735cf273c0f070f8adfddede3d0d7364eff4b23",
+     "bytes": 4285248
+    }
+   ],
+   "b5_1": true,
+   "b5_3_restricted": false,
+   "b5_3_solver": [],
+   "b5_4_omit_hits": [
+    "synthetic"
+   ],
+   "has_readme": true,
+   "eligible_b5": false
+  },
+  {
+   "id": 24724932,
+   "source": "screen_b6b.jsonl",
+   "title": "Replication package for: Where the Gap Lies: Negative Real Sovereign Yields in Advanced and Emerging Economies, 2015\u20132024",
+   "access_right": "open",
+   "license": "cc-by-4.0",
+   "files": [
+    {
+     "name": "repression_v6.0.0_replication_zenodo.zip",
+     "sha256": "2f5065563b8f42659d82ae3fb7b356b93fe6320ed2f3c597d8b121ed0ad5d6cd",
+     "bytes": 22248405
+    }
+   ],
+   "b5_1": true,
+   "b5_3_restricted": false,
+   "b5_3_solver": [],
+   "b5_4_omit_hits": [],
+   "has_readme": true,
+   "eligible_b5": true
+  },
+  {
+   "id": 24705305,
+   "source": "screen_b6b.jsonl",
+   "title": "Replication Package: Surviving versus Reconstructed Structures: Object-Authenticity Discourse in Online Reviews of Matched Chinese Heritage Sites",
+   "access_right": "open",
+   "license": "cc-by-4.0",
+   "files": [
+    {
+     "name": "public_release.zip",
+     "sha256": "e1d9ab3245bf1c63b32e2b5c95350e5870dad9f4e4bb1a8ae6609cf054fd6c00",
+     "bytes": 1443412
+    }
+   ],
+   "b5_1": true,
+   "b5_3_restricted": false,
+   "b5_3_solver": [],
+   "b5_4_omit_hits": [],
+   "has_readme": true,
+   "eligible_b5": true
+  },
+  {
+   "id": 24696581,
+   "source": "screen_b6b.jsonl",
+   "title": "Replication package for \"A parity frontier between fully renewable electrified and hydrocarbon energy systems: the required EROI under changing final energy demand\"\"",
+   "access_right": "open",
+   "license": "mit-license",
+   "files": [
+    {
+     "name": "Benyahia_net_energy_parity_replication_package.zip",
+     "sha256": "b26733cd0f27986da628e730ca7115488e9d3e08beff6c84e9531b59a9841f56",
+     "bytes": 800508
+    }
+   ],
+   "b5_1": true,
+   "b5_3_restricted": false,
+   "b5_3_solver": [],
+   "b5_4_omit_hits": [],
+   "has_readme": true,
+   "eligible_b5": true
+  },
+  {
+   "id": 24649144,
+   "source": "screen_b6b.jsonl",
+   "title": "Replication package \u2014 Readiness travels, rankings don't: What vendor data can and cannot tell governments about national AI adoption",
+   "access_right": "open",
+   "license": "cc-by-4.0",
+   "files": [
+    {
+     "name": "Zenodo_ReadinessTravels_replication.zip",
+     "sha256": "75720697e80f34ccc6ef04c3227e827b1adc8236df9abd7ebd3e5dab2c7e2a2b",
+     "bytes": 4004667
+    }
+   ],
+   "b5_1": true,
+   "b5_3_restricted": false,
+   "b5_3_solver": [],
+   "b5_4_omit_hits": [],
+   "has_readme": true,
+   "eligible_b5": true
+  },
+  {
+   "id": 24633087,
+   "source": "screen_b6b.jsonl",
+   "title": "Replication package for \"How Reliable Is the Food Price Response to Monetary Policy? Model Risk and the 2021 Episode in Colombia\"",
+   "access_right": "open",
+   "license": "cc-by-4.0",
+   "files": [
+    {
+     "name": "Art102_replicacion_v1.1.0.zip",
+     "sha256": "1ec38399f766bf33f8c21f27acb689d052efa9cc76428d95e811fdbb775fa925",
+     "bytes": 18017205
+    }
+   ],
+   "b5_1": true,
+   "b5_3_restricted": false,
+   "b5_3_solver": [],
+   "b5_4_omit_hits": [],
+   "has_readme": true,
+   "eligible_b5": true
+  },
+  {
+   "id": 24198290,
+   "source": "screen_b6b.jsonl",
+   "title": "Replication package for \"Randomness in large language models: what researchers need to know (and report)\"",
+   "access_right": "open",
+   "license": "other-at",
+   "files": [
+    {
+     "name": "README.md",
+     "sha256": "93bc197d39797f7cb46ee76bc21837a2c7fca527adf67b5b1134abb6b94adc8e",
+     "bytes": 25468
+    },
+    {
+     "name": "llm-randomness-data.zip",
+     "sha256": "9d830645f38d0625f4c59f64514ee5efb14c73ba3c4efca4b4a5e65873ee9524",
+     "bytes": 37326754
+    },
+    {
+     "name": "CITATION.cff",
+     "sha256": "3bb1b7c1612a22153b03bb071f74865d259e24bf7c593b7d8b1ed4f6be4937cb",
+     "bytes": 1995
+    },
+    {
+     "name": "llm-randomness-code.zip",
+     "sha256": "3cde7ee1776ff41538f270f182ca5087ed8bca6d4b87f35b331363f0dbc67af0",
+     "bytes": 1185290
+    }
+   ],
+   "b5_1": true,
+   "b5_3_restricted": true,
+   "b5_3_solver": [],
+   "b5_4_omit_hits": [],
+   "has_readme": true,
+   "eligible_b5": false
+  },
+  {
+   "id": 24613480,
+   "source": "screen_b6b.jsonl",
+   "title": "Replication package for: Do trade groupings differ in their gravity frictions? A pre-registered sectoral test with error-aware canonical variate analysis",
+   "access_right": "open",
+   "license": "cc-by-4.0",
+   "files": [
+    {
+     "name": "GCB2_replication_v1.0.zip",
+     "sha256": "f9d0247d38979b9d06c839834ebd333bca118176cc09fdb7fa182970e7736cd5",
+     "bytes": 47588424
+    }
+   ],
+   "b5_1": true,
+   "b5_3_restricted": false,
+   "b5_3_solver": [],
+   "b5_4_omit_hits": [
+    "must be downloaded",
+    "not included",
+    "simulated data"
+   ],
+   "has_readme": true,
+   "eligible_b5": false
+  },
+  {
+   "id": 24572000,
+   "source": "screen_b6b.jsonl",
+   "title": "Replication package: the impact of key-hierarchy architecture on post-quantum migration costs in client-controlled encrypted storage",
+   "access_right": "open",
+   "license": "mit-license",
+   "files": [
+    {
+     "name": "jraragon/pq-vault-migration-v1.0.1.zip",
+     "sha256": "6042fc2ca397091c20405ed66e4ebff46a3f4921b49a9fa291b7ef5f22098158",
+     "bytes": 13818854
+    }
+   ],
+   "b5_1": true,
+   "b5_3_restricted": false,
+   "b5_3_solver": [],
+   "b5_4_omit_hits": [
+    "not included",
+    "simulated data"
+   ],
+   "has_readme": true,
+   "eligible_b5": false
+  },
+  {
+   "id": 24568857,
+   "source": "screen_b6b.jsonl",
+   "title": "Replication package for \"Beyond Open Weights: Technical, Economic, and Governance Conditions for Sovereign AI in Brazil\"",
+   "access_right": "open",
+   "license": "cc-by-4.0",
+   "files": [
+    {
+     "name": "tmelo-uea/beyond-open-weights-replication-v1.1.0.zip",
+     "sha256": "a49d4db676a33b5acd860e83cf50613206af4d38b3d37f37f43b53180bdb5eed",
+     "bytes": 1875364
+    }
+   ],
+   "b5_1": true,
+   "b5_3_restricted": false,
+   "b5_3_solver": [],
+   "b5_4_omit_hits": [],
+   "has_readme": true,
+   "eligible_b5": true
+  },
+  {
+   "id": 24523033,
+   "source": "screen_b6b.jsonl",
+   "title": "Replication package: ranking inversion in cross-domain IoT intrusion detection",
+   "access_right": "open",
+   "license": "cc-by-4.0",
+   "files": [
+    {
+     "name": "ranking-inversion-iot-ids-replication-v1.0.0.zip",
+     "sha256": "5dd0f4735921b3e3dd90dc973844f27353781f3496fff3ca890e0b7fbe26355a",
+     "bytes": 2425188
+    }
+   ],
+   "b5_1": true,
+   "b5_3_restricted": false,
+   "b5_3_solver": [],
+   "b5_4_omit_hits": [
+    "not included"
+   ],
+   "has_readme": true,
+   "eligible_b5": false
+  },
+  {
+   "id": 22344935,
+   "source": "screen_b6b.jsonl",
+   "title": "Replication package for \"Do Thematic ETFs Transmit Shocks, or Do They Contain Them? A Diagnostic for Composition Overlap in Connectedness Systems\"",
+   "access_right": "open",
+   "license": "mit-license",
+   "files": [
+    {
+     "name": "composition_overlap_replication.ipynb",
+     "sha256": "bf18ec9127af3aa9998fb91de5911cc051085fa1dfdad7bfecf83a8e027d0c8e",
+     "bytes": 68168
+    }
+   ],
+   "b5_1": true,
+   "b5_3_restricted": false,
+   "b5_3_solver": [],
+   "b5_4_omit_hits": [],
+   "has_readme": false,
+   "eligible_b5": true
+  },
+  {
+   "id": 24498719,
+   "source": "screen_b6b.jsonl",
+   "title": "Replication package: Does technical performance decline after a goal? A within-team comparison with play at the same score state in ten football competitions",
+   "access_right": "open",
+   "license": "cc-by-4.0",
+   "files": [
+    {
+     "name": "beatsbywoni/post-goal-technical-performance-v1.0.0.zip",
+     "sha256": "2bd7c68f7909d9c5e1c2f2c07fa0dd7bee5fa3200bfca46fb0956d32019f8a06",
+     "bytes": 47952780
+    }
+   ],
+   "b5_1": true,
+   "b5_3_restricted": false,
+   "b5_3_solver": [],
+   "b5_4_omit_hits": [
+    "not included"
+   ],
+   "has_readme": true,
+   "eligible_b5": false
+  },
+  {
+   "id": 24461641,
+   "source": "screen_b6b.jsonl",
+   "title": "Replication package for \"Powering AI data-centre campuses before the firm grid connection: servable power, interruption profiles and the cost of acceleration\"",
+   "access_right": "open",
+   "license": "mit-license",
+   "files": [
+    {
+     "name": "Benyahia_AI_campuses_replication_package.zip",
+     "sha256": "3aa1fdea5926f356742fc7c98a0d5344084e226c576fc90686d107eaabd72083",
+     "bytes": 60265082
+    }
+   ],
+   "b5_1": true,
+   "b5_3_restricted": false,
+   "b5_3_solver": [],
+   "b5_4_omit_hits": [
+    "not included"
+   ],
+   "has_readme": true,
+   "eligible_b5": false
+  },
+  {
+   "id": 24444772,
+   "source": "screen_b6b.jsonl",
+   "title": "Replication package for: Starting early, seeing more? Social media onset and adolescents' exposure to harmful commercial content in 27 EU countries",
+   "access_right": "open",
+   "license": "mit-license",
+   "files": [
+    {
+     "name": "Replication_Starting_Early.zip",
+     "sha256": "25f2634741ccca18af69e2821968bbdc2ce1c30afb030294d7c2bb092da907a2",
+     "bytes": 443615
+    }
+   ],
+   "b5_1": true,
+   "b5_3_restricted": true,
+   "b5_3_solver": [],
+   "b5_4_omit_hits": [
+    "cannot be redistributed",
+    "not included",
+    "synthetic"
+   ],
+   "has_readme": true,
+   "eligible_b5": false
+  },
+  {
+   "id": 24444752,
+   "source": "screen_b6b.jsonl",
+   "title": "Replication package for: Chasing Likes: The Engagement Paradox Among Adolescent Social Media Users in 27 EU Member States",
+   "access_right": "open",
+   "license": "mit-license",
+   "files": [
+    {
+     "name": "Replication_Chasing_Likes.zip",
+     "sha256": "2ebd5eead5e6c8e5972d09dfde632d925832d4e3184f23e8a300a41d7d6f2964",
+     "bytes": 378819
+    }
+   ],
+   "b5_1": true,
+   "b5_3_restricted": true,
+   "b5_3_solver": [],
+   "b5_4_omit_hits": [
+    "cannot be redistributed",
+    "not included",
+    "synthetic"
+   ],
+   "has_readme": true,
+   "eligible_b5": false
+  },
+  {
+   "id": 24441895,
+   "source": "screen_b6b.jsonl",
+   "title": "Replication package for: When Creators Meet Synthetic Content: Adolescents' Exposure to Harmful Commercial Promotion on Social Media Across 27 EU Member States",
+   "access_right": "open",
+   "license": "mit-license",
+   "files": [
+    {
+     "name": "Replication_Creators_Synthetic_Content.zip",
+     "sha256": "7e1f01ead78322a0081410ccacf840cdaf5aeae8b12f0076068f4e22027b3d27",
+     "bytes": 79582
+    }
+   ],
+   "b5_1": true,
+   "b5_3_restricted": true,
+   "b5_3_solver": [],
+   "b5_4_omit_hits": [
+    "cannot be redistributed",
+    "not included",
+    "synthetic"
+   ],
+   "has_readme": true,
+   "eligible_b5": false
+  },
+  {
+   "id": 24328129,
+   "source": "screen_b6b.jsonl",
+   "title": "Replication package for: Expertise, signaling and learning in fish auctions",
+   "access_right": "open",
+   "license": "mit-license",
+   "files": [
+    {
+     "name": "replication_package_v1.0.0.zip",
+     "sha256": "43b5d72a61bc966e68724d85889b3cf24945e7aac807e7666dbd457c5aef5e5b",
+     "bytes": 31467
+    }
+   ],
+   "b5_1": true,
+   "b5_3_restricted": true,
+   "b5_3_solver": [],
+   "b5_4_omit_hits": [
+    "confidential",
+    "not included"
+   ],
+   "has_readme": true,
+   "eligible_b5": false
+  },
+  {
+   "id": 24301782,
+   "source": "screen_b6b.jsonl",
+   "title": "Replication code for the directed topological TNA proof of concept",
+   "access_right": "open",
+   "license": "mit-license",
+   "files": [
+    {
+     "name": "igu-lab/directed-transition-topology-v1.0.0.zip",
+     "sha256": "cf2b4b209db4ff3736848aad29e08e2ceac53b27ef34a1e4ed3e702f766b11a8",
+     "bytes": 13816
+    }
+   ],
+   "b5_1": true,
+   "b5_3_restricted": false,
+   "b5_3_solver": [],
+   "b5_4_omit_hits": [],
+   "has_readme": true,
+   "eligible_b5": true
+  },
+  {
+   "id": 24174783,
+   "source": "screen_b6b.jsonl",
+   "title": "Replication package for Mitigating Disruption Risk in the Ecuadorian Rose Supply Chain: A Risk-Averse Two-Stage Stochastic Model for Perishable Material Requirements Planning",
+   "access_right": "open",
+   "license": "cc-by-4.0",
+   "files": [
+    {
+     "name": "MRP_roses_replication_EN.zip",
+     "sha256": "bc9e19848009526958960c3e8981fc355010d09c28f0b267ab416c2687bc0d4f",
+     "bytes": 185716
+    }
+   ],
+   "b5_1": true,
+   "b5_3_restricted": false,
+   "b5_3_solver": [],
+   "b5_4_omit_hits": [
+    "not included"
+   ],
+   "has_readme": true,
+   "eligible_b5": false
+  },
+  {
+   "id": 24101009,
+   "source": "screen_b6b.jsonl",
+   "title": "Replication package for: Cycles of corrective reform in Italian academic recruitment: new algorithms for detecting indicator gaming, regime signatures and asymmetric filtering",
+   "access_right": "open",
+   "license": "cc-by-4.0",
+   "files": [
+    {
+     "name": "Zenodo_corrective-reform-recruitment-replication-v1.0.0.zip",
+     "sha256": "ffa0a65ac1623224c9c10aa7722b7916c6a889512e68f26cfa6fcd42f0b2a3c4",
+     "bytes": 3773170
+    }
+   ],
+   "b5_1": true,
+   "b5_3_restricted": false,
+   "b5_3_solver": [],
+   "b5_4_omit_hits": [],
+   "has_readme": true,
+   "eligible_b5": true
+  },
+  {
+   "id": 24097005,
+   "source": "screen_b6b.jsonl",
+   "title": "Replication files: Where Open Science Data Policies Reach: Perceived Policy Exposure and Repository Deposit in Latin America, Europe and North America",
+   "access_right": "open",
+   "license": "cc-by-4.0",
+   "files": [
+    {
+     "name": "analysis.R",
+     "sha256": "0814eea7c5472fba7d8b8c5eb7b36f3b39f6823c6bb54849ee93386ebaa80e76",
+     "bytes": 62903
+    },
+    {
+     "name": "sood_2023_2024_analysis.csv",
+     "sha256": "dfa35a7d87dfe8356151fb962e142c9efbcb17bd35b1785eb750a71efa8cafaa",
+     "bytes": 1997005
+    },
+    {
+     "name": "README.md",
+     "sha256": "fa621398c6dbedac97dc1a0ccef0915cdd8b30e65a1539a62f20fc55f64cfaf6",
+     "bytes": 4503
+    },
+    {
+     "name": "LICENSE",
+     "sha256": "cf3364b8c841bfb8d69cb6dad41acbaeaa6ce8c6f679ca00b6238ff5c67f89fa",
+     "bytes": 1208
+    }
+   ],
+   "b5_1": true,
+   "b5_3_restricted": false,
+   "b5_3_solver": [],
+   "b5_4_omit_hits": [
+    "not included"
+   ],
+   "has_readme": true,
+   "eligible_b5": false
+  },
+  {
+   "id": 24009967,
+   "source": "screen_b6b.jsonl",
+   "title": "Should I Buy It? How Prices Next Door Sway AI Shopping Verdicts: Replication Package",
+   "access_right": "open",
+   "license": "cc-by-4.0",
+   "files": [
+    {
+     "name": "should-i-buy-it-replication.zip",
+     "sha256": "5fddaef51450f7d36b8bbd77254fb1bff12c5e6faece9cf674f7ff2d07ce564d",
+     "bytes": 29082742
+    }
+   ],
+   "b5_1": true,
+   "b5_3_restricted": false,
+   "b5_3_solver": [],
+   "b5_4_omit_hits": [],
+   "has_readme": true,
+   "eligible_b5": true
+  },
+  {
+   "id": 23889532,
+   "source": "screen_b6b.jsonl",
+   "title": "Replication package for \"Policy easing without cheaper credit: long rates and mortgage pricing in the 2026 energy shock\"",
+   "access_right": "open",
+   "license": "cc-by-4.0",
+   "files": [
+    {
+     "name": "Art81_PolicyEasing_ReplicationPackage.zip",
+     "sha256": "89190dafb159b4f592d6a6cbbeaa53ae45f9ec686fd1001cf4b5350cfd831c28",
+     "bytes": 6742245
+    }
+   ],
+   "b5_1": true,
+   "b5_3_restricted": false,
+   "b5_3_solver": [],
+   "b5_4_omit_hits": [],
+   "has_readme": true,
+   "eligible_b5": true
+  },
+  {
+   "id": 23741826,
+   "source": "screen_b6b.jsonl",
+   "title": "Replication package: Change Relevance, Not Description Semantics. A large-scale empirical evaluation of semantic test case prioritisation on real continuous integration data",
+   "access_right": "open",
+   "license": "cc-by-4.0",
+   "files": [
+    {
+     "name": "README.md",
+     "sha256": "4310ec6e4caf24790b24a64588795ea8352dcaab26f688b6052d5de09ef88918",
+     "bytes": 1502
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "sha256": "b21c71155b045ae43df90318d996c60ea39ea44f5ad26b2d25815d2957597191",
+     "bytes": 252
+    },
+    {
+     "name": "LICENSE-code-MIT.txt",
+     "sha256": "3c7d1b06ea98ee635ee25b5d2c144b9c7a51bedee90f2e930122c38401015030",
+     "bytes": 1094
+    },
+    {
+     "name": "Change relevance_replication.zip",
+     "sha256": "46d2e0bd04df7e88d92dec0b38e23a70e7494f7446d97b9f61d61c27cc144558",
+     "bytes": 1792280
+    }
+   ],
+   "b5_1": true,
+   "b5_3_restricted": false,
+   "b5_3_solver": [],
+   "b5_4_omit_hits": [
+    "not included"
+   ],
+   "has_readme": true,
+   "eligible_b5": false
+  },
+  {
+   "id": 23725021,
+   "source": "screen_b6b.jsonl",
+   "title": "Replication code and derived data: Seafood traceability in Oman's export supply chains (book chapter)",
+   "access_right": "open",
+   "license": "mit-license",
+   "files": [
+    {
+     "name": "TinasheNgorima/oman-seafood-traceability-v1.0.0.zip",
+     "sha256": "864bf1ed6a6f0462aecb01c98bb9a8dab4c4fdec19fe90ea33b29b009e383238",
+     "bytes": 539198
+    }
+   ],
+   "b5_1": true,
+   "b5_3_restricted": false,
+   "b5_3_solver": [],
+   "b5_4_omit_hits": [],
+   "has_readme": true,
+   "eligible_b5": true
+  },
+  {
+   "id": 23676546,
+   "source": "screen_b6b.jsonl",
+   "title": "Replication package for \"The Sequencing Gap: Capability Stages Beyond Generative Artificial Intelligence and the Institutional Capacity They Demand\"",
+   "access_right": "open",
+   "license": "cc-by-4.0",
+   "files": [
+    {
+     "name": "Merlet_2026_Sequencing_Gap_replication.zip",
+     "sha256": "fbe647b9808394ea0f8c19acfc26a31abf9be3481c14b59f4bcbcfaf55551f0d",
+     "bytes": 480404
+    }
+   ],
+   "b5_1": true,
+   "b5_3_restricted": false,
+   "b5_3_solver": [],
+   "b5_4_omit_hits": [],
+   "has_readme": true,
+   "eligible_b5": true
+  },
+  {
+   "id": 23672887,
+   "source": "screen_b6b.jsonl",
+   "title": "Replication files of Saldivia Gonzatti, Kanol, Hunger, Hutter (2026). The demobilizing effect of violent actions and radical-right involvement on public support for protest, Journal of Peace Research; xjag050, https://doi.org/10.1093/jopres/xjag050",
+   "access_right": "open",
+   "license": "cc-by-4.0",
+   "files": [
+    {
+     "name": "Replication_1_Survey-List-Experiment_v2.qmd",
+     "sha256": "2ecb1737345ba1ba0f998c47d0013ece80d63d51ae997b5290cb0ea6d2400b33",
+     "bytes": 53452
+    },
+    {
+     "name": "Replication_1_Survey-List-Experiment_v2.html",
+     "sha256": "d0f7431041e21300fc8ae0b18933253dfdf7884b0d06a969e8fbb1058a92b66c",
+     "bytes": 1823736
+    },
+    {
+     "name": "Replication_2_UESD_Evidence.qmd",
+     "sha256": "2db65efcf89d5185a32ce0eba8da4bdf85bda5f94556ecee547b6dd0612f62cf",
+     "bytes": 12617
+    },
+    {
+     "name": "README.md",
+     "sha256": "e25821c094a7ac274dd74e292acda5ec55cd29cbef824e647e67154f63c7db1e",
+     "bytes": 3091
+    },
+    {
+     "name": "Replication_4_UESD_PowerAnalysis.qmd",
+     "sha256": "b64b10f25f01042016172cfa69f3b254109e4cc3095d38c258d2e6af72eb6f38",
+     "bytes": 21944
+    },
+    {
+     "name": "Replication_3_UESD_NaturalExperiment_v2.qmd",
+     "sha256": "b215ac62f5b466acbf64b88450f109f0f9e6cf9be3693b5112fef708caf6809c",
+     "bytes": 33401
+    },
+    {
+     "name": "Replication_4_UESD_PowerAnalysis.html",
+     "sha256": "e191bbd3e97c882c5bff6c7355a02c71dc208dad48d63435abf2875f78342b14",
+     "bytes": 1383109
+    },
+    {
+     "name": "Replication files data and output.zip",
+     "sha256": "fb558d85e7192086eb9c257b329dac6ac449089579ab63daa6b0773334bc135f",
+     "bytes": 1635731
+    },
+    {
+     "name": "Replication_3_UESD_NaturalExperiment_v2.html",
+     "sha256": "da198c3b687a6fd5f7bc7920a47eb2c9dcbc548819da3ac1e0ac019ca6994f3f",
+     "bytes": 1564543
+    },
+    {
+     "name": "Replication_2_UESD_Evidence.html",
+     "sha256": "4e6c994428897c1ff0a05c0ed1634326dd2753ee33faf235d0fd93c6461a6461",
+     "bytes": 1291845
+    }
+   ],
+   "b5_1": true,
+   "b5_3_restricted": false,
+   "b5_3_solver": [],
+   "b5_4_omit_hits": [],
+   "has_readme": true,
+   "eligible_b5": true
+  },
+  {
+   "id": 23656859,
+   "source": "screen_b6b.jsonl",
+   "title": "Replication package for \"Measuring What Learned Compiler Optimization Really Gains\"",
+   "access_right": "open",
+   "license": "cc-by-4.0",
+   "files": [
+    {
+     "name": "replication-package.zip",
+     "sha256": "7a6c4bdbb549d9e29fc6a1f3b5f4c9a49155b23c22b7498bd9f7e12ed15486d4",
+     "bytes": 129205637
+    }
+   ],
+   "b5_1": true,
+   "b5_3_restricted": false,
+   "b5_3_solver": [],
+   "b5_4_omit_hits": [
+    "not included"
+   ],
+   "has_readme": true,
+   "eligible_b5": false
+  },
+  {
+   "id": 23607297,
+   "source": "screen_b6b.jsonl",
+   "title": "Per-model language z-scores on LTBv1 (Chinese-source subset): replication package",
+   "access_right": "open",
+   "license": "cc-by-4.0",
+   "files": [
+    {
+     "name": "README.md",
+     "sha256": "35e5fbe537abc73987c3615ecabb489a2fffe6c4e8118cab08f1e356b76c5976",
+     "bytes": 2011
+    },
+    {
+     "name": "ltb_per_model_zscores.csv",
+     "sha256": "27577e42822505a6271ad789ed07aeb67fda6d08090495170b60512afec1fd52",
+     "bytes": 1102
+    },
+    {
+     "name": "recompute_from_release.py",
+     "sha256": "4393e9b89ec28dd0d9228f4f943d5c7948b9f527887865b11f0d3d905f1f127b",
+     "bytes": 4544
+    },
+    {
+     "name": "ATTRIBUTION.md",
+     "sha256": "584a708b6fd7727efea0f60fe9020ae9fe6148155510bfec36fa554b4d705f36",
+     "bytes": 902
+    }
+   ],
+   "b5_1": true,
+   "b5_3_restricted": false,
+   "b5_3_solver": [],
+   "b5_4_omit_hits": [],
+   "has_readme": true,
+   "eligible_b5": true
+  },
+  {
+   "id": 23501071,
+   "source": "screen_b6b.jsonl",
+   "title": "The Representability Gap: Replication Package for Massive-Graviton Physics in Virtual-World Physics Engines and AI Number Formats",
+   "access_right": "open",
+   "license": "cc-by-4.0",
+   "files": [
+    {
+     "name": "The_Representability_Gap_replication_package_v1.0.zip",
+     "sha256": "929b7133e312c673d7c076db8e8e3ee9464bbf9c4ab488572d1d8031d66ca5fe",
+     "bytes": 570704
+    }
+   ],
+   "b5_1": true,
+   "b5_3_restricted": false,
+   "b5_3_solver": [],
+   "b5_4_omit_hits": [],
+   "has_readme": true,
+   "eligible_b5": true
+  },
+  {
+   "id": 23481776,
+   "source": "screen_b6b.jsonl",
+   "title": "Replication package for \"The Shot Gap: Bloch-Sphere Geometry and the Hidden Measurement Budget of Single-Qubit Quantum Classifiers\"",
+   "access_right": "open",
+   "license": "cc-by-4.0",
+   "files": [
+    {
+     "name": "The_Shot_Gap_replication_package.zip",
+     "sha256": "0b410fa861a00a15a0b029b65fcbed8455f305640a029da066aee6ac1015c984",
+     "bytes": 1338853
+    }
+   ],
+   "b5_1": true,
+   "b5_3_restricted": false,
+   "b5_3_solver": [],
+   "b5_4_omit_hits": [
+    "synthetic"
+   ],
+   "has_readme": true,
+   "eligible_b5": false
+  },
+  {
+   "id": 23432700,
+   "source": "screen_b6b.jsonl",
+   "title": "Replication package (Level 1, public) for \"Auditing successor selection in software repository mining: Evidence from filtering AI-attributed commits\"",
+   "access_right": "open",
+   "license": "mit-license",
+   "files": [
+    {
+     "name": "successor_audit_replication_level1_v1.0.4.zip",
+     "sha256": "340051ed71124a7a16e39943c291d2155ef31d33d1221ad9968ce06568b74dd4",
+     "bytes": 5335838
+    }
+   ],
+   "b5_1": true,
+   "b5_3_restricted": false,
+   "b5_3_solver": [],
+   "b5_4_omit_hits": [
+    "synthetic"
+   ],
+   "has_readme": true,
+   "eligible_b5": false
+  },
+  {
+   "id": 23376509,
+   "source": "screen_b6b.jsonl",
+   "title": "Replication package for \"How much selection would be enough? Bounding the learning claim of El Salvador's artificial intelligence tutoring pilot\"",
+   "access_right": "open",
+   "license": "cc-by-4.0",
+   "files": [
+    {
+     "name": "Art72_Zenodo_v2.0.0.zip",
+     "sha256": "807431fc4616d9fe01ac0af84c8bbfe1e08343b8b2942208c7140cc36967123b",
+     "bytes": 838024
+    }
+   ],
+   "b5_1": true,
+   "b5_3_restricted": false,
+   "b5_3_solver": [],
+   "b5_4_omit_hits": [],
+   "has_readme": true,
+   "eligible_b5": true
+  },
+  {
+   "id": 23368126,
+   "source": "screen_b6b.jsonl",
+   "title": "The Containment Gap: Replication Package (AIID-derived incident variables, 2010\u20132026)",
+   "access_right": "open",
+   "license": "cc-by-sa-4.0",
+   "files": [
+    {
+     "name": "The_Containment_Gap_replication.zip",
+     "sha256": "02c4d72961b9e7fd737a45fad41f8130708a3718e83f1f2d14360c6c0b6166c7",
+     "bytes": 478596
+    }
+   ],
+   "b5_1": true,
+   "b5_3_restricted": false,
+   "b5_3_solver": [],
+   "b5_4_omit_hits": [],
+   "has_readme": true,
+   "eligible_b5": true
+  },
+  {
+   "id": 23359851,
+   "source": "screen_b6b.jsonl",
+   "title": "Replication package for UEFA EURO 2024 and Foreign Guest Nights in German Host Regions",
+   "access_right": "open",
+   "license": "cc-by-4.0",
+   "files": [
+    {
+     "name": "SER_EURO2024_Replication_Package_v2.0.0.zip",
+     "sha256": "5815ee02ac9c117ac7cb1a69bcdea8e4b4f4a3532a580753d418732797b6a6f5",
+     "bytes": 2952037
+    }
+   ],
+   "b5_1": true,
+   "b5_3_restricted": false,
+   "b5_3_solver": [],
+   "b5_4_omit_hits": [],
+   "has_readme": true,
+   "eligible_b5": true
+  },
+  {
+   "id": 23325389,
+   "source": "screen_b6b.jsonl",
+   "title": "Replication package: The Electrification Trap \u2014 Grid Carbon Intensity and the Geopolitics of Industrial Decarbonisation in the EU",
+   "access_right": "open",
+   "license": "cc-by-4.0",
+   "files": [
+    {
+     "name": "Art1_16_Replication_v2.zip",
+     "sha256": "942f9183475eda0bebee87d5f5cc22121485465cc49107127d5bbc0490576050",
+     "bytes": 2696335
+    }
+   ],
+   "b5_1": true,
+   "b5_3_restricted": false,
+   "b5_3_solver": [],
+   "b5_4_omit_hits": [],
+   "has_readme": true,
+   "eligible_b5": true
+  }
+ ],
+ "n_eligible": 25
+}

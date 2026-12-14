@@ -1,0 +1,125 @@
+You are a fresh, zero-context reviewer for a research software project ("ecc research"). Do three things: (1) RESTATE the change in your own words, (2) ATTACK it: find every way it could bias results, leak held-out information, break reproducibility, or fail, (3) give a GO or NO-GO verdict with conditions.
+
+Context. A pipeline re-executes economics replication packages (R/Python/Stata) in a sandbox and compares regenerated numbers to the shipped outputs. A set of generic runtime fixes ("code-v4infra5") was built and validated only on development packages and synthetic fixtures, reviewed, and hash-frozen. Then a rerun on 40 held-out packages was launched. About 40 minutes in, a development package still running in a parallel dev lane exposed two defects in the frozen code:
+ (a) Z8 meant to install CPU-only PyTorch, but in deposit-date virtualenvs it used uv with "--index-url <pytorch CPU index> --extra-index-url pypi --index-strategy unsafe-best-match --exclude-newer <date>", which installed a CUDA build from PyPI (4.7 GB venv; disk fell to 1 GB free on a shared machine).
+ (b) Z6 apt-installs Debian system libraries that a failing R package needs; it failed with HTTP 404 because the apt index was stale.
+The operator then: killed the held-out lanes, moved all partial held-out outputs (2 packages had finished) into a quarantine folder WITHOUT reading their outcomes, and wrote a new layer "code-v4infra5b" that imports the frozen code unchanged and overrides only these pieces. It was tested directly (torch 2.10.0+cpu installed under the 2026-04-14 date cap, no nvidia/triton dirs; apt update then the sf system libraries installed rc=0). The plan is: this review, then freeze hashes of v4infra5b, then restart the 40 held-out packages from scratch under v4infra5b, with the 2 quarantined packages rerun like all others (their quarantined outputs are never scored). The rerun is a disclosed sensitivity analysis only (never pooled with the pre-registered headline), as already decided in earlier review rounds.
+
+The new layer (full source):
+"""code-v4infra5b: code-v4infra5 (imported unchanged, frozen set 041979783dc7) plus two fixes for defects found on
+development package 19568729 during the first held-out launch, before any held-out outcome was read (the aborted
+held-out outputs are quarantined unread in lean_eval/runs/heldout_v4i5_aborted_quarantine):
+  Z8b PyTorch in deposit-date venvs and the shared cache comes from uv's CPU backend (--torch-backend cpu, also set as
+      UV_TORCH_BACKEND for every uv call so a dependency cannot pull CUDA wheels from PyPI). Z8 used unsafe-best-match
+      over the CPU index and PyPI, which installed a PyPI CUDA wheel (4.7 GB venv, disk to 1 GB free).
+  Z6b the box's apt index is refreshed once per run before the first sysreqs install (Z6 failed with 404s on a stale
+      index), and the install is retried once with --fix-missing.
+  Disk guard: a deposit-date venv is not built when less than 5.6 GB is free (logged; the run continues with the
+      default environment).
+Usage: python3 code_eval_v4i5b.py run MANIFEST OUTDIR [ids...]"""
+import os, shutil, subprocess, sys, fcntl
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import code_eval_v4i5 as V5  # noqa: E402
+import code_eval, code_check, pkg_install  # noqa: E402
+
+code_eval.VERSION = "code-v4infra5b"
+os.environ["UV_TORCH_BACKEND"] = "cpu"
+RP = V5.RP
+V3 = V5.V3
+_apt0 = RP.apt_sysreqs
+STATE = {"apt_updated": False}
+
+
+def _apt(args):
+    return subprocess.run(["sudo", "-n", "env", "DEBIAN_FRONTEND=noninteractive", "apt-get"] + args,
+                          capture_output=True, text=True, timeout=1800)
+
+
+def apt_sysreqs(pkg):
+    if not STATE["apt_updated"]:
+        with open(RP.APTLOG + ".lock", "w") as lk:
+            fcntl.flock(lk, fcntl.LOCK_EX)
+            r = _apt(["update", "-q"])
+            with open(RP.APTLOG, "a") as f:
+                f.write("apt-get update rc=%d\n%s\n" % (r.returncode, (r.stderr or "")[-300:]))
+        STATE["apt_updated"] = True
+        V5.LOG5["z6b_apt_update_rc"] = r.returncode
+    res = _apt0(pkg)
+    if res.get("rc") not in (None, 0) and res.get("debs"):
+        with open(RP.APTLOG + ".lock", "w") as lk:
+            fcntl.flock(lk, fcntl.LOCK_EX)
+            r = _apt(["install", "-y", "-q", "--no-install-recommends", "--fix-missing"] + res["debs"])
+            with open(RP.APTLOG, "a") as f:
+                f.write("%s retry --fix-missing rc=%d\n%s\n" % (pkg, r.returncode, (r.stdout or "")[-800:] + (r.stderr or "")[-300:]))
+        res = dict(res, rc_retry=r.returncode)
+    return res
+
+
+RP.apt_sysreqs = apt_sysreqs
+
+
+def _cuda(site):
+    return sorted(d for d in os.listdir(site) if d.startswith(("nvidia", "triton"))) if os.path.isdir(site) else []
+
+
+def install_py(pkgs, timeout=1200):
+    t = sorted(p for p in pkgs if p in V5.TORCH and not pkg_install._py_installed(p))
+    if t:
+        pkg_install.PY_LIB.mkdir(parents=True, exist_ok=True)
+        r = subprocess.run(["uv", "pip", "install", "-q", "--python", pkg_install._py(), "--target", str(pkg_install.PY_LIB),
+                            "--torch-backend", "cpu"] + t, capture_output=True, text=True, timeout=timeout)
+        V5.LOG5["z8b_torch_cpu"] = {"pkgs": t, "rc": r.returncode, "tail": (r.stderr or "")[-200:] if r.returncode else ""}
+    out = V5._ipy(pkgs, timeout)
+    V5.LOG5["z8b_cuda_dirs_cache"] = _cuda(str(pkg_install.PY_LIB))
+    return out
+
+
+pkg_install.install_py = install_py
+
+
+def _site(py):
+    r = subprocess.run([py, "-c", "import sysconfig;print(sysconfig.get_paths()['purelib'])"], capture_output=True, text=True)
+    return r.stdout.strip()
+
+
+def build_py(date, pkgs):
+    free = shutil.disk_usage("/").free // 2 ** 20
+    if free < 5600:
+        return None, {"date": date, "skipped": "disk_free_mb=%d < 5600" % free, "installed": [], "failed": []}
+    t = sorted({p for p in pkgs if p in V5.TORCH})
+    py, log = V5._bp(date, [p for p in pkgs if p not in V5.TORCH])
+    if py and t:
+        env = dict(os.environ, UV_PYTHON_INSTALL_DIR=V3.X2.UVPY, UV_CACHE_DIR=os.path.join(V3.X2.X2, "uvcache"))
+        base = ["uv", "pip", "install", "-q", "--python", py, "--torch-backend", "cpu"]
+        r = subprocess.run(base + ["--exclude-newer", date + "T23:59:59Z"] + t, capture_output=True, text=True, env=env, timeout=1800)
+        if r.returncode != 0:
+            r = subprocess.run(base + t, capture_output=True, text=True, env=env, timeout=1800)
+            log["z8_torch_no_date_cap"] = True
+        log["z8b_torch_cpu"] = {"pkgs": t, "rc": r.returncode, "tail": (r.stderr or "")[-200:] if r.returncode else ""}
+        subprocess.run(["rm", "-rf", os.path.join(V3.X2.X2, "uvcache")])
+    if py:
+        log["z8b_cuda_dirs"] = _cuda(_site(py))
+    return py, log
+
+
+V3.X2.build_py = build_py
+
+if __name__ == "__main__":
+    code_eval.run(sys.argv[2], sys.argv[3], sys.argv[4:])
+
+Lane runner diff (frozen v4i5 lane script -> v4i5b):
+10c10
+<   while [ $(awk '/MemAvailable/{print int($2/1024)}' /proc/meminfo) -lt 4000 ] || [ $(df --output=avail -k / | tail -1) -lt 6000000 ]; do sleep 60; done
+---
+>   while [ $(awk '/MemAvailable/{print int($2/1024)}' /proc/meminfo) -lt 4000 ] || [ $(df --output=avail -k / | tail -1) -lt 5600000 ]; do sleep 60; done
+13a14
+>   touch $CODE_EVAL_WORK/.t_$id
+15c16
+<   python3 code_eval_v4i5.py run $M $O $id
+---
+>   python3 code_eval_v4i5b.py run $M $O $id
+19a21
+>     for v in $(python3 -c "import json,re,sys;s=open(sys.argv[1]).read();print(' '.join(sorted(set(re.findall(r'/work/repro/infra_v4i/x2/py/[0-9a-f]{12}',s)))))" $O/$id.code_check.json 2>/dev/null); do [ "$(stat -c %W $v 2>/dev/null || echo 0)" -gt "$(stat -c %Y $CODE_EVAL_WORK/.t_$id)" ] && { rm -rf $v; echo "$(date '+%F %T') deleted $v (X2 venv built for $id; regenerable)" >> /work/lean_eval/runs/DISK_CLEANUP_10dec.log; }; done
+
+Questions to answer explicitly: Is it legitimate to patch after the freeze given no held-out outcome was read? Does the disk-guard skip (no deposit-date venv when < 5.6 GB free) create an outcome confound, and how should skipped cases be handled? Does setting UV_TORCH_BACKEND=cpu globally change any non-torch resolution? Any risk in the venv cleanup? End with a line "VERDICT: GO" or "VERDICT: NO-GO" followed by conditions.

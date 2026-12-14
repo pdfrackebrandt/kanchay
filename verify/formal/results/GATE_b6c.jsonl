@@ -1,0 +1,396 @@
+{"id": 18456543, "paper": false, "source": null}
+{"id": 15126132, "paper": false, "source": null}
+{"id": 13760371, "paper": true, "source": "openalex:https://openalex.org/W4409258863 https://repo.uni-hannover.de/bitstreams/ff17484b-0bd2-42d2-8b79-779e299cfda5/download", "targets": 212, "rule": "table_blocks:6"}
+{"id": 14582764, "paper": false, "source": null}
+{"id": 14578185, "paper": false, "source": null}
+{"id": 11314201, "paper": true, "source": "openalex:https://openalex.org/W4401336316 https://link.springer.com/content/pdf/10.1007/s13209-024-00299-1.pdf", "targets": 174, "rule": "table_blocks:25"}
+{"id": 14548622, "paper": false, "source": null}
+{"id": 14539783, "paper": false, "source": null}
+{"id": 14523750, "paper": false, "source": null}
+{"id": 14393491, "paper": false, "source": null}
+{"id": 14360588, "paper": false, "source": null}
+{"id": 14345393, "paper": true, "source": "openalex:https://openalex.org/W4411278216 https://journals-sol.sbc.org.br/index.php/jisa/article/download/5302/3267", "targets": 199, "rule": "table_blocks:10"}
+{"id": 14292112, "paper": true, "source": "openalex:https://openalex.org/W4405444248 https://arxiv.org/pdf/2412.05775", "targets": 435, "rule": "table_blocks:12"}
+{"id": 14287744, "paper": true, "source": "openalex:https://openalex.org/W4406033365 https://arxiv.org/pdf/2501.01329", "targets": 257, "rule": "fallback_table_lines"}
+{"id": 14265269, "paper": false, "source": null}
+{"id": 14236848, "paper": false, "source": null}
+{"id": 14235290, "paper": true, "source": "openalex:https://openalex.org/W7160396933 https://library.oapen.org/bitstream/20.500.12657/114390/1/9783731514558.pdf", "targets": 51, "rule": "table_blocks:38"}
+{"id": 14228237, "paper": true, "source": "openalex:https://openalex.org/W4406688140 https://hal.science/hal-04906700/document", "targets": 7, "rule": "table_blocks:2"}
+{"id": 14209195, "paper": true, "source": "openalex:https://openalex.org/W4411143810 https://arxiv.org/pdf/2502.03153", "targets": 5, "rule": "fallback_table_lines"}
+{"id": 14205658, "paper": false, "source": null}
+{"id": 14195855, "paper": true, "source": "openalex:https://openalex.org/W4405896132 https://hal.inrae.fr/hal-04869523/document", "targets": 218, "rule": "table_blocks:16"}
+{"id": 14167550, "paper": false, "source": null}
+{"id": 14046749, "paper": false, "source": null}
+{"id": 14020727, "paper": false, "source": null}
+{"id": 14013966, "paper": false, "source": null}
+{"id": 13994270, "paper": false, "source": null}
+{"id": 13989069, "paper": false, "source": null}
+{"id": 13941649, "paper": false, "source": null}
+{"id": 13939350, "paper": false, "source": null}
+{"id": 13917492, "paper": false, "source": null}
+{"id": 13917481, "paper": false, "source": null}
+{"id": 13917319, "paper": false, "source": null}
+{"id": 13916926, "paper": false, "source": null}
+{"id": 13902312, "paper": false, "source": null}
+{"id": 13884579, "paper": false, "source": null}
+{"id": 13852055, "paper": false, "source": null}
+{"id": 13833265, "paper": false, "source": null}
+{"id": 13830174, "paper": false, "source": null}
+{"id": 13763171, "paper": false, "source": null}
+{"id": 13759383, "paper": true, "source": "openalex:https://openalex.org/W4410016829 https://bth.diva-portal.org/smash/get/diva2:1960537/FULLTEXT01", "targets": 8, "rule": "table_blocks:8"}
+{"id": 13751639, "paper": false, "source": null}
+{"id": 13749258, "paper": false, "source": null}
+{"id": 13737895, "paper": false, "source": null}
+{"id": 13710992, "paper": false, "source": null}
+{"id": 13694413, "paper": false, "source": null}
+{"id": 13693453, "paper": false, "source": null}
+{"id": 13453045, "paper": true, "source": "openalex:https://openalex.org/W4409709844 https://link.springer.com/content/pdf/10.1007/s11219-025-09720-9.pdf", "targets": 3, "rule": "table_blocks:9"}
+{"id": 13625384, "paper": true, "source": "openalex:https://openalex.org/W4403413375 https://arxiv.org/pdf/2409.02474", "targets": 108, "rule": "table_blocks:4"}
+{"id": 13377312, "paper": false, "source": null}
+{"id": 13366941, "paper": false, "source": null}
+{"id": 13343495, "paper": false, "source": null}
+{"id": 13334683, "paper": false, "source": null}
+{"id": 13331530, "paper": false, "source": null}
+{"id": 13270526, "paper": false, "source": null}
+{"id": 13312639, "paper": true, "source": "openalex:https://openalex.org/W4403413352 https://arxiv.org/pdf/2408.07594", "targets": 2, "rule": "table_blocks:3"}
+{"id": 10875176, "paper": true, "source": "openalex:https://openalex.org/W4406097935 https://osf.io/gmnyx/download", "targets": 478, "rule": "table_blocks:7"}
+{"id": 13292872, "paper": false, "source": null}
+{"id": 13270637, "paper": false, "source": null}
+{"id": 13160898, "paper": false, "source": null}
+{"id": 13123701, "paper": false, "source": null}
+{"id": 12696888, "paper": false, "source": null}
+{"id": 12683542, "paper": true, "source": "openalex:https://openalex.org/W4402875622 https://arxiv.org/pdf/2407.05744", "targets": 175, "rule": "table_blocks:7"}
+{"id": 12673215, "paper": false, "source": null}
+{"id": 12666268, "paper": false, "source": null}
+{"id": 12652561, "paper": false, "source": null}
+{"id": 12607620, "paper": false, "source": null}
+{"id": 12507338, "paper": false, "source": null}
+{"id": 12485092, "paper": false, "source": null}
+{"id": 12207164, "paper": false, "source": null}
+{"id": 11520632, "paper": false, "source": null}
+{"id": 11855687, "paper": false, "source": null}
+{"id": 11484723, "paper": false, "source": null}
+{"id": 11480759, "paper": false, "source": null}
+{"id": 11457467, "paper": false, "source": null}
+{"id": 11397764, "paper": false, "source": null}
+{"id": 11396773, "paper": false, "source": null}
+{"id": 11348948, "paper": false, "source": null}
+{"id": 11264429, "paper": false, "source": null}
+{"id": 11246818, "paper": false, "source": null}
+{"id": 11118420, "paper": false, "source": null}
+{"id": 11204824, "paper": false, "source": null}
+{"id": 11186613, "paper": false, "source": null}
+{"id": 11130494, "paper": false, "source": null}
+{"id": 11100100, "paper": false, "source": null}
+{"id": 11125689, "paper": false, "source": null}
+{"id": 11124117, "paper": false, "source": null}
+{"id": 11123219, "paper": false, "source": null}
+{"id": 11094742, "paper": false, "source": null}
+{"id": 11067152, "paper": false, "source": null}
+{"id": 10964285, "paper": false, "source": null}
+{"id": 10960014, "paper": false, "source": null}
+{"id": 10963601, "paper": false, "source": null}
+{"id": 10961021, "paper": false, "source": null}
+{"id": 10911092, "paper": false, "source": null}
+{"id": 10893863, "paper": false, "source": null}
+{"id": 10892794, "paper": false, "source": null}
+{"id": 10890255, "paper": false, "source": null}
+{"id": 10884711, "paper": false, "source": null}
+{"id": 10870308, "paper": false, "source": null}
+{"id": 10866511, "paper": false, "source": null}
+{"id": 10846586, "paper": false, "source": null}
+{"id": 10838019, "paper": false, "source": null}
+{"id": 10824488, "paper": false, "source": null}
+{"id": 10828316, "paper": false, "source": null}
+{"id": 10806012, "paper": false, "source": null}
+{"id": 10800568, "paper": false, "source": null}
+{"id": 10779181, "paper": true, "source": "openalex:https://openalex.org/W4392617533 https://arxiv.org/pdf/2403.04570", "targets": 0, "rule": "table_blocks:1"}
+{"id": 10778925, "paper": true, "source": "openalex:https://openalex.org/W4390105448 https://arxiv.org/pdf/2111.10349", "targets": 1042, "rule": "table_blocks:8"}
+{"id": 10728956, "paper": false, "source": null}
+{"id": 10667113, "paper": false, "source": null}
+{"id": 10501336, "paper": true, "source": "openalex:https://openalex.org/W4399667778 https://arxiv.org/pdf/2403.15756", "targets": 25, "rule": "table_blocks:3"}
+{"id": 10527304, "paper": true, "source": "openalex:https://openalex.org/W4391799173 https://pure.tue.nl/ws/files/344083986/3643788.3648011.pdf", "targets": 13, "rule": "table_blocks:1"}
+{"id": 10622395, "paper": false, "source": null}
+{"id": 10594442, "paper": false, "source": null}
+{"id": 10574229, "paper": false, "source": null}
+{"id": 10564976, "paper": false, "source": null}
+{"id": 10557102, "paper": true, "source": "openalex:https://openalex.org/W4391555740 https://arxiv.org/pdf/2402.01079", "targets": 27, "rule": "table_blocks:7"}
+{"id": 10554377, "paper": false, "source": null}
+{"id": 10521909, "paper": true, "source": "openalex:https://openalex.org/W4409796391 https://arxiv.org/pdf/2410.15804", "targets": 166, "rule": "fallback_table_lines"}
+{"id": 10535145, "paper": false, "source": null}
+{"id": 10528246, "paper": false, "source": null}
+{"id": 10527296, "paper": true, "source": "openalex:https://openalex.org/W4391335168 https://arxiv.org/pdf/2401.14682", "targets": 5, "rule": "fallback_table_lines"}
+{"id": 10510951, "paper": false, "source": null}
+{"id": 10514228, "paper": false, "source": null}
+{"id": 10470824, "paper": true, "source": "openalex:https://openalex.org/W4399213317 https://repository.tudelft.nl/file/File_0446c1de-1868-4743-8708-e40c5be78553", "targets": 0, "rule": "table_blocks:1"}
+{"id": 10460701, "paper": false, "source": null}
+{"id": 10455716, "paper": true, "source": "openalex:https://openalex.org/W4390489226 https://upcommons.upc.edu/bitstreams/f5ff668f-0837-4d70-a4f3-aade437fd12a/download", "targets": 11, "rule": "fallback_table_lines"}
+{"id": 10443116, "paper": true, "source": "openalex:https://openalex.org/W4399397076 https://arxiv.org/pdf/2401.06482", "targets": 3, "rule": "table_blocks:4"}
+{"id": 10441955, "paper": false, "source": null}
+{"id": 10402443, "paper": true, "source": "openalex:https://openalex.org/W4414493140 https://link.springer.com/content/pdf/10.1007/s10664-025-10697-z.pdf", "targets": 31, "rule": "table_blocks:8"}
+{"id": 10397730, "paper": true, "source": "openalex:https://openalex.org/W4328028896 https://arxiv.org/pdf/2211.03911", "targets": 23, "rule": "fallback_table_lines"}
+{"id": 10393477, "paper": false, "source": null}
+{"id": 10317445, "paper": false, "source": null}
+{"id": 10230839, "paper": true, "source": "openalex:https://openalex.org/W4393304835 https://arxiv.org/pdf/2204.05175", "targets": 278, "rule": "table_blocks:10"}
+{"id": 10221412, "paper": true, "source": "openalex:https://openalex.org/W4391592853 https://hal.science/hal-04855744v1/document", "targets": 122, "rule": "table_blocks:3"}
+{"id": 10183756, "paper": false, "source": null}
+{"id": 10161187, "paper": false, "source": null}
+{"id": 10126406, "paper": false, "source": null}
+{"id": 10070506, "paper": true, "source": "openalex:https://openalex.org/W4399631839 https://research.chalmers.se/publication/541819/file/541819_Fulltext.pdf", "targets": 57, "rule": "table_blocks:4"}
+{"id": 10067096, "paper": true, "source": "openalex:https://openalex.org/W4399206703 https://arxiv.org/pdf/2312.15302", "targets": 1, "rule": "table_blocks:6"}
+{"id": 10063353, "paper": false, "source": null}
+{"id": 10061035, "paper": false, "source": null}
+{"id": 10060209, "paper": false, "source": null}
+{"id": 10046576, "paper": false, "source": null}
+{"id": 10043170, "paper": true, "source": "openalex:https://openalex.org/W4388092601 https://arxiv.org/pdf/2310.18532", "targets": 172, "rule": "fallback_table_lines"}
+{"id": 10042136, "paper": false, "source": null}
+{"id": 10003267, "paper": false, "source": null}
+{"id": 8383385, "paper": true, "source": "openalex:https://openalex.org/W4389386412 https://www.researchsquare.com/article/rs-416018/v1.pdf?c=1631879418000", "targets": 129, "rule": "table_blocks:10"}
+{"id": 8375236, "paper": false, "source": null}
+{"id": 8344723, "paper": false, "source": null}
+{"id": 8339773, "paper": false, "source": null}
+{"id": 8331281, "paper": false, "source": null}
+{"id": 8328166, "paper": false, "source": null}
+{"id": 8277864, "paper": true, "source": "openalex:https://openalex.org/W4408069583 https://arxiv.org/pdf/2411.12740", "targets": 21, "rule": "table_blocks:11"}
+{"id": 8297481, "paper": false, "source": null}
+{"id": 8296610, "paper": true, "source": "openalex:https://openalex.org/W4389285857 https://research.chalmers.se/publication/539172/file/539172_Fulltext.pdf", "targets": 1, "rule": "fallback_table_lines"}
+{"id": 8289145, "paper": false, "source": null}
+{"id": 8286531, "paper": true, "source": "openalex:https://openalex.org/W4389544239 https://arxiv.org/pdf/2309.03414", "targets": 3, "rule": "fallback_table_lines"}
+{"id": 8286485, "paper": true, "source": "openalex:https://openalex.org/W4389544253 https://arxiv.org/pdf/2309.03411", "targets": 0, "rule": "fallback_table_lines"}
+{"id": 8285225, "paper": false, "source": null}
+{"id": 8280911, "paper": false, "source": null}
+{"id": 8272703, "paper": false, "source": null}
+{"id": 8271853, "paper": false, "source": null}
+{"id": 8254682, "paper": false, "source": null}
+{"id": 8252172, "paper": true, "source": "unpaywall:10.1016/j.jss.2023.111879 https://arxiv.org/pdf/2303.11088", "targets": 12, "rule": "table_blocks:4"}
+{"id": 8173418, "paper": true, "source": "openalex:https://openalex.org/W4387123456 https://arxiv.org/pdf/2307.12036", "targets": 31, "rule": "fallback_table_lines"}
+{"id": 8217861, "paper": false, "source": null}
+{"id": 8201578, "paper": false, "source": null}
+{"id": 8199851, "paper": false, "source": null}
+{"id": 8197709, "paper": false, "source": null}
+{"id": 8188497, "paper": false, "source": null}
+{"id": 8169050, "paper": false, "source": null}
+{"id": 8164394, "paper": true, "source": "openalex:https://openalex.org/W4384155612 https://zenodo.org/records/12653486/files/TR-Precrime-2023-07.pdf", "targets": 187, "rule": "table_blocks:7"}
+{"id": 8164175, "paper": true, "source": "openalex:https://openalex.org/W4384155612 https://zenodo.org/records/12653486/files/TR-Precrime-2023-07.pdf", "targets": 187, "rule": "table_blocks:7"}
+{"id": 8163405, "paper": false, "source": null}
+{"id": 8146334, "paper": true, "source": "openalex:https://openalex.org/W4287100595 https://arxiv.org/pdf/2107.06997", "targets": 9, "rule": "table_blocks:2"}
+{"id": 8116677, "paper": false, "source": null}
+{"id": 8123794, "paper": false, "source": null}
+{"id": 8120857, "paper": false, "source": null}
+{"id": 8115187, "paper": true, "source": "openalex:https://openalex.org/W4388483294 https://upcommons.upc.edu/bitstreams/8ed9f999-31f8-43d7-bd2d-7c93a353b841/download", "targets": 5, "rule": "fallback_table_lines"}
+{"id": 8112530, "paper": false, "source": null}
+{"id": 8091091, "paper": false, "source": null}
+{"id": 8073692, "paper": false, "source": null}
+{"id": 8063883, "paper": false, "source": null}
+{"id": 8057083, "paper": false, "source": null}
+{"id": 8018888, "paper": true, "source": "openalex:https://openalex.org/W4386027284 https://arxiv.org/pdf/2212.14604", "targets": 0, "rule": "table_blocks:13"}
+{"id": 7922121, "paper": false, "source": null}
+{"id": 7898566, "paper": false, "source": null}
+{"id": 7883398, "paper": false, "source": null}
+{"id": 7837282, "paper": true, "source": "unpaywall:10.1145/3583131.3590481 https://arxiv.org/pdf/2304.10423", "targets": 16, "rule": "fallback_table_lines"}
+{"id": 7851472, "paper": false, "source": null}
+{"id": 7836738, "paper": true, "source": "openalex:https://openalex.org/W4390482573 https://bth.diva-portal.org/smash/get/diva2:1811306/FULLTEXT01", "targets": 4, "rule": "fallback_table_lines"}
+{"id": 7810853, "paper": false, "source": null}
+{"id": 7788929, "paper": false, "source": null}
+{"id": 7783404, "paper": false, "source": null}
+{"id": 7769596, "paper": false, "source": null}
+{"id": 7730022, "paper": false, "source": null}
+{"id": 7690172, "paper": false, "source": null}
+{"id": 7685478, "paper": false, "source": null}
+{"id": 7650971, "paper": false, "source": null}
+{"id": 7650960, "paper": false, "source": null}
+{"id": 7650868, "paper": false, "source": null}
+{"id": 7650841, "paper": false, "source": null}
+{"id": 7648592, "paper": true, "source": "openalex:https://openalex.org/W4387983484 https://upcommons.upc.edu/bitstreams/e4b66f82-967d-4535-b677-17d52e4a4fbe/download", "targets": 6, "rule": "fallback_table_lines"}
+{"id": 7628610, "paper": false, "source": null}
+{"id": 7627629, "paper": false, "source": null}
+{"id": 7626150, "paper": true, "source": "openalex:https://openalex.org/W4320039916 https://arxiv.org/pdf/2101.00090", "targets": 12, "rule": "table_blocks:8"}
+{"id": 7622528, "paper": false, "source": null}
+{"id": 7612762, "paper": false, "source": null}
+{"id": 7602650, "paper": false, "source": null}
+{"id": 7601998, "paper": false, "source": null}
+{"id": 7602095, "paper": false, "source": null}
+{"id": 7596843, "paper": false, "source": null}
+{"id": 7596713, "paper": false, "source": null}
+{"id": 7596700, "paper": true, "source": "openalex:https://openalex.org/W4391555740 https://arxiv.org/pdf/2402.01079", "targets": 27, "rule": "table_blocks:7"}
+{"id": 7585762, "paper": false, "source": null}
+{"id": 7579939, "paper": false, "source": null}
+{"id": 7552697, "paper": false, "source": null}
+{"id": 7524410, "paper": false, "source": null}
+{"id": 7524377, "paper": false, "source": null}
+{"id": 7515650, "paper": false, "source": null}
+{"id": 7341147, "paper": true, "source": "openalex:https://openalex.org/W4313814563 https://link.springer.com/content/pdf/10.1007/s11077-022-09490-2.pdf", "targets": 34, "rule": "table_blocks:1"}
+{"id": 7464290, "paper": false, "source": null}
+{"id": 7436179, "paper": true, "source": "unpaywall:10.1016/j.solener.2022.12.054 https://publikationen.bibliothek.kit.edu/1000155949/150349405", "targets": 108, "rule": "table_blocks:4"}
+{"id": 7336392, "paper": false, "source": null}
+{"id": 7325042, "paper": true, "source": "openalex:https://openalex.org/W4310673963 https://arxiv.org/pdf/2208.06018", "targets": 17, "rule": "table_blocks:5"}
+{"id": 7315584, "paper": true, "source": "openalex:https://openalex.org/W4384155677 https://arxiv.org/pdf/2305.17047", "targets": 40, "rule": "table_blocks:4"}
+{"id": 7292881, "paper": true, "source": "openalex:https://openalex.org/W4366999100 https://arxiv.org/pdf/2303.18058", "targets": 14, "rule": "table_blocks:5"}
+{"id": 7267118, "paper": false, "source": null}
+{"id": 7246225, "paper": true, "source": "openalex:https://openalex.org/W4321061958 https://edepot.wur.nl/630428", "targets": 42, "rule": "fallback_table_lines"}
+{"id": 7225884, "paper": false, "source": null}
+{"id": 7182195, "paper": false, "source": null}
+{"id": 7123299, "paper": false, "source": null}
+{"id": 7110979, "paper": false, "source": null}
+{"id": 7110002, "paper": false, "source": null}
+{"id": 7104389, "paper": true, "source": "openalex:https://openalex.org/W4297677548 https://arxiv.org/pdf/2209.03230", "targets": 4, "rule": "table_blocks:5"}
+{"id": 7043353, "paper": true, "source": "openalex:https://openalex.org/W4309981652 https://inria.hal.science/hal-03869922/document", "targets": 0, "rule": "table_blocks:2"}
+{"id": 7042492, "paper": false, "source": null}
+{"id": 7041744, "paper": false, "source": null}
+{"id": 7040056, "paper": false, "source": null}
+{"id": 7038907, "paper": true, "source": "openalex:https://openalex.org/W4384345630 https://arxiv.org/pdf/2301.10563", "targets": 2, "rule": "fallback_table_lines"}
+{"id": 7023495, "paper": false, "source": null}
+{"id": 7013092, "paper": false, "source": null}
+{"id": 7010180, "paper": false, "source": null}
+{"id": 6998873, "paper": false, "source": null}
+{"id": 6994692, "paper": false, "source": null}
+{"id": 6988625, "paper": false, "source": null}
+{"id": 6958312, "paper": false, "source": null}
+{"id": 6907484, "paper": false, "source": null}
+{"id": 6862421, "paper": false, "source": null}
+{"id": 6598541, "paper": true, "source": "openalex:https://openalex.org/W4285597295 https://arxiv.org/pdf/2207.06665", "targets": 27, "rule": "table_blocks:8"}
+{"id": 6823268, "paper": false, "source": null}
+{"id": 6780414, "paper": true, "source": "unpaywall:10.1109/TSE.2022.3208210 https://arxiv.org/pdf/2204.03366", "targets": 0, "rule": "table_blocks:6"}
+{"id": 6672493, "paper": false, "source": null}
+{"id": 6645685, "paper": false, "source": null}
+{"id": 6619666, "paper": false, "source": null}
+{"id": 6601868, "paper": false, "source": null}
+{"id": 6585857, "paper": false, "source": null}
+{"id": 6546490, "paper": false, "source": null}
+{"id": 6533898, "paper": false, "source": null}
+{"id": 6525705, "paper": false, "source": null}
+{"id": 6523801, "paper": false, "source": null}
+{"id": 6521707, "paper": true, "source": "openalex:https://openalex.org/W4286751455 https://publikationen.bibliothek.kit.edu/1000148922/149075912", "targets": 29, "rule": "table_blocks:10"}
+{"id": 6475039, "paper": true, "source": "openalex:https://openalex.org/W4292814261 https://link.springer.com/content/pdf/10.1007/s00766-022-00383-7.pdf", "targets": 70, "rule": "table_blocks:12"}
+{"id": 6460983, "paper": true, "source": "openalex:https://openalex.org/W4312565886 https://arxiv.org/pdf/2204.06894", "targets": 0, "rule": "table_blocks:3"}
+{"id": 6460657, "paper": false, "source": null}
+{"id": 6457582, "paper": false, "source": null}
+{"id": 6446516, "paper": false, "source": null}
+{"id": 6412048, "paper": true, "source": "openalex:https://openalex.org/W4281853994 https://arxiv.org/pdf/2203.12069", "targets": 0, "rule": "table_blocks:1"}
+{"id": 6374557, "paper": false, "source": null}
+{"id": 6390355, "paper": false, "source": null}
+{"id": 6345448, "paper": false, "source": null}
+{"id": 6256270, "paper": false, "source": null}
+{"id": 6043751, "paper": false, "source": null}
+{"id": 6020475, "paper": false, "source": null}
+{"id": 5957264, "paper": true, "source": "unpaywall:10.1016/j.infsof.2022.106844 https://arxiv.org/pdf/2202.02679", "targets": 111, "rule": "table_blocks:9"}
+{"id": 5923589, "paper": false, "source": null}
+{"id": 5946814, "paper": false, "source": null}
+{"id": 5940160, "paper": false, "source": null}
+{"id": 5929788, "paper": true, "source": "openalex:https://openalex.org/W4221163825 https://arxiv.org/pdf/2201.01184", "targets": 5, "rule": "fallback_table_lines"}
+{"id": 5790730, "paper": false, "source": null}
+{"id": 5897050, "paper": true, "source": "openalex:https://openalex.org/W4284682097 https://arxiv.org/pdf/2201.06865", "targets": 0, "rule": "table_blocks:3"}
+{"id": 5897020, "paper": true, "source": "openalex:https://openalex.org/W4284709233 https://arxiv.org/pdf/2201.06850", "targets": 25, "rule": "table_blocks:2"}
+{"id": 5896840, "paper": true, "source": "openalex:https://openalex.org/W3118272412 https://arxiv.org/pdf/2101.02518", "targets": 69, "rule": "fallback_table_lines"}
+{"id": 5886599, "paper": false, "source": null}
+{"id": 5882076, "paper": false, "source": null}
+{"id": 5877351, "paper": true, "source": "openalex:https://openalex.org/W4312807439 https://arxiv.org/pdf/2203.13705", "targets": 20, "rule": "table_blocks:5"}
+{"id": 5876817, "paper": true, "source": "openalex:https://openalex.org/W3162494388 https://arxiv.org/pdf/2102.03300", "targets": 0, "rule": "fallback_table_lines"}
+{"id": 5875703, "paper": false, "source": null}
+{"id": 5875665, "paper": false, "source": null}
+{"id": 5875604, "paper": true, "source": "openalex:https://openalex.org/W3185059256 https://arxiv.org/pdf/2107.10544", "targets": 20, "rule": "fallback_table_lines"}
+{"id": 5825671, "paper": true, "source": "openalex:https://openalex.org/W4284882237 https://arxiv.org/pdf/2201.02180", "targets": 95, "rule": "table_blocks:17"}
+{"id": 5787426, "paper": false, "source": null}
+{"id": 5576206, "paper": false, "source": null}
+{"id": 5558523, "paper": false, "source": null}
+{"id": 5548504, "paper": false, "source": null}
+{"id": 5548232, "paper": true, "source": "openalex:https://openalex.org/W4388483624 https://arxiv.org/pdf/2308.08667", "targets": 2, "rule": "fallback_table_lines"}
+{"id": 5534245, "paper": false, "source": null}
+{"id": 5526015, "paper": false, "source": null}
+{"id": 5504362, "paper": true, "source": "unpaywall:10.1145/3485477 https://lirias.kuleuven.be/retrieve/d84763f7-ef32-4d87-a63a-1428de7e85ab", "targets": 0, "rule": "table_blocks:2"}
+{"id": 5482358, "paper": false, "source": null}
+{"id": 5474890, "paper": false, "source": null}
+{"id": 5438344, "paper": false, "source": null}
+{"id": 5428982, "paper": false, "source": null}
+{"id": 5226600, "paper": false, "source": null}
+{"id": 5224082, "paper": true, "source": "openalex:https://openalex.org/W3200142270 https://arxiv.org/pdf/2109.06655", "targets": 63, "rule": "fallback_table_lines"}
+{"id": 5221925, "paper": false, "source": null}
+{"id": 5221923, "paper": false, "source": null}
+{"id": 5185055, "paper": false, "source": null}
+{"id": 5166703, "paper": true, "source": "openalex:https://openalex.org/W3217266412 https://research.vu.nl/ws/files/238802850/How_does_Migrating_to_Kotlin_Impact_the_Run_Time_Efficiency_of_Android_Apps.pdf", "targets": 52, "rule": "fallback_table_lines"}
+{"id": 5138093, "paper": false, "source": null}
+{"id": 5105873, "paper": true, "source": "openalex:https://openalex.org/W3184335263 https://arxiv.org/pdf/2107.08454", "targets": 128, "rule": "table_blocks:6"}
+{"id": 5103675, "paper": false, "source": null}
+{"id": 5102598, "paper": true, "source": "openalex:https://openalex.org/W3192025859 https://arxiv.org/pdf/2108.05466", "targets": 19, "rule": "table_blocks:5"}
+{"id": 5091822, "paper": true, "source": "openalex:https://openalex.org/W3046747058 https://link.springer.com/content/pdf/10.1007/s10515-021-00294-x.pdf", "targets": 25, "rule": "table_blocks:8"}
+{"id": 5070812, "paper": true, "source": "openalex:https://openalex.org/W3186735052 https://arxiv.org/pdf/2107.14016", "targets": 25, "rule": "table_blocks:6"}
+{"id": 5057695, "paper": false, "source": null}
+{"id": 5047790, "paper": false, "source": null}
+{"id": 5042831, "paper": false, "source": null}
+{"id": 5031619, "paper": true, "source": "openalex:https://openalex.org/W3212639420 https://arxiv.org/pdf/2109.13546", "targets": 63, "rule": "table_blocks:3"}
+{"id": 4559141, "paper": true, "source": "openalex:https://openalex.org/W3194871050 https://link.springer.com/content/pdf/10.1007/s10664-021-10007-3.pdf", "targets": 54, "rule": "table_blocks:17"}
+{"id": 4992072, "paper": false, "source": null}
+{"id": 4975033, "paper": false, "source": null}
+{"id": 4907446, "paper": false, "source": null}
+{"id": 4899935, "paper": false, "source": null}
+{"id": 4897281, "paper": false, "source": null}
+{"id": 4660238, "paper": false, "source": null}
+{"id": 4625288, "paper": true, "source": "openalex:https://openalex.org/W3138596400 https://arxiv.org/pdf/2103.11339", "targets": 10, "rule": "fallback_table_lines"}
+{"id": 4428340, "paper": false, "source": null}
+{"id": 4596503, "paper": false, "source": null}
+{"id": 4580998, "paper": false, "source": null}
+{"id": 4575140, "paper": false, "source": null}
+{"id": 4570445, "paper": false, "source": null}
+{"id": 4537801, "paper": false, "source": null}
+{"id": 4535531, "paper": true, "source": "openalex:https://openalex.org/W3162549178 https://hal.science/hal-03139393/document", "targets": 0, "rule": "fallback_table_lines"}
+{"id": 4498084, "paper": true, "source": "openalex:https://openalex.org/W3112817864 https://arxiv.org/pdf/2012.09590", "targets": 11, "rule": "fallback_table_lines"}
+{"id": 4495665, "paper": false, "source": null}
+{"id": 4481565, "paper": true, "source": "openalex:https://openalex.org/W3177186664 https://arxiv.org/pdf/2103.11392", "targets": 4, "rule": "fallback_table_lines"}
+{"id": 4476084, "paper": true, "source": "unpaywall:10.1016/j.bdr.2021.100209 https://arxiv.org/pdf/2009.00304", "targets": 0, "rule": "table_blocks:3"}
+{"id": 4412132, "paper": false, "source": null}
+{"id": 4391483, "paper": false, "source": null}
+{"id": 4326446, "paper": false, "source": null}
+{"id": 4305982, "paper": false, "source": null}
+{"id": 4279694, "paper": false, "source": null}
+{"id": 4251099, "paper": false, "source": null}
+{"id": 4155394, "paper": false, "source": null}
+{"id": 4108093, "paper": false, "source": null}
+{"id": 4104390, "paper": true, "source": "openalex:https://openalex.org/W4393644094 https://zenodo.org/record/4104390/files/SupplementaryTables.pdf", "targets": 0, "rule": "fallback_table_lines"}
+{"id": 4090155, "paper": false, "source": null}
+{"id": 4070769, "paper": false, "source": null}
+{"id": 4040647, "paper": false, "source": null}
+{"id": 4018691, "paper": false, "source": null}
+{"id": 4007554, "paper": false, "source": null}
+{"id": 4001745, "paper": false, "source": null}
+{"id": 3999060, "paper": false, "source": null}
+{"id": 3997720, "paper": false, "source": null}
+{"id": 3942437, "paper": true, "source": "openalex:https://openalex.org/W4393768565 https://zenodo.org/records/3942437/files/mousa-science-codebook.pdf", "targets": 0, "rule": "fallback_table_lines"}
+{"id": 3989787, "paper": false, "source": null}
+{"id": 3988199, "paper": true, "source": "openalex:https://openalex.org/W3084335992 https://www.medrxiv.org/content/medrxiv/early/2020/04/06/2020.04.01.20050401.full.pdf", "targets": 2, "rule": "fallback_table_lines"}
+{"id": 3979784, "paper": false, "source": null}
+{"id": 3963956, "paper": true, "source": "openalex:https://openalex.org/W3046381376 https://repository.tudelft.nl/file/File_73363a6d-1cdf-4728-ac59-0f3c3875dd39", "targets": 7, "rule": "fallback_table_lines"}
+{"id": 3951166, "paper": false, "source": null}
+{"id": 3935612, "paper": false, "source": null}
+{"id": 3911090, "paper": false, "source": null}
+{"id": 3906613, "paper": true, "source": "openalex:https://openalex.org/W3037603558 https://arxiv.org/pdf/2004.03276", "targets": 0, "rule": "table_blocks:4"}
+{"id": 3897513, "paper": false, "source": null}
+{"id": 3878164, "paper": true, "source": "openalex:https://openalex.org/W3106063118 https://zenodo.org/record/3860985/files/VassalloFSE2020.pdf", "targets": 28, "rule": "table_blocks:4"}
+{"id": 3816626, "paper": false, "source": null}
+{"id": 3766686, "paper": true, "source": "openalex:https://openalex.org/W2970093512 https://link.springer.com/content/pdf/10.1007/s10664-019-09762-1.pdf", "targets": 105, "rule": "table_blocks:9"}
+{"id": 3755913, "paper": false, "source": null}
+{"id": 3710499, "paper": false, "source": null}
+{"id": 3672050, "paper": false, "source": null}
+{"id": 3598114, "paper": false, "source": null}
+{"id": 3590126, "paper": false, "source": null}
+{"id": 3574459, "paper": true, "source": "openalex:https://openalex.org/W7115563049 https://zenodo.org/records/17939171/files/2020-02-19-saner-graph.pdf", "targets": 0, "rule": "fallback_table_lines"}
+{"id": 3550990, "paper": true, "source": "unpaywall:10.1109/BigData47090.2019.9006452 https://arxiv.org/pdf/1911.06525", "targets": 0, "rule": "fallback_table_lines"}
+{"id": 3477414, "paper": true, "source": "openalex:https://openalex.org/W2979993677 https://arxiv.org/pdf/1907.08578", "targets": 91, "rule": "table_blocks:6"}
+{"id": 3376464, "paper": false, "source": null}
+{"id": 3267328, "paper": false, "source": null}
+{"id": 3257517, "paper": false, "source": null}
+{"id": 3257378, "paper": false, "source": null}
+{"id": 2597504, "paper": false, "source": null}
+{"id": 2575593, "paper": false, "source": null}
+{"id": 2566774, "paper": false, "source": null}
+{"id": 6560938, "paper": false, "source": null}
+{"id": 6390352, "paper": true, "source": "openalex:https://openalex.org/W4280612920 https://arxiv.org/pdf/2205.07535", "targets": 1, "rule": "table_blocks:14"}
+{"id": 6366279, "paper": false, "source": null}
+{"id": 5828320, "paper": false, "source": null}
+{"id": 5594768, "paper": false, "source": null}
+{"id": 5021443, "paper": false, "source": null}
+{"id": 4602631, "paper": false, "source": null}
+{"id": 4468036, "paper": false, "source": null}
+{"id": 4266643, "paper": false, "source": null}
+{"id": 4146905, "paper": false, "source": null}
+{"id": 4022892, "paper": false, "source": null}
+{"id": 3878041, "paper": false, "source": null}

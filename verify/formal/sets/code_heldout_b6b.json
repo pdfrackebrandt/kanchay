@@ -1,0 +1,477 @@
+{
+ "version": "code-v5",
+ "selection": "b6b (sets/b6b_rule.json; screen results/SCREEN_b6b.jsonl; eligibility results/ELIGIBILITY_b6b.json)",
+ "data_dir": "/work/lean_eval/code/data_b6b",
+ "records": [
+  {
+   "id": 25138304,
+   "doi": "10.5281/zenodo.25138304",
+   "title": "From Tool Adoption to Organisational Design: A Mixed-Methods Study of AI Integration in Agile Software Development",
+   "files": [
+    {
+     "name": "AI-Dev-Systems_replication_package.zip",
+     "sha256": "2b5ad26f3513b6d8b5219537fa102b160f905629f5a8de8b858bc40d018129d9",
+     "bytes": 64897
+    }
+   ],
+   "paper_doi": "10.62036/ISD.2026.132",
+   "date": "2026-12-13",
+   "zenodo_title": "Replication package for: From Tool Adoption to Organisational Design: A Mixed-Methods Study of AI Integration in Agile Software Development"
+  },
+  {
+   "id": 25046806,
+   "doi": "10.5281/zenodo.25046806",
+   "title": "The three dividends of American energy dominance: Economic, consumer, and strategic returns to the U.S. energy boom, with a forecast to 2027",
+   "files": [
+    {
+     "name": "ESB_265806235_replication_package.zip",
+     "sha256": "576868a3d36c37e6bcd57c579c80774e9a11cf01ee8a9b044618bec7782ddd4a",
+     "bytes": 515653
+    }
+   ],
+   "paper_doi": "10.1080/15567249.2026.2767057",
+   "date": "2026-12-10",
+   "zenodo_title": "Replication package for \"The three dividends of American energy dominance: Economic, consumer, and strategic returns to the U.S. energy boom, with a forecast to 2027\""
+  },
+  {
+   "id": 24995350,
+   "doi": "10.5281/zenodo.24995350",
+   "title": "Recalibration vs. Retraining for Just-in-Time Defect Prediction under Limited and Delayed Labels: A Multi-Source Empirical Study",
+   "files": [
+    {
+     "name": "replication_package_jit_v2.zip",
+     "sha256": "0d3aee8718c884221d86b3d7ca9e63fbcbe2b42164ea05de78aa839972b66c90",
+     "bytes": 10173984
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "sha256": "96b94ee5933ccc6e1828007ec72ba5de2c9412feb8605bec08726e5bed7ef515",
+     "bytes": 97
+    },
+    {
+     "name": "README.md",
+     "sha256": "105601b7b1f650adaef95fa0316a9a3a4f1aa0e6693129c98bacd9edb85f5ad6",
+     "bytes": 10581
+    }
+   ],
+   "paper_doi": "10.1145/3524842.3527996",
+   "date": "2026-12-09",
+   "zenodo_title": "Replication Package for \"Recalibration vs. Retraining for Just-in-Time Defect Prediction under Limited and Delayed Labels: A Multi-Source Empirical Study\""
+  },
+  {
+   "id": 24872640,
+   "doi": "10.5281/zenodo.24872640",
+   "title": "Decomposing the decline in road traffic deaths: a regional LMDI analysis of crash frequency and lethality in Saudi Arabia",
+   "files": [
+    {
+     "name": "rts2025_extract.csv",
+     "sha256": "5fa7ac5235f424995eb59c92ef96e85e2dbdf048184b298556f71ff4a5c4e545",
+     "bytes": 1272
+    },
+    {
+     "name": "CHANGELOG_v1.1.0.md",
+     "sha256": "b1694fcc9aeef744ab9cb13bd02053e7ab3df878a459e6514bcc70f832cca7d7",
+     "bytes": 958
+    },
+    {
+     "name": "paperC_zenodo_v1.0.0.zip",
+     "sha256": "cf0a36b15bfead19259925383a9fae0139ce3d3a589cf7a863353709493a9583",
+     "bytes": 3044528
+    },
+    {
+     "name": "national_series.csv",
+     "sha256": "03015e5f0b55f639f227c6da8cd80d4e48c8edafd08cfb776e35e7561baf5fdc",
+     "bytes": 810
+    },
+    {
+     "name": "exposure_2025.json",
+     "sha256": "942dcc683ab3249a5c4d4103e307dc41e9136edb7a280c1695a91c6625aa2369",
+     "bytes": 15264
+    },
+    {
+     "name": "exposure_2025.py",
+     "sha256": "e7d8e0a41858672585b337a1cc6d26f1fdb0511b49a040f92de3084438183583",
+     "bytes": 7228
+    }
+   ],
+   "paper_doi": "10.1371/journal.pone.0231866",
+   "date": "2026-12-05",
+   "zenodo_title": "Replication package for \"Decomposing the decline in road traffic deaths: a regional LMDI analysis of crash frequency and lethality in Saudi Arabia\""
+  },
+  {
+   "id": 24766242,
+   "doi": "10.5281/zenodo.24766242",
+   "title": "ustai-quality-audit: replication package for :Label Construction and Source Leakage in Automated User-Story Quality Prediction: An Empirical Audit on UStAI",
+   "files": [
+    {
+     "name": "ustai-quality-audit-v1.1.0.zip",
+     "sha256": "c5b805612fc81bb8cb7900f6a96c06d014d2e4b52c385b8f7e44355b915dcfed",
+     "bytes": 13806614
+    }
+   ],
+   "paper_doi": "10.1145/3727582.3728689",
+   "date": "2026-12-03",
+   "zenodo_title": "ustai-quality-audit: replication package for :Label Construction and Source Leakage in Automated User-Story Quality Prediction: An Empirical Audit on UStAI"
+  },
+  {
+   "id": 24724932,
+   "doi": "10.5281/zenodo.24724932",
+   "title": "Where the Gap Lies: Negative Real Sovereign Yields in Advanced and Emerging Economies, 2015\u20132024",
+   "files": [
+    {
+     "name": "repression_v6.0.0_replication_zenodo.zip",
+     "sha256": "2f5065563b8f42659d82ae3fb7b356b93fe6320ed2f3c597d8b121ed0ad5d6cd",
+     "bytes": 22248405
+    }
+   ],
+   "paper_doi": "10.7910/DVN/LVYKDV",
+   "date": "2026-12-01",
+   "zenodo_title": "Replication package for: Where the Gap Lies: Negative Real Sovereign Yields in Advanced and Emerging Economies, 2015\u20132024"
+  },
+  {
+   "id": 24705305,
+   "doi": "10.5281/zenodo.24705305",
+   "title": "Surviving versus Reconstructed Structures: Object-Authenticity Discourse in Online Reviews of Matched Chinese Heritage Sites",
+   "files": [
+    {
+     "name": "public_release.zip",
+     "sha256": "e1d9ab3245bf1c63b32e2b5c95350e5870dad9f4e4bb1a8ae6609cf054fd6c00",
+     "bytes": 1443412
+    }
+   ],
+   "paper_doi": "10.17605/OSF.IO/W2ESA",
+   "date": "2026-12-01",
+   "zenodo_title": "Replication Package: Surviving versus Reconstructed Structures: Object-Authenticity Discourse in Online Reviews of Matched Chinese Heritage Sites"
+  },
+  {
+   "id": 24696581,
+   "doi": "10.5281/zenodo.24696581",
+   "title": "A parity frontier between fully renewable electrified and hydrocarbon energy systems: the required EROI under changing final energy demand",
+   "files": [
+    {
+     "name": "Benyahia_net_energy_parity_replication_package.zip",
+     "sha256": "b26733cd0f27986da628e730ca7115488e9d3e08beff6c84e9531b59a9841f56",
+     "bytes": 800508
+    }
+   ],
+   "paper_doi": "10.1038/s41560-024-01518-6",
+   "date": "2026-11-30",
+   "zenodo_title": "Replication package for \"A parity frontier between fully renewable electrified and hydrocarbon energy systems: the required EROI under changing final energy demand\"\""
+  },
+  {
+   "id": 24649144,
+   "doi": "10.5281/zenodo.24649144",
+   "title": "\u2014 Readiness travels, rankings don't: What vendor data can and cannot tell governments about national AI adoption",
+   "files": [
+    {
+     "name": "Zenodo_ReadinessTravels_replication.zip",
+     "sha256": "75720697e80f34ccc6ef04c3227e827b1adc8236df9abd7ebd3e5dab2c7e2a2b",
+     "bytes": 4004667
+    }
+   ],
+   "paper_doi": "10.5089/9798400262548.006",
+   "date": "2026-11-29",
+   "zenodo_title": "Replication package \u2014 Readiness travels, rankings don't: What vendor data can and cannot tell governments about national AI adoption"
+  },
+  {
+   "id": 24633087,
+   "doi": "10.5281/zenodo.24633087",
+   "title": "How Reliable Is the Food Price Response to Monetary Policy? Model Risk and the 2021 Episode in Colombia",
+   "files": [
+    {
+     "name": "Art102_replicacion_v1.1.0.zip",
+     "sha256": "1ec38399f766bf33f8c21f27acb689d052efa9cc76428d95e811fdbb775fa925",
+     "bytes": 18017205
+    }
+   ],
+   "paper_doi": "10.3390/jrfm19120987",
+   "date": "2026-11-28",
+   "zenodo_title": "Replication package for \"How Reliable Is the Food Price Response to Monetary Policy? Model Risk and the 2021 Episode in Colombia\""
+  },
+  {
+   "id": 24568857,
+   "doi": "10.5281/zenodo.24568857",
+   "title": "Beyond Open Weights: Technical, Economic, and Governance Conditions for Sovereign AI in Brazil",
+   "files": [
+    {
+     "name": "tmelo-uea/beyond-open-weights-replication-v1.1.0.zip",
+     "sha256": "a49d4db676a33b5acd860e83cf50613206af4d38b3d37f37f43b53180bdb5eed",
+     "bytes": 1875364
+    }
+   ],
+   "paper_doi": "10.5753/latinoware.2025.14977",
+   "date": "2026-11-26",
+   "zenodo_title": "Replication package for \"Beyond Open Weights: Technical, Economic, and Governance Conditions for Sovereign AI in Brazil\""
+  },
+  {
+   "id": 22344935,
+   "doi": "10.5281/zenodo.22344935",
+   "title": "Do Thematic ETFs Transmit Shocks, or Do They Contain Them? A Diagnostic for Composition Overlap in Connectedness Systems",
+   "files": [
+    {
+     "name": "composition_overlap_replication.ipynb",
+     "sha256": "bf18ec9127af3aa9998fb91de5911cc051085fa1dfdad7bfecf83a8e027d0c8e",
+     "bytes": 68168
+    }
+   ],
+   "paper_doi": "10.1080/23322039.2026.2757860",
+   "date": "2026-11-22",
+   "zenodo_title": "Replication package for \"Do Thematic ETFs Transmit Shocks, or Do They Contain Them? A Diagnostic for Composition Overlap in Connectedness Systems\""
+  },
+  {
+   "id": 24301782,
+   "doi": "10.5281/zenodo.24301782",
+   "title": "directed topological TNA proof of concept",
+   "files": [
+    {
+     "name": "igu-lab/directed-transition-topology-v1.0.0.zip",
+     "sha256": "cf2b4b209db4ff3736848aad29e08e2ceac53b27ef34a1e4ed3e702f766b11a8",
+     "bytes": 13816
+    }
+   ],
+   "paper_doi": "10.48550/arXiv.2611.28249",
+   "date": "2026-11-17",
+   "zenodo_title": "Replication code for the directed topological TNA proof of concept"
+  },
+  {
+   "id": 24101009,
+   "doi": "10.5281/zenodo.24101009",
+   "title": "Cycles of corrective reform in Italian academic recruitment: new algorithms for detecting indicator gaming, regime signatures and asymmetric filtering",
+   "files": [
+    {
+     "name": "Zenodo_corrective-reform-recruitment-replication-v1.0.0.zip",
+     "sha256": "ffa0a65ac1623224c9c10aa7722b7916c6a889512e68f26cfa6fcd42f0b2a3c4",
+     "bytes": 3773170
+    }
+   ],
+   "paper_doi": "10.1371/journal.pone.0221212",
+   "date": "2026-11-10",
+   "zenodo_title": "Replication package for: Cycles of corrective reform in Italian academic recruitment: new algorithms for detecting indicator gaming, regime signatures and asymmetric filtering"
+  },
+  {
+   "id": 24009967,
+   "doi": "10.5281/zenodo.24009967",
+   "title": "Should I Buy It? How Prices Next Door Sway AI Shopping Verdicts: Replication Package",
+   "files": [
+    {
+     "name": "should-i-buy-it-replication.zip",
+     "sha256": "5fddaef51450f7d36b8bbd77254fb1bff12c5e6faece9cf674f7ff2d07ce564d",
+     "bytes": 29082742
+    }
+   ],
+   "paper_doi": "10.2139/ssrn.7690278",
+   "date": "2026-11-06",
+   "zenodo_title": "Should I Buy It? How Prices Next Door Sway AI Shopping Verdicts: Replication Package"
+  },
+  {
+   "id": 23889532,
+   "doi": "10.5281/zenodo.23889532",
+   "title": "Policy easing without cheaper credit: long rates and mortgage pricing in the 2026 energy shock",
+   "files": [
+    {
+     "name": "Art81_PolicyEasing_ReplicationPackage.zip",
+     "sha256": "89190dafb159b4f592d6a6cbbeaa53ae45f9ec686fd1001cf4b5350cfd831c28",
+     "bytes": 6742245
+    }
+   ],
+   "paper_doi": "10.3390/economies14110554",
+   "date": "2026-11-02",
+   "zenodo_title": "Replication package for \"Policy easing without cheaper credit: long rates and mortgage pricing in the 2026 energy shock\""
+  },
+  {
+   "id": 23725021,
+   "doi": "10.5281/zenodo.23725021",
+   "title": "and derived data: Seafood traceability in Oman's export supply chains (book chapter)",
+   "files": [
+    {
+     "name": "TinasheNgorima/oman-seafood-traceability-v1.0.0.zip",
+     "sha256": "864bf1ed6a6f0462aecb01c98bb9a8dab4c4fdec19fe90ea33b29b009e383238",
+     "bytes": 539198
+    }
+   ],
+   "paper_doi": "10.1016/j.marpol.2017.04.013",
+   "date": "2026-10-28",
+   "zenodo_title": "Replication code and derived data: Seafood traceability in Oman's export supply chains (book chapter)"
+  },
+  {
+   "id": 23676546,
+   "doi": "10.5281/zenodo.23676546",
+   "title": "The Sequencing Gap: Capability Stages Beyond Generative Artificial Intelligence and the Institutional Capacity They Demand",
+   "files": [
+    {
+     "name": "Merlet_2026_Sequencing_Gap_replication.zip",
+     "sha256": "fbe647b9808394ea0f8c19acfc26a31abf9be3481c14b59f4bcbcfaf55551f0d",
+     "bytes": 480404
+    }
+   ],
+   "paper_doi": "10.17613/hk1sp-89660",
+   "date": "2026-10-26",
+   "zenodo_title": "Replication package for \"The Sequencing Gap: Capability Stages Beyond Generative Artificial Intelligence and the Institutional Capacity They Demand\""
+  },
+  {
+   "id": 23672887,
+   "doi": "10.5281/zenodo.23672887",
+   "title": "Replication files of Saldivia Gonzatti, Kanol, Hunger, Hutter (2026). The demobilizing effect of violent actions and radical-right involvement on public support for protest, Journal of Peace Research; xjag050, https://doi.org/10.1093/jopres/xjag050",
+   "files": [
+    {
+     "name": "Replication_1_Survey-List-Experiment_v2.qmd",
+     "sha256": "2ecb1737345ba1ba0f998c47d0013ece80d63d51ae997b5290cb0ea6d2400b33",
+     "bytes": 53452
+    },
+    {
+     "name": "Replication_1_Survey-List-Experiment_v2.html",
+     "sha256": "d0f7431041e21300fc8ae0b18933253dfdf7884b0d06a969e8fbb1058a92b66c",
+     "bytes": 1823736
+    },
+    {
+     "name": "Replication_2_UESD_Evidence.qmd",
+     "sha256": "2db65efcf89d5185a32ce0eba8da4bdf85bda5f94556ecee547b6dd0612f62cf",
+     "bytes": 12617
+    },
+    {
+     "name": "README.md",
+     "sha256": "e25821c094a7ac274dd74e292acda5ec55cd29cbef824e647e67154f63c7db1e",
+     "bytes": 3091
+    },
+    {
+     "name": "Replication_4_UESD_PowerAnalysis.qmd",
+     "sha256": "b64b10f25f01042016172cfa69f3b254109e4cc3095d38c258d2e6af72eb6f38",
+     "bytes": 21944
+    },
+    {
+     "name": "Replication_3_UESD_NaturalExperiment_v2.qmd",
+     "sha256": "b215ac62f5b466acbf64b88450f109f0f9e6cf9be3693b5112fef708caf6809c",
+     "bytes": 33401
+    },
+    {
+     "name": "Replication_4_UESD_PowerAnalysis.html",
+     "sha256": "e191bbd3e97c882c5bff6c7355a02c71dc208dad48d63435abf2875f78342b14",
+     "bytes": 1383109
+    },
+    {
+     "name": "Replication files data and output.zip",
+     "sha256": "fb558d85e7192086eb9c257b329dac6ac449089579ab63daa6b0773334bc135f",
+     "bytes": 1635731
+    },
+    {
+     "name": "Replication_3_UESD_NaturalExperiment_v2.html",
+     "sha256": "da198c3b687a6fd5f7bc7920a47eb2c9dcbc548819da3ac1e0ac019ca6994f3f",
+     "bytes": 1564543
+    },
+    {
+     "name": "Replication_2_UESD_Evidence.html",
+     "sha256": "4e6c994428897c1ff0a05c0ed1634326dd2753ee33faf235d0fd93c6461a6461",
+     "bytes": 1291845
+    }
+   ],
+   "paper_doi": "10.1093/jopres/xjag050",
+   "date": "2026-10-26",
+   "zenodo_title": "Replication files of Saldivia Gonzatti, Kanol, Hunger, Hutter (2026). The demobilizing effect of violent actions and radical-right involvement on public support for protest, Journal of Peace Research; xjag050, https://doi.org/10.1093/jopres/xjag050"
+  },
+  {
+   "id": 23607297,
+   "doi": "10.5281/zenodo.23607297",
+   "title": "Per-model language z-scores on LTBv1 (Chinese-source subset): replication package",
+   "files": [
+    {
+     "name": "README.md",
+     "sha256": "35e5fbe537abc73987c3615ecabb489a2fffe6c4e8118cab08f1e356b76c5976",
+     "bytes": 2011
+    },
+    {
+     "name": "ltb_per_model_zscores.csv",
+     "sha256": "27577e42822505a6271ad789ed07aeb67fda6d08090495170b60512afec1fd52",
+     "bytes": 1102
+    },
+    {
+     "name": "recompute_from_release.py",
+     "sha256": "4393e9b89ec28dd0d9228f4f943d5c7948b9f527887865b11f0d3d905f1f127b",
+     "bytes": 4544
+    },
+    {
+     "name": "ATTRIBUTION.md",
+     "sha256": "584a708b6fd7727efea0f60fe9020ae9fe6148155510bfec36fa554b4d705f36",
+     "bytes": 902
+    }
+   ],
+   "paper_doi": "10.48550/arXiv.2609.04173",
+   "date": "2026-10-24",
+   "zenodo_title": "Per-model language z-scores on LTBv1 (Chinese-source subset): replication package"
+  },
+  {
+   "id": 23501071,
+   "doi": "10.5281/zenodo.23501071",
+   "title": "The Representability Gap: Replication Package for Massive-Graviton Physics in Virtual-World Physics Engines and AI Number Formats",
+   "files": [
+    {
+     "name": "The_Representability_Gap_replication_package_v1.0.zip",
+     "sha256": "929b7133e312c673d7c076db8e8e3ee9464bbf9c4ab488572d1d8031d66ca5fe",
+     "bytes": 570704
+    }
+   ],
+   "paper_doi": "10.1103/PhysRevD.112.084080",
+   "date": "2026-10-20",
+   "zenodo_title": "The Representability Gap: Replication Package for Massive-Graviton Physics in Virtual-World Physics Engines and AI Number Formats"
+  },
+  {
+   "id": 23376509,
+   "doi": "10.5281/zenodo.23376509",
+   "title": "How much selection would be enough? Bounding the learning claim of El Salvador's artificial intelligence tutoring pilot",
+   "files": [
+    {
+     "name": "Art72_Zenodo_v2.0.0.zip",
+     "sha256": "807431fc4616d9fe01ac0af84c8bbfe1e08343b8b2942208c7140cc36967123b",
+     "bytes": 838024
+    }
+   ],
+   "paper_doi": "10.3389/feduc.2026.1993600",
+   "date": "2026-10-14",
+   "zenodo_title": "Replication package for \"How much selection would be enough? Bounding the learning claim of El Salvador's artificial intelligence tutoring pilot\""
+  },
+  {
+   "id": 23368126,
+   "doi": "10.5281/zenodo.23368126",
+   "title": "The Containment Gap: Replication Package (AIID-derived incident variables, 2010\u20132026)",
+   "files": [
+    {
+     "name": "The_Containment_Gap_replication.zip",
+     "sha256": "02c4d72961b9e7fd737a45fad41f8130708a3718e83f1f2d14360c6c0b6166c7",
+     "bytes": 478596
+    }
+   ],
+   "paper_doi": "10.1609/aaai.v35i17.17817",
+   "date": "2026-10-14",
+   "zenodo_title": "The Containment Gap: Replication Package (AIID-derived incident variables, 2010\u20132026)"
+  },
+  {
+   "id": 23359851,
+   "doi": "10.5281/zenodo.23359851",
+   "title": "UEFA EURO 2024 and Foreign Guest Nights in German Host Regions",
+   "files": [
+    {
+     "name": "SER_EURO2024_Replication_Package_v2.0.0.zip",
+     "sha256": "5815ee02ac9c117ac7cb1a69bcdea8e4b4f4a3532a580753d418732797b6a6f5",
+     "bytes": 2952037
+    }
+   ],
+   "paper_doi": "10.2908/TOUR_OCC_NIN2M",
+   "date": "2026-10-14",
+   "zenodo_title": "Replication package for UEFA EURO 2024 and Foreign Guest Nights in German Host Regions"
+  },
+  {
+   "id": 23325389,
+   "doi": "10.5281/zenodo.23325389",
+   "title": "The Electrification Trap \u2014 Grid Carbon Intensity and the Geopolitics of Industrial Decarbonisation in the EU",
+   "files": [
+    {
+     "name": "Art1_16_Replication_v2.zip",
+     "sha256": "942f9183475eda0bebee87d5f5cc22121485465cc49107127d5bbc0490576050",
+     "bytes": 2696335
+    }
+   ],
+   "paper_doi": "10.1016/j.mex.2026.104103",
+   "date": "2026-10-12",
+   "zenodo_title": "Replication package: The Electrification Trap \u2014 Grid Carbon Intensity and the Geopolitics of Industrial Decarbonisation in the EU"
+  }
+ ]
+}

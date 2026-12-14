@@ -1,0 +1,6 @@
+{
+ "written": "2026-12-10 ~16:15 London time, before the new screening pages are fetched and before any b6 package is downloaded, run or scored",
+ "rule": "Batch 6 held-out (code, for frozen code-v4infra5 only): re-screen the newest pages (sort=newest, pages 1-4) of the five Zenodo communities already used (restud-replication, ej-replication-repository, jeea_replication, ectj-replication-repository, es-replication-repository) with the unchanged screen (lean_eval/code/screen_comm.py: R and/or Python code, no Stata/Matlab/Julia/Fortran/GAMS/SAS/Dynare, size <= 300 MB). Candidates: every screen 'pass' whose record id is not in any earlier set (dev, dev2, dev3, b1-b5, es leftovers). Eligibility: b5/eligibility_b5.py logic unchanged (README/metadata only: restricted or proprietary data, commercial solvers and omitted-data wording excluded) before any run. Up to 25 eligible, in screening order (community order as listed, newest first). No paper-number targets (paper match only through paper.txt when an open-access copy is already available; none fetched for b6). Outcome labels by the unchanged automatic rule; any replicated label is nominated for a blind hand check.",
+ "communities": ["restud-replication", "ej-replication-repository", "jeea_replication", "ectj-replication-repository", "es-replication-repository"],
+ "n_target": 25
+}

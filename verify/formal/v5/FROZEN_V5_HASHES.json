@@ -1,0 +1,30 @@
+{
+ "version": "code-v5.2",
+ "frozen": "2026-12-13 06:26 GMT",
+ "set_sha256": "f943db4f715596ff549b321f98d01e4e742f44d5a2db9784fc2d4ed197f53b86",
+ "files": {
+  "../code_check.py": "aca9ced2f41b938ceecf95550372bcfcc2c9c5fa5174b6d97764d2db67774e26",
+  "../entry.py": "bd0077908a871370080da9f7236dc9d7d3a9b3c611f5ca3cccdf1bb1895d137b",
+  "code_eval.py": "e8bc9831b34b9d32459434dee1d48bba7eb34108faa29184fbb725b8df180b8f",
+  "code_eval_v4i5.py": "edc0ca776fec69670afca1fb7279da2515b8cb9b07daf72e717bb0935c56f5a7",
+  "code_eval_v4i5b.py": "71696b8b84982a93c9aca5f5274bc86e226fd4297cc6abd9a587b0dcf8717d26",
+  "models.py": "741afaa8eac2241b77ec3685e93f5bded96db2a85779041ce2fdd718ab88ef31",
+  "sets/code_heldout_b6c.json": "afc8fc5d3b58608f968d95d70f8e86720241383013a7f6505559b444724935bf",
+  "v4i2/paper_fetch.py": "7b5c0c78ed17398c15001d121eaafd3448353b086ddaed09e3d03fcf086a42b3",
+  "v4i2/targets.py": "6aa17741d67f9b0c2e5804181cc6622fa8f4084ed26bdc28d866df4d04a3733e",
+  "v5/PLAN_V5.md": "8b8f5620c4d5cab253d69ea9df605bfb719df9bc31133edd469b9370295dc949",
+  "v5/PLAN_V5_1.md": "a6995ecf3c5ef509e38fe0e7d1a0fcd38a7fc0e2a9a567ee13548b32a8fd14a7",
+  "v5/PLAN_V5_2.md": "f33023ca795a8de2e7fbf79e069015be5fc5e7aade0ec8f4bd7c8a16e96ac273",
+  "v5/TARGETS_B6C.json": "a96a9d1c35845bd3c3e0ed3619bac4e43feb1db7dad7fcb55169511ffc784513",
+  "v5/code_eval_v5.py": "fdd87cd5b7f979c47efb28251d338de19b2336ed078223ccfe2b969ccf5645f3",
+  "v5/driver_v5.py": "84b6bace8c6bdfef0c26abdfdabe59f08b702a0e8acbe67bdda70c30e2353d23",
+  "v5/gate_b6c.py": "8123e45ad8868865b70b1101bf9205bd017a7b5ad58e06b10873a6f5bc6a786f",
+  "v5/launch_b6c.sh": "dbe482872530270666fb473a76920d6dd71f8af4a0b53bb115aa976c4e9dc8de",
+  "v5/paper_table_v5.py": "512aad472d7281258cb1c1fddfefd737e27024860098ca25dad1609c862920cf",
+  "v5/repair_v5.py": "1a8a5ae7f63a97bab1796ce78106b9d2a9b2f0b518f9100048c32e88e6ca88cd",
+  "v5/screen_b6b.py": "312605a473496f75500438122af4261760c4e154d18651e8b33f7a9d6f03f7c4",
+  "v5/screen_b6c.py": "c87869a98076cc71e95e47b5485c53fba23795397efa5dea3686d075f9964d60",
+  "v5/targets_b6b.py": "e2cdfc3455ee3168bbe6690fb49942d74cba449eb0c27b25e0781691449cd770",
+  "v5/freeze_v5.py": "0ffc0f2a2d7eca6411d40178e4169167e615f47fc1e0cc8e1ef46a9411067829"
+ }
+}

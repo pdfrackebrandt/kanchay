@@ -1,0 +1,68 @@
+MODEL: openrouter:nvidia/nemotron-3.5-super-vl:free
+
+## RESTATE
+
+The team aborted a held-out rerun after a parallel development lane exposed two bugs in the frozen runtime-fix layer `code-v4infra5`: **(Z8)** `uv` installed a 4.7 GB CUDA PyTorch wheel into date-capped virtualenvs instead of CPU-only, exhausting shared disk; and **(Z6)** `apt-get` failed with HTTP 404 because the package index was stale. No held-out outputs were read; two completed packages were moved unread into quarantine. In response they wrote `code-v4infra5b`, a thin layer that imports the frozen `code-v4infra5` unchanged but monkey-patches three functions. **Z8b** sets `UV_TORCH_BACKEND=cpu` globally, passes `--torch-backend cpu` to every uv torch install, keeps the deposit-date cap but retries without it on failure, and deletes the shared uv cache after building torch venvs. **Z6b** runs `apt-get update` once per process under a file lock before the first sysreqs install and retries failed installs once with `--fix-missing`. A new disk guard refuses to build date-capped venvs when fewer than 5.6 GB are free, logs the skip, and continues with the default environment. The lane runner threshold was lowered to match, a per-package touch file was added, and a shell snippet deletes recently built venvs after each lane. The 40 held-out packages will be rerun from scratch under `code-v4infra5b` as a disclosed sensitivity analysis only; quarantined outputs will never be scored, and `v4infra5b` will be hash-frozen before the restart.
+
+---
+
+## ATTACK
+
+### 1. Legitimacy of patching after the freeze
+It is procedurally defensible **only** because the defects were surfaced by a development package, not by held-out outcomes, and the held-out outputs were quarantined unread. However, the operator did learn that two held-out packages had finished (completion metadata), which is a minor information leak. More importantly, patching after a hash freeze means the held-out packages are no longer running under the exact reviewed/frozen artifact; `v4infra5b` is a new runtime environment. Unless the review protocol pre-specified bug-fix amendments, this is a protocol amendment, not a continuation of the same frozen code. It must be disclosed as such and never represented as the original `v4i5` artifact.
+
+### 2. Disk-guard skip is an outcome confound
+**Yes.** Skipping venv construction based on transient disk state creates missingness that is not at random. Disk pressure correlates with run order, package size, and lane contention on a shared machine. Skipped packages run in a default environment rather than the deposit-date venv, so their regenerated numbers are not produced under the same computational conditions as non-skipped packages.
+
+**Handling:** skipped cases must be logged as a distinct, explicit outcome (e.g., `status: disk_guard_skip`), excluded from numerical comparison with shipped outputs, and analyzed separately. The lane should ideally pause and reclaim disk rather than silently continue with a different environment. At minimum, report the skip rate and test whether skipped packages differ systematically from completed ones.
+
+### 3. Global `UV_TORCH_BACKEND=cpu`
+It should not alter resolution of packages with no relationship to PyTorch. However, because it is exported into `os.environ` at import time, it is inherited by every `uv` subprocess in the runner. Any package that pulls PyTorch as a transitive (even optional) dependency will be forced onto the CPU wheel, which can change the resolved dependency graph and installed versions for non-top-level packages. It does not change non-torch wheel versions directly, but it can change resolution whenever torch is in the dependency closure. It also persists for the life of the process and can leak into unrelated tooling invoked by the same runner.
+
+### 4. Venv cleanup risk
+**Yes.** The lane snippet scrapes venv paths from `code_check.json` and `rm -rf`s any whose birth time is newer than the per-run touch file. Risks:
+- **Race conditions** on a shared machine: another lane may be using or about to use that venv.
+- **Shell injection / path mishandling** if the JSON contains unexpected characters.
+- **Destruction of audit evidence:** venvs are only “regenerable” if regeneration is deterministic and logged, which is not guaranteed after date-cap fallback or network-driven wheel changes.
+- **Non-portability:** hardcoded workspace paths and a date-stamped log make the cleanup non-reproducible across machines.
+- **Fragile time comparison:** comparing `%W` (birth time) to `%Y` (modification time) is filesystem-dependent.
+
+### 5. Additional failure / bias modes
+- `apt-get update` return code is logged but not acted on; if update fails, `STATE["apt_updated"]` is still set to `True`, so the run will not retry and may continue with a stale index. The lock serializes logging, but `STATE` is per-process, so each parallel lane still runs its own update.
+- The `build_py` date-cap fallback (retry without `--exclude-newer`) installs packages newer than the deposit date, violating the reproducibility constraint and potentially changing numerical results. This fallback must be logged as a deviation and ideally treated as a failure, not a silent success.
+- `install_py` installs torch into `PY_LIB` target and then calls the original `_ipy(pkgs)`, which may install torch again into the venv; duplication or split installation can leave CUDA artifacts outside the checked `PY_LIB`.
+- `rm -rf uvcache` deletes a shared uv cache while parallel lanes may be using it.
+- Disk-guard threshold mismatch: Python checks `< 5600 MB`; shell waits for `< 5600000 KB` (~5468 MB).
+- `build_py` returns `py=None` on skip; downstream callers may not handle a missing interpreter and could fall back to system Python unpredictably.
+- Because the rerun is sensitivity-only, results from `v4infra5b` must not be pooled with the pre-registered headline; any concordance analysis between `v4i5` and `v4i5b` must be clearly labeled.
+
+---
+
+### Explicit answers
+
+1. **Is it legitimate to patch after the freeze given no held-out outcome was read?**  
+   Yes, but only as a new, separately reviewed and hash-frozen version triggered by a dev-lane defect, with no held-out outcomes read. It is not legitimate to claim the held-out run still uses the original frozen artifact.
+
+2. **Does the disk-guard skip create an outcome confound, and how should skipped cases be handled?**  
+   Yes. Handle by logging every skip as a distinct outcome, excluding skipped packages from numerical comparison, analyzing them separately, and either retrying after disk reclamation or failing the package rather than continuing with a default environment.
+
+3. **Does setting `UV_TORCH_BACKEND=cpu` globally change any non-torch resolution?**  
+   Not directly for pure non-torch packages, but it is process-global and forces CPU torch for any transitive dependency that pulls PyTorch, potentially altering the dependency graph for non-top-level packages.
+
+4. **Any risk in the venv cleanup?**  
+   Yes: parallel-lane races, shell-injection/path risks, loss of audit artifacts, non-portable hardcoded paths, and a fragile birth-time vs. modification-time comparison.
+
+---
+
+VERDICT: NO-GO
+
+Conditions to convert to GO:
+1. Treat `code-v4infra5b` as a new, separately hash-frozen runtime version; disclose it as a protocol amendment and never pool its outputs with the pre-registered headline.
+2. Eliminate or explicitly account for the disk-guard confound: log every skip as a distinct outcome, exclude skipped packages from numerical comparison, and either retry after disk reclamation or fail the package rather than continuing with a default environment. Report skip rates and test for systematic differences between skipped and completed packages.
+3. Remove or make fatal the date-cap fallback in `build_py`; if a date-capped torch install fails, flag the package as a reproducibility deviation rather than silently rebuilding with newer wheels.
+4. Check the `apt-get update` return code; fail or retry the lane if the index refresh fails, and do not set `apt_updated=True` on failure.
+5. Make venv cleanup safe for parallel/shared-machine use: avoid `rm -rf` on paths scraped from JSON in a shell loop, do not delete shared `uvcache` while other lanes may be using it, and preserve venvs (or at least their hashes and build logs) for audit unless regeneration is provably deterministic.
+6. Reconcile disk thresholds between Python (5600 MB) and shell (5600000 KB).
+7. Verify that `install_py` does not double-install torch or leave CUDA artifacts outside `PY_LIB`; extend the CUDA-dir check to the actual venv site-packages, not just the target cache.
+8. Document that `UV_TORCH_BACKEND=cpu` is process-global and audit any transitive torch pulls.
+9. Confirm the two quarantined packages are rerun identically to all others and that no one inspects their quarantined outputs before the rerun completes.

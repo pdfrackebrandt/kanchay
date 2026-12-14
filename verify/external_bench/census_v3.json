@@ -1,0 +1,5442 @@
+{
+  "packages": {
+    "bn2026_001": {
+      "id": "bn2026_001",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external/packages/bn2026_001/download.zip",
+      "source": "dataverse_public_api",
+      "url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/GLT4FX",
+      "sha256": "4a6f83104762875136a41cdf222ed1329bc5db7e0abd58a00e0703d6c5731a21",
+      "bytes": 546651,
+      "census": {
+        "files": 12,
+        "langs": {
+          "R": 5
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "via": "v1_cache"
+    },
+    "bn2026_002": {
+      "id": "bn2026_002",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external/packages/bn2026_002/download.zip",
+      "source": "dataverse_public_api",
+      "url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/ZHOL6Y",
+      "sha256": "7b790e6281d5dff5441146aabcd574467171da6713aa0bbfc58cc898259487a3",
+      "bytes": 15591622,
+      "census": {
+        "files": 49,
+        "langs": {
+          "R": 5,
+          "Stata": 1
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "via": "v1_cache"
+    },
+    "bn2026_003": {
+      "id": "bn2026_003",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/bn2026_003/download.zip",
+      "url": "https://osf.io/pqsem/Original",
+      "sha256": "ba8fb429c1cc4f72b782c8048bcc5b1d6e2f8d1d4cd75b2dd2c04136073cbd21",
+      "bytes": 4456,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 1,
+        "langs": {
+          "Stata": 1
+        },
+        "pass": false,
+        "reason": "stata_only"
+      },
+      "pass": false,
+      "fail_reason": "stata_only",
+      "via": "alt_url"
+    },
+    "bn2026_004": {
+      "id": "bn2026_004",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external/packages/bn2026_004/download.zip",
+      "source": "dataverse_public_api",
+      "url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/FMOR6K",
+      "sha256": "598e17b60df037d1f98b31164ce36874ced5ab8d2fcce49dae76df3a0d8e27c3",
+      "bytes": 9707361,
+      "census": {
+        "files": 10,
+        "langs": {
+          "R": 6
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "via": "v1_cache"
+    },
+    "bn2026_005": {
+      "id": "bn2026_005",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external/packages/bn2026_005/download.zip",
+      "source": "dataverse_public_api",
+      "url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/XUSWG6",
+      "sha256": "c4242241a1af9424fd55d205339a002ec8021f2e658461f58a388ac32b5d1fdc",
+      "bytes": 1262896479,
+      "census": {
+        "files": 2,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "v1_cache"
+    },
+    "bn2026_006": {
+      "id": "bn2026_006",
+      "fetch_status": "error:TimeoutError",
+      "pass": false,
+      "fail_reason": "error:TimeoutError",
+      "url": "https://osf.io/d76tn/",
+      "via": "alt_url"
+    },
+    "bn2026_007": {
+      "id": "bn2026_007",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external/packages/bn2026_007/download.zip",
+      "source": "dataverse_public_api",
+      "url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/2IFZR9",
+      "sha256": "0492be466a8edc5d888e3500ec1ed698d241600a2033acda2fa2ed2cf6f3781a",
+      "bytes": 173587,
+      "census": {
+        "files": 5,
+        "langs": {
+          "Stata": 1
+        },
+        "pass": false,
+        "reason": "stata_only"
+      },
+      "pass": false,
+      "fail_reason": "stata_only",
+      "via": "v1_cache"
+    },
+    "bn2026_008": {
+      "id": "bn2026_008",
+      "fetch_status": "error:HTTPError",
+      "pass": false,
+      "fail_reason": "error:HTTPError",
+      "url": "https://github.com/TuanNguyen04/ReplicationAirbnb",
+      "via": "alt_url"
+    },
+    "bn2026_009": {
+      "id": "bn2026_009",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/bn2026_009/download.zip",
+      "url": "https://osf.io/m8hfr/?view",
+      "sha256": "d162de397427c8dccec7effc4a0f02b37d91435a6feb610920bb34ec794a18c2",
+      "bytes": 65536,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 1,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "alt_url"
+    },
+    "bn2026_010": {
+      "id": "bn2026_010",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external/packages/bn2026_010/download.zip",
+      "source": "dataverse_public_api",
+      "url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/AHQRVR",
+      "sha256": "2b5ab72dcb6a077c739d704ab3f53c1821f5bd3efe14c99b7a2b272489c9f954",
+      "bytes": 10147960,
+      "census": {
+        "files": 8,
+        "langs": {
+          "R": 1
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "via": "v1_cache"
+    },
+    "bn2026_011": {
+      "id": "bn2026_011",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external/packages/bn2026_011/download.zip",
+      "source": "dataverse_public_api",
+      "url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/FUCDTT",
+      "sha256": "243d0e82c53cda3faa03ff5ccd89e315f7574a52f18b42784c0e09676225940a",
+      "bytes": 21361858,
+      "census": {
+        "files": 24,
+        "langs": {
+          "R": 3
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "via": "v1_cache"
+    },
+    "bn2026_012": {
+      "id": "bn2026_012",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external/packages/bn2026_012/download.zip",
+      "source": "dataverse_public_api",
+      "url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/FDML2N",
+      "sha256": "ef50b0f436d46b5b6a20f45d36be84fe5f432078d44e00a7a24e846bd46a570a",
+      "bytes": 1760557,
+      "census": {
+        "files": 11,
+        "langs": {
+          "R": 1
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "via": "v1_cache"
+    },
+    "bn2026_013": {
+      "id": "bn2026_013",
+      "fetch_status": "login_required",
+      "pass": false,
+      "fail_reason": "login_required",
+      "via": "no_open_alternative"
+    },
+    "bn2026_014": {
+      "id": "bn2026_014",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/bn2026_014/download.zip",
+      "url": "https://osf.io/5yhxc/",
+      "sha256": "c482def2c4a29a90255f3a485cd6cc0fcd674acb9879382c610a222c1ec147f8",
+      "bytes": 147731680,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 2,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "alt_url"
+    },
+    "bn2026_015": {
+      "id": "bn2026_015",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external/packages/bn2026_015/download.zip",
+      "source": "zenodo_public_api",
+      "url": "https://zenodo.org/records/5091975",
+      "sha256": "dafac5a95b0c9003bdae0eadee4bd3f8e29e660cd49a518615c3c14edf1d36e0",
+      "bytes": 11222819,
+      "census": {
+        "files": 368,
+        "langs": {
+          "Python": 47,
+          "R": 1,
+          "Stata": 3
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "via": "v1_cache"
+    },
+    "bn2026_016": {
+      "id": "bn2026_016",
+      "fetch_status": "login_required",
+      "pass": false,
+      "fail_reason": "login_required",
+      "via": "no_open_alternative"
+    },
+    "bn2026_017": {
+      "id": "bn2026_017",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external/packages/bn2026_017/download.zip",
+      "source": "dataverse_public_api",
+      "url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/ZLHYSZ",
+      "sha256": "df5f7e8cee52bb429f16b01c3cfa5016e4ed77b32833777b268f7d5b2ed18703",
+      "bytes": 243620,
+      "census": {
+        "files": 7,
+        "langs": {
+          "R": 1,
+          "Stata": 1
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "via": "v1_cache"
+    },
+    "bn2026_018": {
+      "id": "bn2026_018",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/bn2026_018/download.zip",
+      "url": "https://github.com/AlexandrePavlov/PriesRogerson2022Replication",
+      "sha256": "e1d07a465ab1a96e11162a5ed12289a36404062530fe0b0dd78eecd09609e252",
+      "bytes": 284495,
+      "source": "github_public_zip",
+      "census": {
+        "files": 30,
+        "langs": {
+          "R": 21,
+          "Python": 7
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "via": "alt_url"
+    },
+    "bn2026_019": {
+      "id": "bn2026_019",
+      "fetch_status": "error:HTTPError",
+      "pass": false,
+      "fail_reason": "error:HTTPError",
+      "url": "https://osf.io/8kvdf/",
+      "via": "alt_url"
+    },
+    "bn2026_020": {
+      "id": "bn2026_020",
+      "fetch_status": "landing_page",
+      "pass": false,
+      "fail_reason": "landing_page",
+      "url": "https://gitlab.com/c3754/replication-games/-/tree/main/replication%20games%20MTL%202023%20charity?ref",
+      "via": "alt_url"
+    },
+    "bn2026_021": {
+      "id": "bn2026_021",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external/packages/bn2026_021/download.zip",
+      "source": "dataverse_public_api",
+      "url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/TNFDDX",
+      "sha256": "d970a224cf87b2215cf6fdc84d6d4405668da6f1fbf9c1c6aa4a8ed5b237b333",
+      "bytes": 149396,
+      "census": {
+        "files": 5,
+        "langs": {
+          "R": 2
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "via": "v1_cache"
+    },
+    "bn2026_022": {
+      "id": "bn2026_022",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external/packages/bn2026_022/download.zip",
+      "source": "dataverse_public_api",
+      "url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/NGFLRO",
+      "sha256": "a543de6b7e7ce9fa8ee096010a21eba827c825ca27b875449c216879852953c5",
+      "bytes": 77267798,
+      "census": {
+        "files": 11,
+        "langs": {
+          "R": 1,
+          "Stata": 2
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "via": "v1_cache"
+    },
+    "bn2026_023": {
+      "id": "bn2026_023",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/bn2026_023/download.zip",
+      "url": "https://osf.io/x7g9z/",
+      "sha256": "2a0d114cdfa18b0f183b20f902c8ee13360c28c3b12dddf5cfffc223f5ae2169",
+      "bytes": 251358,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 2,
+        "langs": {
+          "Stata": 1
+        },
+        "pass": false,
+        "reason": "stata_only"
+      },
+      "pass": false,
+      "fail_reason": "stata_only",
+      "via": "alt_url"
+    },
+    "bn2026_024": {
+      "id": "bn2026_024",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external/packages/bn2026_024/download.zip",
+      "source": "dataverse_public_api",
+      "url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/BNINNL",
+      "sha256": "f39db4910d3695241690cf4c62030b46d9925ebe4d66a84a3f5f8e71dcff913d",
+      "bytes": 2941,
+      "census": {
+        "files": 2,
+        "langs": {
+          "Stata": 1
+        },
+        "pass": false,
+        "reason": "stata_only"
+      },
+      "pass": false,
+      "fail_reason": "stata_only",
+      "via": "v1_cache"
+    },
+    "bn2026_025": {
+      "id": "bn2026_025",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external/packages/bn2026_025/download.zip",
+      "source": "dataverse_public_api",
+      "url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/SHHVCA",
+      "sha256": "3353f082d7c9917309ec551b5b8ce614bc656ae2b8cf21e528fc67481ca84754",
+      "bytes": 2742015,
+      "census": {
+        "files": 1,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "v1_cache"
+    },
+    "bn2026_026": {
+      "id": "bn2026_026",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/bn2026_026/download.zip",
+      "url": "https://osf.io/yfdet/",
+      "sha256": "907259f9fc11c2c7d20fa5241c851ce55d6e9a420ebe12a5102db1528684209f",
+      "bytes": 479493,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 2,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "alt_url"
+    },
+    "bn2026_027": {
+      "id": "bn2026_027",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external/packages/bn2026_027/download.zip",
+      "source": "dataverse_public_api",
+      "url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/FVRZYU",
+      "sha256": "8fd1bef42c64eb7763ede60c4ad7e91589d36a9fac05a2388237ee21592328ee",
+      "bytes": 53719348,
+      "census": {
+        "files": 21,
+        "langs": {
+          "R": 4
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "via": "v1_cache"
+    },
+    "bn2026_028": {
+      "id": "bn2026_028",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/bn2026_028/download.zip",
+      "url": "https://osf.io/scgbt/",
+      "sha256": "41e5ad1a473be0defcb2a9d98e1405bd3b5a2a1842a57a85adfdee6a71d47592",
+      "bytes": 11616970,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 2,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "alt_url"
+    },
+    "bn2026_029": {
+      "id": "bn2026_029",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external/packages/bn2026_029/download.zip",
+      "source": "dataverse_public_api",
+      "url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/AV8PLT",
+      "sha256": "17a5708d3574c027d44b497112f3f48bcd23a3e945781821baaa0fd68a79026f",
+      "bytes": 4578794,
+      "census": {
+        "files": 31,
+        "langs": {
+          "R": 12
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "via": "v1_cache"
+    },
+    "bn2026_030": {
+      "id": "bn2026_030",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external/packages/bn2026_030/download.zip",
+      "source": "zenodo_public_api",
+      "url": "https://zenodo.org/records/7220094",
+      "sha256": "7e0a3337fcd7252d734d1446a40fef3fd40b9add8326baa0fc2ffdbcc4473d6c",
+      "bytes": 6204944,
+      "census": {
+        "files": 34,
+        "langs": {
+          "Stata": 7
+        },
+        "pass": false,
+        "reason": "stata_only"
+      },
+      "pass": false,
+      "fail_reason": "stata_only",
+      "via": "v1_cache"
+    },
+    "bn2026_031": {
+      "id": "bn2026_031",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external/packages/bn2026_031/download.zip",
+      "source": "dataverse_public_api",
+      "url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/S5YMS7",
+      "sha256": "7051312ee069d5aeb570ddb22db1f086105acc05dd8828b635101006d3e015f8",
+      "bytes": 40950850,
+      "census": {
+        "files": 76,
+        "langs": {
+          "R": 15
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "via": "v1_cache"
+    },
+    "bn2026_032": {
+      "id": "bn2026_032",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external/packages/bn2026_032/download.zip",
+      "source": "zenodo_public_api",
+      "url": "https://zenodo.org/records/5111360",
+      "sha256": "33f9bd7a1256dffa17ea2e0b64d8e7aaef83a60aece030830171bb16d06f1b1e",
+      "bytes": 402805514,
+      "census": {
+        "files": 381,
+        "langs": {
+          "Stata": 78
+        },
+        "pass": false,
+        "reason": "stata_only"
+      },
+      "pass": false,
+      "fail_reason": "stata_only",
+      "via": "v1_cache"
+    },
+    "bn2026_033": {
+      "id": "bn2026_033",
+      "fetch_status": "login_required",
+      "pass": false,
+      "fail_reason": "login_required",
+      "via": "no_open_alternative"
+    },
+    "bn2026_034": {
+      "id": "bn2026_034",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external/packages/bn2026_034/download.zip",
+      "source": "dataverse_public_api",
+      "url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/QXJDJ5",
+      "sha256": "7a0167a069672a7bfd4756a92797db3c6ec594afe8df6e58ae59714929448fcb",
+      "bytes": 32282087,
+      "census": {
+        "files": 54,
+        "langs": {
+          "R": 9,
+          "Stata": 1
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "via": "v1_cache"
+    },
+    "bn2026_035": {
+      "id": "bn2026_035",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/bn2026_035/download.zip",
+      "url": "https://osf.io/hv7wp/Original",
+      "sha256": "2d198ed098654f21b5851d9e94539a2e9f5fdfa2b3dabb404f45d5e6da5b90bf",
+      "bytes": 41281,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 2,
+        "langs": {
+          "Stata": 1
+        },
+        "pass": false,
+        "reason": "stata_only"
+      },
+      "pass": false,
+      "fail_reason": "stata_only",
+      "via": "alt_url"
+    },
+    "bn2026_036": {
+      "id": "bn2026_036",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external/packages/bn2026_036/download.zip",
+      "source": "zenodo_public_api",
+      "url": "https://zenodo.org/records/5719541",
+      "sha256": "03c3459e8d0b9f916247ae67c423a4375ce474a2f0a4a37cc5190c2c0a0ce986",
+      "bytes": 433578,
+      "census": {
+        "files": 2,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "v1_cache"
+    },
+    "bn2026_037": {
+      "id": "bn2026_037",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/bn2026_037/download.zip",
+      "url": "https://osf.io/j2ubt/",
+      "sha256": "4b588f482cb2f2c80f71cc9e527638704d42b4c0918aed5653b929d89f04d246",
+      "bytes": 38822,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 1,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "alt_url"
+    },
+    "bn2026_038": {
+      "id": "bn2026_038",
+      "fetch_status": "login_required",
+      "pass": false,
+      "fail_reason": "login_required",
+      "via": "no_open_alternative"
+    },
+    "bn2026_039": {
+      "id": "bn2026_039",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/bn2026_039/download.zip",
+      "url": "https://osf.io/4sk52/Original",
+      "sha256": "97742f92c0afa699c719b9cfbb2747f23d00e5dbfe8ee16d65c0e02bf57cd722",
+      "bytes": 3089915,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 3,
+        "langs": {
+          "Stata": 1
+        },
+        "pass": false,
+        "reason": "stata_only"
+      },
+      "pass": false,
+      "fail_reason": "stata_only",
+      "via": "alt_url"
+    },
+    "bn2026_040": {
+      "id": "bn2026_040",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external/packages/bn2026_040/download.zip",
+      "source": "dataverse_public_api",
+      "url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/CGHTPZ",
+      "sha256": "198f3e18fe2ed79624496465eb10213822bc520fc40d61034db509dfb047d496",
+      "bytes": 1226493,
+      "census": {
+        "files": 12,
+        "langs": {
+          "R": 4
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "via": "v1_cache"
+    },
+    "bn2026_041": {
+      "id": "bn2026_041",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external/packages/bn2026_041/download.zip",
+      "source": "zenodo_public_api",
+      "url": "https://zenodo.org/records/5997521",
+      "sha256": "f48ad3a0f53fe72ccdaa138d472221371e323e7ba3079cd86d5c95ce93905392",
+      "bytes": 4060656,
+      "census": {
+        "files": 131,
+        "langs": {
+          "Stata": 14,
+          "R": 4
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "via": "v1_cache"
+    },
+    "bn2026_042": {
+      "id": "bn2026_042",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external/packages/bn2026_042/download.zip",
+      "source": "dataverse_public_api",
+      "url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/KDUMRM",
+      "sha256": "10be461d71775c2883d60d528757e28153ddce9a28949a875350c842046d43b1",
+      "bytes": 24199955,
+      "census": {
+        "files": 5,
+        "langs": {
+          "R": 1
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "via": "v1_cache"
+    },
+    "bn2026_043": {
+      "id": "bn2026_043",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external/packages/bn2026_043/download.zip",
+      "source": "dataverse_public_api",
+      "url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/A3B9HE",
+      "sha256": "0e101c6474034cd2166b87469cb59d3c3cc32f031daee6e4384a619ed6aa72fc",
+      "bytes": 136022,
+      "census": {
+        "files": 40,
+        "langs": {
+          "Stata": 39
+        },
+        "pass": false,
+        "reason": "stata_only"
+      },
+      "pass": false,
+      "fail_reason": "stata_only",
+      "via": "v1_cache"
+    },
+    "bn2026_044": {
+      "id": "bn2026_044",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/bn2026_044/download.zip",
+      "url": "https://osf.io/w7vpu/files",
+      "sha256": "bf09f8851b2a61a286fe17ffb3cbaef256216116ccafbc1129caf647cf78e477",
+      "bytes": 27657814,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 93,
+        "langs": {
+          "Stata": 2
+        },
+        "pass": false,
+        "reason": "stata_only"
+      },
+      "pass": false,
+      "fail_reason": "stata_only",
+      "via": "alt_url"
+    },
+    "bn2026_045": {
+      "id": "bn2026_045",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external/packages/bn2026_045/download.zip",
+      "source": "zenodo_public_api",
+      "url": "https://zenodo.org/records/5652808",
+      "sha256": "79e1a25222ce2ec3c3aead3fff4c4c7c6007e7a3b2937a722846d802b0705fc4",
+      "bytes": 8167836,
+      "census": {
+        "files": 247,
+        "langs": {
+          "Stata": 43,
+          "Python": 36
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "via": "v1_cache"
+    },
+    "bn2026_046": {
+      "id": "bn2026_046",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external/packages/bn2026_046/download.zip",
+      "source": "zenodo_public_api",
+      "url": "https://zenodo.org/records/7077694",
+      "sha256": "87f3cdf01b7afce7419114869067f2d01d89bc7825bcadfbdfcf05d3e306dcad",
+      "bytes": 14817541,
+      "census": {
+        "files": 47,
+        "langs": {
+          "Stata": 4
+        },
+        "pass": false,
+        "reason": "stata_only"
+      },
+      "pass": false,
+      "fail_reason": "stata_only",
+      "via": "v1_cache"
+    },
+    "bn2026_047": {
+      "id": "bn2026_047",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external/packages/bn2026_047/download.zip",
+      "source": "zenodo_public_api",
+      "url": "http://doi.org/10.5281/zenodo.5112964",
+      "sha256": "bdfcfe0547540e824a963f20836bea9b6fad7c4806d3d5a51c02b003e189b88b",
+      "bytes": 83896919,
+      "census": {
+        "files": 436,
+        "langs": {
+          "Stata": 17,
+          "MATLAB": 353
+        },
+        "pass": false,
+        "reason": "stata_only"
+      },
+      "pass": false,
+      "fail_reason": "stata_only",
+      "via": "v1_cache"
+    },
+    "bn2026_048": {
+      "id": "bn2026_048",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/bn2026_048/download.zip",
+      "url": "https://github.com/SossouAdjisse/LocalTaxReplicationProject.git",
+      "sha256": "625ef2156b4c7ef5cd635d7d386486bc5267f70d8daadddc765b23b1f85dff8e",
+      "bytes": 18539011,
+      "source": "github_public_zip",
+      "census": {
+        "files": 504,
+        "langs": {
+          "Stata": 127
+        },
+        "pass": false,
+        "reason": "stata_only"
+      },
+      "pass": false,
+      "fail_reason": "stata_only",
+      "via": "alt_url"
+    },
+    "bn2026_049": {
+      "id": "bn2026_049",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external/packages/bn2026_049/download.zip",
+      "source": "zenodo_public_api",
+      "url": "https://zenodo.org/records/5423782",
+      "sha256": "f16a82690b0395780933cbc6a0dd72acca86f0744ad3b4da67b168dee3c23b76",
+      "bytes": 558082125,
+      "census": {
+        "files": 44,
+        "langs": {
+          "Stata": 3
+        },
+        "pass": false,
+        "reason": "stata_only"
+      },
+      "pass": false,
+      "fail_reason": "stata_only",
+      "via": "v1_cache"
+    },
+    "bn2026_050": {
+      "id": "bn2026_050",
+      "fetch_status": "login_required",
+      "pass": false,
+      "fail_reason": "login_required",
+      "via": "no_open_alternative"
+    },
+    "bn2026_051": {
+      "id": "bn2026_051",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external/packages/bn2026_051/download.zip",
+      "source": "zenodo_public_api",
+      "url": "https://zenodo.org/records/5566246",
+      "sha256": "20197cc25425af68bd8fa20b0edf1a96d14b0ac80afcb528ee7d4a94d37856ce",
+      "bytes": 4942696,
+      "census": {
+        "files": 68,
+        "langs": {
+          "MATLAB": 21,
+          "R": 6
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "via": "v1_cache"
+    },
+    "bn2026_052": {
+      "id": "bn2026_052",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external/packages/bn2026_052/download.zip",
+      "source": "zenodo_public_api",
+      "url": "https://zenodo.org/records/5566246",
+      "sha256": "20197cc25425af68bd8fa20b0edf1a96d14b0ac80afcb528ee7d4a94d37856ce",
+      "bytes": 4942696,
+      "census": {
+        "files": 68,
+        "langs": {
+          "MATLAB": 21,
+          "R": 6
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "via": "v1_cache"
+    },
+    "bn2026_053": {
+      "id": "bn2026_053",
+      "fetch_status": "error:HTTPError",
+      "pass": false,
+      "fail_reason": "error:HTTPError",
+      "url": "https://github.com/tilmanfries/welfare-shame-pride-replication-reportOriginal",
+      "via": "alt_url"
+    },
+    "bn2026_054": {
+      "id": "bn2026_054",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/bn2026_054/download.zip",
+      "url": "https://osf.io/25u7b/",
+      "sha256": "7dba6154c5e36211087b5b48c6548334614ce7c97dc2142ed279a5778d6daee3",
+      "bytes": 171956,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 1,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "alt_url"
+    },
+    "bn2026_055": {
+      "id": "bn2026_055",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/bn2026_055/download.zip",
+      "url": "https://osf.io/q52e4/",
+      "sha256": "2b70fd1b9b5005a970746783c5ba15bb127a37a655bb195473250511f904043b",
+      "bytes": 59920,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 1,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "alt_url"
+    },
+    "bn2026_056": {
+      "id": "bn2026_056",
+      "fetch_status": "error:HTTPError",
+      "pass": false,
+      "fail_reason": "error:HTTPError",
+      "url": "https://osf.io/evt3a/",
+      "via": "alt_url"
+    },
+    "bn2026_057": {
+      "id": "bn2026_057",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/bn2026_057/download.zip",
+      "url": "https://osf.io/3sbmr/",
+      "sha256": "dcfb1c88c3bdb712a3228e0fe0a839007060040395f6d14d96b2f4a98ae44821",
+      "bytes": 15916165,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 1,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "alt_url"
+    },
+    "bn2026_058": {
+      "id": "bn2026_058",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external/packages/bn2026_058/download.zip",
+      "source": "dataverse_public_api",
+      "url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/BLVJJH",
+      "sha256": "2854c957cf991b34d5748e0e9452ba638d0794e0c8de223f222849e3f510d2f2",
+      "bytes": 1714171,
+      "census": {
+        "files": 3,
+        "langs": {
+          "R": 2
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "via": "v1_cache"
+    },
+    "bn2026_059": {
+      "id": "bn2026_059",
+      "fetch_status": "error:HTTPError",
+      "pass": false,
+      "fail_reason": "error:HTTPError",
+      "url": "https://github.com/gionikola/replication-game-ucsdOriginal",
+      "via": "alt_url"
+    },
+    "bn2026_060": {
+      "id": "bn2026_060",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/bn2026_060/download.zip",
+      "url": "https://osf.io/kbwap/",
+      "sha256": "d55cdae105a95d1addc1132e9e158ebe760f6e71ec148b265e56df59a36f8bb4",
+      "bytes": 2931227,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 3,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "alt_url"
+    },
+    "bn2026_061": {
+      "id": "bn2026_061",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external/packages/bn2026_061/download.zip",
+      "source": "dataverse_public_api",
+      "url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/8B31FG",
+      "sha256": "24653bf51260871a71ba6b93ce762f5fcf5d3c8c78f6dbb97cc09f612795f42b",
+      "bytes": 343185,
+      "census": {
+        "files": 2,
+        "langs": {
+          "Stata": 1
+        },
+        "pass": false,
+        "reason": "stata_only"
+      },
+      "pass": false,
+      "fail_reason": "stata_only",
+      "via": "v1_cache"
+    },
+    "bn2026_062": {
+      "id": "bn2026_062",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external/packages/bn2026_062/download.zip",
+      "source": "dataverse_public_api",
+      "url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/AWSQTW",
+      "sha256": "3cba9d586de3f55685cb8fc278c2c83e2cb3184bdb41d2e382beba92415cf023",
+      "bytes": 472204,
+      "census": {
+        "files": 12,
+        "langs": {
+          "R": 3,
+          "Stata": 3
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "via": "v1_cache"
+    },
+    "bn2026_063": {
+      "id": "bn2026_063",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/bn2026_063/download.zip",
+      "url": "https://osf.io/kgt8z/",
+      "sha256": "99670186fc1a9f987589f4dfa8e84ee4648e989f3acc99c421e81578b1060fed",
+      "bytes": 760122,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 10,
+        "langs": {
+          "Stata": 6
+        },
+        "pass": false,
+        "reason": "stata_only"
+      },
+      "pass": false,
+      "fail_reason": "stata_only",
+      "via": "alt_url"
+    },
+    "bn2026_064": {
+      "id": "bn2026_064",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external/packages/bn2026_064/download.bin",
+      "source": "zenodo_public_api",
+      "url": "https://zenodo.org/records/6457037",
+      "sha256": "08c4524609e7ab33b34e20cc02789c5e61c79a4978330bc0faeb0ec6090f07f5",
+      "bytes": 78918549,
+      "census": {
+        "files": 1,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "v1_cache"
+    },
+    "bn2026_065": {
+      "id": "bn2026_065",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external/packages/bn2026_065/download.zip",
+      "source": "dataverse_public_api",
+      "url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/N6LIMH",
+      "sha256": "b75cc3f3b1f830d166ba093f652170366a5a4f9802ecbd52c4c770f8e2e8d8e9",
+      "bytes": 284767430,
+      "census": {
+        "files": 20,
+        "langs": {
+          "R": 3
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "via": "v1_cache"
+    },
+    "bn2026_066": {
+      "id": "bn2026_066",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external/packages/bn2026_066/download.zip",
+      "source": "dataverse_public_api",
+      "url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/S3HACJ",
+      "sha256": "416d222e71f3138abdf62e0795469871aa6c7db0b2ef22ceb4505777066bc5ec",
+      "bytes": 9082139,
+      "census": {
+        "files": 28,
+        "langs": {
+          "R": 16
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "via": "v1_cache"
+    },
+    "bn2026_067": {
+      "id": "bn2026_067",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/bn2026_067/download.zip",
+      "url": "https://osf.io/q43vz/",
+      "sha256": "203edd268d5530f169efcf83af7103b45fc842ade62da83a8db073a001151523",
+      "bytes": 5160259,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 1,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "alt_url"
+    },
+    "bn2026_068": {
+      "id": "bn2026_068",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external/packages/bn2026_068/download.zip",
+      "source": "zenodo_public_api",
+      "url": "https://zenodo.org/records/5583263",
+      "sha256": "b8a95fdce5a701973bdb1186249c487d41246486095d4d53eda7b5b9694b4c31",
+      "bytes": 33296734,
+      "census": {
+        "files": 59,
+        "langs": {
+          "Stata": 2
+        },
+        "pass": false,
+        "reason": "stata_only"
+      },
+      "pass": false,
+      "fail_reason": "stata_only",
+      "via": "v1_cache"
+    },
+    "bn2026_069": {
+      "id": "bn2026_069",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external/packages/bn2026_069/download.zip",
+      "source": "dataverse_public_api",
+      "url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/33K3EF",
+      "sha256": "72d1687d36defad45a847e05ab19e336bd62bc7feab2b1a565d764363ebf36c7",
+      "bytes": 36712642,
+      "census": {
+        "files": 31,
+        "langs": {
+          "Stata": 3,
+          "R": 2
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "via": "v1_cache"
+    },
+    "bn2026_070": {
+      "id": "bn2026_070",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external/packages/bn2026_070/download.zip",
+      "source": "dataverse_public_api",
+      "url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/LHOTOK",
+      "sha256": "015e23b63eaeecbe718fb8c352116f8555da87d315590fcc0088c2b6f165f83f",
+      "bytes": 2992449,
+      "census": {
+        "files": 34,
+        "langs": {
+          "R": 6
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "via": "v1_cache"
+    },
+    "bn2026_071": {
+      "id": "bn2026_071",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/bn2026_071/download.zip",
+      "url": "https://osf.io/dhn6e/",
+      "sha256": "289184bfdb9c1aa10c045fd0f0af08d717e3f4476152b3eec7c0e090b19a6f6b",
+      "bytes": 1474880,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 3,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "alt_url"
+    },
+    "bn2026_072": {
+      "id": "bn2026_072",
+      "fetch_status": "login_required",
+      "pass": false,
+      "fail_reason": "login_required",
+      "via": "no_open_alternative"
+    },
+    "bn2026_073": {
+      "id": "bn2026_073",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/bn2026_073/download.zip",
+      "url": "https://osf.io/r5jfe/Final",
+      "sha256": "71bdbe35454bfa5c49d9e23961c471f1e7f7c0ab61b881597ad298bca9b1fc38",
+      "bytes": 249633,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 1,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "alt_url"
+    },
+    "bn2026_074": {
+      "id": "bn2026_074",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/bn2026_074/download.zip",
+      "url": "https://github.com/carinahausladen/runoff-elections",
+      "sha256": "f93dd1ff4d0397cfe4766e09f2d322ae17b2ce27332bf7e0a32a4cc1f1d99f9a",
+      "bytes": 2020744,
+      "source": "github_public_zip",
+      "census": {
+        "files": 13,
+        "langs": {
+          "R": 2
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "via": "alt_url"
+    },
+    "bn2026_075": {
+      "id": "bn2026_075",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/bn2026_075/download.zip",
+      "url": "https://osf.io/m2w4x/Original",
+      "sha256": "2e55b3d9fb95470e8ef6fcf30b70ae8f3189384027dd8d98254c79955bb89ef5",
+      "bytes": 5864702,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 1,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "alt_url"
+    },
+    "bn2026_076": {
+      "id": "bn2026_076",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external/packages/bn2026_076/download.zip",
+      "source": "zenodo_public_api",
+      "url": "https://zenodo.org/records/6226207",
+      "sha256": "879e6bfd55a18eec0703c9cad88c0dd4f676f080f2089f064c0822941cebb433",
+      "bytes": 6397613,
+      "census": {
+        "files": 60,
+        "langs": {
+          "Stata": 11,
+          "R": 2
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "via": "v1_cache"
+    },
+    "bn2026_077": {
+      "id": "bn2026_077",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/bn2026_077/download.zip",
+      "url": "https://github.com/mattdwebb/HUDreplication",
+      "sha256": "5f08fda92f8ced1d08d090d4301dfe73ee3c33d4e7a5b6ea5ce51ef097cf6cc2",
+      "bytes": 2689335,
+      "source": "github_public_zip",
+      "census": {
+        "files": 36,
+        "langs": {
+          "Stata": 8,
+          "R": 20
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "via": "alt_url"
+    },
+    "bn2026_078": {
+      "id": "bn2026_078",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external/packages/bn2026_078/download.zip",
+      "source": "zenodo_public_api",
+      "url": "https://zenodo.org/records/5627298",
+      "sha256": "287001f61ddd1912b2c0ac2f567d7277810f87478c312811c1605e8bd4d01d4e",
+      "bytes": 7703393,
+      "census": {
+        "files": 225,
+        "langs": {
+          "Stata": 10
+        },
+        "pass": false,
+        "reason": "stata_only"
+      },
+      "pass": false,
+      "fail_reason": "stata_only",
+      "via": "v1_cache"
+    },
+    "bn2026_079": {
+      "id": "bn2026_079",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external/packages/bn2026_079/download.zip",
+      "source": "dataverse_public_api",
+      "url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/D2WL5I",
+      "sha256": "1cfd38fc7ee8f1a33749a07b64726f2231882b9313bc257a0dcb54a47f3b2636",
+      "bytes": 28539,
+      "census": {
+        "files": 3,
+        "langs": {
+          "Stata": 2
+        },
+        "pass": false,
+        "reason": "stata_only"
+      },
+      "pass": false,
+      "fail_reason": "stata_only",
+      "via": "v1_cache"
+    },
+    "bn2026_080": {
+      "id": "bn2026_080",
+      "fetch_status": "login_required",
+      "pass": false,
+      "fail_reason": "login_required",
+      "via": "no_open_alternative"
+    },
+    "bn2026_081": {
+      "id": "bn2026_081",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external/packages/bn2026_081/download.zip",
+      "source": "dataverse_public_api",
+      "url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/S3M5AX",
+      "sha256": "c914874ccb57a69b9cd6b30b41de83c6a95f4abbbe0759172ed2f2fddd34fc87",
+      "bytes": 347964,
+      "census": {
+        "files": 5,
+        "langs": {
+          "R": 1
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "via": "v1_cache"
+    },
+    "bn2026_082": {
+      "id": "bn2026_082",
+      "fetch_status": "error:HTTPError",
+      "pass": false,
+      "fail_reason": "error:HTTPError",
+      "url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/DI7RR9",
+      "via": "alt_url"
+    },
+    "bn2026_083": {
+      "id": "bn2026_083",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external/packages/bn2026_083/download.zip",
+      "source": "zenodo_public_api",
+      "url": "https://zenodo.org/records/7045559",
+      "sha256": "bf9e534aad186fc14bdcd208fdfdda8d69cc6b7a440559e3ceea5ed4ae147192",
+      "bytes": 4558540,
+      "census": {
+        "files": 145,
+        "langs": {
+          "Stata": 2
+        },
+        "pass": false,
+        "reason": "stata_only"
+      },
+      "pass": false,
+      "fail_reason": "stata_only",
+      "via": "v1_cache"
+    },
+    "bn2026_084": {
+      "id": "bn2026_084",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/bn2026_084/download.zip",
+      "url": "https://osf.io/qws2p/",
+      "sha256": "716b8a2af48efc611749fd25febfc7f839ed7d7240908384ac30e70b0e981d50",
+      "bytes": 3399182,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 2,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "alt_url"
+    },
+    "bn2026_085": {
+      "id": "bn2026_085",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/bn2026_085/download.zip",
+      "url": "https://osf.io/7bq4s/",
+      "sha256": "0ac151fd25b3947ead585efe7d67d38741c27b74a55ce5e1a2c65dd6bd60c31b",
+      "bytes": 5457,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 1,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "alt_url"
+    },
+    "bn2026_086": {
+      "id": "bn2026_086",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external/packages/bn2026_086/download.zip",
+      "source": "dataverse_public_api",
+      "url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/VHNPUO",
+      "sha256": "d998b2dfe745ed78b6716a7e7ec32f16124b4ee1eddd63da7d80d2050ad1be57",
+      "bytes": 30188675,
+      "census": {
+        "files": 11,
+        "langs": {
+          "Stata": 1
+        },
+        "pass": false,
+        "reason": "stata_only"
+      },
+      "pass": false,
+      "fail_reason": "stata_only",
+      "via": "v1_cache"
+    },
+    "bn2026_087": {
+      "id": "bn2026_087",
+      "fetch_status": "error:HTTPError",
+      "pass": false,
+      "fail_reason": "error:HTTPError",
+      "url": "https://github.com/cwestheide/i4r",
+      "via": "alt_url"
+    },
+    "bn2026_088": {
+      "id": "bn2026_088",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/bn2026_088/download.zip",
+      "url": "https://osf.io/tmn2j/",
+      "sha256": "4cad7babc24b84f0920dc1474ece5bf142a9f21f22c76d3971ccf9cc48f1c059",
+      "bytes": 1869590,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 2,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "alt_url"
+    },
+    "bn2026_089": {
+      "id": "bn2026_089",
+      "fetch_status": "error:HTTPError",
+      "pass": false,
+      "fail_reason": "error:HTTPError",
+      "url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/BB864ROriginal",
+      "via": "alt_url"
+    },
+    "bn2026_090": {
+      "id": "bn2026_090",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external/packages/bn2026_090/download.zip",
+      "source": "dataverse_public_api",
+      "url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/EYAWES",
+      "sha256": "14143a8bf7359df4cb90dc8febc2f974e072948110aea457d05d10bc5a396c99",
+      "bytes": 45766429,
+      "census": {
+        "files": 122,
+        "langs": {
+          "Stata": 6
+        },
+        "pass": false,
+        "reason": "stata_only"
+      },
+      "pass": false,
+      "fail_reason": "stata_only",
+      "via": "v1_cache"
+    },
+    "bn2026_091": {
+      "id": "bn2026_091",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/bn2026_091/download.zip",
+      "url": "https://osf.io/6atfw/Original",
+      "sha256": "ff2bb27ce8ebbfd9078f7a671b73854eb16e703cb3ea805267b8b30fa8b9b3a0",
+      "bytes": 4133728,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 1,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "alt_url"
+    },
+    "bn2026_092": {
+      "id": "bn2026_092",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/bn2026_092/download.zip",
+      "url": "https://osf.io/4bnjt/",
+      "sha256": "ebad2511b2a3d1a24cfa01b7f0e56182e71187162e29087c54dd8699ee8727f2",
+      "bytes": 3001,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 1,
+        "langs": {
+          "Stata": 1
+        },
+        "pass": false,
+        "reason": "stata_only"
+      },
+      "pass": false,
+      "fail_reason": "stata_only",
+      "via": "alt_url"
+    },
+    "bn2026_093": {
+      "id": "bn2026_093",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/bn2026_093/download.zip",
+      "url": "https://osf.io/jv7kx/",
+      "sha256": "a708c00322db886dccac75d5beada569c4e64ae30edeeeff88053ea279770685",
+      "bytes": 109890,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 1,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "alt_url"
+    },
+    "bn2026_094": {
+      "id": "bn2026_094",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external/packages/bn2026_094/download.zip",
+      "source": "dataverse_public_api",
+      "url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/IBM0IE",
+      "sha256": "57e411e02631ca64c44c5e484efea823a178eb267b9e2a2c1321ecaba73d1533",
+      "bytes": 37035883,
+      "census": {
+        "files": 2,
+        "langs": {
+          "Python": 1
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "via": "v1_cache"
+    },
+    "bn2026_095": {
+      "id": "bn2026_095",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external/packages/bn2026_095/download.zip",
+      "source": "dataverse_public_api",
+      "url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/GCDJ25",
+      "sha256": "b1c4ece4fa6eb29451adad793b995dae856a70a793e2af3249a53d24fdd8e7ba",
+      "bytes": 4436682,
+      "census": {
+        "files": 25,
+        "langs": {
+          "R": 1
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "via": "v1_cache"
+    },
+    "bn2026_096": {
+      "id": "bn2026_096",
+      "fetch_status": "error:HTTPError",
+      "pass": false,
+      "fail_reason": "error:HTTPError",
+      "url": "https://osf.io/ekzdg/",
+      "via": "alt_url"
+    },
+    "bn2026_097": {
+      "id": "bn2026_097",
+      "fetch_status": "login_required",
+      "pass": false,
+      "fail_reason": "login_required",
+      "via": "no_open_alternative"
+    },
+    "bn2026_098": {
+      "id": "bn2026_098",
+      "fetch_status": "too_large",
+      "pass": false,
+      "fail_reason": "too_large",
+      "url": "https://osf.io/fge7z/Original",
+      "via": "alt_url"
+    },
+    "bn2026_099": {
+      "id": "bn2026_099",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/bn2026_099/download.zip",
+      "url": "https://osf.io/728ud/",
+      "sha256": "841ff0bc9fb2c97e69f63da7dc78eed8e33a08ee48e015e9f40f4094d73541fe",
+      "bytes": 4886894,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 2,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "alt_url"
+    },
+    "bn2026_100": {
+      "id": "bn2026_100",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external/packages/bn2026_100/download.zip",
+      "source": "zenodo_public_api",
+      "url": "https://zenodo.org/records/5734954",
+      "sha256": "5ed1d416d77cfb6b4802c14228c2e4e967bb3372ee91c7acd3d420a22a906c70",
+      "bytes": 4195842,
+      "census": {
+        "files": 5,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "v1_cache"
+    },
+    "bn2026_101": {
+      "id": "bn2026_101",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/bn2026_101/download.zip",
+      "url": "https://osf.io/k3p7g/",
+      "sha256": "8739c76e681f900923b900c9df0ef75cf421d39cabb54650c4b9ad19b6a76d85",
+      "bytes": 22,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 0,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "alt_url"
+    },
+    "bn2026_102": {
+      "id": "bn2026_102",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/bn2026_102/download.zip",
+      "url": "https://osf.io/q2tw6/",
+      "sha256": "57dcace256ab10c0a69d125d374b3f7cdc8de2cdf51d02e7550dd4cc383d5e70",
+      "bytes": 68108,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 1,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "alt_url"
+    },
+    "bn2026_103": {
+      "id": "bn2026_103",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/bn2026_103/download.zip",
+      "url": "https://osf.io/a8hcg/",
+      "sha256": "83266fc8883556793af1d7dad5a2939c7254849649cb7bf6453c5383d4397ca8",
+      "bytes": 251368678,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 1,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "alt_url"
+    },
+    "bn2026_104": {
+      "id": "bn2026_104",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external/packages/bn2026_104/download.zip",
+      "source": "dataverse_public_api",
+      "url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/CLJTSC",
+      "sha256": "12fdc4a33f9c1c9414bdaa068cad9ab3c10b79872a5fef8390354650870a9a0d",
+      "bytes": 11498729,
+      "census": {
+        "files": 28,
+        "langs": {
+          "Stata": 20,
+          "R": 2
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "via": "v1_cache"
+    },
+    "bn2026_105": {
+      "id": "bn2026_105",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external/packages/bn2026_105/download.zip",
+      "source": "dataverse_public_api",
+      "url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/XTRWKG",
+      "sha256": "72eff10357181b2329e7b0bbc1d65063bd0216a09a2290da8fc2575fbb33ab9a",
+      "bytes": 161140,
+      "census": {
+        "files": 3,
+        "langs": {
+          "R": 2
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "via": "v1_cache"
+    },
+    "bn2026_106": {
+      "id": "bn2026_106",
+      "fetch_status": "error:HTTPError",
+      "pass": false,
+      "fail_reason": "error:HTTPError",
+      "url": "https://github.com/e-mcmanus/Okeke23Replication",
+      "via": "alt_url"
+    },
+    "bn2026_107": {
+      "id": "bn2026_107",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external/packages/bn2026_107/download.zip",
+      "source": "zenodo_public_api",
+      "url": "https://zenodo.org/records/5173081",
+      "sha256": "ffb99fa7cbb8d4ff8ef6f27db78c7d30a30226838dc9160a02bd8986ad0894ad",
+      "bytes": 8134318,
+      "census": {
+        "files": 287,
+        "langs": {
+          "Stata": 5,
+          "MATLAB": 3
+        },
+        "pass": false,
+        "reason": "stata_only"
+      },
+      "pass": false,
+      "fail_reason": "stata_only",
+      "via": "v1_cache"
+    },
+    "bn2026_108": {
+      "id": "bn2026_108",
+      "fetch_status": "login_required",
+      "pass": false,
+      "fail_reason": "login_required",
+      "via": "no_open_alternative"
+    },
+    "bn2026_109": {
+      "id": "bn2026_109",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external/packages/bn2026_109/download.zip",
+      "source": "zenodo_public_api",
+      "url": "https://zenodo.org/records/5710784",
+      "sha256": "fe044c63b224cc9e97eb442cbcd7a988d359161f6390a044d6d11877fdf0add9",
+      "bytes": 347250427,
+      "census": {
+        "files": 13,
+        "langs": {
+          "Stata": 7
+        },
+        "pass": false,
+        "reason": "stata_only"
+      },
+      "pass": false,
+      "fail_reason": "stata_only",
+      "via": "v1_cache"
+    },
+    "bn2026_110": {
+      "id": "bn2026_110",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/bn2026_110/download.zip",
+      "url": "https://github.com/karemanyassin/Yellow-Vests-Pessimistic-Beliefs-and-Carbon-Tax-Aversion-2022-A-Comment",
+      "sha256": "ad9672aaf32908043af5408bb8e9384c1726254ab04806ca25f9746598c9f200",
+      "bytes": 1600889,
+      "source": "github_public_zip",
+      "census": {
+        "files": 3,
+        "langs": {
+          "R": 1
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "via": "alt_url"
+    },
+    "ps326_001": {
+      "id": "ps326_001",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/ps326_001/download.zip",
+      "url": "https://osf.io/s4et7/",
+      "sha256": "446aa5ab38243111df92202ea319cd47021d9dd08e20bdf4a045509adc5d52b7",
+      "bytes": 93546,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 2,
+        "langs": {
+          "R": 1
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "via": "alt_url"
+    },
+    "ps326_002": {
+      "id": "ps326_002",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/ps326_002/download.zip",
+      "url": "https://osf.io/96nec/",
+      "sha256": "a2d2dc62dc154f69ec107b89eeb7a5e23c7d60313aec107d064ce33980a0a604",
+      "bytes": 261248,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 2,
+        "langs": {
+          "Python": 1
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "via": "alt_url"
+    },
+    "ps326_003": {
+      "id": "ps326_003",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/ps326_003/download.zip",
+      "url": "https://osf.io/bz8pf/",
+      "sha256": "c87d3b7c6be9bf27105b802427bafc5733256cd2da9982dad3602ff4562391cc",
+      "bytes": 193556,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 1,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "alt_url"
+    },
+    "ps326_004": {
+      "id": "ps326_004",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/ps326_004/download.zip",
+      "url": "https://osf.io/4a2ne/",
+      "sha256": "7d8bb62d30c3205e9385132956772840c7cb4644781a979d8c32a0f4ed496f00",
+      "bytes": 892533,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 1,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "alt_url"
+    },
+    "ps326_005": {
+      "id": "ps326_005",
+      "fetch_status": "error:HTTPError",
+      "pass": false,
+      "fail_reason": "error:HTTPError",
+      "url": "https://osf.io/pua9m/",
+      "via": "alt_url"
+    },
+    "ps326_006": {
+      "id": "ps326_006",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/ps326_006/download.zip",
+      "url": "https://osf.io/us2g4/",
+      "sha256": "190f3dc23ea388fb975a695df215d41b6b4940b7b92040da13b11e650e146066",
+      "bytes": 858102,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 1,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "alt_url"
+    },
+    "ps326_007": {
+      "id": "ps326_007",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/ps326_007/download.zip",
+      "url": "https://osf.io/hxadk/",
+      "sha256": "afaefdec94a49239b4a3bba0f9b76a344972941f98ec6c137f0401da38576a95",
+      "bytes": 104086,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 1,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "alt_url"
+    },
+    "ps326_008": {
+      "id": "ps326_008",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/ps326_008/download.zip",
+      "url": "https://osf.io/rn8t7/",
+      "sha256": "3302968090d66bc93f873fa3acad03ce1c6cd605266d771e5599fcddeb9069b7",
+      "bytes": 1690372,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 1,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "alt_url"
+    },
+    "ps326_009": {
+      "id": "ps326_009",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/ps326_009/download.zip",
+      "url": "https://osf.io/mgy45/",
+      "sha256": "a80bbeb99e5528227d529aaf394f532cf8fa4411e02811796f8e48a6ff391e14",
+      "bytes": 586784,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 3,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "alt_url"
+    },
+    "ps326_010": {
+      "id": "ps326_010",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/ps326_010/download.zip",
+      "url": "https://osf.io/mgy45/",
+      "sha256": "a5b65ce39c91d7a5cda161d7deaecf0f40095e009ce220b4ae23eb28479e4996",
+      "bytes": 586286,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 3,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "alt_url"
+    },
+    "ps326_011": {
+      "id": "ps326_011",
+      "fetch_status": "error:HTTPError",
+      "pass": false,
+      "fail_reason": "error:HTTPError",
+      "url": "https://osf.io/n5dz2/",
+      "via": "alt_url"
+    },
+    "ps326_012": {
+      "id": "ps326_012",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/ps326_012/download.zip",
+      "url": "https://osf.io/j65xf/",
+      "sha256": "40ca3a90688e9bc5322cd1276ae506a8fb133c3ff4f650266f89e586ab072161",
+      "bytes": 740532,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 1,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "alt_url"
+    },
+    "ps326_013": {
+      "id": "ps326_013",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/ps326_013/download.zip",
+      "url": "https://osf.io/w8gd7/",
+      "sha256": "a5977c4ea30bdc42302e5d6ea7a5d09fdf09b780a4c3a2f93855baa01591047a",
+      "bytes": 186277,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 1,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "alt_url"
+    },
+    "ps326_014": {
+      "id": "ps326_014",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/ps326_014/download.zip",
+      "url": "https://osf.io/qe3fx/",
+      "sha256": "f3343cea8db0fa8d9ca83bf92f9f3fe08e72470bb38b9e14070831068de82fdc",
+      "bytes": 267742,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 1,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "alt_url"
+    },
+    "ps326_015": {
+      "id": "ps326_015",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/ps326_015/download.zip",
+      "url": "https://osf.io/gjm3c/",
+      "sha256": "d4f447f1601859e0259cbd579afc8d8cf09dce9e102e4a3337e241c794d688b5",
+      "bytes": 247592,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 1,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "alt_url"
+    },
+    "ps326_016": {
+      "id": "ps326_016",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/ps326_016/download.zip",
+      "url": "https://osf.io/k6ntc/",
+      "sha256": "9c06cd48cdafa89469e3c007e5192a85d56ad182637433c4cd61374f87506d66",
+      "bytes": 238919,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 1,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "alt_url"
+    },
+    "ps326_017": {
+      "id": "ps326_017",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/ps326_017/download.zip",
+      "url": "https://osf.io/pzhgw/",
+      "sha256": "908fc2486567788522c493d560fb6c874c21f54db71cd61a0c3df5e317d5f6de",
+      "bytes": 271213,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 1,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "alt_url"
+    },
+    "ps326_018": {
+      "id": "ps326_018",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/ps326_018/download.zip",
+      "url": "https://osf.io/ejsb9/",
+      "sha256": "eac7b40b3b63c9ef475a46060a22ecc50d7df5907664a49f7039382cb10dc77d",
+      "bytes": 1468762,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 1,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "alt_url"
+    },
+    "ps326_019": {
+      "id": "ps326_019",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/ps326_019/download.zip",
+      "url": "https://osf.io/grvnq/",
+      "sha256": "899ef01e243414f5714de5790942b9d475a71cdc1a7976d8cb8ebafcbc7095ba",
+      "bytes": 318610,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 3,
+        "langs": {
+          "R": 1
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "via": "alt_url"
+    },
+    "ps326_020": {
+      "id": "ps326_020",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/ps326_020/download.zip",
+      "url": "https://osf.io/9yve3/",
+      "sha256": "e00231807b4b8515e62c516011d347375af73c48b9d6a2deae74bd2c3e16e157",
+      "bytes": 296016,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 1,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "alt_url"
+    },
+    "ps326_021": {
+      "id": "ps326_021",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/ps326_021/download.zip",
+      "url": "https://osf.io/ts2mp/",
+      "sha256": "eadbe133484c7b9f19ad0ffd712810a3a41bd12c88501d05267a2d8e7c84695b",
+      "bytes": 134567,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 1,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "alt_url"
+    },
+    "ps326_022": {
+      "id": "ps326_022",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/ps326_022/download.zip",
+      "url": "https://osf.io/mhrf7/",
+      "sha256": "e21f91c99f36245bc7044f7d659c33ca43486e2e57a2e31a32b7c07bcd6ec2c8",
+      "bytes": 368823,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 1,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "alt_url"
+    },
+    "ps326_023": {
+      "id": "ps326_023",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/ps326_023/download.zip",
+      "url": "https://osf.io/6smqd/",
+      "sha256": "12b35f93a900f86c4d4ef9b0c13f405f9d0e1164767de42953d242f8c225e7f0",
+      "bytes": 226996,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 2,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "alt_url"
+    },
+    "ps326_024": {
+      "id": "ps326_024",
+      "fetch_status": "error:HTTPError",
+      "pass": false,
+      "fail_reason": "error:HTTPError",
+      "url": "https://osf.io/rcngs/",
+      "via": "alt_url"
+    },
+    "ps326_025": {
+      "id": "ps326_025",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/ps326_025/download.zip",
+      "url": "https://osf.io/u2rx8/",
+      "sha256": "66ffa033b523ea1647b9aaa350f05fc4db289fa2c8477bc583356a8d8158c9ff",
+      "bytes": 435168,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 2,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "alt_url"
+    },
+    "ps326_026": {
+      "id": "ps326_026",
+      "fetch_status": "error:HTTPError",
+      "pass": false,
+      "fail_reason": "error:HTTPError",
+      "url": "https://osf.io/hkuns/",
+      "via": "alt_url"
+    },
+    "ps326_027": {
+      "id": "ps326_027",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/ps326_027/download.zip",
+      "url": "https://osf.io/9jzvk/",
+      "sha256": "3b118bf0ffff2338a352d78bfcec8041876f2f89ba067cd49b2a96024dd75995",
+      "bytes": 374444,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 3,
+        "langs": {
+          "R": 2
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "via": "alt_url"
+    },
+    "ps326_028": {
+      "id": "ps326_028",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/ps326_028/download.zip",
+      "url": "https://osf.io/hbpcs/",
+      "sha256": "4f1707d40dfb5a1ad5c9f83e77bb3dd9fba664e876e5d8aa59e6060ec296c3a2",
+      "bytes": 177297,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 1,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "alt_url"
+    },
+    "ps326_029": {
+      "id": "ps326_029",
+      "fetch_status": "error:HTTPError",
+      "pass": false,
+      "fail_reason": "error:HTTPError",
+      "url": "https://osf.io/2pqdz/",
+      "via": "alt_url"
+    },
+    "ps326_030": {
+      "id": "ps326_030",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/ps326_030/download.zip",
+      "url": "https://osf.io/7cd2s/",
+      "sha256": "c71136321a21e85ad8e47c805894189acc0b1aa5bce720523ba0c2620f640eab",
+      "bytes": 381220,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 1,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "alt_url"
+    },
+    "ps326_031": {
+      "id": "ps326_031",
+      "fetch_status": "error:HTTPError",
+      "pass": false,
+      "fail_reason": "error:HTTPError",
+      "url": "https://osf.io/jnzes/",
+      "via": "alt_url"
+    },
+    "ps326_032": {
+      "id": "ps326_032",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/ps326_032/download.zip",
+      "url": "https://osf.io/8czs5/",
+      "sha256": "78b16c9856c349e965156d3006dcfccc76e143c25bc87916887f82178d78822f",
+      "bytes": 322413,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 1,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "alt_url"
+    },
+    "ps326_033": {
+      "id": "ps326_033",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/ps326_033/download.zip",
+      "url": "https://osf.io/rkdqv/",
+      "sha256": "098055cc4898599cf52493b99177651fe28df56c247c61f8d101de1c861d9eb8",
+      "bytes": 225615,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 1,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "alt_url"
+    },
+    "ps326_034": {
+      "id": "ps326_034",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/ps326_034/download.zip",
+      "url": "https://osf.io/xqnhw/",
+      "sha256": "c9ce99eb6e7c0302286f12653b6fb3d79687b5a5242d0ea7bfa2f447632043ae",
+      "bytes": 6884045,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 4,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "alt_url"
+    },
+    "ps326_035": {
+      "id": "ps326_035",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/ps326_035/download.zip",
+      "url": "https://osf.io/g82fy/",
+      "sha256": "bbf6f2919845ae056a388cb43e0abb35dbf74a71feb3322b4cbb0fc87797663e",
+      "bytes": 482118,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 1,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "alt_url"
+    },
+    "ps326_036": {
+      "id": "ps326_036",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/ps326_036/download.zip",
+      "url": "https://osf.io/usbjn/",
+      "sha256": "5cb46b174b8494a4570dc6dd09cc737dd0e924f35f94e3d8b89cf0710677b058",
+      "bytes": 237241,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 1,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "alt_url"
+    },
+    "ps326_037": {
+      "id": "ps326_037",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/ps326_037/download.zip",
+      "url": "https://osf.io/5c9aj/",
+      "sha256": "580f21f54bf750b6b5e107bbef1c5d5e9af6580e8d61b3eafb7f14103a260046",
+      "bytes": 1043195,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 1,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "alt_url"
+    },
+    "ps326_038": {
+      "id": "ps326_038",
+      "fetch_status": "error:HTTPError",
+      "pass": false,
+      "fail_reason": "error:HTTPError",
+      "url": "https://osf.io/3fy5c/",
+      "via": "alt_url"
+    },
+    "ps326_039": {
+      "id": "ps326_039",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/ps326_039/download.zip",
+      "url": "https://osf.io/wg2sv/",
+      "sha256": "901c14f9429836714df0dbe56fa29cfcdf31fac4bbab49c78ce376b379c7f270",
+      "bytes": 380432,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 1,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "alt_url"
+    },
+    "ps326_040": {
+      "id": "ps326_040",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/ps326_040/download.zip",
+      "url": "https://osf.io/fpaxs/",
+      "sha256": "dcbb992ea81c32e7845b781612d2e8c606b9d055d2f18d1b2c98026b558515da",
+      "bytes": 366261,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 2,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "alt_url"
+    },
+    "ps326_041": {
+      "id": "ps326_041",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/ps326_041/download.zip",
+      "url": "https://osf.io/xg3h9/",
+      "sha256": "adff2b640beb24ecbc061f87fd559ff74df90081d9f7adca37863b621b91690d",
+      "bytes": 254161,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 1,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "alt_url"
+    },
+    "ps326_042": {
+      "id": "ps326_042",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/ps326_042/download.zip",
+      "url": "https://osf.io/jybu2/",
+      "sha256": "88f7f98a72a92c75ccf644fe6c371025cf24350dfedb2d0a40d134fb7bee21db",
+      "bytes": 540958,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 1,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "alt_url"
+    },
+    "ps326_043": {
+      "id": "ps326_043",
+      "fetch_status": "error:HTTPError",
+      "pass": false,
+      "fail_reason": "error:HTTPError",
+      "url": "https://osf.io/mz8gt/",
+      "via": "alt_url"
+    },
+    "ps326_044": {
+      "id": "ps326_044",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/ps326_044/download.zip",
+      "url": "https://osf.io/9c8p6/",
+      "sha256": "b4909424d612e860a6e18480b10682277c686a9eabcecc9a3d4c7c4a8afe12fa",
+      "bytes": 626437,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 2,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "alt_url"
+    },
+    "ps326_045": {
+      "id": "ps326_045",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/ps326_045/download.zip",
+      "url": "https://osf.io/d5y3e/",
+      "sha256": "58a24c5e730177cd73bbb25602eba467d67f42f3b38e957b81e0ec0ad34bd637",
+      "bytes": 209829,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 1,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "alt_url"
+    },
+    "ps326_046": {
+      "id": "ps326_046",
+      "fetch_status": "error:HTTPError",
+      "pass": false,
+      "fail_reason": "error:HTTPError",
+      "url": "https://osf.io/529en/",
+      "via": "alt_url"
+    },
+    "ps326_047": {
+      "id": "ps326_047",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/ps326_047/download.zip",
+      "url": "https://osf.io/qt7kr/",
+      "sha256": "343f3ba62eb0d78bf99617a251ae7deddb20dc9e242750bbf60c7ea9b1c411b3",
+      "bytes": 118000,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 1,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "alt_url"
+    },
+    "ps326_048": {
+      "id": "ps326_048",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/ps326_048/download.zip",
+      "url": "https://osf.io/vjka5/",
+      "sha256": "2d59c278d161381ad899bcbbcb685ccdb4e576cf8f51474e18f5a02106756a6e",
+      "bytes": 175087,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 1,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "alt_url"
+    },
+    "ps326_049": {
+      "id": "ps326_049",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/ps326_049/download.zip",
+      "url": "https://osf.io/t68dc/",
+      "sha256": "8645b0f02c9cfec78d3abf8e74fd6431b12acd6a22c877b11ecba1b29fcb64ad",
+      "bytes": 253747,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 1,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "alt_url"
+    },
+    "ps326_050": {
+      "id": "ps326_050",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/ps326_050/download.zip",
+      "url": "https://osf.io/82c6v/",
+      "sha256": "46122e55dcf2717b52fbc0f387700347c026a6e31d363a5fc08a124e4b80a42a",
+      "bytes": 259093,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 1,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "alt_url"
+    },
+    "ps326_051": {
+      "id": "ps326_051",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/ps326_051/download.zip",
+      "url": "https://osf.io/8tzx5/",
+      "sha256": "6a8df20ed914bcaf664e0cb1021f5f5ec672a424b9e27b95066e66d8baf6e93e",
+      "bytes": 1260114,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 1,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "alt_url"
+    },
+    "ps326_052": {
+      "id": "ps326_052",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/ps326_052/download.zip",
+      "url": "https://osf.io/gh7cv/",
+      "sha256": "a39da9f9c707e3c8db6796f820869aba3ec87e143f63fb2ccab4bf95ab2cd91b",
+      "bytes": 646439,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 1,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "alt_url"
+    },
+    "ps326_053": {
+      "id": "ps326_053",
+      "fetch_status": "error:HTTPError",
+      "pass": false,
+      "fail_reason": "error:HTTPError",
+      "url": "https://osf.io/jtzxp/",
+      "via": "alt_url"
+    },
+    "ps326_054": {
+      "id": "ps326_054",
+      "fetch_status": "error:HTTPError",
+      "pass": false,
+      "fail_reason": "error:HTTPError",
+      "url": "https://osf.io/6mzpv/",
+      "via": "alt_url"
+    },
+    "ps326_055": {
+      "id": "ps326_055",
+      "fetch_status": "error:HTTPError",
+      "pass": false,
+      "fail_reason": "error:HTTPError",
+      "url": "https://osf.io/3b8z4/",
+      "via": "alt_url"
+    },
+    "ps326_056": {
+      "id": "ps326_056",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/ps326_056/download.zip",
+      "url": "https://osf.io/av3mz/",
+      "sha256": "09b98979cd5b5138928f2767296add4c79617d30ff337a195cafbee7ba50e5cd",
+      "bytes": 200612,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 2,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "alt_url"
+    },
+    "ps326_057": {
+      "id": "ps326_057",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/ps326_057/download.zip",
+      "url": "https://osf.io/kpm3d/",
+      "sha256": "1a44c6572c9b79ace2880d5c53c13be9296cce51a45449558bd0eb8868fab668",
+      "bytes": 402342,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 1,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "alt_url"
+    },
+    "ps326_058": {
+      "id": "ps326_058",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/ps326_058/download.zip",
+      "url": "https://osf.io/q9vw7/",
+      "sha256": "0087267d4bed1eeb8e02d0439fd52baee3f1be3b09a4edec66c094e490382719",
+      "bytes": 486606,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 3,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "alt_url"
+    },
+    "ps326_059": {
+      "id": "ps326_059",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/ps326_059/download.zip",
+      "url": "https://osf.io/q9vw7/",
+      "sha256": "d3c0903842411fc8ae2f376cf5015837f06d322536d69bc5fc5019c8abeaf5a0",
+      "bytes": 486553,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 3,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "alt_url"
+    },
+    "ps326_060": {
+      "id": "ps326_060",
+      "fetch_status": "error:HTTPError",
+      "pass": false,
+      "fail_reason": "error:HTTPError",
+      "url": "https://osf.io/s59j2/",
+      "via": "alt_url"
+    },
+    "ps326_061": {
+      "id": "ps326_061",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/ps326_061/download.zip",
+      "url": "https://osf.io/r6p98/",
+      "sha256": "a9397315873084ae30ab7b75e6a596a0c55e5cf7054169eb1438e589babda004",
+      "bytes": 520557,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 1,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "alt_url"
+    },
+    "ps326_062": {
+      "id": "ps326_062",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/ps326_062/download.zip",
+      "url": "https://osf.io/auw49/",
+      "sha256": "e3a88c36af9691b09ba6fdb103e709ad4c8ab603fd257637b65604d43bef2d62",
+      "bytes": 224450,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 1,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "alt_url"
+    },
+    "ps326_063": {
+      "id": "ps326_063",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/ps326_063/download.zip",
+      "url": "https://osf.io/nh568/",
+      "sha256": "d5fb8aa1c6775d47124daf35a36510c094c54d288f3419b946db0cb5e171b5f0",
+      "bytes": 181585,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 1,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "alt_url"
+    },
+    "ps326_064": {
+      "id": "ps326_064",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/ps326_064/download.zip",
+      "url": "https://osf.io/natcr/",
+      "sha256": "5a4849b2336e11a4be42ba0350a03e1b371390f7e1eb002e14cffad7da8cd75c",
+      "bytes": 357776,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 2,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "alt_url"
+    },
+    "ps326_065": {
+      "id": "ps326_065",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/ps326_065/download.zip",
+      "url": "https://osf.io/auyq5/",
+      "sha256": "b91c332797c85cba052b1b1b174d4d7e3300d118428403d5d07476682be7dd39",
+      "bytes": 1345755,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 3,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "alt_url"
+    },
+    "ps326_066": {
+      "id": "ps326_066",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/ps326_066/download.zip",
+      "url": "https://osf.io/auyq5/",
+      "sha256": "d13a4339189dec4f3e0d638416de0a682335a81675ec657bdeb3c5322a3d57e0",
+      "bytes": 1345807,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 3,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "alt_url"
+    },
+    "ps326_067": {
+      "id": "ps326_067",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/ps326_067/download.zip",
+      "url": "https://osf.io/ym9dn/",
+      "sha256": "027dba805ec2b64e32de8455e78ced518d348811e5ad533cc0681a3380f6aeef",
+      "bytes": 233212,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 1,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "alt_url"
+    },
+    "i4r_dp_094": {
+      "id": "i4r_dp_094",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external/packages/i4r_dp_094/download.zip",
+      "source": "dataverse_public_api",
+      "url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/JV8GBI",
+      "sha256": "aa470e545d62de816bec247bafdff71935e78362079cb1d69e333cff8511d3d9",
+      "bytes": 126200,
+      "census": {
+        "files": 4,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "via": "v1_cache"
+    },
+    "i4r_dp_112": {
+      "id": "i4r_dp_112",
+      "fetch_status": "login_required",
+      "pass": false,
+      "fail_reason": "login_required",
+      "via": "no_open_alternative"
+    },
+    "i4r_dp_139": {
+      "id": "i4r_dp_139",
+      "fetch_status": "login_required",
+      "pass": false,
+      "fail_reason": "login_required",
+      "via": "no_open_alternative"
+    },
+    "i4r_dp_175": {
+      "id": "i4r_dp_175",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external/packages/i4r_dp_175/download.zip",
+      "source": "dataverse_public_api",
+      "url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/KBIRPN",
+      "sha256": "cba1ce72a4ed58bbb4a47ef187e2a3f65140b8b61acb2f5a398b7bba929b5cf2",
+      "bytes": 97981,
+      "census": {
+        "files": 2,
+        "langs": {
+          "Stata": 1
+        },
+        "pass": false,
+        "reason": "stata_only"
+      },
+      "pass": false,
+      "fail_reason": "stata_only",
+      "via": "v1_cache"
+    },
+    "i4r_dp_178": {
+      "id": "i4r_dp_178",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external/packages/i4r_dp_178/download.zip",
+      "source": "dataverse_public_api",
+      "url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/R3XPEJ",
+      "sha256": "df485477eb6dbeb2932d434997bed000d6b7f3c157ae0e12e5796c5502fa1add",
+      "bytes": 300001,
+      "census": {
+        "files": 9,
+        "langs": {
+          "R": 4
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "via": "v1_cache"
+    },
+    "i4r_dp_189": {
+      "id": "i4r_dp_189",
+      "fetch_status": "login_required",
+      "pass": false,
+      "fail_reason": "login_required",
+      "via": "no_open_alternative"
+    },
+    "i4r_dp_201": {
+      "id": "i4r_dp_201",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external/packages/i4r_dp_201/download.zip",
+      "source": "osf_public_zip",
+      "url": "https://osf.io/9unj5/",
+      "sha256": "ee8a59015882b4f7efe4864935911f532383ba4cf3cb1a82aca79178766894fe",
+      "bytes": 25942951,
+      "census": {
+        "files": 33,
+        "langs": {
+          "R": 8
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "via": "v1_cache"
+    },
+    "i4r_dp_204": {
+      "id": "i4r_dp_204",
+      "fetch_status": "login_required",
+      "pass": false,
+      "fail_reason": "login_required",
+      "via": "no_open_alternative"
+    },
+    "i4r_dp_211": {
+      "id": "i4r_dp_211",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external/packages/i4r_dp_211/download.zip",
+      "source": "dataverse_public_api",
+      "url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/QIH3D7",
+      "sha256": "d1d5b3ddf6a4b83df165566fb83c4eaccca0ad9c4c6a6e95566d2a267fbfe199",
+      "bytes": 1340666,
+      "census": {
+        "files": 23,
+        "langs": {
+          "Stata": 1
+        },
+        "pass": false,
+        "reason": "stata_only"
+      },
+      "pass": false,
+      "fail_reason": "stata_only",
+      "via": "v1_cache"
+    },
+    "i4r_dp_237": {
+      "id": "i4r_dp_237",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external/packages/i4r_dp_237/download.zip",
+      "source": "dataverse_public_api",
+      "url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/YMKVA1",
+      "sha256": "08cfe494cc67453e5f3714f037a26b3bc8948d10bf560d2c2df82e91605d3b0f",
+      "bytes": 67457644,
+      "census": {
+        "files": 16,
+        "langs": {
+          "R": 11
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "via": "v1_cache"
+    },
+    "i4r_dp_253": {
+      "id": "i4r_dp_253",
+      "fetch_status": "login_required",
+      "pass": false,
+      "fail_reason": "login_required",
+      "via": "no_open_alternative"
+    },
+    "i4r_dp_259": {
+      "id": "i4r_dp_259",
+      "fetch_status": "login_required",
+      "pass": false,
+      "fail_reason": "login_required",
+      "via": "no_open_alternative"
+    },
+    "i4r_dp_026": {
+      "id": "i4r_dp_026",
+      "via": "i4r_expand",
+      "fetch_status": "no_url",
+      "pass": false,
+      "fail_reason": "no_url",
+      "url": null,
+      "urls_tried": []
+    },
+    "i4r_dp_044": {
+      "id": "i4r_dp_044",
+      "via": "i4r_expand",
+      "fetch_status": "no_url",
+      "pass": false,
+      "fail_reason": "no_url",
+      "url": null,
+      "urls_tried": []
+    },
+    "i4r_dp_099": {
+      "id": "i4r_dp_099",
+      "via": "i4r_expand",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/i4r_dp_099/download.zip",
+      "url": "https://github.com/carinahausladen/runoff-elections",
+      "sha256": "f93dd1ff4d0397cfe4766e09f2d322ae17b2ce27332bf7e0a32a4cc1f1d99f9a",
+      "bytes": 2020744,
+      "source": "github_public_zip",
+      "census": {
+        "files": 13,
+        "langs": {
+          "R": 2
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null
+    },
+    "i4r_dp_111": {
+      "id": "i4r_dp_111",
+      "via": "i4r_expand",
+      "fetch_status": "no_url",
+      "pass": false,
+      "fail_reason": "no_url",
+      "url": null,
+      "urls_tried": []
+    },
+    "i4r_dp_121": {
+      "id": "i4r_dp_121",
+      "via": "i4r_expand",
+      "fetch_status": "no_url",
+      "pass": false,
+      "fail_reason": "no_url",
+      "url": null,
+      "urls_tried": []
+    },
+    "i4r_dp_126": {
+      "id": "i4r_dp_126",
+      "via": "i4r_expand",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/i4r_dp_126/download.zip",
+      "url": "https://zenodo.org/records/6373189",
+      "sha256": "e6cd8356f361e08c23f7614082c1e90cbe4f5ce79b5bda5af4b952cb1e02bd7a",
+      "bytes": 11047075,
+      "source": "zenodo_public_api",
+      "census": {
+        "files": 31,
+        "langs": {
+          "Stata": 10
+        },
+        "pass": false,
+        "reason": "stata_only"
+      },
+      "pass": false,
+      "fail_reason": "stata_only"
+    },
+    "i4r_dp_135": {
+      "id": "i4r_dp_135",
+      "via": "i4r_expand",
+      "fetch_status": "no_url",
+      "pass": false,
+      "fail_reason": "no_url",
+      "url": null,
+      "urls_tried": []
+    },
+    "i4r_dp_137": {
+      "id": "i4r_dp_137",
+      "via": "i4r_expand",
+      "fetch_status": "error:HTTPError",
+      "pass": false,
+      "fail_reason": "error:HTTPError",
+      "url": "https://www.openicpsr.org/openicpsr/project/179162/version/V1/view",
+      "urls_tried": [
+        "https://www.openicpsr.org/openicpsr/project/179162/version/V1/view"
+      ]
+    },
+    "i4r_dp_140": {
+      "id": "i4r_dp_140",
+      "via": "i4r_expand",
+      "fetch_status": "no_url",
+      "pass": false,
+      "fail_reason": "no_url",
+      "url": null,
+      "urls_tried": []
+    },
+    "i4r_dp_144": {
+      "id": "i4r_dp_144",
+      "via": "i4r_expand",
+      "fetch_status": "no_url",
+      "pass": false,
+      "fail_reason": "no_url",
+      "url": null,
+      "urls_tried": []
+    },
+    "i4r_dp_151": {
+      "id": "i4r_dp_151",
+      "via": "i4r_expand",
+      "fetch_status": "no_url",
+      "pass": false,
+      "fail_reason": "no_url",
+      "url": null,
+      "urls_tried": []
+    },
+    "i4r_dp_155": {
+      "id": "i4r_dp_155",
+      "via": "i4r_expand",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/i4r_dp_155/download.zip",
+      "url": "https://zenodo.org/records/8188982",
+      "sha256": "d0ed135ea3b2908b7ef9ffb41e07203633926995edfc94aa9432f8852c82b38a",
+      "bytes": 7007104,
+      "source": "zenodo_public_api",
+      "census": {
+        "files": 23,
+        "langs": {
+          "Stata": 2
+        },
+        "pass": false,
+        "reason": "stata_only"
+      },
+      "pass": false,
+      "fail_reason": "stata_only"
+    },
+    "i4r_dp_157": {
+      "id": "i4r_dp_157",
+      "via": "i4r_expand",
+      "fetch_status": "no_url",
+      "pass": false,
+      "fail_reason": "no_url",
+      "url": null,
+      "urls_tried": []
+    },
+    "i4r_dp_161": {
+      "id": "i4r_dp_161",
+      "via": "i4r_expand",
+      "fetch_status": "no_url",
+      "pass": false,
+      "fail_reason": "no_url",
+      "url": null,
+      "urls_tried": []
+    },
+    "i4r_dp_162": {
+      "id": "i4r_dp_162",
+      "via": "i4r_expand",
+      "fetch_status": "no_url",
+      "pass": false,
+      "fail_reason": "no_url",
+      "url": null,
+      "urls_tried": []
+    },
+    "i4r_dp_165": {
+      "id": "i4r_dp_165",
+      "via": "i4r_expand",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/i4r_dp_165/download.zip",
+      "url": "https://osf.io/xfp4k/",
+      "sha256": "2c542cfdbfa1a4e6ce9048ed55e6e625242f8960e65507db6fccccd943d77b51",
+      "bytes": 1156864,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 2,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code"
+    },
+    "i4r_dp_168": {
+      "id": "i4r_dp_168",
+      "via": "i4r_expand",
+      "fetch_status": "no_url",
+      "pass": false,
+      "fail_reason": "no_url",
+      "url": null,
+      "urls_tried": []
+    },
+    "i4r_dp_170": {
+      "id": "i4r_dp_170",
+      "via": "i4r_expand",
+      "fetch_status": "no_url",
+      "pass": false,
+      "fail_reason": "no_url",
+      "url": null,
+      "urls_tried": []
+    },
+    "i4r_dp_171": {
+      "id": "i4r_dp_171",
+      "via": "i4r_expand",
+      "fetch_status": "no_url",
+      "pass": false,
+      "fail_reason": "no_url",
+      "url": null,
+      "urls_tried": []
+    },
+    "i4r_dp_173": {
+      "id": "i4r_dp_173",
+      "via": "i4r_expand",
+      "fetch_status": "no_url",
+      "pass": false,
+      "fail_reason": "no_url",
+      "url": null,
+      "urls_tried": []
+    },
+    "i4r_dp_174": {
+      "id": "i4r_dp_174",
+      "via": "i4r_expand",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/i4r_dp_174/download.zip",
+      "url": "https://github.com/gguljanov/replication-games-macro",
+      "sha256": "10f5a74cdf792a76ab7aec3a16f848012d6e526c347ca0087198132c751e002a",
+      "bytes": 4753498,
+      "source": "github_public_zip",
+      "census": {
+        "files": 31,
+        "langs": {
+          "MATLAB": 27
+        },
+        "pass": false,
+        "reason": "matlab_only"
+      },
+      "pass": false,
+      "fail_reason": "matlab_only"
+    },
+    "i4r_dp_180": {
+      "id": "i4r_dp_180",
+      "via": "i4r_expand",
+      "fetch_status": "error:HTTPError",
+      "pass": false,
+      "fail_reason": "error:HTTPError",
+      "url": "https://www.openicpsr.org/openicpsr/project/150441/version/V1/view",
+      "urls_tried": [
+        "https://www.openicpsr.org/openicpsr/project/150441/version/V1/view"
+      ]
+    },
+    "i4r_dp_188": {
+      "id": "i4r_dp_188",
+      "via": "i4r_expand",
+      "fetch_status": "no_url",
+      "pass": false,
+      "fail_reason": "no_url",
+      "url": null,
+      "urls_tried": []
+    },
+    "i4r_dp_196": {
+      "id": "i4r_dp_196",
+      "via": "i4r_expand",
+      "fetch_status": "too_large",
+      "pass": false,
+      "fail_reason": "too_large",
+      "url": "https://osf.io/ukfrc/",
+      "bytes": 525336576,
+      "cap_bytes": 524288000,
+      "urls_tried": [
+        "https://osf.io/ukfrc/",
+        "https://osf.io/hc7me/"
+      ]
+    },
+    "i4r_dp_198": {
+      "id": "i4r_dp_198",
+      "via": "i4r_expand",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/i4r_dp_198/download.zip",
+      "url": "https://osf.io/eyw5u/",
+      "sha256": "09593ff75d35966bd4b400f65325690eed57b14c9e45a41392bba136beb0f5ac",
+      "bytes": 241057,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 14,
+        "langs": {
+          "R": 3
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "urls_tried": [
+        "https://osf.io/59dmr/",
+        "https://osf.io/eyw5u/"
+      ]
+    },
+    "i4r_dp_203": {
+      "id": "i4r_dp_203",
+      "via": "i4r_expand",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/i4r_dp_203/download.zip",
+      "url": "https://osf.io/rg8qk/",
+      "sha256": "509cd61525fd529ee454878f131c120303c5765c6515aaf620d64cb9e9f8b0a5",
+      "bytes": 2950,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 1,
+        "langs": {
+          "R": 1
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "urls_tried": [
+        "https://osf.io/rg8qk/",
+        "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/RKMKXU"
+      ]
+    },
+    "i4r_dp_206": {
+      "id": "i4r_dp_206",
+      "via": "i4r_expand",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/i4r_dp_206/download.zip",
+      "url": "https://osf.io/7ry4a/",
+      "sha256": "e51b07dd40f473a8e24e7da232d0bb3615e7f08bb7870c456087fdba59dcd3e5",
+      "bytes": 992351,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 3,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "urls_tried": [
+        "https://osf.io/7ry4a/"
+      ]
+    },
+    "i4r_dp_210": {
+      "id": "i4r_dp_210",
+      "via": "i4r_expand",
+      "fetch_status": "no_url",
+      "pass": false,
+      "fail_reason": "no_url",
+      "url": null,
+      "urls_tried": []
+    },
+    "i4r_dp_219": {
+      "id": "i4r_dp_219",
+      "via": "i4r_expand",
+      "fetch_status": "no_url",
+      "pass": false,
+      "fail_reason": "no_url",
+      "url": null,
+      "urls_tried": []
+    },
+    "i4r_dp_221": {
+      "id": "i4r_dp_221",
+      "via": "i4r_expand",
+      "fetch_status": "error:HTTPError",
+      "pass": false,
+      "fail_reason": "error:HTTPError",
+      "url": "https://www.openicpsr.org/openicpsr/project/186521/version/V1/view",
+      "urls_tried": [
+        "https://www.openicpsr.org/openicpsr/project/186521/version/V2/view",
+        "https://www.openicpsr.org/openicpsr/project/186521/version/V1/view"
+      ]
+    },
+    "i4r_dp_229": {
+      "id": "i4r_dp_229",
+      "via": "i4r_expand",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/i4r_dp_229/download.zip",
+      "url": "https://osf.io/6K4CW/",
+      "sha256": "d6a5203e07704cd6da0def3ae15bf07c11b01d33ab2fccccf1d8ecdbd76a55b4",
+      "bytes": 4045712,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 8,
+        "langs": {
+          "R": 1
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "urls_tried": [
+        "https://osf.io/6K4CW/"
+      ]
+    },
+    "i4r_dp_230": {
+      "id": "i4r_dp_230",
+      "via": "i4r_expand",
+      "fetch_status": "error:HTTPError",
+      "pass": false,
+      "fail_reason": "error:HTTPError",
+      "url": "https://www.openicpsr.org/openicpsr/project/165302/version/V1/view",
+      "urls_tried": [
+        "https://www.openicpsr.org/openicpsr/project/165302/version/V1/view"
+      ]
+    },
+    "i4r_dp_231": {
+      "id": "i4r_dp_231",
+      "via": "i4r_expand",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/i4r_dp_231/download.zip",
+      "url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/PJ1RHR",
+      "sha256": "c4af945e79b23ddc3bdd7902d6083b587fdd88d48952197bd45047223f4d6d0f",
+      "bytes": 53338477,
+      "source": "dataverse_public_api",
+      "census": {
+        "files": 55,
+        "langs": {
+          "Stata": 2
+        },
+        "pass": false,
+        "reason": "stata_only"
+      },
+      "pass": false,
+      "fail_reason": "stata_only",
+      "urls_tried": [
+        "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/PJ1RHR"
+      ]
+    },
+    "i4r_dp_238": {
+      "id": "i4r_dp_238",
+      "via": "i4r_expand",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/i4r_dp_238/download.zip",
+      "url": "https://osf.io/a4uxk/",
+      "sha256": "493f1241c55e55f05488700b5c548c196f79820159d7eed91bb807a4ada74cb3",
+      "bytes": 2056180,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 15,
+        "langs": {
+          "R": 4
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "urls_tried": [
+        "https://osf.io/a4uxk/"
+      ]
+    },
+    "i4r_dp_244": {
+      "id": "i4r_dp_244",
+      "via": "i4r_expand",
+      "fetch_status": "no_url",
+      "pass": false,
+      "fail_reason": "no_url",
+      "url": null,
+      "urls_tried": []
+    },
+    "i4r_dp_245": {
+      "id": "i4r_dp_245",
+      "via": "i4r_expand",
+      "fetch_status": "no_url",
+      "pass": false,
+      "fail_reason": "no_url",
+      "url": null,
+      "urls_tried": []
+    },
+    "i4r_dp_247": {
+      "id": "i4r_dp_247",
+      "via": "i4r_expand",
+      "fetch_status": "no_url",
+      "pass": false,
+      "fail_reason": "no_url",
+      "url": null,
+      "urls_tried": []
+    },
+    "i4r_dp_256": {
+      "id": "i4r_dp_256",
+      "via": "i4r_expand",
+      "fetch_status": "error:HTTPError",
+      "pass": false,
+      "fail_reason": "error:HTTPError",
+      "url": "https://doi.org/10.3886/E175061V1",
+      "urls_tried": [
+        "https://doi.org/10.3886/E175061V1"
+      ]
+    },
+    "i4r_dp_260": {
+      "id": "i4r_dp_260",
+      "via": "i4r_expand",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/i4r_dp_260/download.zip",
+      "url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/P2U84B",
+      "sha256": "cc7ef8f7e39a5cff3efe203a4521912811edfafbf36d172aa86e47fe83fe27d1",
+      "bytes": 185834173,
+      "source": "dataverse_public_api",
+      "census": {
+        "files": 25,
+        "langs": {
+          "R": 6
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "urls_tried": [
+        "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/P2U84B"
+      ]
+    },
+    "i4r_dp_261": {
+      "id": "i4r_dp_261",
+      "via": "i4r_expand",
+      "fetch_status": "no_url",
+      "pass": false,
+      "fail_reason": "no_url",
+      "url": null,
+      "urls_tried": []
+    },
+    "i4r_dp_268": {
+      "id": "i4r_dp_268",
+      "via": "i4r_expand",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/i4r_dp_268/download.zip",
+      "url": "https://osf.io/hr358/",
+      "sha256": "be9d4221219350f9c6bd23cf0a65441500eeefb83ae73458009a6b6d54534cfd",
+      "bytes": 781248,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 1,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "urls_tried": [
+        "https://osf.io/hr358/"
+      ]
+    },
+    "i4r_dp_269": {
+      "id": "i4r_dp_269",
+      "via": "i4r_expand",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/i4r_dp_269/download.zip",
+      "url": "https://zenodo.org/records/11186567",
+      "sha256": "090603f14742515648ce517fe261230acd6c72e693b7a9cd2e46d8ade22cb290",
+      "bytes": 189802549,
+      "source": "zenodo_public_api",
+      "census": {
+        "files": 839,
+        "langs": {
+          "Stata": 8,
+          "R": 32
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "urls_tried": [
+        "https://zenodo.org/records/11186567"
+      ]
+    },
+    "i4r_dp_273": {
+      "id": "i4r_dp_273",
+      "via": "i4r_expand",
+      "fetch_status": "no_url",
+      "pass": false,
+      "fail_reason": "no_url",
+      "url": null,
+      "urls_tried": []
+    },
+    "i4r_dp_274": {
+      "id": "i4r_dp_274",
+      "via": "i4r_expand",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/i4r_dp_274/download.zip",
+      "url": "https://osf.io/rzn87/",
+      "sha256": "7921fb571344598182238f9317c850470a23a3499d64f42e4a396db43bb3d1a2",
+      "bytes": 2171998,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 47,
+        "langs": {
+          "R": 7
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "urls_tried": [
+        "https://osf.io/rzn87/"
+      ]
+    },
+    "i4r_dp_279": {
+      "id": "i4r_dp_279",
+      "via": "i4r_expand",
+      "fetch_status": "no_url",
+      "pass": false,
+      "fail_reason": "no_url",
+      "url": null,
+      "urls_tried": []
+    },
+    "i4r_dp_280": {
+      "id": "i4r_dp_280",
+      "via": "i4r_expand",
+      "fetch_status": "no_url",
+      "pass": false,
+      "fail_reason": "no_url",
+      "url": null,
+      "urls_tried": []
+    },
+    "i4r_dp_289": {
+      "id": "i4r_dp_289",
+      "via": "i4r_expand",
+      "fetch_status": "no_url",
+      "pass": false,
+      "fail_reason": "no_url",
+      "url": null,
+      "urls_tried": []
+    },
+    "i4r_dp_294": {
+      "id": "i4r_dp_294",
+      "via": "i4r_expand",
+      "fetch_status": "error:HTTPError",
+      "pass": false,
+      "fail_reason": "error:HTTPError",
+      "url": "https://doi.org/10.3886/E113850V1",
+      "urls_tried": [
+        "https://doi.org/10.3886/E195241V1",
+        "https://doi.org/10.3886/E113850V1"
+      ]
+    },
+    "i4r_dp_299": {
+      "id": "i4r_dp_299",
+      "via": "i4r_expand",
+      "fetch_status": "no_url",
+      "pass": false,
+      "fail_reason": "no_url",
+      "url": null,
+      "urls_tried": []
+    },
+    "i4r_dp_303": {
+      "id": "i4r_dp_303",
+      "via": "i4r_expand",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/i4r_dp_303/download.zip",
+      "url": "https://osf.io/uc84k/",
+      "sha256": "29d3a903c79c5731155bfef480f7b4eb0a824483a36b8051cf854d778fe35393",
+      "bytes": 754375,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 1,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "urls_tried": [
+        "https://osf.io/uc84k/",
+        "https://osf.io/hndv4/",
+        "https://github.com/nbreznau/ideology_speci"
+      ]
+    },
+    "i4r_dp_307": {
+      "id": "i4r_dp_307",
+      "via": "i4r_expand",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/i4r_dp_307/download.zip",
+      "url": "https://osf.io/TMVH9/",
+      "sha256": "7b6074c497983d14e9e6df071c70fad499d73a40e9e976198421b57fcdea3a3b",
+      "bytes": 14777199,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 5,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "urls_tried": [
+        "https://osf.io/TMVH9/"
+      ]
+    },
+    "i4r_dp_321": {
+      "id": "i4r_dp_321",
+      "via": "i4r_expand",
+      "fetch_status": "error:HTTPError",
+      "pass": false,
+      "fail_reason": "error:HTTPError",
+      "url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/9LCYK",
+      "urls_tried": [
+        "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/9LCYK"
+      ]
+    },
+    "i4r_dp_323": {
+      "id": "i4r_dp_323",
+      "via": "i4r_expand",
+      "fetch_status": "no_url",
+      "pass": false,
+      "fail_reason": "no_url",
+      "url": null,
+      "urls_tried": []
+    },
+    "i4r_dp_334": {
+      "id": "i4r_dp_334",
+      "via": "i4r_expand",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/i4r_dp_334/download.zip",
+      "url": "https://github.com/MaartenGoos/what-happens-to-workers",
+      "sha256": "7dbd23d0cf84a9b8441f21461238db06e583b640004ff0cca0ea5328b779204d",
+      "bytes": 21249422,
+      "source": "github_public_zip",
+      "census": {
+        "files": 110,
+        "langs": {
+          "Stata": 61
+        },
+        "pass": false,
+        "reason": "stata_only"
+      },
+      "pass": false,
+      "fail_reason": "stata_only",
+      "urls_tried": [
+        "https://github.com/MaartenGoos/what-happens-to-workers"
+      ]
+    },
+    "i4r_dp_339": {
+      "id": "i4r_dp_339",
+      "via": "i4r_expand",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/i4r_dp_339/download.zip",
+      "url": "https://osf.io/scqru/",
+      "sha256": "fd63fecc1ab337ff0ed2a10fd5cd7023f838c79bda880199fa21a844a8846f40",
+      "bytes": 350650,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 2,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "urls_tried": [
+        "https://osf.io/scqru/",
+        "https://doi.org/10.3886/E115162V1"
+      ]
+    },
+    "i4r_dp_341": {
+      "id": "i4r_dp_341",
+      "via": "i4r_expand",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v2/packages/i4r_dp_341/download.zip",
+      "url": "https://github.com/guntherbensch/repframe",
+      "sha256": "cad844586ba2550e2603d88c732c25a62e1b23692083be60560dfee305d0de8c",
+      "bytes": 873672,
+      "source": "github_public_zip",
+      "census": {
+        "files": 178,
+        "langs": {
+          "R": 25,
+          "Stata": 6,
+          "Python": 2
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "urls_tried": [
+        "https://github.com/guntherbensch/repframe"
+      ]
+    },
+    "i4r_dp_104": {
+      "id": "i4r_dp_104",
+      "via": "i4r_v3",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v3/packages/i4r_dp_104/download.zip",
+      "url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/OFCAAE",
+      "sha256": "7725c92ddbefa2332753afa5d32a116ba366c9d161057071ec2b8b2fb66665dc",
+      "bytes": 2671622,
+      "source": "dataverse_public_api",
+      "census": {
+        "files": 7,
+        "langs": {
+          "R": 1
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "urls_tried": [
+        "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/OFCAAE"
+      ]
+    },
+    "i4r_dp_176": {
+      "id": "i4r_dp_176",
+      "via": "i4r_v3",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v3/packages/i4r_dp_176/download.zip",
+      "url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/GS838F",
+      "sha256": "87b27ac90f74487d30fda4889b7ed7ed09528e2c458c726d73a411140e362a0e",
+      "bytes": 125694765,
+      "source": "dataverse_public_api",
+      "census": {
+        "files": 24,
+        "langs": {
+          "R": 4
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "urls_tried": [
+        "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/GS838F"
+      ]
+    },
+    "i4r_dp_202": {
+      "id": "i4r_dp_202",
+      "via": "i4r_v3",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v3/packages/i4r_dp_202/download.zip",
+      "url": "https://github.com/fresej/I4R-NHB-Reproduction",
+      "sha256": "744c4cc83706fd5f426d60111c37cde106e7d82fab851d0e56bd0fbf2c8c331d",
+      "bytes": 37431,
+      "source": "github_public_zip",
+      "census": {
+        "files": 6,
+        "langs": {
+          "R": 1
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "urls_tried": [
+        "https://github.com/fresej/I4R-NHB-Reproduction"
+      ]
+    },
+    "i4r_dp_208": {
+      "id": "i4r_dp_208",
+      "via": "i4r_v3",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v3/packages/i4r_dp_208/download.zip",
+      "url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/VAOEHQ",
+      "sha256": "080c7881b5f49f166bbbc156a34d42d8f88eee4a091df01de166ad5884563950",
+      "bytes": 6827992,
+      "source": "dataverse_public_api",
+      "census": {
+        "files": 58,
+        "langs": {
+          "R": 18,
+          "Stata": 5
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "urls_tried": [
+        "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/VAOEHQ"
+      ]
+    },
+    "i4r_dp_241": {
+      "id": "i4r_dp_241",
+      "via": "i4r_v3",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v3/packages/i4r_dp_241/download.zip",
+      "url": "https://zenodo.org/records/10696443",
+      "sha256": "76b94ee85e7f7b0430138723a77dc0616430ea3852ca286a8aebb5409f58aef1",
+      "bytes": 1427193,
+      "source": "zenodo_public_api",
+      "census": {
+        "files": 17,
+        "langs": {
+          "Stata": 7
+        },
+        "pass": false,
+        "reason": "stata_only"
+      },
+      "pass": false,
+      "fail_reason": "stata_only",
+      "urls_tried": [
+        "https://zenodo.org/records/10696443",
+        "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/GB61G4W",
+        "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/IIOU6U"
+      ]
+    },
+    "i4r_dp_277": {
+      "id": "i4r_dp_277",
+      "via": "i4r_v3",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v3/packages/i4r_dp_277/download.zip",
+      "url": "https://osf.io/p5e6k/",
+      "sha256": "fb824b669816fc4db00f129a515dcb857aaeb64e92b5055d61489befcd962017",
+      "bytes": 17780457,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 148,
+        "langs": {
+          "R": 1,
+          "Stata": 1
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "urls_tried": [
+        "https://osf.io/p5e6k/",
+        "https://osf.io/g65qu/",
+        "https://osf.io/ght26/",
+        "https://osf.io/w84na/"
+      ]
+    },
+    "i4r_dp_295": {
+      "id": "i4r_dp_295",
+      "via": "i4r_v3",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v3/packages/i4r_dp_295/download.zip",
+      "url": "https://osf.io/pnbkh/",
+      "sha256": "df65a72b4bd605ba310567e86a41ad1de7f9c841eaa773f9a2bead5275537ded",
+      "bytes": 5316,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 4,
+        "langs": {
+          "R": 3
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "urls_tried": [
+        "https://osf.io/pnbkh/",
+        "https://osf.io/67nsd/"
+      ]
+    },
+    "i4r_dp_316": {
+      "id": "i4r_dp_316",
+      "via": "i4r_v3",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v3/packages/i4r_dp_316/download.zip",
+      "url": "https://osf.io/vcb53/",
+      "sha256": "393052c8ba1d29d56c191dced27e44f193f2a26a78cd951e3e04915fe38ddb6f",
+      "bytes": 2103485,
+      "source": "osf_public_zip",
+      "census": {
+        "files": 20,
+        "langs": {
+          "R": 1
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "urls_tried": [
+        "https://osf.io/vcb53/"
+      ]
+    },
+    "i4r_dp_345": {
+      "id": "i4r_dp_345",
+      "via": "i4r_v3",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v3/packages/i4r_dp_345/download.zip",
+      "url": "https://github.com/guntherbensch/repframe",
+      "sha256": "cad844586ba2550e2603d88c732c25a62e1b23692083be60560dfee305d0de8c",
+      "bytes": 873672,
+      "source": "github_public_zip",
+      "census": {
+        "files": 178,
+        "langs": {
+          "R": 25,
+          "Stata": 6,
+          "Python": 2
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "urls_tried": [
+        "https://github.com/guntherbensch/repframe",
+        "https://doi.org/10.3886/E119741V1"
+      ]
+    },
+    "rescience_c_06_02_01": {
+      "id": "rescience_c_06_02_01",
+      "via": "rescience_c",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v3/packages/rescience_c_06_02_01/download.zip",
+      "url": "https://github.com/ReScience-Archives/ReScience-Entry-Topalidou-Rougier-2015",
+      "sha256": "3dfd5433c8d83b7fee832d4434e3eb98330dedb0a4d8f80718cbdcaaae22f580",
+      "bytes": 300724,
+      "source": "github_public_zip",
+      "census": {
+        "files": 23,
+        "langs": {
+          "Python": 5
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "urls_tried": [
+        "https://github.com/ReScience-Archives/ReScience-Entry-Topalidou-Rougier-2015"
+      ]
+    },
+    "rescience_c_01_01_01": {
+      "id": "rescience_c_01_01_01",
+      "via": "rescience_c",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v3/packages/rescience_c_01_01_01/download.zip",
+      "url": "https://github.com/ReScience-Archives/ReScience-Entry-Topalidou-Rougier-2015",
+      "sha256": "3dfd5433c8d83b7fee832d4434e3eb98330dedb0a4d8f80718cbdcaaae22f580",
+      "bytes": 300724,
+      "source": "github_public_zip",
+      "census": {
+        "files": 23,
+        "langs": {
+          "Python": 5
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "urls_tried": [
+        "https://github.com/ReScience-Archives/ReScience-Entry-Topalidou-Rougier-2015"
+      ]
+    },
+    "rescience_c_04_01_02": {
+      "id": "rescience_c_04_01_02",
+      "via": "rescience_c",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v3/packages/rescience_c_04_01_02/download.zip",
+      "url": "https://github.com/ReScience-Archives/ShimouraR-KamijiNL-PenaRFO-CordeiroVL-CeballosCC-RomaroC-RoqueAC-2017/",
+      "sha256": "e4909216c3f00cdfa94ad48d2bcdb7c35bb029cedf32c8913a88910c742f3d55",
+      "bytes": 10106209,
+      "source": "github_public_zip",
+      "census": {
+        "files": 32,
+        "langs": {
+          "Python": 6
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "urls_tried": [
+        "https://github.com/ReScience-Archives/ShimouraR-KamijiNL-PenaRFO-CordeiroVL-CeballosCC-RomaroC-RoqueAC-2017/"
+      ]
+    },
+    "rescience_c_04_01_04": {
+      "id": "rescience_c_04_01_04",
+      "via": "rescience_c",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v3/packages/rescience_c_04_01_04/download.zip",
+      "url": "https://github.com/ReScience-Archives/Mondeel-Ogundipe-Westerhoff-2018",
+      "sha256": "44b3aecc1aa415544b01d203af72bdcc384d9423a5b99041398c5aa90e5b0948",
+      "bytes": 1842346,
+      "source": "github_public_zip",
+      "census": {
+        "files": 48,
+        "langs": {
+          "Python": 5
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "urls_tried": [
+        "https://github.com/ReScience-Archives/Mondeel-Ogundipe-Westerhoff-2018"
+      ]
+    },
+    "rescience_c_06_02_03": {
+      "id": "rescience_c_06_02_03",
+      "via": "rescience_c",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v3/packages/rescience_c_06_02_03/download.zip",
+      "url": "https://github.com/ayushgarg31/HNN-Neurips2019",
+      "sha256": "1be1d7e1667390c4b03624b32f8da67d427d1c85c6919f9d7303e937431eb392",
+      "bytes": 4837436,
+      "source": "github_public_zip",
+      "census": {
+        "files": 5,
+        "langs": {
+          "Python": 3
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "urls_tried": [
+        "https://github.com/ayushgarg31/HNN-Neurips2019"
+      ]
+    },
+    "rescience_c_06_02_06": {
+      "id": "rescience_c_06_02_06",
+      "via": "rescience_c",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v3/packages/rescience_c_06_02_06/download.zip",
+      "url": "https://github.com/lilfelix/reproducibility_NeurIPS19",
+      "sha256": "ecc493447537805202eb150741d21e9ae6b40cff7374be74d32b223542383520",
+      "bytes": 61468,
+      "source": "github_public_zip",
+      "census": {
+        "files": 21,
+        "langs": {
+          "Python": 14
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "urls_tried": [
+        "https://github.com/lilfelix/reproducibility_NeurIPS19"
+      ]
+    },
+    "rescience_c_06_02_07": {
+      "id": "rescience_c_06_02_07",
+      "via": "rescience_c",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v3/packages/rescience_c_06_02_07/download.zip",
+      "url": "https://github.com/jxu43/replication-mbpo",
+      "sha256": "c2da66e9dc47ec5028cd4c8cd1c274cb1841345e926773006b8d3a084169e2be",
+      "bytes": 30267,
+      "source": "github_public_zip",
+      "census": {
+        "files": 20,
+        "langs": {
+          "Python": 17
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "urls_tried": [
+        "https://github.com/jxu43/replication-mbpo"
+      ]
+    },
+    "rescience_c_06_03_08": {
+      "id": "rescience_c_06_03_08",
+      "via": "rescience_c",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v3/packages/rescience_c_06_03_08/download.zip",
+      "url": "https://github.com/c-torre/replication-recanatesi-2015",
+      "sha256": "fa2a062a95f44da6249f7a92cb825f9d7686103412a91f1df78e28f9f933e2aa",
+      "bytes": 9588220,
+      "source": "github_public_zip",
+      "census": {
+        "files": 10,
+        "langs": {
+          "Python": 4
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "urls_tried": [
+        "https://github.com/c-torre/replication-recanatesi-2015"
+      ]
+    },
+    "rescience_c_07_01_08": {
+      "id": "rescience_c_07_01_08",
+      "via": "rescience_c",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v3/packages/rescience_c_07_01_08/download.zip",
+      "url": "https://github.com/MathieuBo/PathoSpreading",
+      "sha256": "9fc2644cbd7789d45b2d78c18438f37d32f6571e17af3f858cafd311b63b536d",
+      "bytes": 195527,
+      "source": "github_public_zip",
+      "census": {
+        "files": 21,
+        "langs": {
+          "Python": 6
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "urls_tried": [
+        "https://github.com/MathieuBo/PathoSpreading"
+      ]
+    },
+    "rescience_c_07_01_09": {
+      "id": "rescience_c_07_01_09",
+      "via": "rescience_c",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v3/packages/rescience_c_07_01_09/download.zip",
+      "url": "https://github.com/tawantayron/RE-Fear-and-extinction-in-a-BA-net-model",
+      "sha256": "d0bf3c1c3c0635a3b4f68113d91d8cc9be5e932bb61ebee0be6ffdb8d0ed270f",
+      "bytes": 10112493,
+      "source": "github_public_zip",
+      "census": {
+        "files": 94,
+        "langs": {
+          "Python": 7
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "urls_tried": [
+        "https://github.com/tawantayron/RE-Fear-and-extinction-in-a-BA-net-model"
+      ]
+    },
+    "rescience_c_07_02_03": {
+      "id": "rescience_c_07_02_03",
+      "via": "rescience_c",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v3/packages/rescience_c_07_02_03/download.zip",
+      "url": "https://github.com/mayurak47/Reproducibility_Challenge",
+      "sha256": "c0e79edd834b9f8b6428f581369922b6058eff9563d51dbca44877cf822add2c",
+      "bytes": 27728292,
+      "source": "github_public_zip",
+      "census": {
+        "files": 22,
+        "langs": {
+          "Python": 16
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "urls_tried": [
+        "https://github.com/mayurak47/Reproducibility_Challenge"
+      ]
+    },
+    "rescience_c_07_02_06": {
+      "id": "rescience_c_07_02_06",
+      "via": "rescience_c",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v3/packages/rescience_c_07_02_06/download.zip",
+      "url": "https://github.com/MatPrst/deceptive-attention-reproduced",
+      "sha256": "5f2aebc9738432f8994877f15dde8584b515a975f71c1e25ce618b926bd390ad",
+      "bytes": 890058082,
+      "source": "github_public_zip",
+      "census": {
+        "files": 1401,
+        "langs": {
+          "Python": 802
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "urls_tried": [
+        "https://github.com/MatPrst/deceptive-attention-reproduced"
+      ]
+    },
+    "rescience_c_07_02_08": {
+      "id": "rescience_c_07_02_08",
+      "via": "rescience_c",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v3/packages/rescience_c_07_02_08/download.zip",
+      "url": "https://github.com/princetonvisualai/ContextualBias",
+      "sha256": "d71f5ca6e2ddaa43ae1d79a3b74963e785edd2713751abc9754732737ccc19eb",
+      "bytes": 44387,
+      "source": "github_public_zip",
+      "census": {
+        "files": 31,
+        "langs": {
+          "Python": 15
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "urls_tried": [
+        "https://github.com/princetonvisualai/ContextualBias"
+      ]
+    },
+    "rescience_c_07_02_11": {
+      "id": "rescience_c_07_02_11",
+      "via": "rescience_c",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v3/packages/rescience_c_07_02_11/download.zip",
+      "url": "https:/github.com/alchemi5t/MNADrc",
+      "sha256": "544029619b8a456db2a493ee86e8ca4567fc395b9edf0a428bcd34706f8e91c5",
+      "bytes": 1065059,
+      "source": "github_public_zip",
+      "census": {
+        "files": 48,
+        "langs": {
+          "Python": 33
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "urls_tried": [
+        "https:/github.com/alchemi5t/MNADrc"
+      ]
+    },
+    "rescience_c_07_02_14": {
+      "id": "rescience_c_07_02_14",
+      "via": "rescience_c",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v3/packages/rescience_c_07_02_14/download.zip",
+      "url": "https://github.com/CS-433/cs-433-project-2-fesenjoon",
+      "sha256": "db79c38fc6e793ef71958140609032d8167d91aaad04e8a5366ae9d184c08d98",
+      "bytes": 44821,
+      "source": "github_public_zip",
+      "census": {
+        "files": 47,
+        "langs": {
+          "Python": 24
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "urls_tried": [
+        "https://github.com/CS-433/cs-433-project-2-fesenjoon"
+      ]
+    },
+    "rescience_c_07_02_15": {
+      "id": "rescience_c_07_02_15",
+      "via": "rescience_c",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v3/packages/rescience_c_07_02_15/download.zip",
+      "url": "https://github.com/jishnujayakumar/MLRC2020-EmbedKGQA",
+      "sha256": "aea65a91242897954e74f0193bcbdfdf3f9e640600b2a93d2788b8f77d17d81c",
+      "bytes": 373494,
+      "source": "github_public_zip",
+      "census": {
+        "files": 24,
+        "langs": {
+          "Python": 10
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "urls_tried": [
+        "https://github.com/jishnujayakumar/MLRC2020-EmbedKGQA"
+      ]
+    },
+    "rescience_c_07_02_16": {
+      "id": "rescience_c_07_02_16",
+      "via": "rescience_c",
+      "fetch_status": "too_large",
+      "pass": false,
+      "fail_reason": "too_large",
+      "url": "https://github.com/damiaanr/fact-ai",
+      "bytes": 2148532224,
+      "cap_bytes": 2147483648,
+      "urls_tried": [
+        "https://github.com/damiaanr/fact-ai"
+      ]
+    },
+    "rescience_c_07_02_17": {
+      "id": "rescience_c_07_02_17",
+      "via": "rescience_c",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v3/packages/rescience_c_07_02_17/download.zip",
+      "url": "https://github.com/HiddeLekanne/Reproducibility-Challenge-iFlow",
+      "sha256": "f407ba932342628bfa3251ee3869758317947459290fe775119ae7b9dacbe651",
+      "bytes": 239982785,
+      "source": "github_public_zip",
+      "census": {
+        "files": 260,
+        "langs": {
+          "Python": 12
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "urls_tried": [
+        "https://github.com/HiddeLekanne/Reproducibility-Challenge-iFlow"
+      ]
+    },
+    "rescience_c_07_02_19": {
+      "id": "rescience_c_07_02_19",
+      "via": "rescience_c",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v3/packages/rescience_c_07_02_19/download.zip",
+      "url": "https://github.com/maja601/pytorch-psetae",
+      "sha256": "c7291abd430ae3f1c772cfc720d961f36a36097871739b6d99b790281e3e43eb",
+      "bytes": 3289242,
+      "source": "github_public_zip",
+      "census": {
+        "files": 25,
+        "langs": {
+          "Python": 13
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "urls_tried": [
+        "https://github.com/maja601/pytorch-psetae"
+      ]
+    },
+    "rescience_c_07_02_24": {
+      "id": "rescience_c_07_02_24",
+      "via": "rescience_c",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v3/packages/rescience_c_07_02_24/download.zip",
+      "url": "https://github.com/elfrink1/FACT",
+      "sha256": "dedc606727ffc6292f87c7bb5944bcff3510e603a9cb9ab5cdf93a3ae9253926",
+      "bytes": 250165596,
+      "source": "github_public_zip",
+      "census": {
+        "files": 758,
+        "langs": {
+          "Python": 91,
+          "R": 1
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "urls_tried": [
+        "https://github.com/elfrink1/FACT"
+      ]
+    },
+    "rescience_c_08_01_02": {
+      "id": "rescience_c_08_01_02",
+      "via": "rescience_c",
+      "fetch_status": "landing_page",
+      "pass": false,
+      "fail_reason": "landing_page",
+      "url": "https://gitlab.inria.fr/openbiscuit/rescience_egbert14",
+      "urls_tried": [
+        "https://gitlab.inria.fr/openbiscuit/rescience_egbert14"
+      ]
+    },
+    "rescience_c_08_02_06": {
+      "id": "rescience_c_08_02_06",
+      "via": "rescience_c",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v3/packages/rescience_c_08_02_06/download.zip",
+      "url": "https://github.com/reproducibilityaccount/reproducing-ridesharing",
+      "sha256": "8b0498854bbaed128d53b0868daf86200b4627e6c06465ed059ad673b0166ad5",
+      "bytes": 306983650,
+      "source": "github_public_zip",
+      "census": {
+        "files": 241,
+        "langs": {
+          "Python": 30
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "urls_tried": [
+        "https://github.com/reproducibilityaccount/reproducing-ridesharing"
+      ]
+    },
+    "rescience_c_08_02_08": {
+      "id": "rescience_c_08_02_08",
+      "via": "rescience_c",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v3/packages/rescience_c_08_02_08/download.zip",
+      "url": "https://github.com/kayatb/reproduce_SCOUTER",
+      "sha256": "9783e267610aa25a10d575e53d35576a87cddb887d46c7f9bbb4c1494160f905",
+      "bytes": 1620944,
+      "source": "github_public_zip",
+      "census": {
+        "files": 185,
+        "langs": {
+          "Python": 164
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "urls_tried": [
+        "https://github.com/kayatb/reproduce_SCOUTER"
+      ]
+    },
+    "rescience_c_08_02_10": {
+      "id": "rescience_c_08_02_10",
+      "via": "rescience_c",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v3/packages/rescience_c_08_02_10/download.zip",
+      "url": "https://github.com/midsterx/ReGANSpace",
+      "sha256": "e88da673add813a6e25e7b6023f9c3b63808379e3af803824ffbabe4a927c6ba",
+      "bytes": 62221640,
+      "source": "github_public_zip",
+      "census": {
+        "files": 154,
+        "langs": {
+          "Python": 51
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "urls_tried": [
+        "https://github.com/midsterx/ReGANSpace"
+      ]
+    },
+    "rescience_c_08_02_13": {
+      "id": "rescience_c_08_02_13",
+      "via": "rescience_c",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v3/packages/rescience_c_08_02_13/download.zip",
+      "url": "https://github.com/Pnaghavi/Mitigating-Gender-Bias-in-Generated-Text",
+      "sha256": "f96896436a6cfdcf7416674a4bb92d57a8a163da830dfc91d93342a0092bdef0",
+      "bytes": 2934596,
+      "source": "github_public_zip",
+      "census": {
+        "files": 35,
+        "langs": {
+          "Python": 1
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "urls_tried": [
+        "https://github.com/Pnaghavi/Mitigating-Gender-Bias-in-Generated-Text"
+      ]
+    },
+    "rescience_c_08_02_17": {
+      "id": "rescience_c_08_02_17",
+      "via": "rescience_c",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v3/packages/rescience_c_08_02_17/download.zip",
+      "url": "https://github.com/miszkur/SelfSupervisedLearning",
+      "sha256": "35c9a1ade3027aa27607bbf7189e8c11f108d84bb71c3f1d4390f5b77d95757e",
+      "bytes": 294060861,
+      "source": "github_public_zip",
+      "census": {
+        "files": 58,
+        "langs": {
+          "Python": 25
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "urls_tried": [
+        "https://github.com/miszkur/SelfSupervisedLearning"
+      ]
+    },
+    "rescience_c_08_02_18": {
+      "id": "rescience_c_08_02_18",
+      "via": "rescience_c",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v3/packages/rescience_c_08_02_18/download.zip",
+      "url": "https://github.com/rjiles/causalmatching",
+      "sha256": "9c6383aa764dbb90734d643a2d1d6ba58da8e77e0481fa8fc8f94543938d53f2",
+      "bytes": 7746,
+      "source": "github_public_zip",
+      "census": {
+        "files": 4,
+        "langs": {
+          "Python": 1
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "urls_tried": [
+        "https://github.com/rjiles/causalmatching"
+      ]
+    },
+    "rescience_c_08_02_19": {
+      "id": "rescience_c_08_02_19",
+      "via": "rescience_c",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v3/packages/rescience_c_08_02_19/download.zip",
+      "url": "https://github.com/DCHamerslag/FACT",
+      "sha256": "c3d8e0bb873470064581c4f9fa8c6f79a7acfcf5ec07783a4b7c9cfda47376c3",
+      "bytes": 4136570,
+      "source": "github_public_zip",
+      "census": {
+        "files": 1781,
+        "langs": {
+          "Python": 19
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "urls_tried": [
+        "https://github.com/DCHamerslag/FACT"
+      ]
+    },
+    "rescience_c_08_02_20": {
+      "id": "rescience_c_08_02_20",
+      "via": "rescience_c",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v3/packages/rescience_c_08_02_20/download.zip",
+      "url": "https://github.com/GuillyK/FACT-ai",
+      "sha256": "e0d48e52987fd651fc3350550e8e5b38612231aa177956bcd5b59a7327b79c6d",
+      "bytes": 329,
+      "source": "github_public_zip",
+      "census": {
+        "files": 1,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "urls_tried": [
+        "https://github.com/GuillyK/FACT-ai"
+      ]
+    },
+    "rescience_c_08_02_22": {
+      "id": "rescience_c_08_02_22",
+      "via": "rescience_c",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v3/packages/rescience_c_08_02_22/download.zip",
+      "url": "https://github.com/imandrealombardo/FACT-AI",
+      "sha256": "4011843f5a9f020993f9b83e374b4e743eb00a92e82e6464ee7e074c9ce811fe",
+      "bytes": 91827976,
+      "source": "github_public_zip",
+      "census": {
+        "files": 8236,
+        "langs": {
+          "Python": 17
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "urls_tried": [
+        "https://github.com/imandrealombardo/FACT-AI"
+      ]
+    },
+    "rescience_c_08_02_27": {
+      "id": "rescience_c_08_02_27",
+      "via": "rescience_c",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v3/packages/rescience_c_08_02_27/download.zip",
+      "url": "https://github.com/gahaalt/reproducing-comparing-rewinding-and-finetuning",
+      "sha256": "6d0b1ebee3bf3fded9f85d2a01df8c5315b7dff651e3cec192d97f79735b33fb",
+      "bytes": 277904,
+      "source": "github_public_zip",
+      "census": {
+        "files": 20,
+        "langs": {
+          "Python": 9
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "urls_tried": [
+        "https://github.com/gahaalt/reproducing-comparing-rewinding-and-finetuning"
+      ]
+    },
+    "rescience_c_08_02_35": {
+      "id": "rescience_c_08_02_35",
+      "via": "rescience_c",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v3/packages/rescience_c_08_02_35/download.zip",
+      "url": "https://github.com/tuelwer/machine-learning-reproducibility-challenge-2021",
+      "sha256": "d2f7392e73d81babbe7b5f37e8b224d6249b63896a9f5beacc04f321bc77a946",
+      "bytes": 44309713,
+      "source": "github_public_zip",
+      "census": {
+        "files": 25,
+        "langs": {
+          "Python": 11
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "urls_tried": [
+        "https://github.com/tuelwer/machine-learning-reproducibility-challenge-2021"
+      ]
+    },
+    "rescience_c_08_02_36": {
+      "id": "rescience_c_08_02_36",
+      "via": "rescience_c",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v3/packages/rescience_c_08_02_36/download.zip",
+      "url": "https://github.com/RoopsaSen/social-nce-trajectron-plus-plus",
+      "sha256": "6e053e8fb4b28573becca122b794fe87166d14db23294580ed0fec4e62aaaf5f",
+      "bytes": 454159,
+      "source": "github_public_zip",
+      "census": {
+        "files": 75,
+        "langs": {
+          "Python": 54
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "urls_tried": [
+        "https://github.com/RoopsaSen/social-nce-trajectron-plus-plus"
+      ]
+    },
+    "rescience_c_08_02_38": {
+      "id": "rescience_c_08_02_38",
+      "via": "rescience_c",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v3/packages/rescience_c_08_02_38/download.zip",
+      "url": "https://github.com/MarusaOrazem/reproducibility_challenge",
+      "sha256": "50dc4276ab0bf976f8f12409f4ed61edc58a4656cc65fcd74498490b32fe7b7c",
+      "bytes": 8543662,
+      "source": "github_public_zip",
+      "census": {
+        "files": 906,
+        "langs": {
+          "Python": 478,
+          "R": 1
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "urls_tried": [
+        "https://github.com/MarusaOrazem/reproducibility_challenge"
+      ]
+    },
+    "rescience_c_08_02_43": {
+      "id": "rescience_c_08_02_43",
+      "via": "rescience_c",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v3/packages/rescience_c_08_02_43/download.zip",
+      "url": "https://github.com/ShuaiWang97/UvA_FACT2022",
+      "sha256": "095efcbf6868bd6ce04b792dfe2a575d5f9fb2bc020b3f659c4f6cc777305c3b",
+      "bytes": 119734,
+      "source": "github_public_zip",
+      "census": {
+        "files": 36,
+        "langs": {
+          "Python": 11
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "urls_tried": [
+        "https://github.com/ShuaiWang97/UvA_FACT2022"
+      ]
+    },
+    "rescience_c_08_02_46": {
+      "id": "rescience_c_08_02_46",
+      "via": "rescience_c",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v3/packages/rescience_c_08_02_46/download.zip",
+      "url": "https://github.com/yilmazdoga/lifting-2d-stylegan-for-3d-aware-face-generation",
+      "sha256": "23069fc3f5b697562287fcdc6a36215eed4928e2af8a55485dc516ac76249a34",
+      "bytes": 267841885,
+      "source": "github_public_zip",
+      "census": {
+        "files": 294,
+        "langs": {
+          "Python": 50
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "urls_tried": [
+        "https://github.com/yilmazdoga/lifting-2d-stylegan-for-3d-aware-face-generation"
+      ]
+    },
+    "rescience_c_08_02_47": {
+      "id": "rescience_c_08_02_47",
+      "via": "rescience_c",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v3/packages/rescience_c_08_02_47/download.zip",
+      "url": "https://github.com/zrimseku/Reproducibility-Challenge",
+      "sha256": "e140f418de9c18c4bef18e2d41bdbf863d7bb1bca89d2892be7ee4e342918ddd",
+      "bytes": 15783637,
+      "source": "github_public_zip",
+      "census": {
+        "files": 26,
+        "langs": {
+          "Python": 12
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "urls_tried": [
+        "https://github.com/zrimseku/Reproducibility-Challenge"
+      ]
+    },
+    "rescience_c_09_01_03": {
+      "id": "rescience_c_09_01_03",
+      "via": "rescience_c",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v3/packages/rescience_c_09_01_03/download.zip",
+      "url": "https://github.com/ViniciusLima94/ReScience-Joglekar/tree/master/code",
+      "sha256": "44b9672fe065e29c00b0e061cec4cf24497ca7ded55df4879e0336d607a608c1",
+      "bytes": 17172764,
+      "source": "github_public_zip",
+      "census": {
+        "files": 136,
+        "langs": {
+          "Python": 10
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "urls_tried": [
+        "https://github.com/ViniciusLima94/ReScience-Joglekar/tree/master/code"
+      ]
+    },
+    "rescience_c_09_02_01": {
+      "id": "rescience_c_09_02_01",
+      "via": "rescience_c",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v3/packages/rescience_c_09_02_01/download.zip",
+      "url": "https://github.com/eomeragic1/g-mixup-reproducibility",
+      "sha256": "dd05b7e83ba4b3696a0ade897016d515d556f3fc52436f896a327d9033bb178a",
+      "bytes": 3608256,
+      "source": "github_public_zip",
+      "census": {
+        "files": 64,
+        "langs": {
+          "Python": 24
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "urls_tried": [
+        "https://github.com/eomeragic1/g-mixup-reproducibility"
+      ]
+    },
+    "rescience_c_09_02_02": {
+      "id": "rescience_c_09_02_02",
+      "via": "rescience_c",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v3/packages/rescience_c_09_02_02/download.zip",
+      "url": "https://github.com/birdortyedi/efdm-pytorch",
+      "sha256": "5d4cdde0ef8ceddaf7fc348db344f413b384570d40e62f846e70f796b4b02eed",
+      "bytes": 179831641,
+      "source": "github_public_zip",
+      "census": {
+        "files": 523,
+        "langs": {
+          "Python": 39
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "urls_tried": [
+        "https://github.com/birdortyedi/efdm-pytorch"
+      ]
+    },
+    "rescience_c_09_02_03": {
+      "id": "rescience_c_09_02_03",
+      "via": "rescience_c",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v3/packages/rescience_c_09_02_03/download.zip",
+      "url": "https://github.com/mcleish7/MLRC-deep-thinking",
+      "sha256": "f4d1b151c4529b3fc70bffb92062d26e09f50839de43c7daf22f93e82df31d26",
+      "bytes": 148644,
+      "source": "github_public_zip",
+      "census": {
+        "files": 60,
+        "langs": {
+          "Python": 30
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "urls_tried": [
+        "https://github.com/mcleish7/MLRC-deep-thinking"
+      ]
+    },
+    "rescience_c_09_02_07": {
+      "id": "rescience_c_09_02_07",
+      "via": "rescience_c",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v3/packages/rescience_c_09_02_07/download.zip",
+      "url": "https://github.com/lukazontar/RC2022-Bandit-Theory-and-Thompson-Sampling-Guided-Directed-Evolution-for-Sequence-Optimization",
+      "sha256": "ea71b990a1f3801381c5c9d006e36f57143f554f0835207b42d70f468d566581",
+      "bytes": 2462631,
+      "source": "github_public_zip",
+      "census": {
+        "files": 37,
+        "langs": {
+          "Python": 25
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "urls_tried": [
+        "https://github.com/lukazontar/RC2022-Bandit-Theory-and-Thompson-Sampling-Guided-Directed-Evolution-for-Sequence-Optimization"
+      ]
+    },
+    "rescience_c_09_02_09": {
+      "id": "rescience_c_09_02_09",
+      "via": "rescience_c",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v3/packages/rescience_c_09_02_09/download.zip",
+      "url": "https://github.com/MartinSpendl/ML-reproducibility-challenge-23",
+      "sha256": "12a947a3d07e3a0c1fa2d6e8beaed75e9c5be1298095ae9aea872d839c7d4485",
+      "bytes": 673252,
+      "source": "github_public_zip",
+      "census": {
+        "files": 98,
+        "langs": {
+          "Python": 90
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "urls_tried": [
+        "https://github.com/MartinSpendl/ML-reproducibility-challenge-23"
+      ]
+    },
+    "rescience_c_09_02_11": {
+      "id": "rescience_c_09_02_11",
+      "via": "rescience_c",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v3/packages/rescience_c_09_02_11/download.zip",
+      "url": "https://github.com/valentinosPariza/Re-Label-Free-XAI",
+      "sha256": "152aeb3808869f169046f223f8ed598a3bdc88b2684107d0a6aea9aff048d721",
+      "bytes": 80147,
+      "source": "github_public_zip",
+      "census": {
+        "files": 38,
+        "langs": {
+          "Python": 30
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "urls_tried": [
+        "https://github.com/valentinosPariza/Re-Label-Free-XAI"
+      ]
+    },
+    "rescience_c_09_02_15": {
+      "id": "rescience_c_09_02_15",
+      "via": "rescience_c",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v3/packages/rescience_c_09_02_15/download.zip",
+      "url": "https://github.com/margajdon/reproduction-FAIRCAL",
+      "sha256": "9fe8e6bba9edd11e0f59a480ade718161b2917c73e39898776b69c5c970ea8a7",
+      "bytes": 3470757,
+      "source": "github_public_zip",
+      "census": {
+        "files": 26,
+        "langs": {
+          "Python": 22
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "urls_tried": [
+        "https://github.com/margajdon/reproduction-FAIRCAL"
+      ]
+    },
+    "rescience_c_09_02_16": {
+      "id": "rescience_c_09_02_16",
+      "via": "rescience_c",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v3/packages/rescience_c_09_02_16/download.zip",
+      "url": "https://github.com/ayiork/Label-Free-XAI",
+      "sha256": "d04e06bce9425d420d3ff9169afd4d9960dc93f5b7b0df98d52b29a41b96f1c8",
+      "bytes": 447793,
+      "source": "github_public_zip",
+      "census": {
+        "files": 47,
+        "langs": {
+          "Python": 27
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "urls_tried": [
+        "https://github.com/ayiork/Label-Free-XAI"
+      ]
+    },
+    "rescience_c_09_02_18": {
+      "id": "rescience_c_09_02_18",
+      "via": "rescience_c",
+      "fetch_status": "error:HTTPError",
+      "pass": false,
+      "fail_reason": "error:HTTPError",
+      "url": "https://github.com/noanonkes/fact-guarantee",
+      "urls_tried": [
+        "https://github.com/noanonkes/fact-guarantee"
+      ]
+    },
+    "rescience_c_09_02_21": {
+      "id": "rescience_c_09_02_21",
+      "via": "rescience_c",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v3/packages/rescience_c_09_02_21/download.zip",
+      "url": "https://github.com/martentyrk/mlrc2022hirota",
+      "sha256": "637be700257e3b30e8b2e2ffdf813dc3e582b739f409f492d79d8db4bafde76c",
+      "bytes": 57965399,
+      "source": "github_public_zip",
+      "census": {
+        "files": 123,
+        "langs": {
+          "Python": 14
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "urls_tried": [
+        "https://github.com/martentyrk/mlrc2022hirota"
+      ]
+    },
+    "rescience_c_09_02_22": {
+      "id": "rescience_c_09_02_22",
+      "via": "rescience_c",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v3/packages/rescience_c_09_02_22/download.zip",
+      "url": "https://github.com/gersondekleuver/Fact",
+      "sha256": "d375fafb8460d39161dfec881ea533fe4a327561d95f19933a60f67d5dbe41b8",
+      "bytes": 2877092,
+      "source": "github_public_zip",
+      "census": {
+        "files": 135,
+        "langs": {
+          "Python": 82
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "urls_tried": [
+        "https://github.com/gersondekleuver/Fact"
+      ]
+    },
+    "rescience_c_09_02_26": {
+      "id": "rescience_c_09_02_26",
+      "via": "rescience_c",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v3/packages/rescience_c_09_02_26/download.zip",
+      "url": "https://github.com/fbaratov/mlrc-lic-plus-age",
+      "sha256": "e16f80f06dcaab71e0cb7a2ceb1edf21396cf0175d4935b35a2a55d1122eb9d7",
+      "bytes": 21270237,
+      "source": "github_public_zip",
+      "census": {
+        "files": 110,
+        "langs": {
+          "Python": 20
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "urls_tried": [
+        "https://github.com/fbaratov/mlrc-lic-plus-age"
+      ]
+    },
+    "rescience_c_09_02_27": {
+      "id": "rescience_c_09_02_27",
+      "via": "rescience_c",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v3/packages/rescience_c_09_02_27/download.zip",
+      "url": "https://github.com/jonathan-gerb/crosswalk-reproduction",
+      "sha256": "bd3e259ccd0c92ee143758768cb99e06d7c4cb6adac3deeabfd47572f6d403d2",
+      "bytes": 3476903,
+      "source": "github_public_zip",
+      "census": {
+        "files": 137,
+        "langs": {
+          "Python": 29
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "urls_tried": [
+        "https://github.com/jonathan-gerb/crosswalk-reproduction"
+      ]
+    },
+    "rescience_c_09_02_32": {
+      "id": "rescience_c_09_02_32",
+      "via": "rescience_c",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v3/packages/rescience_c_09_02_32/download.zip",
+      "url": "https://github.com/aai-institute/mlrc22-like-shapley-love-the-core",
+      "sha256": "b044efb23ace4025e33edb213263ad46835da5f055927e009a71da98e0a9736e",
+      "bytes": 153594,
+      "source": "github_public_zip",
+      "census": {
+        "files": 28,
+        "langs": {
+          "Python": 12
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "urls_tried": [
+        "https://github.com/aai-institute/mlrc22-like-shapley-love-the-core"
+      ]
+    },
+    "rescience_c_09_02_35": {
+      "id": "rescience_c_09_02_35",
+      "via": "rescience_c",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v3/packages/rescience_c_09_02_35/download.zip",
+      "url": "https://github.com/indianspeedster/mlr_2022.git",
+      "sha256": "099acb8766c237289133e01eae75fae07216cbfbed3666bb6853de9327f3d16f",
+      "bytes": 4554721,
+      "source": "github_public_zip",
+      "census": {
+        "files": 15,
+        "langs": {
+          "Python": 6
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "urls_tried": [
+        "https://github.com/indianspeedster/mlr_2022.git"
+      ]
+    },
+    "rescience_c_09_02_39": {
+      "id": "rescience_c_09_02_39",
+      "via": "rescience_c",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v3/packages/rescience_c_09_02_39/download.zip",
+      "url": "https://github.com/Dawlau/FACT-AI",
+      "sha256": "d047999050109e9cb6e69078ce513f76be04e673d1bd3c008c988d186b89fa7c",
+      "bytes": 458460,
+      "source": "github_public_zip",
+      "census": {
+        "files": 84,
+        "langs": {
+          "Python": 36
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "urls_tried": [
+        "https://github.com/Dawlau/FACT-AI"
+      ]
+    },
+    "rescience_c_09_02_41": {
+      "id": "rescience_c_09_02_41",
+      "via": "rescience_c",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v3/packages/rescience_c_09_02_41/download.zip",
+      "url": "https://github.com/ymahlau/subgraphx",
+      "sha256": "43c6ea537cb838bf892a805a027b1e890e8967e68ec82cb88d4d138f1f17eb24",
+      "bytes": 25415922,
+      "source": "github_public_zip",
+      "census": {
+        "files": 113,
+        "langs": {
+          "Python": 23
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "urls_tried": [
+        "https://github.com/ymahlau/subgraphx"
+      ]
+    },
+    "rescience_c_09_02_44": {
+      "id": "rescience_c_09_02_44",
+      "via": "rescience_c",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v3/packages/rescience_c_09_02_44/download.zip",
+      "url": "https://github.com/KaiserWhoLearns/CompGenRep_MLRC2022",
+      "sha256": "e778275d3d0e5b371f55a96ded5a8e07f95a6256bb014ecf1a98f7611b436748",
+      "bytes": 706,
+      "source": "github_public_zip",
+      "census": {
+        "files": 1,
+        "langs": {},
+        "pass": false,
+        "reason": "no_open_code"
+      },
+      "pass": false,
+      "fail_reason": "no_open_code",
+      "urls_tried": [
+        "https://github.com/KaiserWhoLearns/CompGenRep_MLRC2022"
+      ]
+    },
+    "rescience_c_10_01_01": {
+      "id": "rescience_c_10_01_01",
+      "via": "rescience_c",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v3/packages/rescience_c_10_01_01/download.zip",
+      "url": "https://github.com/sdwagner/re-labelsmoothing/",
+      "sha256": "2e0b6e2030c74587ba08dc68f75b3c9129cbf1de24a4855da73d68a3077c60fd",
+      "bytes": 15906501,
+      "source": "github_public_zip",
+      "census": {
+        "files": 181,
+        "langs": {
+          "Python": 25
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "urls_tried": [
+        "https://github.com/sdwagner/re-labelsmoothing/"
+      ]
+    },
+    "rescience_c_10_01_05": {
+      "id": "rescience_c_10_01_05",
+      "via": "rescience_c",
+      "fetch_status": "downloaded",
+      "path": "/work/ecc-jobs/rivendell_external_v3/packages/rescience_c_10_01_05/download.zip",
+      "url": "https://github.com/Mathilde-Reynes/ReynesAussel2024.git",
+      "sha256": "564fb563e4ae76afac9f0df9ac3b1e7c3cc94234e2a75bfdd66ba4db00d92c34",
+      "bytes": 1119348722,
+      "source": "github_public_zip",
+      "census": {
+        "files": 45,
+        "langs": {
+          "Python": 17
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "pass": true,
+      "fail_reason": null,
+      "urls_tried": [
+        "https://github.com/Mathilde-Reynes/ReynesAussel2024.git"
+      ]
+    }
+  },
+  "rule": "docs/EXTERNAL_V3.md"
+}

@@ -1,0 +1,1300 @@
+{
+ "batch": "b6c",
+ "version": "code-v5.2",
+ "n": 25,
+ "scored_utc": "2026-12-13 14:28 UTC",
+ "run_dir": "/work/lean_eval/runs/b6c_v52",
+ "alldone_logged": true,
+ "stratum_disclosure": "b6c is selected on having an open-access paper and a title-discoverable replication deposit (R/Python only); it is a paper-available stratum, not a random sample of deposits.",
+ "gate_disclosure": "The v5.2 dev launch gate was lowered (>= 1 of 3 dev recoveries) after the v5.1 dev results were seen; disclosed in PLAN_V5_2.md.",
+ "frozen_hashes": {
+  "FROZEN_V5_HASHES files_ok": 23,
+  "FROZEN_V5_HASHES files_total": 23,
+  "set_sha256_ok": true,
+  "FROZEN_B6C_TARGETS_HASHES_ok": true,
+  "changed": [],
+  "prescreen_hash_note": {
+   "v5/screen_b6c.py": true,
+   "v5/gate_b6c.py": true,
+   "v4i2/paper_fetch.py": true,
+   "v5/paper_table_v5.py": true,
+   "v4i2/targets.py": true,
+   "b5/eligibility_b5.py": true,
+   "v5/PLAN_V5_1.md": false
+  },
+  "prescreen_explanation": "PRESCREEN_B6C_HASHES.json (04:58) predates amendments A1 and F1b, which appended to PLAN_V5_1.md; the later FROZEN_V5_HASHES.json (06:26) matches the current PLAN_V5_1.md."
+ },
+ "shipped_output_comparison": {
+  "det_deterministic_baseline": {
+   "replicated": 1,
+   "partial": 2,
+   "failed": 0,
+   "could-not-run": 22
+  },
+  "rep_deterministic_plus_repair": {
+   "replicated": 1,
+   "partial": 2,
+   "failed": 0,
+   "could-not-run": 22
+  },
+  "note": "\"replicated\" = shipped outputs reproduced with 0 mismatches and no failed run. No package has outcome \"failed\" in either arm."
+ },
+ "published_table_verification": {
+  "status": "NOT SCORED",
+  "reason": "The regenerated-token sets needed by v5/paper_table_v5.py were never saved for b6c. The runner saves <id>.regen_tokens.json only when the package id is in V4I2_TARGETS (v4i2/TARGETS_FROZEN.json, earlier batches); no b6c id is in it, and code_eval.py deletes each work directory after the run. No regen token file for b6c exists anywhere on the box. Scoring from the saved logs would be incomplete (only 10557102 stores its regenerated numbers, and run tails are cut to 1500 chars), so no coverage, chance rate, p-value or paper-full/paper-verified count is reported.",
+  "paper_full": null,
+  "paper_verified": null,
+  "required_negative_sweep_det_first": "not run (needs the same regenerated tokens)",
+  "to_score_it": "Re-execute both arms with an external wrapper (no frozen file edited) that saves regenerated tokens before the work directory is deleted; the repair arm can be replayed from the saved overlay files without new model calls. Not done here: it is a new run, costs hours (10070506 alone ~1.3 h) and disk."
+ },
+ "paper_recoveries_rep_over_det": [],
+ "paper_regressions_rep_under_det": [],
+ "run_level_regressions": [
+  "10402443"
+ ],
+ "repair_arm_activity": {
+  "packages_where_repair_was_attempted": 17,
+  "attempted_ids": [
+   "13760371",
+   "14287744",
+   "13625384",
+   "10875176",
+   "10778925",
+   "10501336",
+   "10402443",
+   "10230839",
+   "10070506",
+   "10043170",
+   "8383385",
+   "8277864",
+   "8173418",
+   "8164394",
+   "8164175",
+   "7596700",
+   "7341147"
+  ],
+  "packages_with_at_least_one_repair_rerun": 13,
+  "rerun_ids": [
+   "13760371",
+   "14287744",
+   "10402443",
+   "10230839",
+   "10070506",
+   "10043170",
+   "8383385",
+   "8277864",
+   "8173418",
+   "8164394",
+   "8164175",
+   "7596700",
+   "7341147"
+  ],
+  "packages_whose_error_tails_changed_after_repair": [
+   "10402443",
+   "10070506",
+   "8277864",
+   "8173418",
+   "7341147"
+  ]
+ },
+ "papers": [
+  {
+   "id": "13760371",
+   "title": "Don't Settle for the First! How Many GitHub Copilot Solutions Should You Check?",
+   "paper_table_targets": 212,
+   "det": {
+    "outcome": "could-not-run",
+    "verdict": "not-runnable",
+    "runs": 10,
+    "runs_ok": 0,
+    "numbers_compared_to_shipped": 0,
+    "mismatches": 0,
+    "cause": "crash",
+    "reason": "runs failed and produced nothing comparable"
+   },
+   "rep": {
+    "outcome": "could-not-run",
+    "verdict": "not-runnable",
+    "runs": 10,
+    "runs_ok": 0,
+    "numbers_compared_to_shipped": 0,
+    "mismatches": 0,
+    "cause": "crash",
+    "reason": "runs failed and produced nothing comparable"
+   },
+   "repair": {
+    "skipped": null,
+    "stopped": "no new valid action",
+    "rounds": [
+     {
+      "round": 1,
+      "new_actions": [
+       "install_py:pingouin==0.6.2"
+      ],
+      "runs_ok": 0,
+      "runs": 10,
+      "verdict": "not-runnable"
+     },
+     {
+      "round": 2,
+      "new_actions": [],
+      "runs_ok": null,
+      "runs": null,
+      "verdict": null
+     }
+    ],
+    "final_from": "/work/lean_eval/runs/b6c_v52/rep/r1",
+    "seconds": 216
+   },
+   "error_tails_changed": false,
+   "outcome_changed": false
+  },
+  {
+   "id": "14345393",
+   "title": "Data Privacy in Software Practice: Brazilian Developers' Perspectives",
+   "paper_table_targets": 199,
+   "det": {
+    "outcome": "could-not-run",
+    "verdict": "not-runnable",
+    "runs": 0,
+    "runs_ok": 0,
+    "numbers_compared_to_shipped": 0,
+    "mismatches": 0,
+    "cause": "no entry point or unsupported",
+    "reason": "no recognised entry point (v1.2: run_all/reproduce/Makefile/master/main/run_me/README-declared/numbered/single analysis script, notebooks)"
+   },
+   "rep": {
+    "outcome": "could-not-run",
+    "verdict": "not-runnable",
+    "runs": 0,
+    "runs_ok": 0,
+    "numbers_compared_to_shipped": 0,
+    "mismatches": 0,
+    "cause": "no entry point or unsupported",
+    "reason": "no recognised entry point (v1.2: run_all/reproduce/Makefile/master/main/run_me/README-declared/numbered/single analysis script, notebooks)"
+   },
+   "repair": {
+    "skipped": "no failed run in deterministic arm",
+    "stopped": null,
+    "rounds": [],
+    "final_from": null,
+    "seconds": null
+   },
+   "error_tails_changed": false,
+   "outcome_changed": false
+  },
+  {
+   "id": "14287744",
+   "title": "The Prompt Alchemist: Automated LLM-Tailored Prompt Optimization for Test Case Generation",
+   "paper_table_targets": 257,
+   "det": {
+    "outcome": "could-not-run",
+    "verdict": "not-runnable",
+    "runs": 3,
+    "runs_ok": 0,
+    "numbers_compared_to_shipped": 0,
+    "mismatches": 0,
+    "cause": "crash",
+    "reason": "runs failed and produced nothing comparable"
+   },
+   "rep": {
+    "outcome": "could-not-run",
+    "verdict": "not-runnable",
+    "runs": 3,
+    "runs_ok": 0,
+    "numbers_compared_to_shipped": 0,
+    "mismatches": 0,
+    "cause": "crash",
+    "reason": "runs failed and produced nothing comparable"
+   },
+   "repair": {
+    "skipped": null,
+    "stopped": null,
+    "rounds": [
+     {
+      "round": 1,
+      "new_actions": [
+       "install_py:tree-sitter==0.21.3"
+      ],
+      "runs_ok": 0,
+      "runs": 3,
+      "verdict": "not-runnable"
+     },
+     {
+      "round": 2,
+      "new_actions": [
+       "install_py:tree-sitter==0.20.4"
+      ],
+      "runs_ok": 0,
+      "runs": 3,
+      "verdict": "not-runnable"
+     },
+     {
+      "round": 3,
+      "new_actions": [
+       "install_py:tree-sitter==0.22.0"
+      ],
+      "runs_ok": 0,
+      "runs": 3,
+      "verdict": "not-runnable"
+     }
+    ],
+    "final_from": "/work/lean_eval/runs/b6c_v52/rep/r3",
+    "seconds": 126
+   },
+   "error_tails_changed": false,
+   "outcome_changed": false
+  },
+  {
+   "id": "13625384",
+   "title": "A Comparative Study on Large Language Models for Log Parsing",
+   "paper_table_targets": 108,
+   "det": {
+    "outcome": "could-not-run",
+    "verdict": "not-runnable",
+    "runs": 2,
+    "runs_ok": 0,
+    "numbers_compared_to_shipped": 0,
+    "mismatches": 0,
+    "cause": "crash",
+    "reason": "runs failed and produced nothing comparable"
+   },
+   "rep": {
+    "outcome": "could-not-run",
+    "verdict": "not-runnable",
+    "runs": 2,
+    "runs_ok": 0,
+    "numbers_compared_to_shipped": 0,
+    "mismatches": 0,
+    "cause": "crash",
+    "reason": "runs failed and produced nothing comparable"
+   },
+   "repair": {
+    "skipped": null,
+    "stopped": "no new valid action",
+    "rounds": [
+     {
+      "round": 1,
+      "new_actions": [],
+      "runs_ok": null,
+      "runs": null,
+      "verdict": null
+     }
+    ],
+    "final_from": "/work/lean_eval/runs/b6c_v52/det",
+    "seconds": 0
+   },
+   "error_tails_changed": false,
+   "outcome_changed": false
+  },
+  {
+   "id": "10875176",
+   "title": "Medically assisted reproduction and non-normative family forms: legislation and public opinion in Europe",
+   "paper_table_targets": 478,
+   "det": {
+    "outcome": "could-not-run",
+    "verdict": "not-runnable",
+    "runs": 7,
+    "runs_ok": 0,
+    "numbers_compared_to_shipped": 0,
+    "mismatches": 0,
+    "cause": "missing data",
+    "reason": "runs failed and produced nothing comparable"
+   },
+   "rep": {
+    "outcome": "could-not-run",
+    "verdict": "not-runnable",
+    "runs": 7,
+    "runs_ok": 0,
+    "numbers_compared_to_shipped": 0,
+    "mismatches": 0,
+    "cause": "missing data",
+    "reason": "runs failed and produced nothing comparable"
+   },
+   "repair": {
+    "skipped": null,
+    "stopped": "no new valid action",
+    "rounds": [
+     {
+      "round": 1,
+      "new_actions": [],
+      "runs_ok": null,
+      "runs": null,
+      "verdict": null
+     }
+    ],
+    "final_from": "/work/lean_eval/runs/b6c_v52/det",
+    "seconds": 118
+   },
+   "error_tails_changed": false,
+   "outcome_changed": false
+  },
+  {
+   "id": "12683542",
+   "title": "Automating Urban Soundscape Enhancements with AI: In-situ Assessment of Quality and Restorativeness in Traffic-Exposed Residential Areas",
+   "paper_table_targets": 175,
+   "det": {
+    "outcome": "could-not-run",
+    "verdict": "not-runnable",
+    "runs": 0,
+    "runs_ok": 0,
+    "numbers_compared_to_shipped": 0,
+    "mismatches": 0,
+    "cause": "no entry point or unsupported",
+    "reason": "no recognised entry point (v1.2: run_all/reproduce/Makefile/master/main/run_me/README-declared/numbered/single analysis script, notebooks)"
+   },
+   "rep": {
+    "outcome": "could-not-run",
+    "verdict": "not-runnable",
+    "runs": 0,
+    "runs_ok": 0,
+    "numbers_compared_to_shipped": 0,
+    "mismatches": 0,
+    "cause": "no entry point or unsupported",
+    "reason": "no recognised entry point (v1.2: run_all/reproduce/Makefile/master/main/run_me/README-declared/numbered/single analysis script, notebooks)"
+   },
+   "repair": {
+    "skipped": "no failed run in deterministic arm",
+    "stopped": null,
+    "rounds": [],
+    "final_from": null,
+    "seconds": null
+   },
+   "error_tails_changed": false,
+   "outcome_changed": false
+  },
+  {
+   "id": "10778925",
+   "title": "Understanding Developers Well-Being and Productivity: a 2-year Longitudinal Analysis during the COVID-19 Pandemic",
+   "paper_table_targets": 1042,
+   "det": {
+    "outcome": "could-not-run",
+    "verdict": "not-runnable",
+    "runs": 1,
+    "runs_ok": 0,
+    "numbers_compared_to_shipped": 0,
+    "mismatches": 0,
+    "cause": "crash",
+    "reason": "runs failed and produced nothing comparable"
+   },
+   "rep": {
+    "outcome": "could-not-run",
+    "verdict": "not-runnable",
+    "runs": 1,
+    "runs_ok": 0,
+    "numbers_compared_to_shipped": 0,
+    "mismatches": 0,
+    "cause": "crash",
+    "reason": "runs failed and produced nothing comparable"
+   },
+   "repair": {
+    "skipped": null,
+    "stopped": "no new valid action",
+    "rounds": [
+     {
+      "round": 1,
+      "new_actions": [],
+      "runs_ok": null,
+      "runs": null,
+      "verdict": null
+     }
+    ],
+    "final_from": "/work/lean_eval/runs/b6c_v52/det",
+    "seconds": 91
+   },
+   "error_tails_changed": false,
+   "outcome_changed": false
+  },
+  {
+   "id": "10501336",
+   "title": "Leveraging Large Language Models for Preliminary Security Risk Analysis: A Mission-Critical Case Study",
+   "paper_table_targets": 25,
+   "det": {
+    "outcome": "could-not-run",
+    "verdict": "not-runnable",
+    "runs": 1,
+    "runs_ok": 0,
+    "numbers_compared_to_shipped": 0,
+    "mismatches": 92,
+    "cause": "crash",
+    "reason": "runs failed and produced nothing comparable"
+   },
+   "rep": {
+    "outcome": "could-not-run",
+    "verdict": "not-runnable",
+    "runs": 1,
+    "runs_ok": 0,
+    "numbers_compared_to_shipped": 0,
+    "mismatches": 92,
+    "cause": "crash",
+    "reason": "runs failed and produced nothing comparable"
+   },
+   "repair": {
+    "skipped": null,
+    "stopped": "no new valid action",
+    "rounds": [
+     {
+      "round": 1,
+      "new_actions": [],
+      "runs_ok": null,
+      "runs": null,
+      "verdict": null
+     }
+    ],
+    "final_from": "/work/lean_eval/runs/b6c_v52/det",
+    "seconds": 0
+   },
+   "error_tails_changed": false,
+   "outcome_changed": false
+  },
+  {
+   "id": "10527304",
+   "title": "ASAP-Repair: API-Specific Automated Program Repair Based on API Usage Graphs",
+   "paper_table_targets": 13,
+   "det": {
+    "outcome": "partial",
+    "verdict": "partial",
+    "runs": 1,
+    "runs_ok": 1,
+    "numbers_compared_to_shipped": 0,
+    "mismatches": 0,
+    "cause": null,
+    "reason": "ran, but 0 of 0 regenerated decimals found in the paper text (no shipped outputs)"
+   },
+   "rep": {
+    "outcome": "partial",
+    "verdict": "partial",
+    "runs": 1,
+    "runs_ok": 1,
+    "numbers_compared_to_shipped": 0,
+    "mismatches": 0,
+    "cause": null,
+    "reason": "ran, but 0 of 0 regenerated decimals found in the paper text (no shipped outputs)"
+   },
+   "repair": {
+    "skipped": "no failed run in deterministic arm",
+    "stopped": null,
+    "rounds": [],
+    "final_from": null,
+    "seconds": null
+   },
+   "error_tails_changed": false,
+   "outcome_changed": false
+  },
+  {
+   "id": "10557102",
+   "title": "Data-Driven Evidence-Based Syntactic Sugar Design",
+   "paper_table_targets": 27,
+   "det": {
+    "outcome": "partial",
+    "verdict": "partial",
+    "runs": 1,
+    "runs_ok": 1,
+    "numbers_compared_to_shipped": 0,
+    "mismatches": 0,
+    "cause": null,
+    "reason": "ran, but 0 of 16 regenerated decimals found in the paper text (no shipped outputs)"
+   },
+   "rep": {
+    "outcome": "partial",
+    "verdict": "partial",
+    "runs": 1,
+    "runs_ok": 1,
+    "numbers_compared_to_shipped": 0,
+    "mismatches": 0,
+    "cause": null,
+    "reason": "ran, but 0 of 16 regenerated decimals found in the paper text (no shipped outputs)"
+   },
+   "repair": {
+    "skipped": "no failed run in deterministic arm",
+    "stopped": null,
+    "rounds": [],
+    "final_from": null,
+    "seconds": null
+   },
+   "error_tails_changed": false,
+   "outcome_changed": false
+  },
+  {
+   "id": "10455716",
+   "title": "Do DL models and training environments have an impact on the energy consumption?",
+   "paper_table_targets": 11,
+   "det": {
+    "outcome": "could-not-run",
+    "verdict": "not-runnable",
+    "runs": 0,
+    "runs_ok": 0,
+    "numbers_compared_to_shipped": 0,
+    "mismatches": 0,
+    "cause": "no entry point or unsupported",
+    "reason": "no recognised entry point (v1.2: run_all/reproduce/Makefile/master/main/run_me/README-declared/numbered/single analysis script, notebooks)"
+   },
+   "rep": {
+    "outcome": "could-not-run",
+    "verdict": "not-runnable",
+    "runs": 0,
+    "runs_ok": 0,
+    "numbers_compared_to_shipped": 0,
+    "mismatches": 0,
+    "cause": "no entry point or unsupported",
+    "reason": "no recognised entry point (v1.2: run_all/reproduce/Makefile/master/main/run_me/README-declared/numbered/single analysis script, notebooks)"
+   },
+   "repair": {
+    "skipped": "no failed run in deterministic arm",
+    "stopped": null,
+    "rounds": [],
+    "final_from": null,
+    "seconds": null
+   },
+   "error_tails_changed": false,
+   "outcome_changed": false
+  },
+  {
+   "id": "10402443",
+   "title": "When Uncertainty Leads to Unsafety: Empirical Insights into the Role of Uncertainty in Unmanned Aerial Vehicle Safety",
+   "paper_table_targets": 31,
+   "det": {
+    "outcome": "could-not-run",
+    "verdict": "not-runnable",
+    "runs": 3,
+    "runs_ok": 1,
+    "numbers_compared_to_shipped": 0,
+    "mismatches": 0,
+    "cause": "crash",
+    "reason": "runs failed and produced nothing comparable"
+   },
+   "rep": {
+    "outcome": "could-not-run",
+    "verdict": "not-runnable",
+    "runs": 3,
+    "runs_ok": 0,
+    "numbers_compared_to_shipped": 0,
+    "mismatches": 0,
+    "cause": "crash",
+    "reason": "runs failed and produced nothing comparable"
+   },
+   "repair": {
+    "skipped": null,
+    "stopped": null,
+    "rounds": [
+     {
+      "round": 1,
+      "new_actions": [
+       "install_py:aerialist==0.1"
+      ],
+      "runs_ok": 0,
+      "runs": 3,
+      "verdict": "not-runnable"
+     },
+     {
+      "round": 2,
+      "new_actions": [
+       "install_py:tensorflow",
+       "install_py:aerialist"
+      ],
+      "runs_ok": 0,
+      "runs": 3,
+      "verdict": "not-runnable"
+     },
+     {
+      "round": 3,
+      "new_actions": [
+       "install_py:numpy==1.26.4",
+       "install_py:pandas==2.0.3"
+      ],
+      "runs_ok": 0,
+      "runs": 3,
+      "verdict": "not-runnable"
+     }
+    ],
+    "final_from": "/work/lean_eval/runs/b6c_v52/rep/r3",
+    "seconds": 1808
+   },
+   "error_tails_changed": true,
+   "outcome_changed": false
+  },
+  {
+   "id": "10397730",
+   "title": "Extending the Range of Bugs That Automated Program Repair Can Handle",
+   "paper_table_targets": 23,
+   "det": {
+    "outcome": "could-not-run",
+    "verdict": "not-runnable",
+    "runs": 0,
+    "runs_ok": 0,
+    "numbers_compared_to_shipped": 0,
+    "mismatches": 0,
+    "cause": "no entry point or unsupported",
+    "reason": "no recognised entry point (v1.2: run_all/reproduce/Makefile/master/main/run_me/README-declared/numbered/single analysis script, notebooks)"
+   },
+   "rep": {
+    "outcome": "could-not-run",
+    "verdict": "not-runnable",
+    "runs": 0,
+    "runs_ok": 0,
+    "numbers_compared_to_shipped": 0,
+    "mismatches": 0,
+    "cause": "no entry point or unsupported",
+    "reason": "no recognised entry point (v1.2: run_all/reproduce/Makefile/master/main/run_me/README-declared/numbered/single analysis script, notebooks)"
+   },
+   "repair": {
+    "skipped": "no failed run in deterministic arm",
+    "stopped": null,
+    "rounds": [],
+    "final_from": null,
+    "seconds": null
+   },
+   "error_tails_changed": false,
+   "outcome_changed": false
+  },
+  {
+   "id": "10230839",
+   "title": "Partially Linear Models under Data Combination",
+   "paper_table_targets": 278,
+   "det": {
+    "outcome": "could-not-run",
+    "verdict": "not-runnable",
+    "runs": 3,
+    "runs_ok": 0,
+    "numbers_compared_to_shipped": 0,
+    "mismatches": 0,
+    "cause": "crash",
+    "reason": "runs failed and produced nothing comparable"
+   },
+   "rep": {
+    "outcome": "could-not-run",
+    "verdict": "not-runnable",
+    "runs": 3,
+    "runs_ok": 0,
+    "numbers_compared_to_shipped": 0,
+    "mismatches": 0,
+    "cause": "crash",
+    "reason": "runs failed and produced nothing comparable"
+   },
+   "repair": {
+    "skipped": null,
+    "stopped": null,
+    "rounds": [
+     {
+      "round": 1,
+      "new_actions": [
+       "install_local_r:replication_package_DGM/test_install/RegCombin",
+       "install_py:numpy==1.26.4"
+      ],
+      "runs_ok": 0,
+      "runs": 3,
+      "verdict": "not-runnable"
+     },
+     {
+      "round": 2,
+      "new_actions": [
+       "install_py:numpy==1.25.0"
+      ],
+      "runs_ok": 0,
+      "runs": 3,
+      "verdict": "not-runnable"
+     },
+     {
+      "round": 3,
+      "new_actions": [
+       "install_r:snow"
+      ],
+      "runs_ok": 0,
+      "runs": 3,
+      "verdict": "not-runnable"
+     }
+    ],
+    "final_from": "/work/lean_eval/runs/b6c_v52/rep/r3",
+    "seconds": 578
+   },
+   "error_tails_changed": false,
+   "outcome_changed": false
+  },
+  {
+   "id": "10070506",
+   "title": "Impact of Compiler Warnings on Code Quality in C++ Projects",
+   "paper_table_targets": 57,
+   "det": {
+    "outcome": "could-not-run",
+    "verdict": "not-runnable",
+    "runs": 14,
+    "runs_ok": 0,
+    "numbers_compared_to_shipped": 0,
+    "mismatches": 0,
+    "cause": "crash",
+    "reason": "runs failed and produced nothing comparable"
+   },
+   "rep": {
+    "outcome": "could-not-run",
+    "verdict": "not-runnable",
+    "runs": 14,
+    "runs_ok": 0,
+    "numbers_compared_to_shipped": 0,
+    "mismatches": 0,
+    "cause": "crash",
+    "reason": "runs failed and produced nothing comparable"
+   },
+   "repair": {
+    "skipped": null,
+    "stopped": "no new valid action",
+    "rounds": [
+     {
+      "round": 1,
+      "new_actions": [
+       "install_r:knitr"
+      ],
+      "runs_ok": 0,
+      "runs": 14,
+      "verdict": "not-runnable"
+     },
+     {
+      "round": 2,
+      "new_actions": [],
+      "runs_ok": null,
+      "runs": null,
+      "verdict": null
+     }
+    ],
+    "final_from": "/work/lean_eval/runs/b6c_v52/rep/r1",
+    "seconds": 4752
+   },
+   "error_tails_changed": true,
+   "outcome_changed": false
+  },
+  {
+   "id": "10043170",
+   "title": "SkipAnalyzer: A Tool for Static Code Analysis with Large Language Models",
+   "paper_table_targets": 172,
+   "det": {
+    "outcome": "could-not-run",
+    "verdict": "not-runnable",
+    "runs": 1,
+    "runs_ok": 0,
+    "numbers_compared_to_shipped": 0,
+    "mismatches": 0,
+    "cause": "crash",
+    "reason": "runs failed and produced nothing comparable"
+   },
+   "rep": {
+    "outcome": "could-not-run",
+    "verdict": "not-runnable",
+    "runs": 1,
+    "runs_ok": 0,
+    "numbers_compared_to_shipped": 0,
+    "mismatches": 0,
+    "cause": "crash",
+    "reason": "runs failed and produced nothing comparable"
+   },
+   "repair": {
+    "skipped": null,
+    "stopped": null,
+    "rounds": [
+     {
+      "round": 1,
+      "new_actions": [
+       "install_py:langchain==0.1.20"
+      ],
+      "runs_ok": 0,
+      "runs": 1,
+      "verdict": "not-runnable"
+     },
+     {
+      "round": 2,
+      "new_actions": [
+       "install_py:numpy==1.27.0"
+      ],
+      "runs_ok": 0,
+      "runs": 1,
+      "verdict": "not-runnable"
+     },
+     {
+      "round": 3,
+      "new_actions": [
+       "install_py:numpy==2.0.0"
+      ],
+      "runs_ok": 0,
+      "runs": 1,
+      "verdict": "not-runnable"
+     }
+    ],
+    "final_from": "/work/lean_eval/runs/b6c_v52/rep/r3",
+    "seconds": 754
+   },
+   "error_tails_changed": false,
+   "outcome_changed": false
+  },
+  {
+   "id": "8383385",
+   "title": "Using Voice and Biofeedback to Predict User Engagement during Product Feedback Interviews",
+   "paper_table_targets": 129,
+   "det": {
+    "outcome": "could-not-run",
+    "verdict": "not-runnable",
+    "runs": 2,
+    "runs_ok": 0,
+    "numbers_compared_to_shipped": 0,
+    "mismatches": 0,
+    "cause": "missing data",
+    "reason": "runs failed and produced nothing comparable"
+   },
+   "rep": {
+    "outcome": "could-not-run",
+    "verdict": "not-runnable",
+    "runs": 2,
+    "runs_ok": 0,
+    "numbers_compared_to_shipped": 0,
+    "mismatches": 0,
+    "cause": "missing data",
+    "reason": "runs failed and produced nothing comparable"
+   },
+   "repair": {
+    "skipped": null,
+    "stopped": "no new valid action",
+    "rounds": [
+     {
+      "round": 1,
+      "new_actions": [
+       "run_plan:"
+      ],
+      "runs_ok": 0,
+      "runs": 2,
+      "verdict": "not-runnable"
+     },
+     {
+      "round": 2,
+      "new_actions": [],
+      "runs_ok": null,
+      "runs": null,
+      "verdict": null
+     }
+    ],
+    "final_from": "/work/lean_eval/runs/b6c_v52/rep/r1",
+    "seconds": 94
+   },
+   "error_tails_changed": false,
+   "outcome_changed": false
+  },
+  {
+   "id": "8277864",
+   "title": "WIA-SZZ: Work Item Aware SZZ",
+   "paper_table_targets": 21,
+   "det": {
+    "outcome": "could-not-run",
+    "verdict": "not-runnable",
+    "runs": 3,
+    "runs_ok": 0,
+    "numbers_compared_to_shipped": 0,
+    "mismatches": 0,
+    "cause": "crash",
+    "reason": "runs failed and produced nothing comparable"
+   },
+   "rep": {
+    "outcome": "could-not-run",
+    "verdict": "not-runnable",
+    "runs": 3,
+    "runs_ok": 0,
+    "numbers_compared_to_shipped": 0,
+    "mismatches": 0,
+    "cause": "crash",
+    "reason": "runs failed and produced nothing comparable"
+   },
+   "repair": {
+    "skipped": null,
+    "stopped": "no new valid action",
+    "rounds": [
+     {
+      "round": 1,
+      "new_actions": [
+       "install_py:pydriller==2.0"
+      ],
+      "runs_ok": 0,
+      "runs": 3,
+      "verdict": "not-runnable"
+     },
+     {
+      "round": 2,
+      "new_actions": [
+       "apt:build-essential",
+       "apt:libyaml-dev",
+       "install_py:code-assertions==0.1"
+      ],
+      "runs_ok": 0,
+      "runs": 3,
+      "verdict": "not-runnable"
+     },
+     {
+      "round": 3,
+      "new_actions": [],
+      "runs_ok": null,
+      "runs": null,
+      "verdict": null
+     }
+    ],
+    "final_from": "/work/lean_eval/runs/b6c_v52/rep/r2",
+    "seconds": 107
+   },
+   "error_tails_changed": true,
+   "outcome_changed": false
+  },
+  {
+   "id": "8252172",
+   "title": "Benchmarking scalability of stream processing frameworks deployed as microservices in the cloud",
+   "paper_table_targets": 12,
+   "det": {
+    "outcome": "replicated",
+    "verdict": "reproduced",
+    "runs": 2,
+    "runs_ok": 2,
+    "numbers_compared_to_shipped": 30,
+    "mismatches": 0,
+    "cause": null,
+    "reason": "all 30 regenerated numbers match the shipped outputs"
+   },
+   "rep": {
+    "outcome": "replicated",
+    "verdict": "reproduced",
+    "runs": 2,
+    "runs_ok": 2,
+    "numbers_compared_to_shipped": 30,
+    "mismatches": 0,
+    "cause": null,
+    "reason": "all 30 regenerated numbers match the shipped outputs"
+   },
+   "repair": {
+    "skipped": "no failed run in deterministic arm",
+    "stopped": null,
+    "rounds": [],
+    "final_from": null,
+    "seconds": null
+   },
+   "error_tails_changed": false,
+   "outcome_changed": false
+  },
+  {
+   "id": "8173418",
+   "title": "Exploring the Relationship Between Personality Traits and User Feedback",
+   "paper_table_targets": 31,
+   "det": {
+    "outcome": "could-not-run",
+    "verdict": "not-runnable",
+    "runs": 1,
+    "runs_ok": 0,
+    "numbers_compared_to_shipped": 0,
+    "mismatches": 0,
+    "cause": "crash",
+    "reason": "runs failed and produced nothing comparable"
+   },
+   "rep": {
+    "outcome": "could-not-run",
+    "verdict": "not-runnable",
+    "runs": 1,
+    "runs_ok": 0,
+    "numbers_compared_to_shipped": 0,
+    "mismatches": 0,
+    "cause": "crash",
+    "reason": "runs failed and produced nothing comparable"
+   },
+   "repair": {
+    "skipped": null,
+    "stopped": null,
+    "rounds": [
+     {
+      "round": 1,
+      "new_actions": [
+       "run_plan:"
+      ],
+      "runs_ok": 0,
+      "runs": 1,
+      "verdict": "not-runnable"
+     },
+     {
+      "round": 2,
+      "new_actions": [
+       "install_py:numpy==1.24.3",
+       "install_py:pandas==2.0.3",
+       "install_py:scipy==1.10.1"
+      ],
+      "runs_ok": 0,
+      "runs": 1,
+      "verdict": "not-runnable"
+     },
+     {
+      "round": 3,
+      "new_actions": [
+       "install_py:numpy",
+       "install_py:pandas",
+       "install_py:scipy"
+      ],
+      "runs_ok": 0,
+      "runs": 1,
+      "verdict": "not-runnable"
+     }
+    ],
+    "final_from": "/work/lean_eval/runs/b6c_v52/rep/r3",
+    "seconds": 81
+   },
+   "error_tails_changed": true,
+   "outcome_changed": false
+  },
+  {
+   "id": "8164394",
+   "title": "DeepAtash: Focused Test Generation for Deep Learning Systems",
+   "paper_table_targets": 187,
+   "det": {
+    "outcome": "could-not-run",
+    "verdict": "not-runnable",
+    "runs": 7,
+    "runs_ok": 2,
+    "numbers_compared_to_shipped": 0,
+    "mismatches": 0,
+    "cause": "crash",
+    "reason": "runs failed and produced nothing comparable"
+   },
+   "rep": {
+    "outcome": "could-not-run",
+    "verdict": "not-runnable",
+    "runs": 7,
+    "runs_ok": 2,
+    "numbers_compared_to_shipped": 0,
+    "mismatches": 0,
+    "cause": "crash",
+    "reason": "runs failed and produced nothing comparable"
+   },
+   "repair": {
+    "skipped": null,
+    "stopped": null,
+    "rounds": [
+     {
+      "round": 1,
+      "new_actions": [
+       "install_py:numpy==1.24.3",
+       "install_py:pandas==2.0.3"
+      ],
+      "runs_ok": 2,
+      "runs": 7,
+      "verdict": "not-runnable"
+     },
+     {
+      "round": 2,
+      "new_actions": [
+       "install_py:numpy==1.26.4",
+       "install_py:pandas==2.1.4"
+      ],
+      "runs_ok": 2,
+      "runs": 7,
+      "verdict": "not-runnable"
+     },
+     {
+      "round": 3,
+      "new_actions": [
+       "apt:python-dev"
+      ],
+      "runs_ok": 2,
+      "runs": 7,
+      "verdict": "not-runnable"
+     }
+    ],
+    "final_from": "/work/lean_eval/runs/b6c_v52/rep/r3",
+    "seconds": 401
+   },
+   "error_tails_changed": false,
+   "outcome_changed": false
+  },
+  {
+   "id": "8164175",
+   "title": "DeepAtash: Focused Test Generation for Deep Learning Systems",
+   "paper_table_targets": 187,
+   "det": {
+    "outcome": "could-not-run",
+    "verdict": "not-runnable",
+    "runs": 7,
+    "runs_ok": 2,
+    "numbers_compared_to_shipped": 0,
+    "mismatches": 0,
+    "cause": "crash",
+    "reason": "runs failed and produced nothing comparable"
+   },
+   "rep": {
+    "outcome": "could-not-run",
+    "verdict": "not-runnable",
+    "runs": 7,
+    "runs_ok": 2,
+    "numbers_compared_to_shipped": 0,
+    "mismatches": 0,
+    "cause": "crash",
+    "reason": "runs failed and produced nothing comparable"
+   },
+   "repair": {
+    "skipped": null,
+    "stopped": "no new valid action",
+    "rounds": [
+     {
+      "round": 1,
+      "new_actions": [
+       "install_py:typing==3.10.0"
+      ],
+      "runs_ok": 2,
+      "runs": 7,
+      "verdict": "not-runnable"
+     },
+     {
+      "round": 2,
+      "new_actions": [
+       "install_py:typing==3.7.4"
+      ],
+      "runs_ok": 2,
+      "runs": 7,
+      "verdict": "not-runnable"
+     },
+     {
+      "round": 3,
+      "new_actions": [],
+      "runs_ok": null,
+      "runs": null,
+      "verdict": null
+     }
+    ],
+    "final_from": "/work/lean_eval/runs/b6c_v52/rep/r2",
+    "seconds": 300
+   },
+   "error_tails_changed": false,
+   "outcome_changed": false
+  },
+  {
+   "id": "7626150",
+   "title": "PHP code smells in web apps: evolution, survival and anomalies",
+   "paper_table_targets": 12,
+   "det": {
+    "outcome": "could-not-run",
+    "verdict": "not-runnable",
+    "runs": 0,
+    "runs_ok": 0,
+    "numbers_compared_to_shipped": 0,
+    "mismatches": 0,
+    "cause": "no entry point or unsupported",
+    "reason": "no recognised entry point (v1.2: run_all/reproduce/Makefile/master/main/run_me/README-declared/numbered/single analysis script, notebooks)"
+   },
+   "rep": {
+    "outcome": "could-not-run",
+    "verdict": "not-runnable",
+    "runs": 0,
+    "runs_ok": 0,
+    "numbers_compared_to_shipped": 0,
+    "mismatches": 0,
+    "cause": "no entry point or unsupported",
+    "reason": "no recognised entry point (v1.2: run_all/reproduce/Makefile/master/main/run_me/README-declared/numbered/single analysis script, notebooks)"
+   },
+   "repair": {
+    "skipped": "no failed run in deterministic arm",
+    "stopped": null,
+    "rounds": [],
+    "final_from": null,
+    "seconds": null
+   },
+   "error_tails_changed": false,
+   "outcome_changed": false
+  },
+  {
+   "id": "7596700",
+   "title": "Data-Driven Evidence-Based Syntactic Sugar Design",
+   "paper_table_targets": 27,
+   "det": {
+    "outcome": "could-not-run",
+    "verdict": "not-runnable",
+    "runs": 4,
+    "runs_ok": 0,
+    "numbers_compared_to_shipped": 0,
+    "mismatches": 0,
+    "cause": "crash",
+    "reason": "runs failed and produced nothing comparable"
+   },
+   "rep": {
+    "outcome": "could-not-run",
+    "verdict": "not-runnable",
+    "runs": 4,
+    "runs_ok": 0,
+    "numbers_compared_to_shipped": 0,
+    "mismatches": 0,
+    "cause": "crash",
+    "reason": "runs failed and produced nothing comparable"
+   },
+   "repair": {
+    "skipped": null,
+    "stopped": "no new valid action",
+    "rounds": [
+     {
+      "round": 1,
+      "new_actions": [
+       "run_plan:"
+      ],
+      "runs_ok": 0,
+      "runs": 4,
+      "verdict": "not-runnable"
+     },
+     {
+      "round": 2,
+      "new_actions": [],
+      "runs_ok": null,
+      "runs": null,
+      "verdict": null
+     }
+    ],
+    "final_from": "/work/lean_eval/runs/b6c_v52/rep/r1",
+    "seconds": 24
+   },
+   "error_tails_changed": false,
+   "outcome_changed": false
+  },
+  {
+   "id": "7341147",
+   "title": "Replication files for \"The role of actors' issue and sector specialization for policy integration in the parliamentary arena: An analysis of Swiss biodiversity policy using text as data",
+   "paper_table_targets": 34,
+   "det": {
+    "outcome": "could-not-run",
+    "verdict": "not-runnable",
+    "runs": 1,
+    "runs_ok": 0,
+    "numbers_compared_to_shipped": 0,
+    "mismatches": 0,
+    "cause": "crash",
+    "reason": "runs failed and produced nothing comparable"
+   },
+   "rep": {
+    "outcome": "could-not-run",
+    "verdict": "not-runnable",
+    "runs": 1,
+    "runs_ok": 0,
+    "numbers_compared_to_shipped": 0,
+    "mismatches": 0,
+    "cause": "crash",
+    "reason": "runs failed and produced nothing comparable"
+   },
+   "repair": {
+    "skipped": null,
+    "stopped": "no new valid action",
+    "rounds": [
+     {
+      "round": 1,
+      "new_actions": [
+       "install_r:dplyr"
+      ],
+      "runs_ok": 0,
+      "runs": 1,
+      "verdict": "not-runnable"
+     },
+     {
+      "round": 2,
+      "new_actions": [],
+      "runs_ok": null,
+      "runs": null,
+      "verdict": null
+     }
+    ],
+    "final_from": "/work/lean_eval/runs/b6c_v52/rep/r1",
+    "seconds": 191
+   },
+   "error_tails_changed": true,
+   "outcome_changed": false
+  }
+ ]
+}

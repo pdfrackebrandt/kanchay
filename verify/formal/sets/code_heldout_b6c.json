@@ -1,0 +1,482 @@
+{
+ "version": "code-v5.1",
+ "selection": "b6c (v5/PLAN_V5_1.md incl. A1; screen results/SCREEN_b6c.jsonl; paper gate results/GATE_b6c.jsonl; eligibility results/ELIGIBILITY_b6c.json)",
+ "data_dir": "/work/lean_eval/code/data_b6c",
+ "records": [
+  {
+   "id": 13760371,
+   "doi": "10.5281/zenodo.13760371",
+   "title": "Don't Settle for the First! How Many GitHub Copilot Solutions Should You Check?",
+   "zenodo_title": "Replication Package for \"Don't Settle for the First! How Many GitHub Copilot Solutions Should You Check?\"",
+   "files": [
+    {
+     "name": "Additional_Tables.pdf",
+     "sha256": "fd18d31bcf5706a5a6af4a52ad924a907518a93a157abf8cc7b9e7da97c282d8",
+     "bytes": 141627
+    },
+    {
+     "name": "replication_package.zip",
+     "sha256": "7a0d7f7d8e024101ef0122c3a9cd1590a1a1b2329c2a00daf24406eed032a22c",
+     "bytes": 43120253
+    }
+   ],
+   "date": "2024-09-13"
+  },
+  {
+   "id": 14345393,
+   "doi": "10.5281/zenodo.14345393",
+   "title": "Data Privacy in Software Practice: Brazilian Developers' Perspectives",
+   "zenodo_title": "Replication package for the paper: ''Data Privacy in Software Practice: Brazilian Developers' Perspectives\"",
+   "files": [
+    {
+     "name": "Script_survey_EN.pdf",
+     "sha256": "91b29078dbffd473ae740afcbb412332d2ec35575f9e54c44ac1e1127a1e4b5c",
+     "bytes": 226226
+    },
+    {
+     "name": "RQ3.zip",
+     "sha256": "979ee7f3f1b8f9cf524db757c78af74d33ca808443c5e2f4a75a8324f19f76a9",
+     "bytes": 118415
+    },
+    {
+     "name": "RQ1.zip",
+     "sha256": "dd43f1209d82e179963396bf0bae1abdac5e0c501d729ae6b6dc99eb88fe0f2e",
+     "bytes": 174325
+    },
+    {
+     "name": "RQ2.zip",
+     "sha256": "677278de808bea178a816298e65a99fff0a173731f47b12afc005d2345bcdc7d",
+     "bytes": 544664
+    },
+    {
+     "name": "Script_survey_PT_BR.pdf",
+     "sha256": "61cae9f15bec827c069900bba22955a3c91dcdd42c495f3cf115408196160c1a",
+     "bytes": 235405
+    },
+    {
+     "name": "[PT-BR] Termo de Consentimento Livre e Esclarecido (TCLE).pdf",
+     "sha256": "4f06668a2ebeda04d8acaa730a5207a265297a3b483405e9899ec52f62572f84",
+     "bytes": 63857
+    },
+    {
+     "name": "[EN] Free and Informed Consent Form (FICF).pdf",
+     "sha256": "6c30d072d5fb28c2d2c7440a393bc068b77881a859f3000d0dbf0887fea063f5",
+     "bytes": 92158
+    }
+   ],
+   "date": "2024-12-10"
+  },
+  {
+   "id": 14287744,
+   "doi": "10.5281/zenodo.14287744",
+   "title": "The Prompt Alchemist: Automated LLM-Tailored Prompt Optimization for Test Case Generation",
+   "zenodo_title": "Replication package for \"The Prompt Alchemist: Automated LLM-Tailored Prompt Optimization for Test Case Generation\"",
+   "files": [
+    {
+     "name": "TSE_code.zip",
+     "sha256": "ee7fbcfd48eae4a858894a8939692fab88ffeafd04a7fcb2424e8713fbdf0342",
+     "bytes": 1199880
+    }
+   ],
+   "date": "2024-12-06"
+  },
+  {
+   "id": 13625384,
+   "doi": "10.5281/zenodo.13625384",
+   "title": "A Comparative Study on Large Language Models for Log Parsing",
+   "zenodo_title": "Replication package for \"A Comparative Study on Large Language Models for Log Parsing\"",
+   "files": [
+    {
+     "name": "Large Language Models for Log Parsing.zip",
+     "sha256": "294bfdab87e77fa03a3472ae947ca8a5a561263304bf71195a07f125234b2bef",
+     "bytes": 3177896
+    }
+   ],
+   "date": "2024-09-03"
+  },
+  {
+   "id": 10875176,
+   "doi": "10.5281/zenodo.10875176",
+   "title": "Medically assisted reproduction and non-normative family forms: legislation and public opinion in Europe",
+   "zenodo_title": "Replication package for 'Medically assisted reproduction and non-normative family forms: legislation and public opinion in Europe'",
+   "files": [
+    {
+     "name": "data_legislation.xlsx",
+     "sha256": "0729418fdb1cac0bf82d3cf181a6e70dfe90b3d8a894ba1f469d036e13f62683",
+     "bytes": 12135
+    },
+    {
+     "name": "R code.zip",
+     "sha256": "b641f8325428d0bffceffff8ed54bac9e9067279a72693353cbef7180f9cae4d",
+     "bytes": 16324
+    },
+    {
+     "name": "ReadMe.txt",
+     "sha256": "d4f4509a8f44a2601a2dd9f9c30cbc889916ab5985475b6b0f390b6b4e1ca4e1",
+     "bytes": 923
+    }
+   ],
+   "date": "2024-03-26"
+  },
+  {
+   "id": 12683542,
+   "doi": "10.5281/zenodo.12683542",
+   "title": "Automating Urban Soundscape Enhancements with AI: In-situ Assessment of Quality and Restorativeness in Traffic-Exposed Residential Areas",
+   "zenodo_title": "Replication Code for: Automating Urban Soundscape Enhancements with AI: In-situ Assessment of Quality and Restorativeness in Traffic-Exposed Residential Areas",
+   "files": [
+    {
+     "name": "ntudsp/amss-insitu-replication-v2.0.0.zip",
+     "sha256": "47702a337588d0a5e081bd10d183395f35ed1c53cd5b9b9e9d196b8e3c3c9b9b",
+     "bytes": 180542
+    }
+   ],
+   "date": "2024-07-08"
+  },
+  {
+   "id": 10778925,
+   "doi": "10.5281/zenodo.10778925",
+   "title": "Understanding Developers Well-Being and Productivity: a 2-year Longitudinal Analysis during the COVID-19 Pandemic",
+   "zenodo_title": "Replication Package of Understanding Developers Well-Being and Productivity: a 2-year Longitudinal Analysis during the COVID-19 Pandemic",
+   "files": [
+    {
+     "name": "ReplicationPackageLongitudinalCOVID.zip",
+     "sha256": "7c2437960ae37ae024b863460fa0bf7f0aa39ade6ff7fdf08c1c0c684e888350",
+     "bytes": 8239674
+    }
+   ],
+   "date": "2024-03-04"
+  },
+  {
+   "id": 10501336,
+   "doi": "10.5281/zenodo.10501336",
+   "title": "Leveraging Large Language Models for Preliminary Security Risk Analysis: A Mission-Critical Case Study",
+   "zenodo_title": "Replication Package for \"Leveraging Large Language Models for Preliminary Security Risk Analysis: A Mission-Critical Case Study\"",
+   "files": [
+    {
+     "name": "Replication Package for the Paper Leveraging Large Language Models for Preliminary Security Risk Analysis A Mission-Critical Case Study.zip",
+     "sha256": "cd77ca83fa3ee336a2b8757b8f2ec6a5d7f0713dc521038ddc9ad89e41763871",
+     "bytes": 61859
+    }
+   ],
+   "date": "2024-01-13"
+  },
+  {
+   "id": 10527304,
+   "doi": "10.5281/zenodo.10527304",
+   "title": "ASAP-Repair: API-Specific Automated Program Repair Based on API Usage Graphs",
+   "zenodo_title": "Replication Package for \"ASAP-Repair: API-Specific Automated Program Repair Based on API Usage Graphs\"",
+   "files": [
+    {
+     "name": "replication-package-asap-repair-apr2024.zip",
+     "sha256": "53ec717e99a0884ef3af264961850a55b10995c5c8acca47e7b6a9c0afacb3b8",
+     "bytes": 20029670
+    }
+   ],
+   "date": "2024-02-13"
+  },
+  {
+   "id": 10557102,
+   "doi": "10.5281/zenodo.10557102",
+   "title": "Data-Driven Evidence-Based Syntactic Sugar Design",
+   "zenodo_title": "Replication Package for \"Data-Driven Evidence-Based Syntactic Sugar Design\"",
+   "files": [
+    {
+     "name": "DDEBSSD-RP.zip",
+     "sha256": "793ca20db0a692a9d3050550024f094412cdc7987f707115fd8410d90f409b89",
+     "bytes": 790243
+    }
+   ],
+   "date": "2024-01-23"
+  },
+  {
+   "id": 10455716,
+   "doi": "10.5281/zenodo.10455716",
+   "title": "Do DL models and training environments have an impact on the energy consumption?",
+   "zenodo_title": "Replication package for the paper \"Do DL models and training environments have an impact on the energy consumption?\"",
+   "files": [
+    {
+     "name": "GAISSA-UPC/seaa2023_ect-v0.1.1.zip",
+     "sha256": "0daaf271bc715903fc37854f47f5944d8dccc680d021b15c06e28dae23ec9e34",
+     "bytes": 39691085
+    }
+   ],
+   "date": "2024-01-03"
+  },
+  {
+   "id": 10402443,
+   "doi": "10.5281/zenodo.10402443",
+   "title": "When Uncertainty Leads to Unsafety: Empirical Insights into the Role of Uncertainty in Unmanned Aerial Vehicle Safety",
+   "zenodo_title": "Replication Package: \"When Uncertainty Leads to Unsafety: Empirical Insights into the Role of Uncertainty in Unmanned Aerial Vehicle Safety\"",
+   "files": [
+    {
+     "name": "README.md",
+     "sha256": "74c75daacdccb068d5b2669356b81d47c7862befae851db68ea59cf0391104b8",
+     "bytes": 1495
+    },
+    {
+     "name": "replication package.zip",
+     "sha256": "48a05a9fa4ac49e66680880556663d5fd15643cb0d22a50113a774cda90bb3b7",
+     "bytes": 63912545
+    }
+   ],
+   "date": "2023-12-16"
+  },
+  {
+   "id": 10397730,
+   "doi": "10.5281/zenodo.10397730",
+   "title": "Extending the Range of Bugs That Automated Program Repair Can Handle",
+   "zenodo_title": "Replication package for \"Extending the Range of Bugs That Automated Program Repair Can Handle\"",
+   "files": [
+    {
+     "name": "secureIT-project/extendingAPR-v1.0.1.zip",
+     "sha256": "0238e71c169d66a6577c9b68b460a7af830bbf2395e499d47a6690347eaaaa62",
+     "bytes": 345021
+    }
+   ],
+   "date": "2023-12-17"
+  },
+  {
+   "id": 10230839,
+   "doi": "10.5281/zenodo.10230839",
+   "title": "Partially Linear Models under Data Combination",
+   "zenodo_title": "Replication package for: Partially Linear Models under Data Combination",
+   "files": [
+    {
+     "name": "replication_package_DGM.zip",
+     "sha256": "90516ea0f92600728da5203d05f02cd8c4bfd4a03ae37cc40ee3ff62404f406c",
+     "bytes": 353594
+    }
+   ],
+   "date": "2023-10-21"
+  },
+  {
+   "id": 10070506,
+   "doi": "10.5281/zenodo.10070506",
+   "title": "Impact of Compiler Warnings on Code Quality in C++ Projects",
+   "zenodo_title": "Replication Package for the Impact of Compiler Warnings on Code Quality in C++ Projects",
+   "files": [
+    {
+     "name": "replication_impact_compiler_warnings.zip",
+     "sha256": "5d01ec5d94bb7e6a56eee4640f07cfcf4fd45906da9e3a4a8c4cfbc0d41373b8",
+     "bytes": 30653
+    }
+   ],
+   "date": "2023-11-03"
+  },
+  {
+   "id": 10043170,
+   "doi": "10.5281/zenodo.10043170",
+   "title": "SkipAnalyzer: A Tool for Static Code Analysis with Large Language Models",
+   "zenodo_title": "Replication Package for SkipAnalyzer: A Tool for Static Code Analysis with Large Language Models",
+   "files": [
+    {
+     "name": "SkipAnalyzer-Replication-Package.zip",
+     "sha256": "e32fa3a8097427aaf2a2a9fd34bd01a50389ba55cadadb7a433093f3a3a59127",
+     "bytes": 2218919
+    }
+   ],
+   "date": "2023-10-26"
+  },
+  {
+   "id": 8383385,
+   "doi": "10.5281/zenodo.8383385",
+   "title": "Using Voice and Biofeedback to Predict User Engagement during Product Feedback Interviews",
+   "zenodo_title": "Replication Package: Using Voice and Biofeedback to Predict User Engagement during Product Feedback Interviews",
+   "files": [
+    {
+     "name": "Voice-Biofeedback-Replication-Package-v5.0.zip",
+     "sha256": "c776bd6b85e45387c2801936c6f5fde118ba680add388872a4f0e8cad7f2d7c4",
+     "bytes": 10291090
+    }
+   ],
+   "date": "2023-04-28"
+  },
+  {
+   "id": 8277864,
+   "doi": "10.5281/zenodo.8277864",
+   "title": "WIA-SZZ: Work Item Aware SZZ",
+   "zenodo_title": "Replication package for \"WIA-SZZ: Work Item Aware SZZ\"",
+   "files": [
+    {
+     "name": "README.md",
+     "sha256": "035ee737849f674aed1be20a07c92832cb82e2c5131783e19df37cd81e5b33f8",
+     "bytes": 3564
+    },
+    {
+     "name": "wiaszz-replication-pkg.zip",
+     "sha256": "3ee4423aba13344ae66b3652499cf9d06fe497511f6cc387691fa14d40bb3490",
+     "bytes": 10973883
+    }
+   ],
+   "date": "2023-09-01"
+  },
+  {
+   "id": 8252172,
+   "doi": "10.5281/zenodo.8252172",
+   "title": "Benchmarking scalability of stream processing frameworks deployed as microservices in the cloud",
+   "zenodo_title": "Replication Package for: Benchmarking scalability of stream processing frameworks deployed as microservices in the cloud",
+   "files": [
+    {
+     "name": "theodolite-scalability-stream-processing-frameworks.zip",
+     "sha256": "1d090fd98a8975827c8c5f594c02956a78f4ca95e0a003fe68ae95e397821972",
+     "bytes": 31567564
+    }
+   ],
+   "date": "2023-06-17"
+  },
+  {
+   "id": 8173418,
+   "doi": "10.5281/zenodo.8173418",
+   "title": "Exploring the Relationship Between Personality Traits and User Feedback",
+   "zenodo_title": "Replication Package: Exploring the Relationship Between Personality Traits and User Feedback",
+   "files": [
+    {
+     "name": "anaysis.ipynb",
+     "sha256": "7a92105e6bd2704f8f0897b8c9ffc430347877a1ee0ef2aff69809ba76cf7446",
+     "bytes": 528924
+    },
+    {
+     "name": "data.csv",
+     "sha256": "b99038c98b543a0f1b8f545c0db313615b16acc272b1c8e97ace2e060201a511",
+     "bytes": 42698
+    },
+    {
+     "name": "README.md",
+     "sha256": "c5aafc9f066295d4633ebe20c294a0d12183935ead53951dbf84782cd6e21699",
+     "bytes": 2935
+    },
+    {
+     "name": "requirements.txt",
+     "sha256": "0d2ee42707063067378c76b1f39243cd0c9a42ce6f760741414165fa6ecac8f0",
+     "bytes": 402
+    }
+   ],
+   "date": "2023-07-22"
+  },
+  {
+   "id": 8164394,
+   "doi": "10.5281/zenodo.8164394",
+   "title": "DeepAtash: Focused Test Generation for Deep Learning Systems",
+   "zenodo_title": "Replication Package: DeepAtash: Focused Test Generation for Deep Learning Systems",
+   "files": [
+    {
+     "name": "code.zip",
+     "sha256": "8fdc5f6b4d500c1e90b7c9d99255872ce36a176b93064aeb62d278cde55de200",
+     "bytes": 24745053
+    },
+    {
+     "name": "LICENSE",
+     "sha256": "78a1109e319b373b30906acfaa8985641d3e8a0588e9766ca197fa8bc74f930f",
+     "bytes": 1098
+    },
+    {
+     "name": "README.md",
+     "sha256": "81762f506c2e0fe3e1d449373a93f55b154dace04972ae7e8199ae52a228bead",
+     "bytes": 1386
+    }
+   ],
+   "date": "2023-07-19"
+  },
+  {
+   "id": 8164175,
+   "doi": "10.5281/zenodo.8164175",
+   "title": "DeepAtash: Focused Test Generation for Deep Learning Systems",
+   "zenodo_title": "Replication Package: DeepAtash: Focused Test Generation for Deep Learning Systems",
+   "files": [
+    {
+     "name": "README.md",
+     "sha256": "9c02232f768169d5be1fb66e1761f92725fa40ef65b4f8b267272991593546ba",
+     "bytes": 4064
+    },
+    {
+     "name": "code.zip",
+     "sha256": "8fdc5f6b4d500c1e90b7c9d99255872ce36a176b93064aeb62d278cde55de200",
+     "bytes": 24745053
+    },
+    {
+     "name": "LICENSE",
+     "sha256": "78a1109e319b373b30906acfaa8985641d3e8a0588e9766ca197fa8bc74f930f",
+     "bytes": 1098
+    }
+   ],
+   "date": "2023-07-19"
+  },
+  {
+   "id": 7626150,
+   "doi": "10.5281/zenodo.7626150",
+   "title": "PHP code smells in web apps: evolution, survival and anomalies",
+   "zenodo_title": "Replication package for PHP code smells in web apps: evolution, survival and anomalies",
+   "files": [
+    {
+     "name": "data.zip",
+     "sha256": "0207b0869664121c2bf49e98ab4fc950b65749445079ae48bd923f223bfd926c",
+     "bytes": 45670153
+    },
+    {
+     "name": "RQ1.zip",
+     "sha256": "86a56294a1d3bcfe510128291e4943ce00e8abd82565cabf6685616a591f42ad",
+     "bytes": 1363146
+    },
+    {
+     "name": "RQ2.zip",
+     "sha256": "6686da049958a63dfca4036eee527edee3bbd4da5a3597d2de99fc34b88fa95d",
+     "bytes": 498469
+    },
+    {
+     "name": "scripts.zip",
+     "sha256": "fec8ac2c7d5f18ea701ae0c88205d8372138c2f0419145b2073a5dc2800b6b9b",
+     "bytes": 5740
+    },
+    {
+     "name": "RQ4.zip",
+     "sha256": "366665ca96deedb3d8bf19f1c0e4840cdf6e8232925ab28680af1c0eebc6486f",
+     "bytes": 286951
+    },
+    {
+     "name": "RQ5.zip",
+     "sha256": "1e2f58bb72bf81bd9586879e75b2bf10a15079f61e740a7e875d5cf67d6e4420",
+     "bytes": 1135134
+    },
+    {
+     "name": "RQ3.zip",
+     "sha256": "099f148196d7ec19e8782029c90618d1e084cbfca86442028a5731dec724031b",
+     "bytes": 279207
+    },
+    {
+     "name": "Rscripts.zip",
+     "sha256": "1b457ed0cd44402a1a0b92e30fcff73176981195942a5af1b2c0cb1bbcae406a",
+     "bytes": 17254
+    }
+   ],
+   "date": "2021-11-09"
+  },
+  {
+   "id": 7596700,
+   "doi": "10.5281/zenodo.7596700",
+   "title": "Data-Driven Evidence-Based Syntactic Sugar Design",
+   "zenodo_title": "Replication package for \"Data-Driven Evidence-Based Syntactic Sugar Design\"",
+   "files": [
+    {
+     "name": "DDEBSSD-RP.zip",
+     "sha256": "c6c44e9aa7d47a2dfb51624fc3767f5328c75677724ed2f77a964b8bae24a350",
+     "bytes": 103223
+    }
+   ],
+   "date": "2023-02-01"
+  },
+  {
+   "id": 7341147,
+   "doi": "10.5281/zenodo.7341147",
+   "title": "Replication files for \"The role of actors' issue and sector specialization for policy integration in the parliamentary arena: An analysis of Swiss biodiversity policy using text as data",
+   "zenodo_title": "Replication files for \"The role of actors' issue and sector specialization for policy integration in the parliamentary arena: An analysis of Swiss biodiversity policy using text as data\"",
+   "files": [
+    {
+     "name": "replication-files.zip",
+     "sha256": "f559bc9f88de198cb4438d882b422bb538a2e0b7b490662a7d9075abf291d8be",
+     "bytes": 20691
+    }
+   ],
+   "date": "2022-11-21"
+  }
+ ]
+}

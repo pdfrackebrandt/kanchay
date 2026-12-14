@@ -1,0 +1,5 @@
+{
+ "written": "2026-12-13 ~04:15 London time, before any b6b record is listed, screened, downloaded or run",
+ "rule": "See v5/PLAN_V5.md Component C. Screen: v5/screen_b6b.py (Zenodo title 'replication package/files/code', newest first, open access, paper DOI relation, R and/or Python only, <=300 MB, not in used_ids_before_b6 or b6). Eligibility: b5/eligibility_b5.py logic unchanged (README/metadata only). First 30 eligible in screening order. Paper PDFs fetched blind (v4i2/paper_fetch.py rules) before any run; targets frozen by v5/paper_table_v5.py.",
+ "n_target": 30
+}

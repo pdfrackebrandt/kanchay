@@ -1,0 +1,1737 @@
+{
+  "id": "external_manifest_v3",
+  "rule": "docs/EXTERNAL_V3.md",
+  "packages": [
+    {
+      "id": "bn2026_001",
+      "corpus": "brodeur_nature_2026",
+      "si_index": 1,
+      "title": "Antinormative Messaging, Group Cues, and the Nuclear Ban Treaty",
+      "doi": "https://doi.org/10.1086/714924",
+      "journal": "Journal of Politics",
+      "authors_package_url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/GLT4FX",
+      "package_host": "dataverse.harvard.edu",
+      "report_url": "https://econpapers.repec.org/paper/zbwi4rdps/97.htm",
+      "replicators_package_url": "https://osf.io/xbvzg/",
+      "licence": null,
+      "licence_note": "Recorded at fetch from the deposit landing page. Packages whose licence forbids redistribution stay in the box-local cache and are represented in git only by URL and hash.",
+      "label_id": "L_bn2026_001",
+      "notes": null,
+      "v2_url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/GLT4FX",
+      "v2_census": {
+        "files": 12,
+        "langs": {
+          "R": 5
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "v3_url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/GLT4FX",
+      "v3_census": {
+        "files": 12,
+        "langs": {
+          "R": 5
+        },
+        "pass": true,
+        "reason": "open_code"
+      }
+    },
+    {
+      "id": "bn2026_002",
+      "corpus": "brodeur_nature_2026",
+      "si_index": 2,
+      "title": "Ascriptive Characteristics and Perceptions of Impropriety in the Rule of Law: Race, Gender, and Public Assessments of Whether Judges Can Be Impartial",
+      "doi": "https://doi.org/10.1111/ajps.12599",
+      "journal": "American Journal of Political Science",
+      "authors_package_url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/ZHOL6Y",
+      "package_host": "dataverse.harvard.edu",
+      "report_url": "https://osf.io/yf48r/",
+      "replicators_package_url": "https://osf.io/yf48r/",
+      "licence": null,
+      "licence_note": "Recorded at fetch from the deposit landing page. Packages whose licence forbids redistribution stay in the box-local cache and are represented in git only by URL and hash.",
+      "label_id": "L_bn2026_002",
+      "notes": null,
+      "v2_url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/ZHOL6Y",
+      "v2_census": {
+        "files": 49,
+        "langs": {
+          "R": 5,
+          "Stata": 1
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "v3_url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/ZHOL6Y",
+      "v3_census": {
+        "files": 49,
+        "langs": {
+          "R": 5,
+          "Stata": 1
+        },
+        "pass": true,
+        "reason": "open_code"
+      }
+    },
+    {
+      "id": "bn2026_004",
+      "corpus": "brodeur_nature_2026",
+      "si_index": 4,
+      "title": "Black Workers in White Places: Daytime Racial Diversity and White Public Opinion",
+      "doi": "https://doi.org/10.1086/716289",
+      "journal": "Journal of Politics",
+      "authors_package_url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/FMOR6K",
+      "package_host": "dataverse.harvard.edu",
+      "report_url": "https://econpapers.repec.org/paper/zbwi4rdps/61.htm",
+      "replicators_package_url": "https://osf.io/ue4pm/",
+      "licence": null,
+      "licence_note": "Recorded at fetch from the deposit landing page. Packages whose licence forbids redistribution stay in the box-local cache and are represented in git only by URL and hash.",
+      "label_id": "L_bn2026_004",
+      "notes": null,
+      "v2_url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/FMOR6K",
+      "v2_census": {
+        "files": 10,
+        "langs": {
+          "R": 6
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "v3_url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/FMOR6K",
+      "v3_census": {
+        "files": 10,
+        "langs": {
+          "R": 6
+        },
+        "pass": true,
+        "reason": "open_code"
+      }
+    },
+    {
+      "id": "bn2026_010",
+      "corpus": "brodeur_nature_2026",
+      "si_index": 10,
+      "title": "Can\u2019t We All Just Get Along? How Women MPs Can Ameliorate Affective Polarization in Western Publics",
+      "doi": "https://doi.org/10.1017/S0003055422000491",
+      "journal": "American Political Science Review",
+      "authors_package_url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/AHQRVR",
+      "package_host": "dataverse.harvard.edu",
+      "report_url": "https://osf.io/69px3/",
+      "replicators_package_url": "https://osf.io/69px3/",
+      "licence": null,
+      "licence_note": "Recorded at fetch from the deposit landing page. Packages whose licence forbids redistribution stay in the box-local cache and are represented in git only by URL and hash.",
+      "label_id": "L_bn2026_010",
+      "notes": null,
+      "v2_url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/AHQRVR",
+      "v2_census": {
+        "files": 8,
+        "langs": {
+          "R": 1
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "v3_url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/AHQRVR",
+      "v3_census": {
+        "files": 8,
+        "langs": {
+          "R": 1
+        },
+        "pass": true,
+        "reason": "open_code"
+      }
+    },
+    {
+      "id": "bn2026_011",
+      "corpus": "brodeur_nature_2026",
+      "si_index": 11,
+      "title": "Changing Hearts and Minds? Why Media Messages Designed to Foster Empathy Often Fail",
+      "doi": "https://doi.org/10.1086/719416",
+      "journal": "Journal of Politics",
+      "authors_package_url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/FUCDTT",
+      "package_host": "dataverse.harvard.edu",
+      "report_url": "https://osf.io/zes6g/",
+      "replicators_package_url": null,
+      "licence": null,
+      "licence_note": "Recorded at fetch from the deposit landing page. Packages whose licence forbids redistribution stay in the box-local cache and are represented in git only by URL and hash.",
+      "label_id": "L_bn2026_011",
+      "notes": null,
+      "v2_url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/FUCDTT",
+      "v2_census": {
+        "files": 24,
+        "langs": {
+          "R": 3
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "v3_url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/FUCDTT",
+      "v3_census": {
+        "files": 24,
+        "langs": {
+          "R": 3
+        },
+        "pass": true,
+        "reason": "open_code"
+      }
+    },
+    {
+      "id": "bn2026_015",
+      "corpus": "brodeur_nature_2026",
+      "si_index": 15,
+      "title": "Concentration Bias in Intertemporal Choice",
+      "doi": "https://doi.org/10.1093/restud/rdab043",
+      "journal": "Review of Economic Studies",
+      "authors_package_url": "https://zenodo.org/records/5091975",
+      "package_host": "zenodo.org",
+      "report_url": "https://econpapers.repec.org/paper/zbwi4rdps/42.htm",
+      "replicators_package_url": "https://osf.io/d42xr/",
+      "licence": null,
+      "licence_note": "Recorded at fetch from the deposit landing page. Packages whose licence forbids redistribution stay in the box-local cache and are represented in git only by URL and hash.",
+      "label_id": "L_bn2026_015",
+      "notes": null,
+      "v2_url": "https://zenodo.org/records/5091975",
+      "v2_census": {
+        "files": 368,
+        "langs": {
+          "Python": 47,
+          "R": 1,
+          "Stata": 3
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "v3_url": "https://zenodo.org/records/5091975",
+      "v3_census": {
+        "files": 368,
+        "langs": {
+          "Python": 47,
+          "R": 1,
+          "Stata": 3
+        },
+        "pass": true,
+        "reason": "open_code"
+      }
+    },
+    {
+      "id": "bn2026_017",
+      "corpus": "brodeur_nature_2026",
+      "si_index": 17,
+      "title": "Decentralization Can Increase Cooperation among Public Officials",
+      "doi": "https://doi.org/10.1111/ajps.12606",
+      "journal": "American Journal of Political Science",
+      "authors_package_url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/ZLHYSZ",
+      "package_host": "dataverse.harvard.edu",
+      "report_url": "https://osf.io/q3dpt/",
+      "replicators_package_url": "https://osf.io/q3dpt/",
+      "licence": null,
+      "licence_note": "Recorded at fetch from the deposit landing page. Packages whose licence forbids redistribution stay in the box-local cache and are represented in git only by URL and hash.",
+      "label_id": "L_bn2026_017",
+      "notes": null,
+      "v2_url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/ZLHYSZ",
+      "v2_census": {
+        "files": 7,
+        "langs": {
+          "R": 1,
+          "Stata": 1
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "v3_url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/ZLHYSZ",
+      "v3_census": {
+        "files": 7,
+        "langs": {
+          "R": 1,
+          "Stata": 1
+        },
+        "pass": true,
+        "reason": "open_code"
+      }
+    },
+    {
+      "id": "bn2026_018",
+      "corpus": "brodeur_nature_2026",
+      "si_index": 18,
+      "title": "Declining Worker Turnover: The Role of Short-Duration Employment Spells",
+      "doi": "https://doi.org/10.1257/mac.20190230",
+      "journal": "American Economic Journal: Macroeconomics",
+      "authors_package_url": "https://www.openicpsr.org/openicpsr/project/120568/version/V1/view",
+      "package_host": "www.openicpsr.org",
+      "report_url": "https://econpapers.repec.org/paper/zbwi4rdps/93.htm",
+      "replicators_package_url": "https://github.com/AlexandrePavlov/PriesRogerson2022Replication",
+      "licence": null,
+      "licence_note": "Recorded at fetch from the deposit landing page. Packages whose licence forbids redistribution stay in the box-local cache and are represented in git only by URL and hash.",
+      "label_id": "L_bn2026_018",
+      "notes": null,
+      "v2_url": "https://github.com/AlexandrePavlov/PriesRogerson2022Replication",
+      "v2_census": {
+        "files": 30,
+        "langs": {
+          "R": 21,
+          "Python": 7
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "v3_url": "https://github.com/AlexandrePavlov/PriesRogerson2022Replication",
+      "v3_census": {
+        "files": 30,
+        "langs": {
+          "R": 21,
+          "Python": 7
+        },
+        "pass": true,
+        "reason": "open_code"
+      }
+    },
+    {
+      "id": "bn2026_021",
+      "corpus": "brodeur_nature_2026",
+      "si_index": 21,
+      "title": "Do Transitional Justice Museums Persuade Visitors?Evidence from a Field Experiment",
+      "doi": "https://doi.org/10.1086/714765",
+      "journal": "Journal of Politics",
+      "authors_package_url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/TNFDDX",
+      "package_host": "dataverse.harvard.edu",
+      "report_url": "https://osf.io/m3hwg/",
+      "replicators_package_url": "https://osf.io/m3hwg/",
+      "licence": null,
+      "licence_note": "Recorded at fetch from the deposit landing page. Packages whose licence forbids redistribution stay in the box-local cache and are represented in git only by URL and hash.",
+      "label_id": "L_bn2026_021",
+      "notes": null,
+      "v2_url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/TNFDDX",
+      "v2_census": {
+        "files": 5,
+        "langs": {
+          "R": 2
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "v3_url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/TNFDDX",
+      "v3_census": {
+        "files": 5,
+        "langs": {
+          "R": 2
+        },
+        "pass": true,
+        "reason": "open_code"
+      }
+    },
+    {
+      "id": "bn2026_022",
+      "corpus": "brodeur_nature_2026",
+      "si_index": 22,
+      "title": "Does Competence Make Citizens Tolerate Undemocratic Behavior?",
+      "doi": "https://doi.org/10.1017/S0003055422000119",
+      "journal": "American Political Science Review",
+      "authors_package_url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/NGFLRO",
+      "package_host": "dataverse.harvard.edu",
+      "report_url": "https://econpapers.repec.org/paper/zbwi4rdps/28.htm",
+      "replicators_package_url": "https://github.com/tjbrailey/nottinghamreplication",
+      "licence": null,
+      "licence_note": "Recorded at fetch from the deposit landing page. Packages whose licence forbids redistribution stay in the box-local cache and are represented in git only by URL and hash.",
+      "label_id": "L_bn2026_022",
+      "notes": null,
+      "v2_url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/NGFLRO",
+      "v2_census": {
+        "files": 11,
+        "langs": {
+          "R": 1,
+          "Stata": 2
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "v3_url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/NGFLRO",
+      "v3_census": {
+        "files": 11,
+        "langs": {
+          "R": 1,
+          "Stata": 2
+        },
+        "pass": true,
+        "reason": "open_code"
+      }
+    },
+    {
+      "id": "bn2026_027",
+      "corpus": "brodeur_nature_2026",
+      "si_index": 27,
+      "title": "Entertaining Beliefs in Economic Mobility",
+      "doi": "https://doi.org/10.1111/ajps.12702",
+      "journal": "American Journal of Political Science",
+      "authors_package_url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/FVRZYU",
+      "package_host": "dataverse.harvard.edu",
+      "report_url": "https://osf.io/xf5w2/",
+      "replicators_package_url": "https://github.com/jacobawinter/rep",
+      "licence": null,
+      "licence_note": "Recorded at fetch from the deposit landing page. Packages whose licence forbids redistribution stay in the box-local cache and are represented in git only by URL and hash.",
+      "label_id": "L_bn2026_027",
+      "notes": null,
+      "v2_url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/FVRZYU",
+      "v2_census": {
+        "files": 21,
+        "langs": {
+          "R": 4
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "v3_url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/FVRZYU",
+      "v3_census": {
+        "files": 21,
+        "langs": {
+          "R": 4
+        },
+        "pass": true,
+        "reason": "open_code"
+      }
+    },
+    {
+      "id": "bn2026_029",
+      "corpus": "brodeur_nature_2026",
+      "si_index": 29,
+      "title": "Exposure and Preferences: Evidence from Indian Slums",
+      "doi": "https://doi.org/10.1111/ajps.12570",
+      "journal": "American Journal of Political Science",
+      "authors_package_url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/AV8PLT",
+      "package_host": "dataverse.harvard.edu",
+      "report_url": null,
+      "replicators_package_url": null,
+      "licence": null,
+      "licence_note": "Recorded at fetch from the deposit landing page. Packages whose licence forbids redistribution stay in the box-local cache and are represented in git only by URL and hash.",
+      "label_id": "L_bn2026_029",
+      "notes": null,
+      "v2_url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/AV8PLT",
+      "v2_census": {
+        "files": 31,
+        "langs": {
+          "R": 12
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "v3_url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/AV8PLT",
+      "v3_census": {
+        "files": 31,
+        "langs": {
+          "R": 12
+        },
+        "pass": true,
+        "reason": "open_code"
+      }
+    },
+    {
+      "id": "bn2026_031",
+      "corpus": "brodeur_nature_2026",
+      "si_index": 31,
+      "title": "Flight to Safety: COVID-Induced Changes in the Intensity of Status Quo Preference and Voting Behavior",
+      "doi": "https://doi.org/10.1017/S0003055421000691",
+      "journal": "American Political Science Review",
+      "authors_package_url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/S5YMS7",
+      "package_host": "dataverse.harvard.edu",
+      "report_url": "https://econpapers.repec.org/paper/zbwi4rdps/36.htm",
+      "replicators_package_url": "https://github.com/Dmscates/Bisbee-and-Honig-2022-Flight-to-Safety-Replication",
+      "licence": null,
+      "licence_note": "Recorded at fetch from the deposit landing page. Packages whose licence forbids redistribution stay in the box-local cache and are represented in git only by URL and hash.",
+      "label_id": "L_bn2026_031",
+      "notes": null,
+      "v2_url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/S5YMS7",
+      "v2_census": {
+        "files": 76,
+        "langs": {
+          "R": 15
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "v3_url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/S5YMS7",
+      "v3_census": {
+        "files": 76,
+        "langs": {
+          "R": 15
+        },
+        "pass": true,
+        "reason": "open_code"
+      }
+    },
+    {
+      "id": "bn2026_040",
+      "corpus": "brodeur_nature_2026",
+      "si_index": 40,
+      "title": "Ideological Asymmetries and the Determinants of Politically Motivated Reasoning",
+      "doi": "https://doi.org/10.1111/ajps.12624",
+      "journal": "American Journal of Political Science",
+      "authors_package_url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/CGHTPZ",
+      "package_host": "dataverse.harvard.edu",
+      "report_url": "https://econpapers.repec.org/paper/zbwi4rdps/79.htm",
+      "replicators_package_url": "https://osf.io/mh5sk/",
+      "licence": null,
+      "licence_note": "Recorded at fetch from the deposit landing page. Packages whose licence forbids redistribution stay in the box-local cache and are represented in git only by URL and hash.",
+      "label_id": "L_bn2026_040",
+      "notes": null,
+      "v2_url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/CGHTPZ",
+      "v2_census": {
+        "files": 12,
+        "langs": {
+          "R": 4
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "v3_url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/CGHTPZ",
+      "v3_census": {
+        "files": 12,
+        "langs": {
+          "R": 4
+        },
+        "pass": true,
+        "reason": "open_code"
+      }
+    },
+    {
+      "id": "bn2026_041",
+      "corpus": "brodeur_nature_2026",
+      "si_index": 41,
+      "title": "Immigration and Redistribution",
+      "doi": "https://doi.org/10.1093/restud/rdac011",
+      "journal": "Review of Economic Studies",
+      "authors_package_url": "https://zenodo.org/records/5997521",
+      "package_host": "zenodo.org",
+      "report_url": "https://econpapers.repec.org/paper/zbwi4rdps/40.htm",
+      "replicators_package_url": "https://osf.io/ajm9g/",
+      "licence": null,
+      "licence_note": "Recorded at fetch from the deposit landing page. Packages whose licence forbids redistribution stay in the box-local cache and are represented in git only by URL and hash.",
+      "label_id": "L_bn2026_041",
+      "notes": null,
+      "v2_url": "https://zenodo.org/records/5997521",
+      "v2_census": {
+        "files": 131,
+        "langs": {
+          "Stata": 14,
+          "R": 4
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "v3_url": "https://zenodo.org/records/5997521",
+      "v3_census": {
+        "files": 131,
+        "langs": {
+          "Stata": 14,
+          "R": 4
+        },
+        "pass": true,
+        "reason": "open_code"
+      }
+    },
+    {
+      "id": "bn2026_042",
+      "corpus": "brodeur_nature_2026",
+      "si_index": 42,
+      "title": "Indecent Disclosures: Anticorruption Reforms and Political Selection",
+      "doi": "https://doi.org/10.1111/ajps.12646",
+      "journal": "American Journal of Political Science",
+      "authors_package_url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/KDUMRM",
+      "package_host": "dataverse.harvard.edu",
+      "report_url": "https://osf.io/gx4d6/",
+      "replicators_package_url": "https://osf.io/gx4d6/Original",
+      "licence": null,
+      "licence_note": "Recorded at fetch from the deposit landing page. Packages whose licence forbids redistribution stay in the box-local cache and are represented in git only by URL and hash.",
+      "label_id": "L_bn2026_042",
+      "notes": null,
+      "v2_url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/KDUMRM",
+      "v2_census": {
+        "files": 5,
+        "langs": {
+          "R": 1
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "v3_url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/KDUMRM",
+      "v3_census": {
+        "files": 5,
+        "langs": {
+          "R": 1
+        },
+        "pass": true,
+        "reason": "open_code"
+      }
+    },
+    {
+      "id": "bn2026_062",
+      "corpus": "brodeur_nature_2026",
+      "si_index": 62,
+      "title": "Parties as Disciplinarians: Charisma and Commitment Problems in Programmatic Campaigning",
+      "doi": "https://doi.org/10.1111/ajps.12638",
+      "journal": "American Journal of Political Science",
+      "authors_package_url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/AWSQTW",
+      "package_host": "dataverse.harvard.edu",
+      "report_url": "https://econpapers.repec.org/paper/zbwi4rdps/54.htm",
+      "replicators_package_url": "https://osf.io/93gfx/?view",
+      "licence": null,
+      "licence_note": "Recorded at fetch from the deposit landing page. Packages whose licence forbids redistribution stay in the box-local cache and are represented in git only by URL and hash.",
+      "label_id": "L_bn2026_062",
+      "notes": null,
+      "v2_url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/AWSQTW",
+      "v2_census": {
+        "files": 12,
+        "langs": {
+          "R": 3,
+          "Stata": 3
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "v3_url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/AWSQTW",
+      "v3_census": {
+        "files": 12,
+        "langs": {
+          "R": 3,
+          "Stata": 3
+        },
+        "pass": true,
+        "reason": "open_code"
+      }
+    },
+    {
+      "id": "bn2026_065",
+      "corpus": "brodeur_nature_2026",
+      "si_index": 65,
+      "title": "Playing Politics with Environmental Protection: The Political Economy of Designating Protected Areas",
+      "doi": "https://doi.org/10.1086/718978",
+      "journal": "Journal of Politics",
+      "authors_package_url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/N6LIMH",
+      "package_host": "dataverse.harvard.edu",
+      "report_url": "https://econpapers.repec.org/paper/zbwi4rdps/73.htm",
+      "replicators_package_url": "https://osf.io/t76jd/",
+      "licence": null,
+      "licence_note": "Recorded at fetch from the deposit landing page. Packages whose licence forbids redistribution stay in the box-local cache and are represented in git only by URL and hash.",
+      "label_id": "L_bn2026_065",
+      "notes": null,
+      "v2_url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/N6LIMH",
+      "v2_census": {
+        "files": 20,
+        "langs": {
+          "R": 3
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "v3_url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/N6LIMH",
+      "v3_census": {
+        "files": 20,
+        "langs": {
+          "R": 3
+        },
+        "pass": true,
+        "reason": "open_code"
+      }
+    },
+    {
+      "id": "bn2026_069",
+      "corpus": "brodeur_nature_2026",
+      "si_index": 69,
+      "title": "Public Infrastructure and Economic Development: Evidence from Postal Systems",
+      "doi": "https://doi.org/10.1111/ajps.12594",
+      "journal": "American Journal of Political Science",
+      "authors_package_url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/33K3EF",
+      "package_host": "dataverse.harvard.edu",
+      "report_url": "https://econpapers.repec.org/paper/zbwi4rdps/92.htm",
+      "replicators_package_url": "https://osf.io/j3ydr/?view",
+      "licence": null,
+      "licence_note": "Recorded at fetch from the deposit landing page. Packages whose licence forbids redistribution stay in the box-local cache and are represented in git only by URL and hash.",
+      "label_id": "L_bn2026_069",
+      "notes": null,
+      "v2_url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/33K3EF",
+      "v2_census": {
+        "files": 31,
+        "langs": {
+          "Stata": 3,
+          "R": 2
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "v3_url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/33K3EF",
+      "v3_census": {
+        "files": 31,
+        "langs": {
+          "Stata": 3,
+          "R": 2
+        },
+        "pass": true,
+        "reason": "open_code"
+      }
+    },
+    {
+      "id": "bn2026_074",
+      "corpus": "brodeur_nature_2026",
+      "si_index": 74,
+      "title": "Run-off Elections in the Laboratory",
+      "doi": "https://doi.org/10.1093/ej/ueab051",
+      "journal": "Economic Journal",
+      "authors_package_url": "https://doi.org/10.1093/ej/ueab051",
+      "package_host": "doi.org",
+      "report_url": "https://osf.io/a8cev/",
+      "replicators_package_url": "https://github.com/carinahausladen/runoff-elections",
+      "licence": null,
+      "licence_note": "Recorded at fetch from the deposit landing page. Packages whose licence forbids redistribution stay in the box-local cache and are represented in git only by URL and hash.",
+      "label_id": "L_bn2026_074",
+      "notes": null,
+      "v2_url": "https://github.com/carinahausladen/runoff-elections",
+      "v2_census": {
+        "files": 13,
+        "langs": {
+          "R": 2
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "v3_url": "https://github.com/carinahausladen/runoff-elections",
+      "v3_census": {
+        "files": 13,
+        "langs": {
+          "R": 2
+        },
+        "pass": true,
+        "reason": "open_code"
+      }
+    },
+    {
+      "id": "bn2026_077",
+      "corpus": "brodeur_nature_2026",
+      "si_index": 77,
+      "title": "Sorting or Steering: The Effects of Housing Discrimination on Neighborhood Choice",
+      "doi": "https://doi.org/10.1086/720140",
+      "journal": "Journal of Political Economy",
+      "authors_package_url": "https://www.journals.uchicago.edu/doi/suppl/10.1086/720140/suppl",
+      "package_host": "www.journals.uchicago.edu",
+      "report_url": "https://osf.io/vwgxd/",
+      "replicators_package_url": "https://github.com/mattdwebb/HUDreplication",
+      "licence": null,
+      "licence_note": "Recorded at fetch from the deposit landing page. Packages whose licence forbids redistribution stay in the box-local cache and are represented in git only by URL and hash.",
+      "label_id": "L_bn2026_077",
+      "notes": null,
+      "v2_url": "https://github.com/mattdwebb/HUDreplication",
+      "v2_census": {
+        "files": 36,
+        "langs": {
+          "Stata": 8,
+          "R": 20
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "v3_url": "https://github.com/mattdwebb/HUDreplication",
+      "v3_census": {
+        "files": 36,
+        "langs": {
+          "Stata": 8,
+          "R": 20
+        },
+        "pass": true,
+        "reason": "open_code"
+      }
+    },
+    {
+      "id": "bn2026_081",
+      "corpus": "brodeur_nature_2026",
+      "si_index": 81,
+      "title": "Talking Shops: The Effects of Caucus Discussion on Policy Coalitions",
+      "doi": "https://doi.org/10.1111/ajps.12636",
+      "journal": "American Journal of Political Science",
+      "authors_package_url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/S3M5AX",
+      "package_host": "dataverse.harvard.edu",
+      "report_url": "https://econpapers.repec.org/paper/zbwi4rdps/69.htm",
+      "replicators_package_url": "https://osf.io/tmfyj/",
+      "licence": null,
+      "licence_note": "Recorded at fetch from the deposit landing page. Packages whose licence forbids redistribution stay in the box-local cache and are represented in git only by URL and hash.",
+      "label_id": "L_bn2026_081",
+      "notes": null,
+      "v2_url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/S3M5AX",
+      "v2_census": {
+        "files": 5,
+        "langs": {
+          "R": 1
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "v3_url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/S3M5AX",
+      "v3_census": {
+        "files": 5,
+        "langs": {
+          "R": 1
+        },
+        "pass": true,
+        "reason": "open_code"
+      }
+    },
+    {
+      "id": "i4r_dp_269",
+      "corpus": "i4r_dp_v2",
+      "title": "\"Long-Term Effects of Equal Sharing:",
+      "authors_package_url": "https://zenodo.org/records/11186567",
+      "package_host": null,
+      "report_url": "https://econpapers.repec.org/paper/zbwi4rdps/269.htm",
+      "replicators_package_url": null,
+      "label_id": "L_i4r_dp_269",
+      "v2_url": "https://zenodo.org/records/11186567",
+      "v2_census": {
+        "files": 839,
+        "langs": {
+          "Stata": 8,
+          "R": 32
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "v3_url": "https://zenodo.org/records/11186567",
+      "v3_census": {
+        "files": 839,
+        "langs": {
+          "Stata": 8,
+          "R": 32
+        },
+        "pass": true,
+        "reason": "open_code"
+      }
+    },
+    {
+      "id": "i4r_dp_274",
+      "corpus": "i4r_dp_v2",
+      "title": "\"An Empirical Investigation of the Impact of",
+      "authors_package_url": "https://osf.io/rzn87/",
+      "package_host": null,
+      "report_url": "https://econpapers.repec.org/paper/zbwi4rdps/274.htm",
+      "replicators_package_url": null,
+      "label_id": "L_i4r_dp_274",
+      "v2_url": "https://osf.io/rzn87/",
+      "v2_census": {
+        "files": 47,
+        "langs": {
+          "R": 7
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "v3_url": "https://osf.io/rzn87/",
+      "v3_census": {
+        "files": 47,
+        "langs": {
+          "R": 7
+        },
+        "pass": true,
+        "reason": "open_code"
+      }
+    },
+    {
+      "id": "i4r_dp_277",
+      "corpus": "i4r_dp_v3_13nov",
+      "title": "Arechar et al.'s (2023) \"Understanding and",
+      "authors_package_url": "https://osf.io/p5e6k/",
+      "package_host": null,
+      "report_url": "https://econpapers.repec.org/paper/zbwi4rdps/277.htm",
+      "replicators_package_url": null,
+      "label_id": "L_i4r_dp_277",
+      "v3_url": "https://osf.io/p5e6k/",
+      "v3_census": {
+        "files": 148,
+        "langs": {
+          "R": 1,
+          "Stata": 1
+        },
+        "pass": true,
+        "reason": "open_code"
+      }
+    },
+    {
+      "id": "i4r_dp_295",
+      "corpus": "i4r_dp_v3_13nov",
+      "title": "Bayesian mixed-effects regressions",
+      "authors_package_url": "https://osf.io/pnbkh/",
+      "package_host": null,
+      "report_url": "https://econpapers.repec.org/paper/zbwi4rdps/295.htm",
+      "replicators_package_url": null,
+      "label_id": "L_i4r_dp_295",
+      "v3_url": "https://osf.io/pnbkh/",
+      "v3_census": {
+        "files": 4,
+        "langs": {
+          "R": 3
+        },
+        "pass": true,
+        "reason": "open_code"
+      }
+    },
+    {
+      "id": "i4r_dp_341",
+      "corpus": "i4r_dp_v2",
+      "title": "; \ud835\udefd\u0303 = median \u03b2; and \u0394\ud835\udefd\u0303 = mean abs. var",
+      "authors_package_url": "https://github.com/guntherbensch/repframe",
+      "package_host": null,
+      "report_url": "https://econpapers.repec.org/paper/zbwi4rdps/341.htm",
+      "replicators_package_url": null,
+      "label_id": "L_i4r_dp_341",
+      "v2_url": "https://github.com/guntherbensch/repframe",
+      "v2_census": {
+        "files": 178,
+        "langs": {
+          "R": 25,
+          "Stata": 6,
+          "Python": 2
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "v3_url": "https://github.com/guntherbensch/repframe",
+      "v3_census": {
+        "files": 178,
+        "langs": {
+          "R": 25,
+          "Stata": 6,
+          "Python": 2
+        },
+        "pass": true,
+        "reason": "open_code"
+      }
+    },
+    {
+      "id": "ps326_002",
+      "corpus": "brodeur_psychsci_dp326",
+      "si_index": 2,
+      "title": "A Universal Cognitive Bias in Word Order: Evidence From Speakers Whose Language Goes Against It",
+      "doi": "https://journals.sagepub.com/doi/10.1177/09567976231222836",
+      "journal": "Psychological Science",
+      "authors_package_url": null,
+      "package_host": null,
+      "report_url": "https://osf.io/96nec/",
+      "replicators_package_url": "https://osf.io/96nec/",
+      "licence": null,
+      "licence_note": "Recorded at fetch from the deposit landing page. Packages whose licence forbids redistribution stay in the box-local cache and are represented in git only by URL and hash.",
+      "label_id": "L_ps326_002",
+      "notes": "Authors' package URL to be copied from the cited I4R/OSF report before fetch or scoring.",
+      "v2_url": "https://osf.io/96nec/",
+      "v2_census": {
+        "files": 2,
+        "langs": {
+          "Python": 1
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "v3_url": "https://osf.io/96nec/",
+      "v3_census": {
+        "files": 2,
+        "langs": {
+          "Python": 1
+        },
+        "pass": true,
+        "reason": "open_code"
+      }
+    },
+    {
+      "id": "ps326_027",
+      "corpus": "brodeur_psychsci_dp326",
+      "si_index": 27,
+      "title": "Identity Concealment May Discourage Health-Seeking Behaviors: Evidence From",
+      "doi": "https://journals.sagepub.com/doi/10.1177/09567976231217416",
+      "journal": "Psychological Science",
+      "authors_package_url": null,
+      "package_host": null,
+      "report_url": "https://osf.io/9jzvk/",
+      "replicators_package_url": "https://osf.io/9jzvk/",
+      "licence": null,
+      "licence_note": "Recorded at fetch from the deposit landing page. Packages whose licence forbids redistribution stay in the box-local cache and are represented in git only by URL and hash.",
+      "label_id": "L_ps326_027",
+      "notes": "Authors' package URL to be copied from the cited I4R/OSF report before fetch or scoring.",
+      "v2_url": "https://osf.io/9jzvk/",
+      "v2_census": {
+        "files": 3,
+        "langs": {
+          "R": 2
+        },
+        "pass": true,
+        "reason": "open_code"
+      },
+      "v3_url": "https://osf.io/9jzvk/",
+      "v3_census": {
+        "files": 3,
+        "langs": {
+          "R": 2
+        },
+        "pass": true,
+        "reason": "open_code"
+      }
+    },
+    {
+      "id": "rescience_c_01_01_01",
+      "corpus": "rescience_c_v3_13nov",
+      "title": "[Re] Interaction between cognitive and motor cortico-basal ganglia loops during decision making: a computational study",
+      "authors_package_url": "https://github.com/ReScience-Archives/ReScience-Entry-Topalidou-Rougier-2015",
+      "package_host": null,
+      "report_url": "https://github.com/ReScience-Archives/ReScience-Entry-Topalidou-Rougier-2015/raw/1.0/article/article.pdf",
+      "replicators_package_url": "https://github.com/ReScience-Archives/ReScience-Entry-Topalidou-Rougier-2015",
+      "label_id": "L_rescience_c_01_01_01",
+      "v3_url": "https://github.com/ReScience-Archives/ReScience-Entry-Topalidou-Rougier-2015",
+      "v3_census": {
+        "files": 23,
+        "langs": {
+          "Python": 5
+        },
+        "pass": true,
+        "reason": "open_code"
+      }
+    },
+    {
+      "id": "rescience_c_04_01_02",
+      "corpus": "rescience_c_v3_13nov",
+      "title": "[Re] The cell-type specific cortical microcircuit: relating structure and activity in a full-scale spiking network model",
+      "authors_package_url": "https://github.com/ReScience-Archives/ShimouraR-KamijiNL-PenaRFO-CordeiroVL-CeballosCC-RomaroC-RoqueAC-2017/",
+      "package_host": null,
+      "report_url": "https://raw.githubusercontent.com/ReScience-Archives/ShimouraR-KamijiNL-PenaRFO-CordeiroVL-CeballosCC-RomaroC-RoqueAC-2017/master/article/ShimouraR-KamijiNL-PenaRFO-CordeiroVL-CeballosCC-RomaroC-RoqueAC-2017.pdf",
+      "replicators_package_url": "https://github.com/ReScience-Archives/ShimouraR-KamijiNL-PenaRFO-CordeiroVL-CeballosCC-RomaroC-RoqueAC-2017/",
+      "label_id": "L_rescience_c_04_01_02",
+      "v3_url": "https://github.com/ReScience-Archives/ShimouraR-KamijiNL-PenaRFO-CordeiroVL-CeballosCC-RomaroC-RoqueAC-2017/",
+      "v3_census": {
+        "files": 32,
+        "langs": {
+          "Python": 6
+        },
+        "pass": true,
+        "reason": "open_code"
+      }
+    },
+    {
+      "id": "rescience_c_04_01_04",
+      "corpus": "rescience_c_v3_13nov",
+      "title": "[Re] Predicting metabolic biomarkers of human inborn errors of metabolism",
+      "authors_package_url": "https://github.com/ReScience-Archives/Mondeel-Ogundipe-Westerhoff-2018",
+      "package_host": null,
+      "report_url": "https://raw.githubusercontent.com/ReScience-Archives/Mondeel-Ogundipe-Westerhoff-2018/master/article/Mondeel_Ogundipe_Westerhoff-2017.pdf",
+      "replicators_package_url": "https://github.com/ReScience-Archives/Mondeel-Ogundipe-Westerhoff-2018",
+      "label_id": "L_rescience_c_04_01_04",
+      "v3_url": "https://github.com/ReScience-Archives/Mondeel-Ogundipe-Westerhoff-2018",
+      "v3_census": {
+        "files": 48,
+        "langs": {
+          "Python": 5
+        },
+        "pass": true,
+        "reason": "open_code"
+      }
+    },
+    {
+      "id": "rescience_c_07_02_17",
+      "corpus": "rescience_c_v3_13nov",
+      "title": "[Re] Reproducing 'Identifying through flows for recovering latent representations'",
+      "authors_package_url": "https://github.com/HiddeLekanne/Reproducibility-Challenge-iFlow",
+      "package_host": null,
+      "report_url": "https://zenodo.org/record/4839595/files/article.pdf",
+      "replicators_package_url": "https://github.com/HiddeLekanne/Reproducibility-Challenge-iFlow",
+      "label_id": "L_rescience_c_07_02_17",
+      "v3_url": "https://github.com/HiddeLekanne/Reproducibility-Challenge-iFlow",
+      "v3_census": {
+        "files": 260,
+        "langs": {
+          "Python": 12
+        },
+        "pass": true,
+        "reason": "open_code"
+      }
+    },
+    {
+      "id": "rescience_c_07_02_19",
+      "corpus": "rescience_c_v3_13nov",
+      "title": "[Re] Satellite Image Time Series Classification with Pixel-Set Encoders and Temporal Self-Attention",
+      "authors_package_url": "https://github.com/maja601/pytorch-psetae",
+      "package_host": null,
+      "report_url": "https://zenodo.org/record/4835356/files/article.pdf",
+      "replicators_package_url": "https://github.com/maja601/pytorch-psetae",
+      "label_id": "L_rescience_c_07_02_19",
+      "v3_url": "https://github.com/maja601/pytorch-psetae",
+      "v3_census": {
+        "files": 25,
+        "langs": {
+          "Python": 13
+        },
+        "pass": true,
+        "reason": "open_code"
+      }
+    },
+    {
+      "id": "rescience_c_07_02_24",
+      "corpus": "rescience_c_v3_13nov",
+      "title": "[Re] Explaining Groups of Points in Low-Dimensional Representations",
+      "authors_package_url": "https://github.com/elfrink1/FACT",
+      "package_host": null,
+      "report_url": "https://zenodo.org/record/4835602/files/article.pdf",
+      "replicators_package_url": "https://github.com/elfrink1/FACT",
+      "label_id": "L_rescience_c_07_02_24",
+      "v3_url": "https://github.com/elfrink1/FACT",
+      "v3_census": {
+        "files": 758,
+        "langs": {
+          "Python": 91,
+          "R": 1
+        },
+        "pass": true,
+        "reason": "open_code"
+      }
+    },
+    {
+      "id": "rescience_c_08_02_06",
+      "corpus": "rescience_c_v3_13nov",
+      "title": "[Re] Data-Driven Methods for Balancing Fairness and Efficiency in Ride-Pooling",
+      "authors_package_url": "https://github.com/reproducibilityaccount/reproducing-ridesharing",
+      "package_host": null,
+      "report_url": "https://zenodo.org/record/6574637/files/article.pdf",
+      "replicators_package_url": "https://github.com/reproducibilityaccount/reproducing-ridesharing",
+      "label_id": "L_rescience_c_08_02_06",
+      "v3_url": "https://github.com/reproducibilityaccount/reproducing-ridesharing",
+      "v3_census": {
+        "files": 241,
+        "langs": {
+          "Python": 30
+        },
+        "pass": true,
+        "reason": "open_code"
+      }
+    },
+    {
+      "id": "rescience_c_08_02_08",
+      "corpus": "rescience_c_v3_13nov",
+      "title": "[Re] Reproducibility Study - SCOUTER: Slot Attention-based Classifier for Explainable Image Recognition",
+      "authors_package_url": "https://github.com/kayatb/reproduce_SCOUTER",
+      "package_host": null,
+      "report_url": "https://zenodo.org/record/6574641/files/article.pdf",
+      "replicators_package_url": "https://github.com/kayatb/reproduce_SCOUTER",
+      "label_id": "L_rescience_c_08_02_08",
+      "v3_url": "https://github.com/kayatb/reproduce_SCOUTER",
+      "v3_census": {
+        "files": 185,
+        "langs": {
+          "Python": 164
+        },
+        "pass": true,
+        "reason": "open_code"
+      }
+    },
+    {
+      "id": "rescience_c_08_02_10",
+      "corpus": "rescience_c_v3_13nov",
+      "title": "[Re] GANSpace: Discovering Interpretable GAN Controls",
+      "authors_package_url": "https://github.com/midsterx/ReGANSpace",
+      "package_host": null,
+      "report_url": "https://zenodo.org/record/6574645/files/article.pdf",
+      "replicators_package_url": "https://github.com/midsterx/ReGANSpace",
+      "label_id": "L_rescience_c_08_02_10",
+      "v3_url": "https://github.com/midsterx/ReGANSpace",
+      "v3_census": {
+        "files": 154,
+        "langs": {
+          "Python": 51
+        },
+        "pass": true,
+        "reason": "open_code"
+      }
+    },
+    {
+      "id": "rescience_c_08_02_13",
+      "corpus": "rescience_c_v3_13nov",
+      "title": "[Re] Reproduction and Extension of \"Queens are Powerful too: Mitigating Gender Bias in Dialogue Generation\"",
+      "authors_package_url": "https://github.com/Pnaghavi/Mitigating-Gender-Bias-in-Generated-Text",
+      "package_host": null,
+      "report_url": "https://zenodo.org/record/6574651/files/article.pdf",
+      "replicators_package_url": "https://github.com/Pnaghavi/Mitigating-Gender-Bias-in-Generated-Text",
+      "label_id": "L_rescience_c_08_02_13",
+      "v3_url": "https://github.com/Pnaghavi/Mitigating-Gender-Bias-in-Generated-Text",
+      "v3_census": {
+        "files": 35,
+        "langs": {
+          "Python": 1
+        },
+        "pass": true,
+        "reason": "open_code"
+      }
+    },
+    {
+      "id": "rescience_c_08_02_17",
+      "corpus": "rescience_c_v3_13nov",
+      "title": "[Re] Understanding Self-Supervised Learning Dynamics without Contrastive Pairs",
+      "authors_package_url": "https://github.com/miszkur/SelfSupervisedLearning",
+      "package_host": null,
+      "report_url": "https://zenodo.org/record/6574659/files/article.pdf",
+      "replicators_package_url": "https://github.com/miszkur/SelfSupervisedLearning",
+      "label_id": "L_rescience_c_08_02_17",
+      "v3_url": "https://github.com/miszkur/SelfSupervisedLearning",
+      "v3_census": {
+        "files": 58,
+        "langs": {
+          "Python": 25
+        },
+        "pass": true,
+        "reason": "open_code"
+      }
+    },
+    {
+      "id": "rescience_c_08_02_18",
+      "corpus": "rescience_c_v3_13nov",
+      "title": "[Re] Domain Generalization using Causal Matching",
+      "authors_package_url": "https://github.com/rjiles/causalmatching",
+      "package_host": null,
+      "report_url": "https://zenodo.org/record/6574661/files/article.pdf",
+      "replicators_package_url": "https://github.com/rjiles/causalmatching",
+      "label_id": "L_rescience_c_08_02_18",
+      "v3_url": "https://github.com/rjiles/causalmatching",
+      "v3_census": {
+        "files": 4,
+        "langs": {
+          "Python": 1
+        },
+        "pass": true,
+        "reason": "open_code"
+      }
+    },
+    {
+      "id": "rescience_c_08_02_19",
+      "corpus": "rescience_c_v3_13nov",
+      "title": "[\u00acRe] Reproducibility Study of 'Exacerbating Algorithmic Bias through Fairness Attacks'",
+      "authors_package_url": "https://github.com/DCHamerslag/FACT",
+      "package_host": null,
+      "report_url": "https://zenodo.org/record/6574663/files/article.pdf",
+      "replicators_package_url": "https://github.com/DCHamerslag/FACT",
+      "label_id": "L_rescience_c_08_02_19",
+      "v3_url": "https://github.com/DCHamerslag/FACT",
+      "v3_census": {
+        "files": 1781,
+        "langs": {
+          "Python": 19
+        },
+        "pass": true,
+        "reason": "open_code"
+      }
+    },
+    {
+      "id": "rescience_c_08_02_22",
+      "corpus": "rescience_c_v3_13nov",
+      "title": "[Re] Exacerbating Algorithmic Bias through Fairness Attacks",
+      "authors_package_url": "https://github.com/imandrealombardo/FACT-AI",
+      "package_host": null,
+      "report_url": "https://zenodo.org/record/6574669/files/article.pdf",
+      "replicators_package_url": "https://github.com/imandrealombardo/FACT-AI",
+      "label_id": "L_rescience_c_08_02_22",
+      "v3_url": "https://github.com/imandrealombardo/FACT-AI",
+      "v3_census": {
+        "files": 8236,
+        "langs": {
+          "Python": 17
+        },
+        "pass": true,
+        "reason": "open_code"
+      }
+    },
+    {
+      "id": "rescience_c_08_02_27",
+      "corpus": "rescience_c_v3_13nov",
+      "title": "[Re] Reproducibility Study: Comparing Rewinding and Fine-tuning in Neural Network Pruning",
+      "authors_package_url": "https://github.com/gahaalt/reproducing-comparing-rewinding-and-finetuning",
+      "package_host": null,
+      "report_url": "https://zenodo.org/record/6574679/files/article.pdf",
+      "replicators_package_url": "https://github.com/gahaalt/reproducing-comparing-rewinding-and-finetuning",
+      "label_id": "L_rescience_c_08_02_27",
+      "v3_url": "https://github.com/gahaalt/reproducing-comparing-rewinding-and-finetuning",
+      "v3_census": {
+        "files": 20,
+        "langs": {
+          "Python": 9
+        },
+        "pass": true,
+        "reason": "open_code"
+      }
+    },
+    {
+      "id": "rescience_c_08_02_35",
+      "corpus": "rescience_c_v3_13nov",
+      "title": "[Re] Solving Phase Retrieval With a Learned Reference",
+      "authors_package_url": "https://github.com/tuelwer/machine-learning-reproducibility-challenge-2021",
+      "package_host": null,
+      "report_url": "https://zenodo.org/record/6574695/files/article.pdf",
+      "replicators_package_url": "https://github.com/tuelwer/machine-learning-reproducibility-challenge-2021",
+      "label_id": "L_rescience_c_08_02_35",
+      "v3_url": "https://github.com/tuelwer/machine-learning-reproducibility-challenge-2021",
+      "v3_census": {
+        "files": 25,
+        "langs": {
+          "Python": 11
+        },
+        "pass": true,
+        "reason": "open_code"
+      }
+    },
+    {
+      "id": "rescience_c_08_02_36",
+      "corpus": "rescience_c_v3_13nov",
+      "title": "[Re] Reproducibility Report: Contrastive Learning of Socially-aware Motion Representations",
+      "authors_package_url": "https://github.com/RoopsaSen/social-nce-trajectron-plus-plus",
+      "package_host": null,
+      "report_url": "https://zenodo.org/record/6574697/files/article.pdf",
+      "replicators_package_url": "https://github.com/RoopsaSen/social-nce-trajectron-plus-plus",
+      "label_id": "L_rescience_c_08_02_36",
+      "v3_url": "https://github.com/RoopsaSen/social-nce-trajectron-plus-plus",
+      "v3_census": {
+        "files": 75,
+        "langs": {
+          "Python": 54
+        },
+        "pass": true,
+        "reason": "open_code"
+      }
+    },
+    {
+      "id": "rescience_c_08_02_38",
+      "corpus": "rescience_c_v3_13nov",
+      "title": "[Re] Graph Edit Networks",
+      "authors_package_url": "https://github.com/MarusaOrazem/reproducibility_challenge",
+      "package_host": null,
+      "report_url": "https://zenodo.org/record/6574701/files/article.pdf",
+      "replicators_package_url": "https://github.com/MarusaOrazem/reproducibility_challenge",
+      "label_id": "L_rescience_c_08_02_38",
+      "v3_url": "https://github.com/MarusaOrazem/reproducibility_challenge",
+      "v3_census": {
+        "files": 906,
+        "langs": {
+          "Python": 478,
+          "R": 1
+        },
+        "pass": true,
+        "reason": "open_code"
+      }
+    },
+    {
+      "id": "rescience_c_08_02_43",
+      "corpus": "rescience_c_v3_13nov",
+      "title": "[Re] Replication Study of DECAF: Generating Fair Synthetic Data Using Causally-Aware Generative Networks",
+      "authors_package_url": "https://github.com/ShuaiWang97/UvA_FACT2022",
+      "package_host": null,
+      "report_url": "https://zenodo.org/record/6574711/files/article.pdf",
+      "replicators_package_url": "https://github.com/ShuaiWang97/UvA_FACT2022",
+      "label_id": "L_rescience_c_08_02_43",
+      "v3_url": "https://github.com/ShuaiWang97/UvA_FACT2022",
+      "v3_census": {
+        "files": 36,
+        "langs": {
+          "Python": 11
+        },
+        "pass": true,
+        "reason": "open_code"
+      }
+    },
+    {
+      "id": "rescience_c_08_02_46",
+      "corpus": "rescience_c_v3_13nov",
+      "title": "[Re] Lifting 2D StyleGAN for 3D-Aware Face Generation",
+      "authors_package_url": "https://github.com/yilmazdoga/lifting-2d-stylegan-for-3d-aware-face-generation",
+      "package_host": null,
+      "report_url": "https://zenodo.org/record/6574719/files/article.pdf",
+      "replicators_package_url": "https://github.com/yilmazdoga/lifting-2d-stylegan-for-3d-aware-face-generation",
+      "label_id": "L_rescience_c_08_02_46",
+      "v3_url": "https://github.com/yilmazdoga/lifting-2d-stylegan-for-3d-aware-face-generation",
+      "v3_census": {
+        "files": 294,
+        "langs": {
+          "Python": 50
+        },
+        "pass": true,
+        "reason": "open_code"
+      }
+    },
+    {
+      "id": "rescience_c_08_02_47",
+      "corpus": "rescience_c_v3_13nov",
+      "title": "[Re] Learning Unknown from Correlations: Graph Neural Network for Inter-novel-protein Interaction Prediction",
+      "authors_package_url": "https://github.com/zrimseku/Reproducibility-Challenge",
+      "package_host": null,
+      "report_url": "https://zenodo.org/record/6574721/files/article.pdf",
+      "replicators_package_url": "https://github.com/zrimseku/Reproducibility-Challenge",
+      "label_id": "L_rescience_c_08_02_47",
+      "v3_url": "https://github.com/zrimseku/Reproducibility-Challenge",
+      "v3_census": {
+        "files": 26,
+        "langs": {
+          "Python": 12
+        },
+        "pass": true,
+        "reason": "open_code"
+      }
+    },
+    {
+      "id": "rescience_c_09_01_03",
+      "corpus": "rescience_c_v3_13nov",
+      "title": "[Re] Inter-areal Balanced Amplification Enhances Signal Propagation in a Large-Scale Circuit Model of the Primate Cortex",
+      "authors_package_url": "https://github.com/ViniciusLima94/ReScience-Joglekar/tree/master/code",
+      "package_host": null,
+      "report_url": "https://zenodo.org/record/10257800/files/article.pdf",
+      "replicators_package_url": "https://github.com/ViniciusLima94/ReScience-Joglekar/tree/master/code",
+      "label_id": "L_rescience_c_09_01_03",
+      "v3_url": "https://github.com/ViniciusLima94/ReScience-Joglekar/tree/master/code",
+      "v3_census": {
+        "files": 136,
+        "langs": {
+          "Python": 10
+        },
+        "pass": true,
+        "reason": "open_code"
+      }
+    },
+    {
+      "id": "rescience_c_09_02_01",
+      "corpus": "rescience_c_v3_13nov",
+      "title": "[Re] G-Mixup: Graph Data Augmentation for Graph Classification",
+      "authors_package_url": "https://github.com/eomeragic1/g-mixup-reproducibility",
+      "package_host": null,
+      "report_url": "https://zenodo.org/record/8173650/files/article.pdf",
+      "replicators_package_url": "https://github.com/eomeragic1/g-mixup-reproducibility",
+      "label_id": "L_rescience_c_09_02_01",
+      "v3_url": "https://github.com/eomeragic1/g-mixup-reproducibility",
+      "v3_census": {
+        "files": 64,
+        "langs": {
+          "Python": 24
+        },
+        "pass": true,
+        "reason": "open_code"
+      }
+    },
+    {
+      "id": "rescience_c_09_02_02",
+      "corpus": "rescience_c_v3_13nov",
+      "title": "[Re] Exact Feature Distribution Matching for Arbitrary Style Transfer and Domain Generalization",
+      "authors_package_url": "https://github.com/birdortyedi/efdm-pytorch",
+      "package_host": null,
+      "report_url": "https://zenodo.org/record/8173652/files/article.pdf",
+      "replicators_package_url": "https://github.com/birdortyedi/efdm-pytorch",
+      "label_id": "L_rescience_c_09_02_02",
+      "v3_url": "https://github.com/birdortyedi/efdm-pytorch",
+      "v3_census": {
+        "files": 523,
+        "langs": {
+          "Python": 39
+        },
+        "pass": true,
+        "reason": "open_code"
+      }
+    },
+    {
+      "id": "rescience_c_09_02_03",
+      "corpus": "rescience_c_v3_13nov",
+      "title": "[Re] End-to-end Algorithm Synthesis with Recurrent Networks: Logical Extrapolation Without Overthinking",
+      "authors_package_url": "https://github.com/mcleish7/MLRC-deep-thinking",
+      "package_host": null,
+      "report_url": "https://zenodo.org/record/8173654/files/article.pdf",
+      "replicators_package_url": "https://github.com/mcleish7/MLRC-deep-thinking",
+      "label_id": "L_rescience_c_09_02_03",
+      "v3_url": "https://github.com/mcleish7/MLRC-deep-thinking",
+      "v3_census": {
+        "files": 60,
+        "langs": {
+          "Python": 30
+        },
+        "pass": true,
+        "reason": "open_code"
+      }
+    },
+    {
+      "id": "rescience_c_09_02_07",
+      "corpus": "rescience_c_v3_13nov",
+      "title": "[Re] Bandit Theory and Thompson Sampling-guided Directed Evolution for Sequence Optimization",
+      "authors_package_url": "https://github.com/lukazontar/RC2022-Bandit-Theory-and-Thompson-Sampling-Guided-Directed-Evolution-for-Sequence-Optimization",
+      "package_host": null,
+      "report_url": "https://zenodo.org/record/8173664/files/article.pdf",
+      "replicators_package_url": "https://github.com/lukazontar/RC2022-Bandit-Theory-and-Thompson-Sampling-Guided-Directed-Evolution-for-Sequence-Optimization",
+      "label_id": "L_rescience_c_09_02_07",
+      "v3_url": "https://github.com/lukazontar/RC2022-Bandit-Theory-and-Thompson-Sampling-Guided-Directed-Evolution-for-Sequence-Optimization",
+      "v3_census": {
+        "files": 37,
+        "langs": {
+          "Python": 25
+        },
+        "pass": true,
+        "reason": "open_code"
+      }
+    },
+    {
+      "id": "rescience_c_09_02_09",
+      "corpus": "rescience_c_v3_13nov",
+      "title": "[Re] Easy Bayesian Transfer Learning with Informative Priors",
+      "authors_package_url": "https://github.com/MartinSpendl/ML-reproducibility-challenge-23",
+      "package_host": null,
+      "report_url": "https://zenodo.org/record/8173668/files/article.pdf",
+      "replicators_package_url": "https://github.com/MartinSpendl/ML-reproducibility-challenge-23",
+      "label_id": "L_rescience_c_09_02_09",
+      "v3_url": "https://github.com/MartinSpendl/ML-reproducibility-challenge-23",
+      "v3_census": {
+        "files": 98,
+        "langs": {
+          "Python": 90
+        },
+        "pass": true,
+        "reason": "open_code"
+      }
+    },
+    {
+      "id": "rescience_c_09_02_11",
+      "corpus": "rescience_c_v3_13nov",
+      "title": "[Re] Reproducibility Study of \u201cLabel-Free Explainability for Unsupervised Models\u201d",
+      "authors_package_url": "https://github.com/valentinosPariza/Re-Label-Free-XAI",
+      "package_host": null,
+      "report_url": "https://zenodo.org/record/8173674/files/article.pdf",
+      "replicators_package_url": "https://github.com/valentinosPariza/Re-Label-Free-XAI",
+      "label_id": "L_rescience_c_09_02_11",
+      "v3_url": "https://github.com/valentinosPariza/Re-Label-Free-XAI",
+      "v3_census": {
+        "files": 38,
+        "langs": {
+          "Python": 30
+        },
+        "pass": true,
+        "reason": "open_code"
+      }
+    },
+    {
+      "id": "rescience_c_09_02_15",
+      "corpus": "rescience_c_v3_13nov",
+      "title": "[Re] On the Reproducibility of \"FairCal: Fairness Calibration for Face Verification\"",
+      "authors_package_url": "https://github.com/margajdon/reproduction-FAIRCAL",
+      "package_host": null,
+      "report_url": "https://zenodo.org/record/8173686/files/article.pdf",
+      "replicators_package_url": "https://github.com/margajdon/reproduction-FAIRCAL",
+      "label_id": "L_rescience_c_09_02_15",
+      "v3_url": "https://github.com/margajdon/reproduction-FAIRCAL",
+      "v3_census": {
+        "files": 26,
+        "langs": {
+          "Python": 22
+        },
+        "pass": true,
+        "reason": "open_code"
+      }
+    },
+    {
+      "id": "rescience_c_09_02_16",
+      "corpus": "rescience_c_v3_13nov",
+      "title": "[Re] Reproducibility Study: Label-Free Explainability for Unsupervised Models",
+      "authors_package_url": "https://github.com/ayiork/Label-Free-XAI",
+      "package_host": null,
+      "report_url": "https://zenodo.org/record/8173688/files/article.pdf",
+      "replicators_package_url": "https://github.com/ayiork/Label-Free-XAI",
+      "label_id": "L_rescience_c_09_02_16",
+      "v3_url": "https://github.com/ayiork/Label-Free-XAI",
+      "v3_census": {
+        "files": 47,
+        "langs": {
+          "Python": 27
+        },
+        "pass": true,
+        "reason": "open_code"
+      }
+    },
+    {
+      "id": "rescience_c_09_02_21",
+      "corpus": "rescience_c_v3_13nov",
+      "title": "[Re] Exploring the Explainability of Bias in Image Captioning Models",
+      "authors_package_url": "https://github.com/martentyrk/mlrc2022hirota",
+      "package_host": null,
+      "report_url": "https://zenodo.org/record/8173703/files/article.pdf",
+      "replicators_package_url": "https://github.com/martentyrk/mlrc2022hirota",
+      "label_id": "L_rescience_c_09_02_21",
+      "v3_url": "https://github.com/martentyrk/mlrc2022hirota",
+      "v3_census": {
+        "files": 123,
+        "langs": {
+          "Python": 14
+        },
+        "pass": true,
+        "reason": "open_code"
+      }
+    },
+    {
+      "id": "rescience_c_09_02_22",
+      "corpus": "rescience_c_v3_13nov",
+      "title": "[\u00acRe] Reproducibility study of \u2018Proto2Proto: Can you recognize the car, the way I do?\u2019",
+      "authors_package_url": "https://github.com/gersondekleuver/Fact",
+      "package_host": null,
+      "report_url": "https://zenodo.org/record/8173705/files/article.pdf",
+      "replicators_package_url": "https://github.com/gersondekleuver/Fact",
+      "label_id": "L_rescience_c_09_02_22",
+      "v3_url": "https://github.com/gersondekleuver/Fact",
+      "v3_census": {
+        "files": 135,
+        "langs": {
+          "Python": 82
+        },
+        "pass": true,
+        "reason": "open_code"
+      }
+    },
+    {
+      "id": "rescience_c_09_02_26",
+      "corpus": "rescience_c_v3_13nov",
+      "title": "[Re] Reproducibility Study of \"Quantifying Societal Bias Amplification in Image Captioning\"",
+      "authors_package_url": "https://github.com/fbaratov/mlrc-lic-plus-age",
+      "package_host": null,
+      "report_url": "https://zenodo.org/record/8173715/files/article.pdf",
+      "replicators_package_url": "https://github.com/fbaratov/mlrc-lic-plus-age",
+      "label_id": "L_rescience_c_09_02_26",
+      "v3_url": "https://github.com/fbaratov/mlrc-lic-plus-age",
+      "v3_census": {
+        "files": 110,
+        "langs": {
+          "Python": 20
+        },
+        "pass": true,
+        "reason": "open_code"
+      }
+    },
+    {
+      "id": "rescience_c_09_02_27",
+      "corpus": "rescience_c_v3_13nov",
+      "title": "[Re] On the reproducibility of \"CrossWalk: Fairness-Enhanced Node Representation Learning\"",
+      "authors_package_url": "https://github.com/jonathan-gerb/crosswalk-reproduction",
+      "package_host": null,
+      "report_url": "https://zenodo.org/record/8173717/files/article.pdf",
+      "replicators_package_url": "https://github.com/jonathan-gerb/crosswalk-reproduction",
+      "label_id": "L_rescience_c_09_02_27",
+      "v3_url": "https://github.com/jonathan-gerb/crosswalk-reproduction",
+      "v3_census": {
+        "files": 137,
+        "langs": {
+          "Python": 29
+        },
+        "pass": true,
+        "reason": "open_code"
+      }
+    },
+    {
+      "id": "rescience_c_09_02_32",
+      "corpus": "rescience_c_v3_13nov",
+      "title": "[Re] If you like Shapley, then you'll love the core",
+      "authors_package_url": "https://github.com/aai-institute/mlrc22-like-shapley-love-the-core",
+      "package_host": null,
+      "report_url": "https://zenodo.org/record/8173733/files/article.pdf",
+      "replicators_package_url": "https://github.com/aai-institute/mlrc22-like-shapley-love-the-core",
+      "label_id": "L_rescience_c_09_02_32",
+      "v3_url": "https://github.com/aai-institute/mlrc22-like-shapley-love-the-core",
+      "v3_census": {
+        "files": 28,
+        "langs": {
+          "Python": 12
+        },
+        "pass": true,
+        "reason": "open_code"
+      }
+    },
+    {
+      "id": "rescience_c_09_02_35",
+      "corpus": "rescience_c_v3_13nov",
+      "title": "[Re] Exploring the Role of Grammar and Word Choice in Bias Toward African American English (AAE) in Hate Speech Classification",
+      "authors_package_url": "https://github.com/indianspeedster/mlr_2022.git",
+      "package_host": null,
+      "report_url": "https://zenodo.org/record/8173739/files/article.pdf",
+      "replicators_package_url": "https://github.com/indianspeedster/mlr_2022.git",
+      "label_id": "L_rescience_c_09_02_35",
+      "v3_url": "https://github.com/indianspeedster/mlr_2022.git",
+      "v3_census": {
+        "files": 15,
+        "langs": {
+          "Python": 6
+        },
+        "pass": true,
+        "reason": "open_code"
+      }
+    },
+    {
+      "id": "rescience_c_09_02_39",
+      "corpus": "rescience_c_v3_13nov",
+      "title": "[Re] CrossWalk: Fairness-enhanced Node Representation Learning",
+      "authors_package_url": "https://github.com/Dawlau/FACT-AI",
+      "package_host": null,
+      "report_url": "https://zenodo.org/record/8173749/files/article.pdf",
+      "replicators_package_url": "https://github.com/Dawlau/FACT-AI",
+      "label_id": "L_rescience_c_09_02_39",
+      "v3_url": "https://github.com/Dawlau/FACT-AI",
+      "v3_census": {
+        "files": 84,
+        "langs": {
+          "Python": 36
+        },
+        "pass": true,
+        "reason": "open_code"
+      }
+    },
+    {
+      "id": "rescience_c_09_02_41",
+      "corpus": "rescience_c_v3_13nov",
+      "title": "[Re] On Explainability of Graph Neural Networks via Subgraph Explorations",
+      "authors_package_url": "https://github.com/ymahlau/subgraphx",
+      "package_host": null,
+      "report_url": "https://zenodo.org/record/8173753/files/article.pdf",
+      "replicators_package_url": "https://github.com/ymahlau/subgraphx",
+      "label_id": "L_rescience_c_09_02_41",
+      "v3_url": "https://github.com/ymahlau/subgraphx",
+      "v3_census": {
+        "files": 113,
+        "langs": {
+          "Python": 23
+        },
+        "pass": true,
+        "reason": "open_code"
+      }
+    },
+    {
+      "id": "rescience_c_10_01_01",
+      "corpus": "rescience_c_v3_13nov",
+      "title": "[Re] When Does Label Smoothing Help?",
+      "authors_package_url": "https://github.com/sdwagner/re-labelsmoothing/",
+      "package_host": null,
+      "report_url": "https://zenodo.org/records/14953654/files/article.pdf",
+      "replicators_package_url": "https://github.com/sdwagner/re-labelsmoothing/",
+      "label_id": "L_rescience_c_10_01_01",
+      "v3_url": "https://github.com/sdwagner/re-labelsmoothing/",
+      "v3_census": {
+        "files": 181,
+        "langs": {
+          "Python": 25
+        },
+        "pass": true,
+        "reason": "open_code"
+      }
+    },
+    {
+      "id": "rescience_c_10_01_05",
+      "corpus": "rescience_c_v3_13nov",
+      "title": "[Re] Model of thalamocortical slow-wave sleep oscillations and transitions to activated states",
+      "authors_package_url": "https://github.com/Mathilde-Reynes/ReynesAussel2024.git",
+      "package_host": null,
+      "report_url": "https://zenodo.org/record/16529268/files/article.pdf",
+      "replicators_package_url": "https://github.com/Mathilde-Reynes/ReynesAussel2024.git",
+      "label_id": "L_rescience_c_10_01_05",
+      "v3_url": "https://github.com/Mathilde-Reynes/ReynesAussel2024.git",
+      "v3_census": {
+        "files": 45,
+        "langs": {
+          "Python": 17
+        },
+        "pass": true,
+        "reason": "open_code"
+      }
+    }
+  ],
+  "n": 69,
+  "n_error_present": 12,
+  "n_clean_reproduced": 57,
+  "frozen": "2026-11-13T22:44:35"
+}

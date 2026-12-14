@@ -1,0 +1,214 @@
+{
+  "id": "external_labels_v2_si_supplement",
+  "note": "New clean_reproduced labels for openly downloadable R/Python packages already in the v1 universe. Quotes are verbatim from the Brodeur et al. (2026) Nature SI 'List of Articles and Reproduction' (line-break hyphenation removed only). Left unlabeled from the same 19: bn2026_012 (SI abstract is 'See entry below'; author thank-you is not the report), bn2026_034 (robustness only, no computational or coding-error sentence), bn2026_052 (needs its own DP 76 quote, not the sibling SI entry), bn2026_058 (software-version non-reproducibility, not a coding error and not clean), bn2026_070 (robustness/conceptual replication, no clear computational sentence), bn2026_104 (only 'replicable under alternative specifications').",
+  "labels": [
+    {
+      "id": "L_bn2026_002",
+      "package_id": "bn2026_002",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "We were able to reproduce the main results.",
+      "source": {
+        "document": "Brodeur et al. (2026) Nature supplementary information, 'List of Articles and Reproduction'",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": "https://osf.io/yf48r/",
+        "doi": "https://doi.org/10.1111/ajps.12599"
+      },
+      "qualifier": null,
+      "label_origin": "brodeur_si_v2_supplement_13nov"
+    },
+    {
+      "id": "L_bn2026_015",
+      "package_id": "bn2026_015",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "We conduct a computational replication of the main results of the paper using the same procedures and original data. Our results confirm the sign, magnitude and statistical significance of the author\u2019s reported estimates across each of their five main findings.",
+      "source": {
+        "document": "Brodeur et al. (2026) Nature supplementary information, 'List of Articles and Reproduction'",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": "https://econpapers.repec.org/paper/zbwi4rdps/42.htm",
+        "doi": "https://doi.org/10.1093/restud/rdab043"
+      },
+      "qualifier": null,
+      "label_origin": "brodeur_si_v2_supplement_13nov"
+    },
+    {
+      "id": "L_bn2026_027",
+      "package_id": "bn2026_027",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "We computationally replicate Kim\u2019s results, finding no major errors in her coding or statistical procedure.",
+      "source": {
+        "document": "Brodeur et al. (2026) Nature supplementary information, 'List of Articles and Reproduction'",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": "https://osf.io/xf5w2/",
+        "doi": "https://doi.org/10.1111/ajps.12702"
+      },
+      "qualifier": null,
+      "label_origin": "brodeur_si_v2_supplement_13nov"
+    },
+    {
+      "id": "L_bn2026_029",
+      "package_id": "bn2026_029",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "Successful computational reproducibility.",
+      "source": {
+        "document": "Brodeur et al. (2026) Nature supplementary information, 'List of Articles and Reproduction'",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": null,
+        "doi": "https://doi.org/10.1111/ajps.12570"
+      },
+      "qualifier": "SI records no separate full report; the verdict is in the SI list itself.",
+      "label_origin": "brodeur_si_v2_supplement_13nov"
+    },
+    {
+      "id": "L_bn2026_031",
+      "package_id": "bn2026_031",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "We re-run the code for all tests in this paper, successfully reproducing its results in a preliminary replication.",
+      "source": {
+        "document": "Brodeur et al. (2026) Nature supplementary information, 'List of Articles and Reproduction'",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": "https://econpapers.repec.org/paper/zbwi4rdps/36.htm",
+        "doi": "https://doi.org/10.1017/S0003055421000691"
+      },
+      "qualifier": null,
+      "label_origin": "brodeur_si_v2_supplement_13nov"
+    },
+    {
+      "id": "L_bn2026_041",
+      "package_id": "bn2026_041",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "We reproduce these results using the original code and data and test the robustness by (i) including participants excluded for time to complete the survey, (ii) extending the analysis of misperceptions to all survey respondents, and (iii) using alternative authoritative estimates of the proportion of immigrants. We find that these checks marginally change the estimates of the size of the misperception but do not change the conclusions to be drawn from the analysis. Alesina et al. (2023) also test the effect on support for redistribution of showing videos on immigrant characteristics. We computationally reproduced the treatment effects on support for redistribution.",
+      "source": {
+        "document": "Brodeur et al. (2026) Nature supplementary information, 'List of Articles and Reproduction'",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": "https://econpapers.repec.org/paper/zbwi4rdps/40.htm",
+        "doi": "https://doi.org/10.1093/restud/rdac011"
+      },
+      "qualifier": null,
+      "label_origin": "brodeur_si_v2_supplement_13nov"
+    },
+    {
+      "id": "L_bn2026_042",
+      "package_id": "bn2026_042",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "Using only data provided by the author in the original dataset, I first verified that results are reproducible when using alternative software.",
+      "source": {
+        "document": "Brodeur et al. (2026) Nature supplementary information, 'List of Articles and Reproduction'",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": "https://osf.io/gx4d6/",
+        "doi": "https://doi.org/10.1111/ajps.12646"
+      },
+      "qualifier": null,
+      "label_origin": "brodeur_si_v2_supplement_13nov"
+    },
+    {
+      "id": "L_bn2026_045",
+      "package_id": "bn2026_045",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "All findings presented in the main text of the paper can be replicated using the original Stata code and verified thoroughly using R.",
+      "source": {
+        "document": "Brodeur et al. (2026) Nature supplementary information, 'List of Articles and Reproduction'",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": "https://www.econstor.eu/bitstream/10419/272845/1/I4R-DP043.pdf",
+        "doi": "https://doi.org/10.1093/restud/rdab087"
+      },
+      "qualifier": null,
+      "label_origin": "brodeur_si_v2_supplement_13nov"
+    },
+    {
+      "id": "L_bn2026_051",
+      "package_id": "bn2026_051",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "First, we reproduced the paper\u2019s findings, though with Matlab version-specific issues.",
+      "source": {
+        "document": "Brodeur et al. (2026) Nature supplementary information, 'List of Articles and Reproduction'",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": "https://econpapers.repec.org/paper/zbwi4rdps/77.htm",
+        "doi": "https://doi.org/10.1093/ej/ueab086"
+      },
+      "qualifier": "The SI also notes Matlab version-specific issues, which are an environment matter, not a named coding error in the analysis.",
+      "label_origin": "brodeur_si_v2_supplement_13nov"
+    },
+    {
+      "id": "L_bn2026_065",
+      "package_id": "bn2026_065",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "We were able to reproduce the paper\u2019s findings using the same code and software.",
+      "source": {
+        "document": "Brodeur et al. (2026) Nature supplementary information, 'List of Articles and Reproduction'",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": "https://econpapers.repec.org/paper/zbwi4rdps/73.htm",
+        "doi": "https://doi.org/10.1086/718978"
+      },
+      "qualifier": null,
+      "label_origin": "brodeur_si_v2_supplement_13nov"
+    },
+    {
+      "id": "L_bn2026_066",
+      "package_id": "bn2026_066",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "My effect and uncertainty estimates barely differ from the original estimates (when compared with like estimation procedures), with any discrepancies attributable to simulation error.",
+      "source": {
+        "document": "Brodeur et al. (2026) Nature supplementary information, 'List of Articles and Reproduction'",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": "https://osf.io/y8ubt/",
+        "doi": "https://doi.org/10.1111/ajps.12566"
+      },
+      "qualifier": "The replicator also discusses a weighting-scheme disagreement, which is not described as a coding error.",
+      "label_origin": "brodeur_si_v2_supplement_13nov"
+    },
+    {
+      "id": "L_bn2026_081",
+      "package_id": "bn2026_081",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "We find that the main results of the paper are reproducible and robust to multiple alternative specifications.",
+      "source": {
+        "document": "Brodeur et al. (2026) Nature supplementary information, 'List of Articles and Reproduction'",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": "https://econpapers.repec.org/paper/zbwi4rdps/69.htm",
+        "doi": "https://doi.org/10.1111/ajps.12636"
+      },
+      "qualifier": null,
+      "label_origin": "brodeur_si_v2_supplement_13nov"
+    },
+    {
+      "id": "L_bn2026_094",
+      "package_id": "bn2026_094",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "First, we were able to reproduce the original authors\u2019 major empirical results, but only after editing the program for it to run on our computing platform.",
+      "source": {
+        "document": "Brodeur et al. (2026) Nature supplementary information, 'List of Articles and Reproduction'",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": "https://github.com/atyho/Ottawa-Replication-Games-2023/",
+        "doi": "https://doi.org/10.1093/qje/qjab042"
+      },
+      "qualifier": "The SI attributes remaining small discrepancies to simulations (e.g. bootstrapped standard errors) and platform edits, not a named coding error.",
+      "label_origin": "brodeur_si_v2_supplement_13nov"
+    }
+  ]
+}

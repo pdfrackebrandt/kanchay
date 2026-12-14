@@ -1,0 +1,30 @@
+{
+ "frozen_at": "2026-12-14 08:23 GMT",
+ "set_sha256": "d55a819a654fdf3cd90be0971070a620b556f98009e0c9c94d6c02688034d2ba",
+ "files": {
+  "v6/agent_corebench.py": "46a4839c41d6941d2ce7f8ad7029fdd6b4f53630db7cd561c2afc6bcf9b4ca5a",
+  "v6/paper_agent.py": "96d50b2db289cc6cb55e31adca7288dcfbb7adc6b84a50fcf460e9447d144fde",
+  "v6/PLAN_ARM_C.md": "9053585f1918382c87321c2e1b41df30825eaacdf6c5de6fbe1bd9b77fba76a5",
+  "v6/test_arm_c.py": "167d7b5f68a645f8a8643e72044a2b324f2592e354edfd1c7686e95b7dc75163",
+  "v6/eg_arm_c.py": "92249bc327a8020024d62e9acffa6b166236634038926af41101024f7118b4f8",
+  "v5/run_corebench.py": "789c8fa41eec9c03aad9f42500e7d44979aa26b1e815d9303e54e2dfc415b910",
+  "v5/score_corebench.py": "4a9ed0012a6f287c6eb816178f2ee5107d894c4f31638e947575842a2920506d",
+  "v5/TARGETS_B6C.json": "a96a9d1c35845bd3c3e0ed3619bac4e43feb1db7dad7fcb55169511ffc784513",
+  "sets/code_heldout_b6c.json": "afc8fc5d3b58608f968d95d70f8e86720241383013a7f6505559b444724935bf",
+  "v4i2/targets.py": "6aa17741d67f9b0c2e5804181cc6622fa8f4084ed26bdc28d866df4d04a3733e",
+  "code_check.py": "aca9ced2f41b938ceecf95550372bcfcc2c9c5fa5174b6d97764d2db67774e26",
+  "corebench_work/blind_test.json": "f43257152fdf817fa977ca796720536d68da0b92f7f9e17dc186e6dc45877259",
+  "corebench_work/capsule_sizes.json": "57a2263dcdbf17145ca487ad7c6adcf89131f002420f7f111d4485a8fb3db31e"
+ },
+ "config": {
+  "agent_model": "claude-sonnet-5-5",
+  "provider": "anthropic",
+  "sampling": "API defaults (no temperature set)",
+  "wall_min": 60,
+  "max_turns": 70,
+  "cmd_timeout_s": 1800,
+  "lanes": 4,
+  "checker": "frozen v5 Component Q, Qwen 3.8 27B rung off, claude-sonnet-5-5",
+  "budget_stop_usd": 250
+ }
+}

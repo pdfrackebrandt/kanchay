@@ -1,0 +1,12 @@
+MODEL: Qwen 3.8 27B
+
+(1) RESTATE THE CHANGE
+The software infrastructure has been updated to correct two specific defects identified during the initial held-out execution of 40 packages, before any outcomes were reviewed. First, PyTorch is now explicitly installed from CPU-only sources using uv's `--torch-backend cpu` flag (with `UV_TORCH_BACKEND=cpu` set globally), replacing previous unsafe-best-match resolution that had pulled CUDA wheels; a disk-space guard prevents building deposit-date virtual environments when less than 5.6 GB free space remains, with the run continuing in the default environment if skipped. Second, the system's apt index is refreshed once per run before the first sysreqs install (previously failing with HTTP 404 due to stale index), and package installation is retried once with `--fix-missing`. The new code layer "code-v4infra5b" imports the frozen base unchanged and overrides only these components. Hashes will be frozen, then all 40 held-out packages restarted from scratch under v4infra5b; the two quarantined packages are rerun identically to others, with their prior outputs never scored. This is a disclosed sensitivity analysis, not pooled with pre-registered headline results.
+
+(2) ATTACK
+Bias: No outcome bias—no held-out result was read before patching; all 40 packages restart fresh under identical conditions. The disk-guard skip (default environment instead of deposit-date venv when <5.6 GB free) could theoretically alter runtime behavior, but the run continues and no package is dropped; skipped cases must be tracked and reported. Reproducibility: `UV_TORCH_BACKEND=cpu` set globally ensures only torch resolution changes—no other packages affected by this environment variable. Venv cleanup (rm -rf uvcache) after each build is safe; no lingering state. The apt retry with --fix-missing covers any partial install failures. No held-out information leaked.
+
+(3) VERDICT
+GO, provided: (a) disk-guard skipped cases are explicitly logged and reported; (b) all 40 packages complete under v4infra5b before any scoring; (c) the two quarantined packages' prior outputs remain unscored; (d) no further code changes without new review.
+
+VERDICT: GO

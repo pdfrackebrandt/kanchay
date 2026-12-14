@@ -1,0 +1,1166 @@
+{
+  "id": "external_labels_v1",
+  "frozen": "2026-11-13",
+  "note": "Only cases with an explicit, citable statement in a public I4R report or the Nature SI entry are labeled. This file includes the 13 Nov 2026 v1.1 amendment (12 additional clean_reproduced labels from public I4R discussion papers not already in the v1 universe), still made before any package is scored. Counts are 35 error_present and 36 clean_reproduced, which meets the pre-registered ≥30 + ≥30 scoring threshold. The first freeze (12 error_present, 6 clean_reproduced, sha256 4ad9edd527d3412b7884793b8db7d5ea17b5e774cc39291b7772d1c3d11eeae8) and the second freeze (35 error_present, 24 clean_reproduced, sha256 e2340c8be50d02ce5c1b4cfa7b22634d7ad8395342c8ba975a511837b44dbe53) remain in git history.",
+  "counts": {
+    "error_present": 35,
+    "clean_reproduced": 36,
+    "transcription_only": 1,
+    "unlabeled_in_v1_universe": 117,
+    "v1_1_added": 12
+  },
+  "reviewed_not_labeled": [
+    {
+      "package_id": "bn2026_035",
+      "reason": "SI mentions 'correcting the errors in voter registration rates' but does not clearly classify them as coding errors versus measurement issues. Left unlabeled until I4R DP 32 is read."
+    },
+    {
+      "package_id": "bn2026_014",
+      "reason": "Full I4R comment on Wilson was read. It discusses minor differences when reproducing descriptive statistics and then a robustness/direct-replication exercise, but does not contain an explicit statement that a coding error was found or that no coding errors were found."
+    },
+    {
+      "package_id": "bn2026_019",
+      "reason": "Full replication report was read (Replication report_Final2.pdf, not the author response). The authors say the main figures are reproducible after a computational reproduction of Figure 4 in Stata, but there is no explicit 'coding error' or 'no coding errors' sentence."
+    },
+    {
+      "package_id": "bn2026_043",
+      "reason": "Full report (Replicating Grosjean et al.) was read. It flags a modelling issue with counties that have multiple Trump rally treatments, not an explicit coding error, and does not say that no coding errors were found."
+    },
+    {
+      "package_id": "bn2026_002",
+      "reason": "Full comment was read. Replicators recoded the analysis in different software and say they were able to replicate the main results. The only issue described is that it was unclear how leftright_identity was constructed because it was already calculated in the analysis table. That is a documentation/clarity issue, not an explicit coding error, and there is no 'no coding errors' sentence."
+    },
+    {
+      "package_id": "bn2026_059",
+      "reason": "The report says it is 'not clear whether this was an intentional choice by the authors or a coding error.' Not labeled as error_present or clean."
+    },
+    {
+      "package_id": "bn2026_092",
+      "reason": "The report says a mismatch 'appears to reflect a typo in the text rather than a coding error.' Not labeled."
+    },
+    {
+      "package_id": "bn2026_098",
+      "reason": "The report says a mismatch 'is likely an issue of exposition rather than a coding error.' Not labeled."
+    },
+    {
+      "package_id": "ps326_009",
+      "reason": "Appendix B lists this Psychological Science article twice (same title, DOI, and OSF report URL as ps326_010). The harvested report is therefore the same file for both IDs. Not labeled twice; left unlabeled until/unless a distinct report exists."
+    },
+    {
+      "package_id": "ps326_010",
+      "reason": "Duplicate Appendix B entry of ps326_009 (same DOI and report URL). See ps326_009."
+    },
+    {
+      "package_id": "ps326_033",
+      "reason": "The report describes a coding error in the survey (monologue-disagreement condition), already disclosed in the original paper, which made those conditions unanalysable. That is a data-collection instrument error, not a demonstrated error in the analysis-package code, so it is not labeled error_present."
+    },
+    {
+      "package_id": "ps326_059",
+      "reason": "Appendix B lists this Psychological Science article twice (same title, DOI, and OSF report URL as ps326_058). The harvested report is the same file for both IDs. Labeled once as ps326_058 (error_present)."
+    },
+    {
+      "package_id": "bn2026_048",
+      "reason": "The report says 'a few coding issues needed to be fixed', but the issues immediately described are missing Stata packages and path/environment dependence, which Brodeur-style coding-error labels exclude. Not labeled as error_present."
+    }
+  ],
+  "labels": [
+    {
+      "id": "L_bn2026_001",
+      "package_id": "bn2026_001",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "First, we reproduce the main finding using the authors’ original data and method. We do not find any coding errors that undermine the authors’ analysis or conclusions.",
+      "source": {
+        "document": "Brodeur et al. (2026) Nature supplementary information, 'List of Articles and Reproduction'",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": "https://econpapers.repec.org/paper/zbwi4rdps/97.htm",
+        "doi": "https://doi.org/10.1086/714924"
+      },
+      "qualifier": "The SI wording is 'no coding errors that undermine the authors’ analysis or conclusions', not a blanket 'no coding errors'."
+    },
+    {
+      "id": "L_bn2026_003",
+      "package_id": "bn2026_003",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "First, we reproduce the papers’ main findings and find no coding errors.",
+      "source": {
+        "document": "Brodeur et al. (2026) Nature supplementary information, 'List of Articles and Reproduction'",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": "https://econpapers.repec.org/paper/zbwi4rdps/47.htm",
+        "doi": "https://doi.org/10.1257/app.20180463"
+      }
+    },
+    {
+      "id": "L_bn2026_004",
+      "package_id": "bn2026_004",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "quote": "We did not observe any coding errors in the original R code. We were able to reproduce the results presented in the original authors’ Table 1 / Table A3 (“Racial Flux, Voting Behavior, and Racial Attitudes (Whites)”) and Figure 2 (“Racial flux, voting behavior, and racial attitudes (Whites) - predicted probabilities”) using their main code.",
+      "source": {
+        "document": "Institute for Replication discussion paper / replication report, as cited from the Brodeur et al. (2026) Nature SI list",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": "https://econpapers.repec.org/paper/zbwi4rdps/61.htm",
+        "doi": "https://doi.org/10.1086/716289"
+      },
+      "quote_is_from": "I4R DP No. 61, section 2 Reproducibility"
+    },
+    {
+      "id": "L_bn2026_009",
+      "package_id": "bn2026_009",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "quote": "We run the codes and reproduce the results in Tables 1 and 2. The structure of the table is the same as in the original study. We find that the point estimates are identical, with the sign, magnitude and statistical significance all being reproduced. No coding errors were encountered.",
+      "source": {
+        "document": "Institute for Replication discussion paper / replication report, as cited from the Brodeur et al. (2026) Nature SI list",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": "https://osf.io/b7dn2/",
+        "doi": "https://doi.org/10.1257/aeri.20200373"
+      },
+      "quote_is_from": "I4R replication report, section 2 Reproducibility"
+    },
+    {
+      "id": "L_bn2026_010",
+      "package_id": "bn2026_010",
+      "verdict": "error_present",
+      "computational_reproducibility": "reproduced",
+      "error_type": "sample/dropped_observations",
+      "quote": "We also thank you for catching the coding error which dropped a handful of cases from the original analysis; we are glad that the results remain substantively the same when this error is corrected.",
+      "source": {
+        "document": "Brodeur et al. (2026) Nature supplementary information, 'List of Articles and Reproduction'",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": "https://osf.io/69px3/",
+        "doi": "https://doi.org/10.1017/S0003055422000491"
+      },
+      "quote_is_from": "original authors' response, reproduced in the Nature SI entry for this study"
+    },
+    {
+      "id": "L_bn2026_011",
+      "package_id": "bn2026_011",
+      "verdict": "error_present",
+      "computational_reproducibility": "reproduced",
+      "error_type": "data_cleaning",
+      "quote": "Moreover, the individual effect estimates in our analyses slightly differed from the original paper due to different procedure of data cleaning and minor coding errors in the original paper.",
+      "source": {
+        "document": "Brodeur et al. (2026) Nature supplementary information, 'List of Articles and Reproduction'",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": "https://osf.io/zes6g/",
+        "doi": "https://doi.org/10.1086/719416"
+      }
+    },
+    {
+      "id": "L_bn2026_016",
+      "package_id": "bn2026_016",
+      "verdict": "error_present",
+      "computational_reproducibility": "reproduced",
+      "error_type": "sample/duplicate_observations",
+      "quote": "The issues we have identified are clear errors: duplicate observations and a failure to implement an explicitly stated (and methodologically important) sample restriction in the actual code.",
+      "source": {
+        "document": "Institute for Replication discussion paper / replication report, as cited from the Brodeur et al. (2026) Nature SI list",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": "https://econpapers.repec.org/paper/zbwi4rdps/20.htm",
+        "doi": "https://doi.org/10.1086/717042"
+      },
+      "quote_is_from": "I4R DP No. 20 (updated version, March 10), section 3.4"
+    },
+    {
+      "id": "L_bn2026_017",
+      "package_id": "bn2026_017",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "quote": "I did not find any coding errors in the replication code.",
+      "source": {
+        "document": "Institute for Replication discussion paper / replication report, as cited from the Brodeur et al. (2026) Nature SI list",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": "https://osf.io/q3dpt/",
+        "doi": "https://doi.org/10.1111/ajps.12606"
+      },
+      "quote_is_from": "I4R replication report, section 2 Reproducibility; the following section reproduces the original results in column 1 of Table 1 before robustness checks"
+    },
+    {
+      "id": "L_bn2026_018",
+      "package_id": "bn2026_018",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "quote": "No coding errors were found and the output from our ported codes is essentially identical to their original counterparts.",
+      "source": {
+        "document": "Institute for Replication discussion paper / replication report, as cited from the Brodeur et al. (2026) Nature SI list",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": "https://econpapers.repec.org/paper/zbwi4rdps/93.htm",
+        "doi": "https://doi.org/10.1257/mac.20190230"
+      },
+      "quote_is_from": "I4R DP No. 93"
+    },
+    {
+      "id": "L_bn2026_020",
+      "package_id": "bn2026_020",
+      "verdict": "error_present",
+      "computational_reproducibility": "reproduced",
+      "error_type": "data_cleaning",
+      "quote": "We describe in this section two minor coding errors that we uncovered while reproducing the study. Most critically, there was an error related to individuals who made more than one donation in the pre-intervention period. [...] There were several other coding errors in the files one related to the coding of a date variable which was formatted incorrectly (the code transposed day and month in the specification of the date format).",
+      "source": {
+        "document": "Institute for Replication discussion paper / replication report, as cited from the Brodeur et al. (2026) Nature SI list",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": "https://osf.io/fe2tr/",
+        "doi": "https://doi.org/10.1257/app.20210068"
+      },
+      "quote_is_from": "I4R replication report, section 2 Reproducibility"
+    },
+    {
+      "id": "L_bn2026_021",
+      "package_id": "bn2026_021",
+      "verdict": "error_present",
+      "computational_reproducibility": "reproduced",
+      "error_type": "script_index_error",
+      "quote": "Our reproduction of the main findings was largely successful, though we did encounter one coding error on one line of code. When attempting to reproduce Figure 2: Transitional Justice Treatment Effects, the line of the R code “for (i in 22:34){results.df.tj$Variable[i] <- \"pardoned\"}” produced an error.",
+      "source": {
+        "document": "Institute for Replication discussion paper / replication report, as cited from the Brodeur et al. (2026) Nature SI list",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": "https://osf.io/m3hwg/",
+        "doi": "https://doi.org/10.1086/714765"
+      },
+      "quote_is_from": "I4R replication report, section 2 Reproducibility; upgrades the SI phrase 'find no major coding errors', which is why this package was previously held in reviewed_not_labeled"
+    },
+    {
+      "id": "L_bn2026_022",
+      "package_id": "bn2026_022",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "quote": "The second, an analysis script which produces all tables and figures for both the main paper and the supplementary analysis file, is fully reproducible. We encounter no coding errors or issues with the materials provided in the replication package.",
+      "source": {
+        "document": "Institute for Replication discussion paper / replication report, as cited from the Brodeur et al. (2026) Nature SI list",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": "https://econpapers.repec.org/paper/zbwi4rdps/28.htm",
+        "doi": "https://doi.org/10.1017/S0003055422000119"
+      },
+      "quote_is_from": "I4R DP No. 28"
+    },
+    {
+      "id": "L_bn2026_024",
+      "package_id": "bn2026_024",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "quote": "We did not find any coding errors that affect the paper’s main conclusions.",
+      "source": {
+        "document": "Institute for Replication discussion paper / replication report, as cited from the Brodeur et al. (2026) Nature SI list",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": "https://osf.io/bqz6w/",
+        "doi": "https://doi.org/10.1086/719007"
+      },
+      "quote_is_from": "I4R replication report, section 2 Reproducibility; qualified 'that affect the paper’s main conclusions', same standard as the first-freeze clean labels for bn2026_001 and bn2026_105"
+    },
+    {
+      "id": "L_bn2026_026",
+      "package_id": "bn2026_026",
+      "verdict": "error_present",
+      "computational_reproducibility": "reproduced",
+      "error_type": "variable_construction",
+      "quote": "We find one major coding error for the variable Selfishness.",
+      "source": {
+        "document": "Brodeur et al. (2026) Nature supplementary information, 'List of Articles and Reproduction'",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": "https://osf.io/nwds7",
+        "doi": "https://doi.org/10.1257/aer.20201333"
+      }
+    },
+    {
+      "id": "L_bn2026_028",
+      "package_id": "bn2026_028",
+      "verdict": "error_present",
+      "computational_reproducibility": "reproduced",
+      "error_type": "variable_construction",
+      "quote": "We do notice, however, that the authors’ definition of the squared distance metrics in Stata differs from the one provided in the paper. Specifically, the attached do-file defines the variable ”sqDiff” as (rc2 − rs2 )/100 instead of (rc − rs )2 /100. Ambuehl et al. (2022) have been informed about the coding error and have adjusted 3 robustness checks in the Online Appendix have been adjusted accordingly.",
+      "source": {
+        "document": "Institute for Replication discussion paper / replication report, as cited from the Brodeur et al. (2026) Nature SI list",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": "https://osf.io/scgbt/",
+        "doi": "https://doi.org/10.1257/aer.20210290"
+      },
+      "quote_is_from": "I4R replication report, reproducibility section"
+    },
+    {
+      "id": "L_bn2026_030",
+      "package_id": "bn2026_030",
+      "verdict": "error_present",
+      "computational_reproducibility": "reproduced",
+      "error_type": "estimation_and_inference",
+      "quote": "We uncover multiple coding errors that change the magnitude and the precision of the coefficients of interest. These coding errors include misreporting of standard errors, and misspecifying generalized method of moments (GMM) estimators.",
+      "source": {
+        "document": "Brodeur et al. (2026) Nature supplementary information, 'List of Articles and Reproduction'",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": "https://econpapers.repec.org/paper/zbwi4rdps/95.htm",
+        "doi": "https://doi.org/10.1093/ej/ueac081"
+      }
+    },
+    {
+      "id": "L_bn2026_039",
+      "package_id": "bn2026_039",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "quote": "We were able to successfully replicate all the tables and figures using the original replication package. We encountered no coding errors while replicating the baseline results.",
+      "source": {
+        "document": "Institute for Replication discussion paper / replication report, as cited from the Brodeur et al. (2026) Nature SI list",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": "https://osf.io/4sk52/",
+        "doi": "https://doi.org/10.1086/720458"
+      },
+      "quote_is_from": "I4R replication report, section 2 Reproducibility"
+    },
+    {
+      "id": "L_bn2026_040",
+      "package_id": "bn2026_040",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "quote": "The paper reproduced cleanly. We did not discover any errors in the code.",
+      "source": {
+        "document": "Institute for Replication discussion paper / replication report, as cited from the Brodeur et al. (2026) Nature SI list",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": "https://econpapers.repec.org/paper/zbwi4rdps/79.htm",
+        "doi": "https://doi.org/10.1111/ajps.12624"
+      },
+      "quote_is_from": "I4R DP No. 79, section 2 Reproducibility; a codebook answer-order error is reported as documentation, not as a coding error"
+    },
+    {
+      "id": "L_bn2026_049",
+      "package_id": "bn2026_049",
+      "verdict": "error_present",
+      "computational_reproducibility": "reproduced",
+      "error_type": "instrumental_variables_specification",
+      "quote": "We found two coding errors in different IV specifications, which had served as robustness checks to their main results. Correcting the errors removes statistical significance in two of four IV results, but increases the point estimates and statistical significance in the other two IV results.",
+      "source": {
+        "document": "Brodeur et al. (2026) Nature supplementary information, 'List of Articles and Reproduction'",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": "https://osf.io/bysa7/",
+        "doi": "https://doi.org/10.1093/ej/ueab076"
+      }
+    },
+    {
+      "id": "L_bn2026_050",
+      "package_id": "bn2026_050",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "quote": "No coding errors were identified, and the reproduction of results matches those reported in the published manuscript (as well as in the published appendix).",
+      "source": {
+        "document": "Institute for Replication discussion paper / replication report, as cited from the Brodeur et al. (2026) Nature SI list",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": "https://econpapers.repec.org/paper/zbwi4rdps/72.htm",
+        "doi": "https://doi.org/10.1257/aer.20210122"
+      },
+      "quote_is_from": "I4R DP No. 72"
+    },
+    {
+      "id": "L_bn2026_053",
+      "package_id": "bn2026_053",
+      "verdict": "error_present",
+      "computational_reproducibility": "reproduced",
+      "error_type": "minor_coding_error",
+      "quote": "While reproducing the results, I found two minor coding errors in the replication package. Correcting these errors slightly changes some estimates reported in the paper but does not turn over any results.",
+      "source": {
+        "document": "Brodeur et al. (2026) Nature supplementary information, 'List of Articles and Reproduction'",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": "https://econpapers.repec.org/paper/zbwi4rdps/64.htm",
+        "doi": "https://doi.org/10.1257/aer.20190433"
+      }
+    },
+    {
+      "id": "L_bn2026_055",
+      "package_id": "bn2026_055",
+      "verdict": "error_present",
+      "computational_reproducibility": "reproduced",
+      "error_type": "minor_coding_error",
+      "quote": "First, we reproduce the paper’s main findings, uncovering a minor coding error that has a trivial effect on the main results.",
+      "source": {
+        "document": "Brodeur et al. (2026) Nature supplementary information, 'List of Articles and Reproduction'",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": "https://econpapers.repec.org/paper/zbwi4rdps/90.htm",
+        "doi": "https://doi.org/10.1257/pol.20180594"
+      }
+    },
+    {
+      "id": "L_bn2026_056",
+      "package_id": "bn2026_056",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "First, we reproduce the all of the paper’s findings without identifying any coding errors.",
+      "source": {
+        "document": "Brodeur et al. (2026) Nature supplementary information, 'List of Articles and Reproduction'",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": "https://econpapers.repec.org/paper/zbwi4rdps/65.htm",
+        "doi": "https://doi.org/10.1257/aeri.20200829"
+      }
+    },
+    {
+      "id": "L_bn2026_061",
+      "package_id": "bn2026_061",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "We begin by reproducing Donno et al.’s (2022) main models and findings, which yielded no coding errors or differences in effect estimates.",
+      "source": {
+        "document": "Brodeur et al. (2026) Nature supplementary information, 'List of Articles and Reproduction'",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": "https://osf.io/unhkr/",
+        "doi": "https://doi.org/10.1086/714778"
+      }
+    },
+    {
+      "id": "L_bn2026_062",
+      "package_id": "bn2026_062",
+      "verdict": "error_present",
+      "computational_reproducibility": "reproduced",
+      "error_type": "reporting/swapped_summary_statistics",
+      "quote": "Here, we found a minor coding error in the summary statistics in Table C3 in the appendix of the paper. The summary statistics for the variables for closed and open list systems are reported the wrong way around. Because the type of PR system used is included as one categorical variable in the analyses, this does not affect them.",
+      "source": {
+        "document": "Institute for Replication discussion paper / replication report, as cited from the Brodeur et al. (2026) Nature SI list",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": "https://econpapers.repec.org/paper/zbwi4rdps/54.htm",
+        "doi": "https://doi.org/10.1111/ajps.12638"
+      },
+      "quote_is_from": "I4R DP No. 54, section 2.1"
+    },
+    {
+      "id": "L_bn2026_069",
+      "package_id": "bn2026_069",
+      "verdict": "error_present",
+      "computational_reproducibility": "reproduced",
+      "error_type": "sample/code_paper_discrepancy",
+      "quote": "Additionally, we correct a coding inconsistency, showing that in the corrected version, one main robustness check for the US-analysis is no longer supporting the result.",
+      "source": {
+        "document": "Institute for Replication discussion paper / replication report, as cited from the Brodeur et al. (2026) Nature SI list",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": "https://econpapers.repec.org/paper/zbwi4rdps/92.htm",
+        "doi": "https://doi.org/10.1111/ajps.12594"
+      },
+      "quote_is_from": "I4R DP No. 92, abstract/assessment; the report also says: 'When using the correct sample for the robustness check, it does no longer support the original finding.'"
+    },
+    {
+      "id": "L_bn2026_073",
+      "package_id": "bn2026_073",
+      "verdict": "error_present",
+      "computational_reproducibility": "reproduced",
+      "error_type": "sample_filter_and_sign",
+      "quote": "Thus, to note coding errors or discrepancies between article text and code, we depended on inspecting the code. Below is a list of locations where the code deviated from what was specified in the article, or where the code clearly deviated from the authors’ intent. No deviation materially affects the results. • Table 6, Panel B (boys). The authors condition on no attrition on end line 2, although this is an end line 1 regression. – Table 12, Panel A (girls). The authors condition on no attrition on end line 1, although this is an end line 2 regression. • Table 13: – The authors drop the baseline control in the first regression, which contradicts the note under the table in the paper. – The authors take the absolute value of the control group mean of the 4th outcome variable, switching the sign.",
+      "source": {
+        "document": "Institute for Replication discussion paper / replication report, as cited from the Brodeur et al. (2026) Nature SI list",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": "https://econpapers.repec.org/paper/zbwi4rdps/24.htm",
+        "doi": "https://doi.org/10.1257/aer.20201112"
+      },
+      "quote_is_from": "I4R DP No. 24, reproducibility section"
+    },
+    {
+      "id": "L_bn2026_074",
+      "package_id": "bn2026_074",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "quote": "We could successfully replicate all Tables and Figures in the main text. Furthermore, we have found no coding error in the Stata code provided.",
+      "source": {
+        "document": "Institute for Replication discussion paper / replication report, as cited from the Brodeur et al. (2026) Nature SI list",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": "https://osf.io/a8cev/",
+        "doi": "https://doi.org/10.1093/ej/ueab051"
+      },
+      "quote_is_from": "I4R replication report, section 2 Reproducibility; a later 'coding error' sentence refers to an error in the replicators’ own cleaning file, which the original authors helped fix"
+    },
+    {
+      "id": "L_bn2026_076",
+      "package_id": "bn2026_076",
+      "verdict": "transcription_only",
+      "computational_reproducibility": "reproduced",
+      "error_type": "rounding_or_transcription",
+      "quote": "Nearly all the figures and tables were reproducible-in the process of reproducing the results, some minor rounding or transcription errors were discovered.",
+      "source": {
+        "document": "Brodeur et al. (2026) Nature supplementary information, 'List of Articles and Reproduction'",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": "https://econpapers.repec.org/paper/zbwi4rdps/29.htm",
+        "doi": "https://doi.org/10.1093/ej/ueac022"
+      },
+      "primary_metric": false,
+      "note": "Brodeur et al. (2026) distinguish transcription/rounding from coding errors. This case is pre-registered as transcription_only and is excluded from the primary error-present recall."
+    },
+    {
+      "id": "L_bn2026_077",
+      "package_id": "bn2026_077",
+      "verdict": "error_present",
+      "computational_reproducibility": "reproduced",
+      "error_type": "data_construction_and_variable_coding",
+      "quote": "We identify two critical errors used in the original analysis, one with the data and the other with coding. When either error is corrected several major results in the paper change, either in statistical significance or in effect size. The data error is a result of including fixed effects for the string variable ‘city’. The raw variable is case sensitive and has many spelling mistakes. The coding error involves assigning a value of zero for the variable “of color” to both individuals identified as ‘white’ and as ‘other’ in the raw data.",
+      "source": {
+        "document": "Brodeur et al. (2026) Nature supplementary information, 'List of Articles and Reproduction'",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": "https://osf.io/vwgxd/",
+        "doi": "https://doi.org/10.1086/720140"
+      }
+    },
+    {
+      "id": "L_bn2026_079",
+      "package_id": "bn2026_079",
+      "verdict": "error_present",
+      "computational_reproducibility": "reproduced",
+      "error_type": "minor_coding_error_and_wrong_sign_reporting",
+      "quote": "First, we reproduce the paper’s main findings and uncover one minor coding error and three estimates that have been reported with the opposite sign compared to that in our reproduction; neither is of consequence for the study’s main results.",
+      "source": {
+        "document": "Brodeur et al. (2026) Nature supplementary information, 'List of Articles and Reproduction'",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": "https://econpapers.repec.org/paper/zbwi4rdps/67.htm",
+        "doi": "https://doi.org/10.1086/714931"
+      }
+    },
+    {
+      "id": "L_bn2026_080",
+      "package_id": "bn2026_080",
+      "verdict": "error_present",
+      "computational_reproducibility": "reproduced",
+      "error_type": "variable_construction",
+      "quote": "Upon examining the code, we found that some raw variables used to construct the “Big Five” personality traits are miscoded. [...] they should take values from 1 to 5, but some are -1 and 0, which we suspect were supposed to be missing.",
+      "source": {
+        "document": "Institute for Replication discussion paper / replication report, as cited from the Brodeur et al. (2026) Nature SI list",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": "https://osf.io/9hx3b/",
+        "doi": "https://doi.org/10.1257/pol.20200563"
+      },
+      "quote_is_from": "I4R replication report, reproducibility section"
+    },
+    {
+      "id": "L_bn2026_082",
+      "package_id": "bn2026_082",
+      "verdict": "error_present",
+      "computational_reproducibility": "reproduced",
+      "error_type": "minor_coding_error",
+      "quote": "First, we reproduce the paper’s main findings and uncover one minor coding error, which affects the estimates for one of the main tables but does not change the overall conclusions of the paper.",
+      "source": {
+        "document": "Brodeur et al. (2026) Nature supplementary information, 'List of Articles and Reproduction'",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": "https://econpapers.repec.org/paper/zbwi4rdps/49.htm",
+        "doi": "https://doi.org/10.1257/aer.20200751"
+      },
+      "authors_confirmed": "We verified the coding error and we agree that it did not meaningfully alter the conclusion of our paper..."
+    },
+    {
+      "id": "L_bn2026_086",
+      "package_id": "bn2026_086",
+      "verdict": "error_present",
+      "computational_reproducibility": "reproduced",
+      "error_type": "covariate_coding",
+      "quote": "We find that result disappears once any of the following adjustments is implemented: (i) excluding election quarter covariates (p = 0.104); (ii) correcting objective coding errors in the election quarter covariates (p = 0.058); (iii) excluding the May-Manchester observation (p = 0.098);or (iv) clustering standard errors at the country level (p = 0.558).",
+      "source": {
+        "document": "Brodeur et al. (2026) Nature supplementary information, 'List of Articles and Reproduction'",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": "https://econpapers.repec.org/paper/zbwi4rdps/41.htm",
+        "doi": "https://doi.org/10.1017/S0003055421000861"
+      }
+    },
+    {
+      "id": "L_bn2026_089",
+      "package_id": "bn2026_089",
+      "verdict": "error_present",
+      "computational_reproducibility": "reproduced",
+      "error_type": "execution_order/sample",
+      "quote": "Regarding reproducibility, the original study is effectively reproduced, although we discover a minor discrepancy in the magnitude of the main point estimates of Table 9. This discrepancy resulted from coding errors, which are comprehensively detailed in the “Reproducibility” section.",
+      "source": {
+        "document": "Institute for Replication discussion paper / replication report, as cited from the Brodeur et al. (2026) Nature SI list",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": "https://econpapers.repec.org/paper/zbwi4rdps/81.htm",
+        "doi": "https://doi.org/10.1086/717453"
+      },
+      "quote_is_from": "I4R DP No. 81 (updated version, March 24)"
+    },
+    {
+      "id": "L_bn2026_095",
+      "package_id": "bn2026_095",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "quote": "The materials produced the exact same results as reported in the paper and appendix. We could not detect any coding errors or other issues and the reproduction was seamless.",
+      "source": {
+        "document": "Institute for Replication discussion paper / replication report, as cited from the Brodeur et al. (2026) Nature SI list",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": "https://econpapers.repec.org/paper/zbwi4rdps/45.htm",
+        "doi": "https://doi.org/10.1086/716952"
+      },
+      "quote_is_from": "I4R DP No. 45"
+    },
+    {
+      "id": "L_bn2026_097",
+      "package_id": "bn2026_097",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "Successful computational reproducibility. No coding errors uncovered.",
+      "source": {
+        "document": "Brodeur et al. (2026) Nature supplementary information, 'List of Articles and Reproduction'",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": null,
+        "doi": "https://doi.org/10.1093/ej/ueac059"
+      }
+    },
+    {
+      "id": "L_bn2026_099",
+      "package_id": "bn2026_099",
+      "verdict": "error_present",
+      "computational_reproducibility": "reproduced",
+      "error_type": "minor_coding_error",
+      "quote": "We reproduce the paper’s main findings, uncovering only one minor coding error that has no effect on the study’s main results.",
+      "source": {
+        "document": "Brodeur et al. (2026) Nature supplementary information, 'List of Articles and Reproduction'",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": "https://osf.io/728ud/",
+        "doi": "https://doi.org/10.1257/app.20190372"
+      }
+    },
+    {
+      "id": "L_bn2026_100",
+      "package_id": "bn2026_100",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "quote": "We successfully replicated the outcomes presented in the paper using the package provided by the authors. We did not identify coding errors.",
+      "source": {
+        "document": "Institute for Replication discussion paper / replication report, as cited from the Brodeur et al. (2026) Nature SI list",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": "https://osf.io/gdne3/",
+        "doi": "https://doi.org/10.1093/ej/ueab102"
+      },
+      "quote_is_from": "I4R replication report, section 2 Reproducibility"
+    },
+    {
+      "id": "L_bn2026_102",
+      "package_id": "bn2026_102",
+      "verdict": "error_present",
+      "computational_reproducibility": "reproduced",
+      "error_type": "merge",
+      "quote": "We also identified a minor coding error in the voting data. [...] We find a minor error in the merging process, however it does not impact the results.",
+      "source": {
+        "document": "Institute for Replication discussion paper / replication report, as cited from the Brodeur et al. (2026) Nature SI list",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": "https://econpapers.repec.org/paper/zbwi4rdps/83.htm",
+        "doi": "https://doi.org/10.1257/aer.20190565"
+      },
+      "quote_is_from": "I4R DP No. 83"
+    },
+    {
+      "id": "L_bn2026_103",
+      "package_id": "bn2026_103",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "quote": "We also successfully reproduced all the main tables and figures in Figueiredo (2022) using their codes. We uncovered no coding errors. [...] We detected no coding errors in their replication materials.",
+      "source": {
+        "document": "Institute for Replication discussion paper / replication report, as cited from the Brodeur et al. (2026) Nature SI list",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": "https://econpapers.repec.org/paper/zbwi4rdps/78.htm",
+        "doi": "https://doi.org/10.1257/aeri.20210161"
+      },
+      "quote_is_from": "I4R DP No. 78, reproducibility section"
+    },
+    {
+      "id": "L_bn2026_105",
+      "package_id": "bn2026_105",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "Using their code, I reproduced their original findings, and did not find any notable coding errors while doing so.",
+      "source": {
+        "document": "Brodeur et al. (2026) Nature supplementary information, 'List of Articles and Reproduction'",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": "https://econpapers.repec.org/paper/zbwi4rdps/7.htm",
+        "doi": "https://doi.org/10.1086/715252"
+      },
+      "qualifier": "The wording is 'no notable coding errors', not a blanket 'no coding errors'."
+    },
+    {
+      "id": "L_bn2026_106",
+      "package_id": "bn2026_106",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "quote": "We successfully reproduced all of the main tables reported in the body of the manuscript and the appendix, using the author’s code. No discrepancies were found. We also did not uncover any coding errors.",
+      "source": {
+        "document": "Institute for Replication discussion paper / replication report, as cited from the Brodeur et al. (2026) Nature SI list",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": "https://econpapers.repec.org/paper/zbwi4rdps/53.htm",
+        "doi": "https://doi.org/10.1257/aer.20210701"
+      },
+      "quote_is_from": "I4R DP No. 53, section 2 Reproducibility"
+    },
+    {
+      "id": "L_ps326_002",
+      "package_id": "ps326_002",
+      "verdict": "error_present",
+      "computational_reproducibility": "reproduced",
+      "error_type": "sample_exclusion",
+      "quote": "We conclude that the paper's reported results are computationally reproducible under the original code, but the exclusion was implemented incorrectly; importantly, although the estimates shift, the paper’s substantive conclusion remains the same. [...] However, the code's English-knowledge exclusion rule conflicts with the written description in the notebook and the supplement.",
+      "source": {
+        "document": "Brodeur, Baki, and Fazio (2026) I4R Discussion Paper 326, Appendix B, and the cited Psychological Science replication report",
+        "url": "https://osf.io/96nec/",
+        "report_url": "https://osf.io/96nec/",
+        "doi": "https://journals.sagepub.com/doi/10.1177/09567976231222836",
+        "article_title": "A Universal Cognitive Bias in Word Order: Evidence From Speakers Whose Language Goes Against It"
+      },
+      "quote_is_from": "Psychological Science I4R replication report (osf.io/96nec), conclusion and section 2"
+    },
+    {
+      "id": "L_ps326_004",
+      "package_id": "ps326_004",
+      "verdict": "error_present",
+      "computational_reproducibility": "reproduced",
+      "error_type": "variable_labels_and_sample",
+      "quote": "We find the main results from Study 3 to be almost fully computationally reproducible from raw data with only a few minor coding errors—see the “Computational reproduction for the original code (only coding errors fixed)” column in Table 4 for an overview. For example, the code initially returned the wrong value labels (choice shares) for Figure 10 and does not display error bars for Figure 10 and Figure 11. The original code however also replaces the original gig worker sample with a subset of the lay participant sample (raw_gig = raw_lay[4:nrow(raw_gig),]).",
+      "source": {
+        "document": "Brodeur, Baki, and Fazio (2026) I4R Discussion Paper 326, Appendix B, and the cited Psychological Science replication report",
+        "url": "https://osf.io/4a2ne/",
+        "report_url": "https://osf.io/4a2ne/",
+        "doi": "https://journals.sagepub.com/doi/10.1177/09567976241232891",
+        "article_title": "Biases in Improvement Decisions: People Focus on the Relative Reduction in Bad"
+      },
+      "quote_is_from": "Psychological Science I4R replication report (osf.io/4a2ne), computational reproduction of Study 3"
+    },
+    {
+      "id": "L_ps326_007",
+      "package_id": "ps326_007",
+      "verdict": "error_present",
+      "computational_reproducibility": "reproduced",
+      "error_type": "inference",
+      "quote": "We largely verify the computational reproducibility of ZEA25. However, we identify a number of undisclosed discrepancies between pre-registration commitments and published analyses, as well as a number of coding errors.",
+      "source": {
+        "document": "Brodeur, Baki, and Fazio (2026) I4R Discussion Paper 326, Appendix B, and the cited Psychological Science replication report",
+        "url": "https://osf.io/hxadk/",
+        "report_url": "https://osf.io/hxadk/",
+        "doi": "https://journals.sagepub.com/doi/full/10.1177/09567976251315679",
+        "article_title": "Can One Donation a Day Keep Depression Away? Three Randomized Controlled"
+      },
+      "quote_is_from": "Psychological Science I4R replication report (osf.io/hxadk), section 5 Conclusion; section 4 is titled 'Coding Errors' and discusses one-sided permutation p-values among other issues"
+    },
+    {
+      "id": "L_ps326_020",
+      "package_id": "ps326_020",
+      "verdict": "error_present",
+      "computational_reproducibility": "partial",
+      "error_type": "estimation",
+      "quote": "All preregistered analyses were successfully reproduced using the raw LISS data and the original R scripts obtained from the Open Science Framework. [...] One minor issue was identified in the final exploratory fixed-effects model, which required a code correction to properly estimate within-person effects. [...] Overall, the study is computationally reproducible for all preregistered analyses from raw data, but the last exploratory fixed-effects analysis was not reproducible. Importantly, the coding issue in the exploratory model does not affect the main preregistered results, which replicate as reported.",
+      "source": {
+        "document": "Brodeur, Baki, and Fazio (2026) I4R Discussion Paper 326, Appendix B, and the cited Psychological Science replication report",
+        "url": "https://osf.io/9yve3/",
+        "report_url": "https://osf.io/9yve3/",
+        "doi": "https://journals.sagepub.com/doi/10.1177/09567976241263784",
+        "article_title": "Does Valuing Happiness Lead to Well-Being?"
+      },
+      "quote_is_from": "Psychological Science I4R replication report (osf.io/apnje materials / the Appendix B report)"
+    },
+    {
+      "id": "L_ps326_024",
+      "package_id": "ps326_024",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "quote": "We successfully reproduce all main results from Study 1 (Model 1 in Table 2 and corresponding models in Tables S2 and S3) and all preregistered results from Study 2, with no coding errors identified and no discrepancies in sign, magnitude, or statistical significance. [...] No coding errors were identified, and the analytical workflow from raw data to published tables runs as documented.",
+      "source": {
+        "document": "Brodeur, Baki, and Fazio (2026) I4R Discussion Paper 326, Appendix B, and the cited Psychological Science replication report",
+        "url": "https://osf.io/rcngs/",
+        "report_url": "https://osf.io/rcngs/",
+        "doi": "https://journals.sagepub.com/doi/10.1177/09567976241266778",
+        "article_title": "Gender Differences in Climbing up the Ladder: Why Experience Closes the Ambition Gender Gap"
+      },
+      "quote_is_from": "Psychological Science I4R replication report, computational reproducibility section"
+    },
+    {
+      "id": "L_ps326_027",
+      "package_id": "ps326_027",
+      "verdict": "error_present",
+      "computational_reproducibility": "reproduced",
+      "error_type": "variable_names",
+      "quote": "Coding Errors: We encountered multiple coding errors, primarily involving incorrect or outdated variable names. These were corrected manually. Upon fixing these errors, we were able to reproduce the expected results for the available subset of analyses.",
+      "source": {
+        "document": "Brodeur, Baki, and Fazio (2026) I4R Discussion Paper 326, Appendix B, and the cited Psychological Science replication report",
+        "url": "https://osf.io/9jzvk/",
+        "report_url": "https://osf.io/9jzvk/",
+        "doi": "https://journals.sagepub.com/doi/10.1177/09567976231217416",
+        "article_title": "Identity Concealment May Discourage Health-Seeking Behaviors: Evidence From"
+      },
+      "quote_is_from": "Psychological Science I4R replication report, coding-errors section"
+    },
+    {
+      "id": "L_ps326_034",
+      "package_id": "ps326_034",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "quote": "(i.e. tables 1 - 4, figures 1 & 2, and running text) were computationally reproducible from the provided analysis data, with the exception of multilevel reliabilities (ωwithin and ωbetween) and ICCs. No coding errors could be identified.",
+      "source": {
+        "document": "Brodeur, Baki, and Fazio (2026) I4R Discussion Paper 326, Appendix B, and the cited Psychological Science replication report",
+        "url": "https://osf.io/xqnhw/",
+        "report_url": "https://osf.io/xqnhw/",
+        "doi": "https://journals.sagepub.com/doi/full/10.1177/09567976241296512",
+        "article_title": "Narrative Identity, Traits, and Trajectories of Depression and Well-Being: A 9-Year"
+      },
+      "quote_is_from": "Psychological Science I4R replication report, computational reproducibility section"
+    },
+    {
+      "id": "L_ps326_039",
+      "package_id": "ps326_039",
+      "verdict": "error_present",
+      "computational_reproducibility": "reproduced",
+      "error_type": "unspecified_minor",
+      "quote": "All test statistics reported in the text match those calculated in R. Adding robustness checks did not change the results qualitatively. Also adjusting for the slight coding error did not change the results. Experiment 4 reproduces to a high degree.",
+      "source": {
+        "document": "Brodeur, Baki, and Fazio (2026) I4R Discussion Paper 326, Appendix B, and the cited Psychological Science replication report",
+        "url": "https://osf.io/wg2sv/",
+        "report_url": "https://osf.io/wg2sv/",
+        "doi": "https://journals.sagepub.com/doi/10.1177/09567976241228504",
+        "article_title": "People Endorse Harsher Policies in Principle Than in Practice: Asymmetric Beliefs"
+      },
+      "quote_is_from": "Psychological Science I4R replication report, Experiment 4 conclusion"
+    },
+    {
+      "id": "L_ps326_040",
+      "package_id": "ps326_040",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "quote": "We found no coding errors: the code runs as provided, and implements what the article describes. [...] We identified no coding errors in the deposited scripts that we executed. Both scripts ran to completion, and the analyses they perform match the article’s descriptions.",
+      "source": {
+        "document": "Brodeur, Baki, and Fazio (2026) I4R Discussion Paper 326, Appendix B, and the cited Psychological Science replication report",
+        "url": "https://osf.io/fpaxs/",
+        "report_url": "https://osf.io/fpaxs/",
+        "doi": "https://journals.sagepub.com/doi/10.1177/09567976241266516",
+        "article_title": "People Place Larger Bets When Risky Choices Provide a Postbet Option to Cash"
+      },
+      "quote_is_from": "Psychological Science I4R replication report; partial non-reproduction of some secondary statistics is attributed to missing deposited code, not to coding errors"
+    },
+    {
+      "id": "L_ps326_041",
+      "package_id": "ps326_041",
+      "verdict": "error_present",
+      "computational_reproducibility": "reproduced",
+      "error_type": "overwritten_dataframe",
+      "quote": "While reproducing the results, we noticed one minor coding error in Experiment 1 that did not affect the main results in the paper. The data frame “groupedData” is produced in codeline 48 and 61 of the originally provided analytic script, however, those data frames, slightly differ and data analysis is based on the data frame of code line 48 and not 61 (which overwrites the former data frame).",
+      "source": {
+        "document": "Brodeur, Baki, and Fazio (2026) I4R Discussion Paper 326, Appendix B, and the cited Psychological Science replication report",
+        "url": "https://osf.io/xg3h9/",
+        "report_url": "https://osf.io/xg3h9/",
+        "doi": "https://journals.sagepub.com/doi/10.1177/09567976241309615",
+        "article_title": "Perceiving Topological Relations"
+      },
+      "quote_is_from": "Psychological Science I4R replication report, Experiment 1"
+    },
+    {
+      "id": "L_ps326_048",
+      "package_id": "ps326_048",
+      "verdict": "error_present",
+      "computational_reproducibility": "reproduced",
+      "error_type": "indexing",
+      "quote": "The latent forecast ability summaries are reproducible when the supplied Cohen’s d scripts are followed literally. We identified an indexing bug in the Cohen’s d scripts. Correcting the bug changes the latent forecast ability estimates only modestly.",
+      "source": {
+        "document": "Brodeur, Baki, and Fazio (2026) I4R Discussion Paper 326, Appendix B, and the cited Psychological Science replication report",
+        "url": "https://osf.io/vjka5/",
+        "report_url": "https://osf.io/vjka5/",
+        "doi": "https://journals.sagepub.com/doi/10.1177/09567976241266481",
+        "article_title": "Rethinking the Role of Teams and Training in Geopolitical Forecasting: The Effect"
+      },
+      "quote_is_from": "Psychological Science I4R replication report"
+    },
+    {
+      "id": "L_ps326_049",
+      "package_id": "ps326_049",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "quote": "We also successfully reproduced DD’s main findings, with no coding errors.",
+      "source": {
+        "document": "Brodeur, Baki, and Fazio (2026) I4R Discussion Paper 326, Appendix B, and the cited Psychological Science replication report",
+        "url": "https://osf.io/t68dc/",
+        "report_url": "https://osf.io/t68dc/",
+        "doi": "https://journals.sagepub.com/doi/10.1177/09567976241249183",
+        "article_title": "Risky-Choice Framing Effects Result Partly From Mismatched Option Descriptions in Gains and Losses"
+      },
+      "quote_is_from": "Psychological Science I4R replication report, abstract/opening"
+    },
+    {
+      "id": "L_ps326_051",
+      "package_id": "ps326_051",
+      "verdict": "error_present",
+      "computational_reproducibility": "reproduced",
+      "error_type": "preprocessing_order",
+      "quote": "Using the authors’ replication package, we successfully reproduced the main analyses from raw data and confirmed that their core findings are computationally reproducible. Minor coding issues, such as the order of outlier exclusion and unclear documentation of preprocessing choices, were identified but did not affect the central results.",
+      "source": {
+        "document": "Brodeur, Baki, and Fazio (2026) I4R Discussion Paper 326, Appendix B, and the cited Psychological Science replication report",
+        "url": "https://osf.io/8tzx5/",
+        "report_url": "https://osf.io/8tzx5/",
+        "doi": "https://journals.sagepub.com/doi/full/10.1177/09567976231223410",
+        "article_title": "Synchrony Influences Estimates of Cooperation in a Public-Goods Game"
+      },
+      "quote_is_from": "Psychological Science I4R replication report"
+    },
+    {
+      "id": "L_ps326_052",
+      "package_id": "ps326_052",
+      "verdict": "error_present",
+      "computational_reproducibility": "reproduced",
+      "error_type": "overwritten_models_and_variable_coding",
+      "quote": "Using the original data and code, we successfully reproduced the stimulus valence effects and the moderation of these effects by instructional framing. Minor coding issues were identified, such as overwritten models and inconsistent variable coding, but these did not meaningfully affect the substantive conclusions.",
+      "source": {
+        "document": "Brodeur, Baki, and Fazio (2026) I4R Discussion Paper 326, Appendix B, and the cited Psychological Science replication report",
+        "url": "https://osf.io/gh7cv/",
+        "report_url": "https://osf.io/gh7cv/",
+        "doi": "https://journals.sagepub.com/doi/10.1177/09567976241287735",
+        "article_title": "The Affect Misattribution Procedure Revisited: An Informational Account"
+      },
+      "quote_is_from": "Psychological Science I4R replication report"
+    },
+    {
+      "id": "L_ps326_056",
+      "package_id": "ps326_056",
+      "verdict": "error_present",
+      "computational_reproducibility": "partial",
+      "error_type": "multiple",
+      "quote": "As detailed below, we were broadly able to successfully reproduce the authors’ findings. However, there were several coding errors and/or incomplete information in the materials for Experiments 1, 2, and 3 that prevented a clean reproduction; thus, we were unable to confirm several of the reported results.",
+      "source": {
+        "document": "Brodeur, Baki, and Fazio (2026) I4R Discussion Paper 326, Appendix B, and the cited Psychological Science replication report",
+        "url": "https://osf.io/av3mz/",
+        "report_url": "https://osf.io/av3mz/",
+        "doi": "https://journals.sagepub.com/doi/10.1177/09567976241239932",
+        "article_title": "The Formation of Negative Attitudes Toward Novel Groups"
+      },
+      "quote_is_from": "Psychological Science I4R replication report"
+    },
+    {
+      "id": "L_ps326_058",
+      "package_id": "ps326_058",
+      "verdict": "error_present",
+      "computational_reproducibility": "reproduced",
+      "error_type": "standard_error",
+      "quote": "We uncovered one minor coding error that had no effect on the studies’ results. [...] We found one minor coding error related to calculating the standard error for one of the manipulation checks.",
+      "source": {
+        "document": "Brodeur, Baki, and Fazio (2026) I4R Discussion Paper 326, Appendix B, and the cited Psychological Science replication report",
+        "url": "https://osf.io/q9vw7/",
+        "report_url": "https://osf.io/q9vw7/",
+        "doi": "https://journals.sagepub.com/doi/abs/10.1177/09567976241234560",
+        "article_title": "The Interactive Effect of Incentive Salience and Prosocial Motivation on Prosocial"
+      },
+      "quote_is_from": "Psychological Science I4R replication report"
+    },
+    {
+      "id": "L_ps326_062",
+      "package_id": "ps326_062",
+      "verdict": "error_present",
+      "computational_reproducibility": "reproduced",
+      "error_type": "multiple_minor",
+      "quote": "First, we succeeded in computationally reproducing the main claims of the paper. However, we did uncover some minor coding errors and some missing code. We were still able to obtain the same results as presented in the paper by amending the shared code.",
+      "source": {
+        "document": "Brodeur, Baki, and Fazio (2026) I4R Discussion Paper 326, Appendix B, and the cited Psychological Science replication report",
+        "url": "https://osf.io/auw49/",
+        "report_url": "https://osf.io/auw49/",
+        "doi": "https://journals.sagepub.com/doi/10.1177/09567976241242995",
+        "article_title": "Visual Preference for Socially Relevant Spatial Relations in Humans and Monkeys"
+      },
+      "quote_is_from": "Psychological Science I4R replication report"
+    },
+    {
+      "id": "L_i4r_dp_094",
+      "package_id": "i4r_dp_094",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "Overall, the results reported by Cheeseman and Peiffer (2022) are computationally reproducible. We translated the code written in Stata into R. Upon inspecting the code, we encountered no coding errors and could reproduce the figures and tables from the article.",
+      "source": {
+        "document": "I4R Discussion Paper Series No. 94 (public EconStor PDF)",
+        "url": "https://econpapers.repec.org/paper/zbwi4rdps/94.htm",
+        "report_url": "https://econpapers.repec.org/paper/zbwi4rdps/94.htm",
+        "doi": "https://doi.org/10.1017/S0003055421001398",
+        "article_title": "The Curse of Good Intentions: Why Anticorruption Messaging Can Encourage Bribery"
+      },
+      "qualifier": null,
+      "quote_is_from": "I4R Discussion Paper 94"
+    },
+    {
+      "id": "L_i4r_dp_112",
+      "package_id": "i4r_dp_112",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "In our attempt to reproduce these results, we found no coding errors in the author's code and were able to easily replicate the table using STATA.",
+      "source": {
+        "document": "I4R Discussion Paper Series No. 112 (public EconStor PDF)",
+        "url": "https://econpapers.repec.org/paper/zbwi4rdps/112.htm",
+        "report_url": "https://econpapers.repec.org/paper/zbwi4rdps/112.htm",
+        "doi": "https://doi.org/10.1257/pol.20210028",
+        "article_title": "Coase and Cap-and-Trade: Evidence on the Independence Property from the European Carbon Market"
+      },
+      "qualifier": null,
+      "quote_is_from": "I4R Discussion Paper 112"
+    },
+    {
+      "id": "L_i4r_dp_139",
+      "package_id": "i4r_dp_139",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "All results presented in the paper were computationally reproducible from the raw data (Tables 1, 2, 3 and 4 of the original paper). The point estimates are identical. We did not identify any coding errors.",
+      "source": {
+        "document": "I4R Discussion Paper Series No. 139 (public EconStor PDF)",
+        "url": "https://econpapers.repec.org/paper/zbwi4rdps/139.htm",
+        "report_url": "https://econpapers.repec.org/paper/zbwi4rdps/139.htm",
+        "doi": "https://doi.org/10.1257/aeri.20220163",
+        "article_title": "Influence Motives in Social Signaling: Evidence from COVID-19 Vaccinations in Germany"
+      },
+      "qualifier": null,
+      "quote_is_from": "I4R Discussion Paper 139"
+    },
+    {
+      "id": "L_i4r_dp_175",
+      "package_id": "i4r_dp_175",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "All results are easily reproduced computationally, following the scripts. We did not identify any coding errors, but there are a few minor remarks that need to be made:",
+      "source": {
+        "document": "I4R Discussion Paper Series No. 175 (public EconStor PDF)",
+        "url": "https://econpapers.repec.org/paper/zbwi4rdps/175.htm",
+        "report_url": "https://econpapers.repec.org/paper/zbwi4rdps/175.htm",
+        "doi": "https://doi.org/10.1038/s41562-023-01537-5",
+        "article_title": "Political endorsement by Nature and trust in scientific expertise during COVID-19"
+      },
+      "qualifier": "The remarks that follow are typographical issues in the published paper (incorrect confidence intervals in one paragraph) and documentation of the published versus raw Qualtrics data. They are not described as coding errors. The raw Qualtrics extract was obtained from the author on request and used only for some robustness checks; computational reproduction of the published results used the public Harvard Dataverse deposit.",
+      "quote_is_from": "I4R Discussion Paper 175"
+    },
+    {
+      "id": "L_i4r_dp_178",
+      "package_id": "i4r_dp_178",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "We find no coding errors and all the main findings are successfully reproduced.",
+      "source": {
+        "document": "I4R Discussion Paper Series No. 178 (public EconStor PDF)",
+        "url": "https://econpapers.repec.org/paper/zbwi4rdps/178.htm",
+        "report_url": "https://econpapers.repec.org/paper/zbwi4rdps/178.htm",
+        "doi": "https://doi.org/10.1111/ajps.12739",
+        "article_title": "How the Party Commands the Gun: The Foreign-Domestic Threat Dilemma in China"
+      },
+      "qualifier": "The report later notes minimal differences in calculated standard errors when the same specifications are re-estimated in Stata rather than the author's R code. Those are described as software differences, not coding errors.",
+      "quote_is_from": "I4R Discussion Paper 178"
+    },
+    {
+      "id": "L_i4r_dp_189",
+      "package_id": "i4r_dp_189",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "We successfully replicated the main results of the paper with no coding errors, and we implemented the following robustness checks.",
+      "source": {
+        "document": "I4R Discussion Paper Series No. 189 (public EconStor PDF)",
+        "url": "https://econpapers.repec.org/paper/zbwi4rdps/189.htm",
+        "report_url": "https://econpapers.repec.org/paper/zbwi4rdps/189.htm",
+        "doi": "https://doi.org/10.1086/726946",
+        "article_title": "The Effects of Racial Diversity in Citizen Decision-Making Bodies"
+      },
+      "qualifier": null,
+      "quote_is_from": "I4R Discussion Paper 189"
+    },
+    {
+      "id": "L_i4r_dp_201",
+      "package_id": "i4r_dp_201",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "Notably, all other beta coefficients, confidence intervals and all p-values remain consistent between the computationally reproduced analysis and the original results. Additionally, no coding errors were identified in the original coding script.",
+      "source": {
+        "document": "I4R Discussion Paper Series No. 201 (public EconStor PDF)",
+        "url": "https://econpapers.repec.org/paper/zbwi4rdps/201.htm",
+        "report_url": "https://econpapers.repec.org/paper/zbwi4rdps/201.htm",
+        "doi": "https://doi.org/10.1038/s41562-024-01842-7",
+        "article_title": "An experimental manipulation of the value of effort"
+      },
+      "qualifier": "The report also notes small inconsistencies attributed to rounding or analytical software, with no substantive impact on the findings.",
+      "quote_is_from": "I4R Discussion Paper 201"
+    },
+    {
+      "id": "L_i4r_dp_204",
+      "package_id": "i4r_dp_204",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "Our research team was able to quickly reproduce the paper's results (tables and figures) across different machines and operating systems. We found no coding errors.",
+      "source": {
+        "document": "I4R Discussion Paper Series No. 204 (public EconStor PDF)",
+        "url": "https://econpapers.repec.org/paper/zbwi4rdps/204.htm",
+        "report_url": "https://econpapers.repec.org/paper/zbwi4rdps/204.htm",
+        "doi": "https://doi.org/10.1257/pol.20200626",
+        "article_title": "Electoral Cycles in Macroprudential Regulation"
+      },
+      "qualifier": null,
+      "quote_is_from": "I4R Discussion Paper 204"
+    },
+    {
+      "id": "L_i4r_dp_211",
+      "package_id": "i4r_dp_211",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "We successfully replicate all results in the main paper from the analysis data. The analysis code with the analysis data produces the same output as presented in the paper. We find no coding errors (although, for us it was not immediately clear that clustered SEs with cluster size 1 is equivalent to robust standard errors).",
+      "source": {
+        "document": "I4R Discussion Paper Series No. 211 (public EconStor PDF)",
+        "url": "https://econpapers.repec.org/paper/zbwi4rdps/211.htm",
+        "report_url": "https://econpapers.repec.org/paper/zbwi4rdps/211.htm",
+        "doi": "https://doi.org/10.1086/726929",
+        "article_title": "Jobs and Political Participation: Evidence from a Field Experiment in Ethiopia"
+      },
+      "qualifier": "Reproduction is from the published analysis data; the report notes that raw data and cleaning code were not in the deposit.",
+      "quote_is_from": "I4R Discussion Paper 211"
+    },
+    {
+      "id": "L_i4r_dp_237",
+      "package_id": "i4r_dp_237",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "We had no problem to computationally reproduce all the main results (Figures 1–3, 5 and Table 1 from the original paper): analysis code with analysis data produces the same output as presented in the paper. See Supplementary Table A1 for details. We found no coding errors in the provided analysis code.",
+      "source": {
+        "document": "I4R Discussion Paper Series No. 237 (public EconStor PDF)",
+        "url": "https://econpapers.repec.org/paper/zbwi4rdps/237.htm",
+        "report_url": "https://econpapers.repec.org/paper/zbwi4rdps/237.htm",
+        "doi": "https://doi.org/10.1038/s41562-022-01487-4",
+        "article_title": "A 2 million-person, campaign-wide field experiment shows how digital advertising affects voter turnout"
+      },
+      "qualifier": "The report separately documents discrepancies between the pre-analysis plan and the published article. Those are not described as coding errors in the analysis code.",
+      "quote_is_from": "I4R Discussion Paper 237"
+    },
+    {
+      "id": "L_i4r_dp_253",
+      "package_id": "i4r_dp_253",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "As part of our tests of computational reproducibility, we did not uncover any coding errors.",
+      "source": {
+        "document": "I4R Discussion Paper Series No. 253 (public EconStor PDF)",
+        "url": "https://econpapers.repec.org/paper/zbwi4rdps/253.htm",
+        "report_url": "https://econpapers.repec.org/paper/zbwi4rdps/253.htm",
+        "doi": "https://doi.org/10.1257/mac.20200116",
+        "article_title": "How Wage Announcements Affect Job Search—A Field Experiment"
+      },
+      "qualifier": "The preceding sentences state that the team cleaned the provided raw data with the authors' .do files and reconstructed all of the tables in the paper.",
+      "quote_is_from": "I4R Discussion Paper 253"
+    },
+    {
+      "id": "L_i4r_dp_259",
+      "package_id": "i4r_dp_259",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "In terms of reproducibility, we find that all results from the original study successfully reproduce by following the detailed replication package, with the exception of a few minor deviations. No coding errors are observed.",
+      "source": {
+        "document": "I4R Discussion Paper Series No. 259 (public EconStor PDF)",
+        "url": "https://econpapers.repec.org/paper/zbwi4rdps/259.htm",
+        "report_url": "https://econpapers.repec.org/paper/zbwi4rdps/259.htm",
+        "doi": "https://doi.org/10.1257/aer.20211856",
+        "article_title": "Age Set versus Kin: Culture and Financial Ties in East Africa"
+      },
+      "qualifier": "The report also notes that access to some DHS data required for replication may be a barrier (new data-access requests not being accepted as of April 2025). That is an access issue, not a coding-error finding.",
+      "quote_is_from": "I4R Discussion Paper 259"
+    }
+  ],
+  "updated": "2026-11-13",
+  "amendment_v1_1": {
+    "dated": "2026-11-13",
+    "previous_sha256": "e2340c8be50d02ce5c1b4cfa7b22634d7ad8395342c8ba975a511837b44dbe53",
+    "first_freeze_sha256": "4ad9edd527d3412b7884793b8db7d5ea17b5e774cc39291b7772d1c3d11eeae8",
+    "added_clean_reproduced": 12,
+    "note": "Adds 12 clean_reproduced labels from additional public I4R DPs, each with a quote, before any package is scored. The previous 60 labels are unchanged."
+  }
+}

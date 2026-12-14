@@ -1,0 +1,1144 @@
+{
+  "id": "external_labels_v3",
+  "rule": "docs/EXTERNAL_V3.md",
+  "labels": [
+    {
+      "id": "L_bn2026_001",
+      "package_id": "bn2026_001",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "First, we reproduce the main finding using the authors\u2019 original data and method. We do not find any coding errors that undermine the authors\u2019 analysis or conclusions.",
+      "source": {
+        "document": "Brodeur et al. (2026) Nature supplementary information, 'List of Articles and Reproduction'",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": "https://econpapers.repec.org/paper/zbwi4rdps/97.htm",
+        "doi": "https://doi.org/10.1086/714924"
+      },
+      "qualifier": "The SI wording is 'no coding errors that undermine the authors\u2019 analysis or conclusions', not a blanket 'no coding errors'."
+    },
+    {
+      "id": "L_bn2026_002",
+      "package_id": "bn2026_002",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "We were able to reproduce the main results.",
+      "source": {
+        "document": "Brodeur et al. (2026) Nature supplementary information, 'List of Articles and Reproduction'",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": "https://osf.io/yf48r/",
+        "doi": "https://doi.org/10.1111/ajps.12599"
+      },
+      "qualifier": null,
+      "label_origin": "brodeur_si_v2_supplement_13nov"
+    },
+    {
+      "id": "L_bn2026_004",
+      "package_id": "bn2026_004",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "quote": "We did not observe any coding errors in the original R code. We were able to reproduce the results presented in the original authors\u2019 Table 1 / Table A3 (\u201cRacial Flux, Voting Behavior, and Racial Attitudes (Whites)\u201d) and Figure 2 (\u201cRacial flux, voting behavior, and racial attitudes (Whites) - predicted probabilities\u201d) using their main code.",
+      "source": {
+        "document": "Institute for Replication discussion paper / replication report, as cited from the Brodeur et al. (2026) Nature SI list",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": "https://econpapers.repec.org/paper/zbwi4rdps/61.htm",
+        "doi": "https://doi.org/10.1086/716289"
+      },
+      "quote_is_from": "I4R DP No. 61, section 2 Reproducibility"
+    },
+    {
+      "id": "L_bn2026_010",
+      "package_id": "bn2026_010",
+      "verdict": "error_present",
+      "computational_reproducibility": "reproduced",
+      "error_type": "sample/dropped_observations",
+      "quote": "We also thank you for catching the coding error which dropped a handful of cases from the original analysis; we are glad that the results remain substantively the same when this error is corrected.",
+      "source": {
+        "document": "Brodeur et al. (2026) Nature supplementary information, 'List of Articles and Reproduction'",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": "https://osf.io/69px3/",
+        "doi": "https://doi.org/10.1017/S0003055422000491"
+      },
+      "quote_is_from": "original authors' response, reproduced in the Nature SI entry for this study"
+    },
+    {
+      "id": "L_bn2026_011",
+      "package_id": "bn2026_011",
+      "verdict": "error_present",
+      "computational_reproducibility": "reproduced",
+      "error_type": "data_cleaning",
+      "quote": "Moreover, the individual effect estimates in our analyses slightly differed from the original paper due to different procedure of data cleaning and minor coding errors in the original paper.",
+      "source": {
+        "document": "Brodeur et al. (2026) Nature supplementary information, 'List of Articles and Reproduction'",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": "https://osf.io/zes6g/",
+        "doi": "https://doi.org/10.1086/719416"
+      }
+    },
+    {
+      "id": "L_bn2026_015",
+      "package_id": "bn2026_015",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "We conduct a computational replication of the main results of the paper using the same procedures and original data. Our results confirm the sign, magnitude and statistical significance of the author\u2019s reported estimates across each of their five main findings.",
+      "source": {
+        "document": "Brodeur et al. (2026) Nature supplementary information, 'List of Articles and Reproduction'",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": "https://econpapers.repec.org/paper/zbwi4rdps/42.htm",
+        "doi": "https://doi.org/10.1093/restud/rdab043"
+      },
+      "qualifier": null,
+      "label_origin": "brodeur_si_v2_supplement_13nov"
+    },
+    {
+      "id": "L_bn2026_017",
+      "package_id": "bn2026_017",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "quote": "I did not find any coding errors in the replication code.",
+      "source": {
+        "document": "Institute for Replication discussion paper / replication report, as cited from the Brodeur et al. (2026) Nature SI list",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": "https://osf.io/q3dpt/",
+        "doi": "https://doi.org/10.1111/ajps.12606"
+      },
+      "quote_is_from": "I4R replication report, section 2 Reproducibility; the following section reproduces the original results in column 1 of Table 1 before robustness checks"
+    },
+    {
+      "id": "L_bn2026_018",
+      "package_id": "bn2026_018",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "quote": "No coding errors were found and the output from our ported codes is essentially identical to their original counterparts.",
+      "source": {
+        "document": "Institute for Replication discussion paper / replication report, as cited from the Brodeur et al. (2026) Nature SI list",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": "https://econpapers.repec.org/paper/zbwi4rdps/93.htm",
+        "doi": "https://doi.org/10.1257/mac.20190230"
+      },
+      "quote_is_from": "I4R DP No. 93"
+    },
+    {
+      "id": "L_bn2026_021",
+      "package_id": "bn2026_021",
+      "verdict": "error_present",
+      "computational_reproducibility": "reproduced",
+      "error_type": "script_index_error",
+      "quote": "Our reproduction of the main findings was largely successful, though we did encounter one coding error on one line of code. When attempting to reproduce Figure 2: Transitional Justice Treatment Effects, the line of the R code \u201cfor (i in 22:34){results.df.tj$Variable[i] <- \"pardoned\"}\u201d produced an error.",
+      "source": {
+        "document": "Institute for Replication discussion paper / replication report, as cited from the Brodeur et al. (2026) Nature SI list",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": "https://osf.io/m3hwg/",
+        "doi": "https://doi.org/10.1086/714765"
+      },
+      "quote_is_from": "I4R replication report, section 2 Reproducibility; upgrades the SI phrase 'find no major coding errors', which is why this package was previously held in reviewed_not_labeled"
+    },
+    {
+      "id": "L_bn2026_022",
+      "package_id": "bn2026_022",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "quote": "The second, an analysis script which produces all tables and figures for both the main paper and the supplementary analysis file, is fully reproducible. We encounter no coding errors or issues with the materials provided in the replication package.",
+      "source": {
+        "document": "Institute for Replication discussion paper / replication report, as cited from the Brodeur et al. (2026) Nature SI list",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": "https://econpapers.repec.org/paper/zbwi4rdps/28.htm",
+        "doi": "https://doi.org/10.1017/S0003055422000119"
+      },
+      "quote_is_from": "I4R DP No. 28"
+    },
+    {
+      "id": "L_bn2026_027",
+      "package_id": "bn2026_027",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "We computationally replicate Kim\u2019s results, finding no major errors in her coding or statistical procedure.",
+      "source": {
+        "document": "Brodeur et al. (2026) Nature supplementary information, 'List of Articles and Reproduction'",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": "https://osf.io/xf5w2/",
+        "doi": "https://doi.org/10.1111/ajps.12702"
+      },
+      "qualifier": null,
+      "label_origin": "brodeur_si_v2_supplement_13nov"
+    },
+    {
+      "id": "L_bn2026_029",
+      "package_id": "bn2026_029",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "Successful computational reproducibility.",
+      "source": {
+        "document": "Brodeur et al. (2026) Nature supplementary information, 'List of Articles and Reproduction'",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": null,
+        "doi": "https://doi.org/10.1111/ajps.12570"
+      },
+      "qualifier": "SI records no separate full report; the verdict is in the SI list itself.",
+      "label_origin": "brodeur_si_v2_supplement_13nov"
+    },
+    {
+      "id": "L_bn2026_031",
+      "package_id": "bn2026_031",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "We re-run the code for all tests in this paper, successfully reproducing its results in a preliminary replication.",
+      "source": {
+        "document": "Brodeur et al. (2026) Nature supplementary information, 'List of Articles and Reproduction'",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": "https://econpapers.repec.org/paper/zbwi4rdps/36.htm",
+        "doi": "https://doi.org/10.1017/S0003055421000691"
+      },
+      "qualifier": null,
+      "label_origin": "brodeur_si_v2_supplement_13nov"
+    },
+    {
+      "id": "L_bn2026_040",
+      "package_id": "bn2026_040",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "quote": "The paper reproduced cleanly. We did not discover any errors in the code.",
+      "source": {
+        "document": "Institute for Replication discussion paper / replication report, as cited from the Brodeur et al. (2026) Nature SI list",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": "https://econpapers.repec.org/paper/zbwi4rdps/79.htm",
+        "doi": "https://doi.org/10.1111/ajps.12624"
+      },
+      "quote_is_from": "I4R DP No. 79, section 2 Reproducibility; a codebook answer-order error is reported as documentation, not as a coding error"
+    },
+    {
+      "id": "L_bn2026_041",
+      "package_id": "bn2026_041",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "We reproduce these results using the original code and data and test the robustness by (i) including participants excluded for time to complete the survey, (ii) extending the analysis of misperceptions to all survey respondents, and (iii) using alternative authoritative estimates of the proportion of immigrants. We find that these checks marginally change the estimates of the size of the misperception but do not change the conclusions to be drawn from the analysis. Alesina et al. (2023) also test the effect on support for redistribution of showing videos on immigrant characteristics. We computationally reproduced the treatment effects on support for redistribution.",
+      "source": {
+        "document": "Brodeur et al. (2026) Nature supplementary information, 'List of Articles and Reproduction'",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": "https://econpapers.repec.org/paper/zbwi4rdps/40.htm",
+        "doi": "https://doi.org/10.1093/restud/rdac011"
+      },
+      "qualifier": null,
+      "label_origin": "brodeur_si_v2_supplement_13nov"
+    },
+    {
+      "id": "L_bn2026_042",
+      "package_id": "bn2026_042",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "Using only data provided by the author in the original dataset, I first verified that results are reproducible when using alternative software.",
+      "source": {
+        "document": "Brodeur et al. (2026) Nature supplementary information, 'List of Articles and Reproduction'",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": "https://osf.io/gx4d6/",
+        "doi": "https://doi.org/10.1111/ajps.12646"
+      },
+      "qualifier": null,
+      "label_origin": "brodeur_si_v2_supplement_13nov"
+    },
+    {
+      "id": "L_bn2026_062",
+      "package_id": "bn2026_062",
+      "verdict": "error_present",
+      "computational_reproducibility": "reproduced",
+      "error_type": "reporting/swapped_summary_statistics",
+      "quote": "Here, we found a minor coding error in the summary statistics in Table C3 in the appendix of the paper. The summary statistics for the variables for closed and open list systems are reported the wrong way around. Because the type of PR system used is included as one categorical variable in the analyses, this does not affect them.",
+      "source": {
+        "document": "Institute for Replication discussion paper / replication report, as cited from the Brodeur et al. (2026) Nature SI list",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": "https://econpapers.repec.org/paper/zbwi4rdps/54.htm",
+        "doi": "https://doi.org/10.1111/ajps.12638"
+      },
+      "quote_is_from": "I4R DP No. 54, section 2.1"
+    },
+    {
+      "id": "L_bn2026_065",
+      "package_id": "bn2026_065",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "We were able to reproduce the paper\u2019s findings using the same code and software.",
+      "source": {
+        "document": "Brodeur et al. (2026) Nature supplementary information, 'List of Articles and Reproduction'",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": "https://econpapers.repec.org/paper/zbwi4rdps/73.htm",
+        "doi": "https://doi.org/10.1086/718978"
+      },
+      "qualifier": null,
+      "label_origin": "brodeur_si_v2_supplement_13nov"
+    },
+    {
+      "id": "L_bn2026_069",
+      "package_id": "bn2026_069",
+      "verdict": "error_present",
+      "computational_reproducibility": "reproduced",
+      "error_type": "sample/code_paper_discrepancy",
+      "quote": "Additionally, we correct a coding inconsistency, showing that in the corrected version, one main robustness check for the US-analysis is no longer supporting the result.",
+      "source": {
+        "document": "Institute for Replication discussion paper / replication report, as cited from the Brodeur et al. (2026) Nature SI list",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": "https://econpapers.repec.org/paper/zbwi4rdps/92.htm",
+        "doi": "https://doi.org/10.1111/ajps.12594"
+      },
+      "quote_is_from": "I4R DP No. 92, abstract/assessment; the report also says: 'When using the correct sample for the robustness check, it does no longer support the original finding.'"
+    },
+    {
+      "id": "L_bn2026_074",
+      "package_id": "bn2026_074",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "quote": "We could successfully replicate all Tables and Figures in the main text. Furthermore, we have found no coding error in the Stata code provided.",
+      "source": {
+        "document": "Institute for Replication discussion paper / replication report, as cited from the Brodeur et al. (2026) Nature SI list",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": "https://osf.io/a8cev/",
+        "doi": "https://doi.org/10.1093/ej/ueab051"
+      },
+      "quote_is_from": "I4R replication report, section 2 Reproducibility; a later 'coding error' sentence refers to an error in the replicators\u2019 own cleaning file, which the original authors helped fix"
+    },
+    {
+      "id": "L_bn2026_077",
+      "package_id": "bn2026_077",
+      "verdict": "error_present",
+      "computational_reproducibility": "reproduced",
+      "error_type": "data_construction_and_variable_coding",
+      "quote": "We identify two critical errors used in the original analysis, one with the data and the other with coding. When either error is corrected several major results in the paper change, either in statistical significance or in effect size. The data error is a result of including fixed effects for the string variable \u2018city\u2019. The raw variable is case sensitive and has many spelling mistakes. The coding error involves assigning a value of zero for the variable \u201cof color\u201d to both individuals identified as \u2018white\u2019 and as \u2018other\u2019 in the raw data.",
+      "source": {
+        "document": "Brodeur et al. (2026) Nature supplementary information, 'List of Articles and Reproduction'",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": "https://osf.io/vwgxd/",
+        "doi": "https://doi.org/10.1086/720140"
+      }
+    },
+    {
+      "id": "L_bn2026_081",
+      "package_id": "bn2026_081",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "We find that the main results of the paper are reproducible and robust to multiple alternative specifications.",
+      "source": {
+        "document": "Brodeur et al. (2026) Nature supplementary information, 'List of Articles and Reproduction'",
+        "url": "https://lachlandeer.github.io/uploads/nature_app_2026.pdf",
+        "report_url": "https://econpapers.repec.org/paper/zbwi4rdps/69.htm",
+        "doi": "https://doi.org/10.1111/ajps.12636"
+      },
+      "qualifier": null,
+      "label_origin": "brodeur_si_v2_supplement_13nov"
+    },
+    {
+      "id": "L_i4r_dp_269",
+      "package_id": "i4r_dp_269",
+      "verdict": "error_present",
+      "computational_reproducibility": "not_reproduced",
+      "error_type": "coding_error",
+      "quote": "We uncovered one minor overarching coding error: the Conley (1999) standard errors reported in all tables are calculated using an equal-weights regression specification as opposed to the population-weighted one the authors employ in generating their point estimates and asymptotic errors.",
+      "source": {
+        "document": "Institute for Replication Discussion Paper 269",
+        "url": "https://econpapers.repec.org/paper/zbwi4rdps/269.htm",
+        "report_url": "https://econpapers.repec.org/paper/zbwi4rdps/269.htm"
+      },
+      "qualifier": null,
+      "label_origin": "i4r_dp_v2_expand_13nov"
+    },
+    {
+      "id": "L_i4r_dp_274",
+      "package_id": "i4r_dp_274",
+      "verdict": "error_present",
+      "computational_reproducibility": "not_reproduced",
+      "error_type": "coding_error",
+      "quote": "During the reproduction process, we identified two minor coding errors and one typographical error in the original table, none of which affected the substantive conclusions.",
+      "source": {
+        "document": "Institute for Replication Discussion Paper 274",
+        "url": "https://econpapers.repec.org/paper/zbwi4rdps/274.htm",
+        "report_url": "https://econpapers.repec.org/paper/zbwi4rdps/274.htm"
+      },
+      "qualifier": null,
+      "label_origin": "i4r_dp_v2_expand_13nov"
+    },
+    {
+      "id": "L_i4r_dp_277",
+      "package_id": "i4r_dp_277",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "Despite these difficulties, we were able to reproduce Tables S2\u2013S6A.",
+      "source": {
+        "document": "Institute for Replication Discussion Paper 277",
+        "url": "https://econpapers.repec.org/paper/zbwi4rdps/277.htm",
+        "report_url": "https://econpapers.repec.org/paper/zbwi4rdps/277.htm"
+      },
+      "qualifier": null,
+      "label_origin": "i4r_dp_v3_13nov"
+    },
+    {
+      "id": "L_i4r_dp_295",
+      "package_id": "i4r_dp_295",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "Conclusion We successfully reproduced all computational results from Xiang et al.",
+      "source": {
+        "document": "Institute for Replication Discussion Paper 295",
+        "url": "https://econpapers.repec.org/paper/zbwi4rdps/295.htm",
+        "report_url": "https://econpapers.repec.org/paper/zbwi4rdps/295.htm"
+      },
+      "qualifier": null,
+      "label_origin": "i4r_dp_v3_13nov"
+    },
+    {
+      "id": "L_i4r_dp_341",
+      "package_id": "i4r_dp_341",
+      "verdict": "error_present",
+      "computational_reproducibility": "not_reproduced",
+      "error_type": "coding_error",
+      "quote": "We also found a coding error in the analysis of the main outcome \u201cmatch rate for job cards with one name only\u201d (\u201cghost workers\u201d) in Panel A of BDIMP\u2019s Table 6, where a wrong intervention period was used.",
+      "source": {
+        "document": "Institute for Replication Discussion Paper 341",
+        "url": "https://econpapers.repec.org/paper/zbwi4rdps/341.htm",
+        "report_url": "https://econpapers.repec.org/paper/zbwi4rdps/341.htm"
+      },
+      "qualifier": null,
+      "label_origin": "i4r_dp_v2_expand_13nov"
+    },
+    {
+      "id": "L_ps326_002",
+      "package_id": "ps326_002",
+      "verdict": "error_present",
+      "computational_reproducibility": "reproduced",
+      "error_type": "sample_exclusion",
+      "quote": "We conclude that the paper's reported results are computationally reproducible under the original code, but the exclusion was implemented incorrectly; importantly, although the estimates shift, the paper\u2019s substantive conclusion remains the same. [...] However, the code's English-knowledge exclusion rule conflicts with the written description in the notebook and the supplement.",
+      "source": {
+        "document": "Brodeur, Baki, and Fazio (2026) I4R Discussion Paper 326, Appendix B, and the cited Psychological Science replication report",
+        "url": "https://osf.io/96nec/",
+        "report_url": "https://osf.io/96nec/",
+        "doi": "https://journals.sagepub.com/doi/10.1177/09567976231222836",
+        "article_title": "A Universal Cognitive Bias in Word Order: Evidence From Speakers Whose Language Goes Against It"
+      },
+      "quote_is_from": "Psychological Science I4R replication report (osf.io/96nec), conclusion and section 2"
+    },
+    {
+      "id": "L_ps326_027",
+      "package_id": "ps326_027",
+      "verdict": "error_present",
+      "computational_reproducibility": "reproduced",
+      "error_type": "variable_names",
+      "quote": "Coding Errors: We encountered multiple coding errors, primarily involving incorrect or outdated variable names. These were corrected manually. Upon fixing these errors, we were able to reproduce the expected results for the available subset of analyses.",
+      "source": {
+        "document": "Brodeur, Baki, and Fazio (2026) I4R Discussion Paper 326, Appendix B, and the cited Psychological Science replication report",
+        "url": "https://osf.io/9jzvk/",
+        "report_url": "https://osf.io/9jzvk/",
+        "doi": "https://journals.sagepub.com/doi/10.1177/09567976231217416",
+        "article_title": "Identity Concealment May Discourage Health-Seeking Behaviors: Evidence From"
+      },
+      "quote_is_from": "Psychological Science I4R replication report, coding-errors section"
+    },
+    {
+      "id": "L_rescience_c_01_01_01",
+      "package_id": "rescience_c_01_01_01",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "ReScience | rescience.github.io 5 Aug 2015 | Volume 1 | Issue 1 ReScience Conclusion After some minor corrections and modifications of the original description of the model, we were able to reproduce the original results, confirming the correctness of the original implementation of the model.",
+      "source": {
+        "document": "ReScience C 1 (2015) [Re] Interaction between cognitive and motor cortico-basal ganglia loops during decision making: a computational study",
+        "url": "https://github.com/ReScience-Archives/ReScience-Entry-Topalidou-Rougier-2015/raw/1.0/article/article.pdf",
+        "report_url": "https://github.com/ReScience-Archives/ReScience-Entry-Topalidou-Rougier-2015/raw/1.0/article/article.pdf",
+        "doi": "10.5281/zenodo.27944",
+        "code_url": "https://github.com/ReScience-Archives/ReScience-Entry-Topalidou-Rougier-2015"
+      },
+      "qualifier": null,
+      "label_origin": "rescience_c_v3_13nov"
+    },
+    {
+      "id": "L_rescience_c_04_01_02",
+      "package_id": "rescience_c_04_01_02",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "Conclusion Using the Brian 2 reimplementation of the Potjans-Diesmann model we were able to reproduce the main results of the original article [7].",
+      "source": {
+        "document": "ReScience C 4 (2018) [Re] The cell-type specific cortical microcircuit: relating structure and activity in a full-scale spiking network model",
+        "url": "https://raw.githubusercontent.com/ReScience-Archives/ShimouraR-KamijiNL-PenaRFO-CordeiroVL-CeballosCC-RomaroC-RoqueAC-2017/master/article/ShimouraR-KamijiNL-PenaRFO-CordeiroVL-CeballosCC-RomaroC-RoqueAC-2017.pdf",
+        "report_url": "https://raw.githubusercontent.com/ReScience-Archives/ShimouraR-KamijiNL-PenaRFO-CordeiroVL-CeballosCC-RomaroC-RoqueAC-2017/master/article/ShimouraR-KamijiNL-PenaRFO-CordeiroVL-CeballosCC-RomaroC-RoqueAC-2017.pdf",
+        "doi": "10.5281/zenodo.1244116",
+        "code_url": "https://github.com/ReScience-Archives/ShimouraR-KamijiNL-PenaRFO-CordeiroVL-CeballosCC-RomaroC-RoqueAC-2017/"
+      },
+      "qualifier": null,
+      "label_origin": "rescience_c_v3_13nov"
+    },
+    {
+      "id": "L_rescience_c_04_01_04",
+      "package_id": "rescience_c_04_01_04",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "did not report on their chosen medium in their publication but we were able to reproduce their results by setting all inward flux bounds to \u221210 and all outward flux bounds to 1000.",
+      "source": {
+        "document": "ReScience C 4 (2018) [Re] Predicting metabolic biomarkers of human inborn errors of metabolism",
+        "url": "https://raw.githubusercontent.com/ReScience-Archives/Mondeel-Ogundipe-Westerhoff-2018/master/article/Mondeel_Ogundipe_Westerhoff-2017.pdf",
+        "report_url": "https://raw.githubusercontent.com/ReScience-Archives/Mondeel-Ogundipe-Westerhoff-2018/master/article/Mondeel_Ogundipe_Westerhoff-2017.pdf",
+        "doi": "10.5281/zenodo.1254629",
+        "code_url": "https://github.com/ReScience-Archives/Mondeel-Ogundipe-Westerhoff-2018"
+      },
+      "qualifier": null,
+      "label_origin": "rescience_c_v3_13nov"
+    },
+    {
+      "id": "L_rescience_c_07_02_17",
+      "package_id": "rescience_c_07_02_17",
+      "verdict": "error_present",
+      "computational_reproducibility": "not_reproduced",
+      "error_type": "coding_error",
+      "quote": "A Alternative iFlow model A comment in the files mentioned an error in the implementation because the Softplus function was applied to \u03be as well as \u03b7 from the natural parameters \u03bb(u).",
+      "source": {
+        "document": "ReScience C 7 (2021) [Re] Reproducing 'Identifying through flows for recovering latent representations'",
+        "url": "https://zenodo.org/record/4839595/files/article.pdf",
+        "report_url": "https://zenodo.org/record/4839595/files/article.pdf",
+        "doi": "10.5281/zenodo.4839595",
+        "code_url": "https://github.com/HiddeLekanne/Reproducibility-Challenge-iFlow"
+      },
+      "qualifier": null,
+      "label_origin": "rescience_c_v3_13nov"
+    },
+    {
+      "id": "L_rescience_c_07_02_19",
+      "package_id": "rescience_c_07_02_19",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "We provide the code for this version as a fork of the original repository.3 While this adaption of the proposed architecture reduces the number of trainable model parameters to 80 %, we were able to reproduce the reported performance or even experienced a slight increase in accuracy, as summarised in Table 1a.",
+      "source": {
+        "document": "ReScience C 7 (2021) [Re] Satellite Image Time Series Classification with Pixel-Set Encoders and Temporal Self-Attention",
+        "url": "https://zenodo.org/record/4835356/files/article.pdf",
+        "report_url": "https://zenodo.org/record/4835356/files/article.pdf",
+        "doi": "10.5281/zenodo.4835356",
+        "code_url": "https://github.com/maja601/pytorch-psetae"
+      },
+      "qualifier": null,
+      "label_origin": "rescience_c_v3_13nov"
+    },
+    {
+      "id": "L_rescience_c_07_02_24",
+      "package_id": "rescience_c_07_02_24",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "Results We were able to reproduce their results using their code, yielding mostly similar results.",
+      "source": {
+        "document": "ReScience C 7 (2021) [Re] Explaining Groups of Points in Low-Dimensional Representations",
+        "url": "https://zenodo.org/record/4835602/files/article.pdf",
+        "report_url": "https://zenodo.org/record/4835602/files/article.pdf",
+        "doi": "10.5281/zenodo.4835602",
+        "code_url": "https://github.com/elfrink1/FACT"
+      },
+      "qualifier": null,
+      "label_origin": "rescience_c_v3_13nov"
+    },
+    {
+      "id": "L_rescience_c_08_02_06",
+      "package_id": "rescience_c_08_02_06",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "Although, in the end, we were able to reproduce most results, this would not have been possible without consulting either the code, the authors or the paper about NeurADP [7].",
+      "source": {
+        "document": "ReScience C 8 (2022) [Re] Data-Driven Methods for Balancing Fairness and Efficiency in Ride-Pooling",
+        "url": "https://zenodo.org/record/6574637/files/article.pdf",
+        "report_url": "https://zenodo.org/record/6574637/files/article.pdf",
+        "doi": "10.5281/zenodo.6574637",
+        "code_url": "https://github.com/reproducibilityaccount/reproducing-ridesharing"
+      },
+      "qualifier": null,
+      "label_origin": "rescience_c_v3_13nov"
+    },
+    {
+      "id": "L_rescience_c_08_02_08",
+      "package_id": "rescience_c_08_02_08",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "Finally, we were able to reproduce all scores from the confusion matrix metrics on the ACRIMA dataset.",
+      "source": {
+        "document": "ReScience C 8 (2022) [Re] Reproducibility Study - SCOUTER: Slot Attention-based Classifier for Explainable Image Recognition",
+        "url": "https://zenodo.org/record/6574641/files/article.pdf",
+        "report_url": "https://zenodo.org/record/6574641/files/article.pdf",
+        "doi": "10.5281/zenodo.6574641",
+        "code_url": "https://github.com/kayatb/reproduce_SCOUTER"
+      },
+      "qualifier": null,
+      "label_origin": "rescience_c_v3_13nov"
+    },
+    {
+      "id": "L_rescience_c_08_02_10",
+      "package_id": "rescience_c_08_02_10",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "Results We were able to reproduce the results and verify the claims made by the authors for the StyleGAN and StyleGAN2 models by recreating the modified images, given the seed and other configuration parameters.",
+      "source": {
+        "document": "ReScience C 8 (2022) [Re] GANSpace: Discovering Interpretable GAN Controls",
+        "url": "https://zenodo.org/record/6574645/files/article.pdf",
+        "report_url": "https://zenodo.org/record/6574645/files/article.pdf",
+        "doi": "10.5281/zenodo.6574645",
+        "code_url": "https://github.com/midsterx/ReGANSpace"
+      },
+      "qualifier": null,
+      "label_origin": "rescience_c_v3_13nov"
+    },
+    {
+      "id": "L_rescience_c_08_02_13",
+      "package_id": "rescience_c_08_02_13",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "Given that we reproduced the results from the original paper1 for bias controlled train\u2010 ing and combining all three bias mitigation techniques, we feel that overall our results support the claims in the original paper1 , despite the differences in value between our results and those in the original paper1 .",
+      "source": {
+        "document": "ReScience C 8 (2022) [Re] Reproduction and Extension of \"Queens are Powerful too: Mitigating Gender Bias in Dialogue Generation\"",
+        "url": "https://zenodo.org/record/6574651/files/article.pdf",
+        "report_url": "https://zenodo.org/record/6574651/files/article.pdf",
+        "doi": "10.5281/zenodo.6574651",
+        "code_url": "https://github.com/Pnaghavi/Mitigating-Gender-Bias-in-Generated-Text"
+      },
+      "qualifier": null,
+      "label_origin": "rescience_c_v3_13nov"
+    },
+    {
+      "id": "L_rescience_c_08_02_17",
+      "package_id": "rescience_c_08_02_17",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "[2] we were able to reproduce the paper achieving similar results as the authors.",
+      "source": {
+        "document": "ReScience C 8 (2022) [Re] Understanding Self-Supervised Learning Dynamics without Contrastive Pairs",
+        "url": "https://zenodo.org/record/6574659/files/article.pdf",
+        "report_url": "https://zenodo.org/record/6574659/files/article.pdf",
+        "doi": "10.5281/zenodo.6574659",
+        "code_url": "https://github.com/miszkur/SelfSupervisedLearning"
+      },
+      "qualifier": null,
+      "label_origin": "rescience_c_v3_13nov"
+    },
+    {
+      "id": "L_rescience_c_08_02_18",
+      "package_id": "rescience_c_08_02_18",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "Replication / ML Reproducibility Challenge 2021 RESCIENCE C [Re] Domain Generalization using Causal Matching Richard Jiles1, ID and Mohna Chakraborty1, ID Iowa State University, Ames, Iowa, USA Edited by Koustuv Sinha, Sharath Chandra Raparthy Reproducibility Summary Reviewed by Anonymous Reviewers We reproduced the results of the paper \u201dDomain Generalization Using Causal Matching.",
+      "source": {
+        "document": "ReScience C 8 (2022) [Re] Domain Generalization using Causal Matching",
+        "url": "https://zenodo.org/record/6574661/files/article.pdf",
+        "report_url": "https://zenodo.org/record/6574661/files/article.pdf",
+        "doi": "10.5281/zenodo.6574661",
+        "code_url": "https://github.com/rjiles/causalmatching"
+      },
+      "qualifier": null,
+      "label_origin": "rescience_c_v3_13nov"
+    },
+    {
+      "id": "L_rescience_c_08_02_19",
+      "package_id": "rescience_c_08_02_19",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "4.3 Extension Our contribution to the existing work is making the original paper more reproducible, by documenting how we reproduced the findings for their novel fairness attacks.",
+      "source": {
+        "document": "ReScience C 8 (2022) [\u00acRe] Reproducibility Study of 'Exacerbating Algorithmic Bias through Fairness Attacks'",
+        "url": "https://zenodo.org/record/6574663/files/article.pdf",
+        "report_url": "https://zenodo.org/record/6574663/files/article.pdf",
+        "doi": "10.5281/zenodo.6574663",
+        "code_url": "https://github.com/DCHamerslag/FACT"
+      },
+      "qualifier": null,
+      "label_origin": "rescience_c_v3_13nov"
+    },
+    {
+      "id": "L_rescience_c_08_02_22",
+      "package_id": "rescience_c_08_02_22",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "In our specific setting, we were able to reproduce three of these, as summarized in Table 2.",
+      "source": {
+        "document": "ReScience C 8 (2022) [Re] Exacerbating Algorithmic Bias through Fairness Attacks",
+        "url": "https://zenodo.org/record/6574669/files/article.pdf",
+        "report_url": "https://zenodo.org/record/6574669/files/article.pdf",
+        "doi": "10.5281/zenodo.6574669",
+        "code_url": "https://github.com/imandrealombardo/FACT-AI"
+      },
+      "qualifier": null,
+      "label_origin": "rescience_c_v3_13nov"
+    },
+    {
+      "id": "L_rescience_c_08_02_27",
+      "package_id": "rescience_c_08_02_27",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "Results We were able to reproduce the exact results reported by the authors in all originally re\u2010 ported scenarios.",
+      "source": {
+        "document": "ReScience C 8 (2022) [Re] Reproducibility Study: Comparing Rewinding and Fine-tuning in Neural Network Pruning",
+        "url": "https://zenodo.org/record/6574679/files/article.pdf",
+        "report_url": "https://zenodo.org/record/6574679/files/article.pdf",
+        "doi": "10.5281/zenodo.6574679",
+        "code_url": "https://github.com/gahaalt/reproducing-comparing-rewinding-and-finetuning"
+      },
+      "qualifier": null,
+      "label_origin": "rescience_c_v3_13nov"
+    },
+    {
+      "id": "L_rescience_c_08_02_35",
+      "package_id": "rescience_c_08_02_35",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "To show the advantage against a flat reference, we consider different flat references (all entries set to the same value), where we obtain comparable results for different flat ref\u2010 erences.",
+      "source": {
+        "document": "ReScience C 8 (2022) [Re] Solving Phase Retrieval With a Learned Reference",
+        "url": "https://zenodo.org/record/6574695/files/article.pdf",
+        "report_url": "https://zenodo.org/record/6574695/files/article.pdf",
+        "doi": "10.5281/zenodo.6574695",
+        "code_url": "https://github.com/tuelwer/machine-learning-reproducibility-challenge-2021"
+      },
+      "qualifier": null,
+      "label_origin": "rescience_c_v3_13nov"
+    },
+    {
+      "id": "L_rescience_c_08_02_36",
+      "package_id": "rescience_c_08_02_36",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "Results We were able to reproduce majority of the results claimed in the paper except the Social\u2010 LSTM and Directional\u2010LSTM models due to lack of time, and got a maximum of 2% de\u2010 viation from that of the original paper.",
+      "source": {
+        "document": "ReScience C 8 (2022) [Re] Reproducibility Report: Contrastive Learning of Socially-aware Motion Representations",
+        "url": "https://zenodo.org/record/6574697/files/article.pdf",
+        "report_url": "https://zenodo.org/record/6574697/files/article.pdf",
+        "doi": "10.5281/zenodo.6574697",
+        "code_url": "https://github.com/RoopsaSen/social-nce-trajectron-plus-plus"
+      },
+      "qualifier": null,
+      "label_origin": "rescience_c_v3_13nov"
+    },
+    {
+      "id": "L_rescience_c_08_02_38",
+      "package_id": "rescience_c_08_02_38",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "Results We were able to reproduce GEN\u2019s out\u2010performance of a chosen baseline and its perfect scores on synthetic data sets.",
+      "source": {
+        "document": "ReScience C 8 (2022) [Re] Graph Edit Networks",
+        "url": "https://zenodo.org/record/6574701/files/article.pdf",
+        "report_url": "https://zenodo.org/record/6574701/files/article.pdf",
+        "doi": "10.5281/zenodo.6574701",
+        "code_url": "https://github.com/MarusaOrazem/reproducibility_challenge"
+      },
+      "qualifier": null,
+      "label_origin": "rescience_c_v3_13nov"
+    },
+    {
+      "id": "L_rescience_c_08_02_43",
+      "package_id": "rescience_c_08_02_43",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "As discussed, we successfully reproduced the overall impact of DECAF, namely higher fair\u2010 ness and lower data utility for more stringent definitions of fairness.",
+      "source": {
+        "document": "ReScience C 8 (2022) [Re] Replication Study of DECAF: Generating Fair Synthetic Data Using Causally-Aware Generative Networks",
+        "url": "https://zenodo.org/record/6574711/files/article.pdf",
+        "report_url": "https://zenodo.org/record/6574711/files/article.pdf",
+        "doi": "10.5281/zenodo.6574711",
+        "code_url": "https://github.com/ShuaiWang97/UvA_FACT2022"
+      },
+      "qualifier": null,
+      "label_origin": "rescience_c_v3_13nov"
+    },
+    {
+      "id": "L_rescience_c_08_02_46",
+      "package_id": "rescience_c_08_02_46",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "We were able to reproduce most of the results presented in the original paper both qualitatively and quantitatively.",
+      "source": {
+        "document": "ReScience C 8 (2022) [Re] Lifting 2D StyleGAN for 3D-Aware Face Generation",
+        "url": "https://zenodo.org/record/6574719/files/article.pdf",
+        "report_url": "https://zenodo.org/record/6574719/files/article.pdf",
+        "doi": "10.5281/zenodo.6574719",
+        "code_url": "https://github.com/yilmazdoga/lifting-2d-stylegan-for-3d-aware-face-generation"
+      },
+      "qualifier": null,
+      "label_origin": "rescience_c_v3_13nov"
+    },
+    {
+      "id": "L_rescience_c_08_02_47",
+      "package_id": "rescience_c_08_02_47",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "Results We reproduced the papers results within standard deviations of our repeated experi\u2010 ments.",
+      "source": {
+        "document": "ReScience C 8 (2022) [Re] Learning Unknown from Correlations: Graph Neural Network for Inter-novel-protein Interaction Prediction",
+        "url": "https://zenodo.org/record/6574721/files/article.pdf",
+        "report_url": "https://zenodo.org/record/6574721/files/article.pdf",
+        "doi": "10.5281/zenodo.6574721",
+        "code_url": "https://github.com/zrimseku/Reproducibility-Challenge"
+      },
+      "qualifier": null,
+      "label_origin": "rescience_c_v3_13nov"
+    },
+    {
+      "id": "L_rescience_c_09_01_03",
+      "package_id": "rescience_c_09_01_03",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "Based on them, we reproduced the results of Fig.",
+      "source": {
+        "document": "ReScience C 9 (2023) [Re] Inter-areal Balanced Amplification Enhances Signal Propagation in a Large-Scale Circuit Model of the Primate Cortex",
+        "url": "https://zenodo.org/record/10257800/files/article.pdf",
+        "report_url": "https://zenodo.org/record/10257800/files/article.pdf",
+        "doi": "10.5281/zenodo.10257800",
+        "code_url": "https://github.com/ViniciusLima94/ReScience-Joglekar/tree/master/code"
+      },
+      "qualifier": null,
+      "label_origin": "rescience_c_v3_13nov"
+    },
+    {
+      "id": "L_rescience_c_09_02_01",
+      "package_id": "rescience_c_09_02_01",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "Regarding the method itself, we were able to reproduce and confirm that synthetic graphs generated with G\u2010Mixup will pre\u2010 serve the key characteristics of both original classes.",
+      "source": {
+        "document": "ReScience C 9 (2023) [Re] G-Mixup: Graph Data Augmentation for Graph Classification",
+        "url": "https://zenodo.org/record/8173650/files/article.pdf",
+        "report_url": "https://zenodo.org/record/8173650/files/article.pdf",
+        "doi": "10.5281/zenodo.8173650",
+        "code_url": "https://github.com/eomeragic1/g-mixup-reproducibility"
+      },
+      "qualifier": null,
+      "label_origin": "rescience_c_v3_13nov"
+    },
+    {
+      "id": "L_rescience_c_09_02_02",
+      "package_id": "rescience_c_09_02_02",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "We were able to reproduce most of the results presented in the original paper both qualitatively and quantitatively.",
+      "source": {
+        "document": "ReScience C 9 (2023) [Re] Exact Feature Distribution Matching for Arbitrary Style Transfer and Domain Generalization",
+        "url": "https://zenodo.org/record/8173652/files/article.pdf",
+        "report_url": "https://zenodo.org/record/8173652/files/article.pdf",
+        "doi": "10.5281/zenodo.8173652",
+        "code_url": "https://github.com/birdortyedi/efdm-pytorch"
+      },
+      "qualifier": null,
+      "label_origin": "rescience_c_v3_13nov"
+    },
+    {
+      "id": "L_rescience_c_09_02_03",
+      "package_id": "rescience_c_09_02_03",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "Moreover, for the perturbations section we reproduced the results fully independently, we believe this to be the gold standard of validation for the claims made in the paper by Bansal et al.",
+      "source": {
+        "document": "ReScience C 9 (2023) [Re] End-to-end Algorithm Synthesis with Recurrent Networks: Logical Extrapolation Without Overthinking",
+        "url": "https://zenodo.org/record/8173654/files/article.pdf",
+        "report_url": "https://zenodo.org/record/8173654/files/article.pdf",
+        "doi": "10.5281/zenodo.8173654",
+        "code_url": "https://github.com/mcleish7/MLRC-deep-thinking"
+      },
+      "qualifier": null,
+      "label_origin": "rescience_c_v3_13nov"
+    },
+    {
+      "id": "L_rescience_c_09_02_07",
+      "package_id": "rescience_c_09_02_07",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "Results Our reproducibility study successfully reproduced the experiments supporting the main claims of the original paper.",
+      "source": {
+        "document": "ReScience C 9 (2023) [Re] Bandit Theory and Thompson Sampling-guided Directed Evolution for Sequence Optimization",
+        "url": "https://zenodo.org/record/8173664/files/article.pdf",
+        "report_url": "https://zenodo.org/record/8173664/files/article.pdf",
+        "doi": "10.5281/zenodo.8173664",
+        "code_url": "https://github.com/lukazontar/RC2022-Bandit-Theory-and-Thompson-Sampling-Guided-Directed-Evolution-for-Sequence-Optimization"
+      },
+      "qualifier": null,
+      "label_origin": "rescience_c_v3_13nov"
+    },
+    {
+      "id": "L_rescience_c_09_02_09",
+      "package_id": "rescience_c_09_02_09",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "We reproduced the results for the Oxford\u2010102\u2010Flowers data set on an Nvidia RTX 3070 GPU using approximately 310 GPU hours for the main results.",
+      "source": {
+        "document": "ReScience C 9 (2023) [Re] Easy Bayesian Transfer Learning with Informative Priors",
+        "url": "https://zenodo.org/record/8173668/files/article.pdf",
+        "report_url": "https://zenodo.org/record/8173668/files/article.pdf",
+        "doi": "10.5281/zenodo.8173668",
+        "code_url": "https://github.com/MartinSpendl/ML-reproducibility-challenge-23"
+      },
+      "qualifier": null,
+      "label_origin": "rescience_c_v3_13nov"
+    },
+    {
+      "id": "L_rescience_c_09_02_11",
+      "package_id": "rescience_c_09_02_11",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "Results \u2014 We reproduced the original paper\u2019s work through our experiments.",
+      "source": {
+        "document": "ReScience C 9 (2023) [Re] Reproducibility Study of \u201cLabel-Free Explainability for Unsupervised Models\u201d",
+        "url": "https://zenodo.org/record/8173674/files/article.pdf",
+        "report_url": "https://zenodo.org/record/8173674/files/article.pdf",
+        "doi": "10.5281/zenodo.8173674",
+        "code_url": "https://github.com/valentinosPariza/Re-Label-Free-XAI"
+      },
+      "qualifier": null,
+      "label_origin": "rescience_c_v3_13nov"
+    },
+    {
+      "id": "L_rescience_c_09_02_15",
+      "package_id": "rescience_c_09_02_15",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "Results \u2014 In most cases, we were able to reproduce results from the original paper to within 1 standard deviation, and observe similar trends.",
+      "source": {
+        "document": "ReScience C 9 (2023) [Re] On the Reproducibility of \"FairCal: Fairness Calibration for Face Verification\"",
+        "url": "https://zenodo.org/record/8173686/files/article.pdf",
+        "report_url": "https://zenodo.org/record/8173686/files/article.pdf",
+        "doi": "10.5281/zenodo.8173686",
+        "code_url": "https://github.com/margajdon/reproduction-FAIRCAL"
+      },
+      "qualifier": null,
+      "label_origin": "rescience_c_v3_13nov"
+    },
+    {
+      "id": "L_rescience_c_09_02_16",
+      "package_id": "rescience_c_09_02_16",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "With that, we were able to reproduce all the experiments with only minor changes to the code.",
+      "source": {
+        "document": "ReScience C 9 (2023) [Re] Reproducibility Study: Label-Free Explainability for Unsupervised Models",
+        "url": "https://zenodo.org/record/8173688/files/article.pdf",
+        "report_url": "https://zenodo.org/record/8173688/files/article.pdf",
+        "doi": "10.5281/zenodo.8173688",
+        "code_url": "https://github.com/ayiork/Label-Free-XAI"
+      },
+      "qualifier": null,
+      "label_origin": "rescience_c_v3_13nov"
+    },
+    {
+      "id": "L_rescience_c_09_02_21",
+      "package_id": "rescience_c_09_02_21",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "DOI 10.5281/zenodo.8173703 Methodology \u2014 We reproduced the results of the original authors with only minor modi\u2010 fications to the code they made available.",
+      "source": {
+        "document": "ReScience C 9 (2023) [Re] Exploring the Explainability of Bias in Image Captioning Models",
+        "url": "https://zenodo.org/record/8173703/files/article.pdf",
+        "report_url": "https://zenodo.org/record/8173703/files/article.pdf",
+        "doi": "10.5281/zenodo.8173703",
+        "code_url": "https://github.com/martentyrk/mlrc2022hirota"
+      },
+      "qualifier": null,
+      "label_origin": "rescience_c_v3_13nov"
+    },
+    {
+      "id": "L_rescience_c_09_02_22",
+      "package_id": "rescience_c_09_02_22",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "We were able to reproduce two experiments from the original setup, with some limitations.",
+      "source": {
+        "document": "ReScience C 9 (2023) [\u00acRe] Reproducibility study of \u2018Proto2Proto: Can you recognize the car, the way I do?\u2019",
+        "url": "https://zenodo.org/record/8173705/files/article.pdf",
+        "report_url": "https://zenodo.org/record/8173705/files/article.pdf",
+        "doi": "10.5281/zenodo.8173705",
+        "code_url": "https://github.com/gersondekleuver/Fact"
+      },
+      "qualifier": null,
+      "label_origin": "rescience_c_v3_13nov"
+    },
+    {
+      "id": "L_rescience_c_09_02_26",
+      "package_id": "rescience_c_09_02_26",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "Having obtained results consistent with Hirota, Nakashima, and Garcia on all performed exper\u2010 iments, we were able to reproduce all four claims.",
+      "source": {
+        "document": "ReScience C 9 (2023) [Re] Reproducibility Study of \"Quantifying Societal Bias Amplification in Image Captioning\"",
+        "url": "https://zenodo.org/record/8173715/files/article.pdf",
+        "report_url": "https://zenodo.org/record/8173715/files/article.pdf",
+        "doi": "10.5281/zenodo.8173715",
+        "code_url": "https://github.com/fbaratov/mlrc-lic-plus-age"
+      },
+      "qualifier": null,
+      "label_origin": "rescience_c_v3_13nov"
+    },
+    {
+      "id": "L_rescience_c_09_02_27",
+      "package_id": "rescience_c_09_02_27",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "We successfully reproduced almost all of the experiments presented in the original paper.",
+      "source": {
+        "document": "ReScience C 9 (2023) [Re] On the reproducibility of \"CrossWalk: Fairness-Enhanced Node Representation Learning\"",
+        "url": "https://zenodo.org/record/8173717/files/article.pdf",
+        "report_url": "https://zenodo.org/record/8173717/files/article.pdf",
+        "doi": "10.5281/zenodo.8173717",
+        "code_url": "https://github.com/jonathan-gerb/crosswalk-reproduction"
+      },
+      "qualifier": null,
+      "label_origin": "rescience_c_v3_13nov"
+    },
+    {
+      "id": "L_rescience_c_09_02_32",
+      "package_id": "rescience_c_09_02_32",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "Results \u2014 We were able to reproduce the results on Least Core approximation.",
+      "source": {
+        "document": "ReScience C 9 (2023) [Re] If you like Shapley, then you'll love the core",
+        "url": "https://zenodo.org/record/8173733/files/article.pdf",
+        "report_url": "https://zenodo.org/record/8173733/files/article.pdf",
+        "doi": "10.5281/zenodo.8173733",
+        "code_url": "https://github.com/aai-institute/mlrc22-like-shapley-love-the-core"
+      },
+      "qualifier": null,
+      "label_origin": "rescience_c_v3_13nov"
+    },
+    {
+      "id": "L_rescience_c_09_02_35",
+      "package_id": "rescience_c_09_02_35",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "Results We were able to reproduce the general claim that there is a significant reduction in hate speech classification of AAE tweets when the swear words are censored.",
+      "source": {
+        "document": "ReScience C 9 (2023) [Re] Exploring the Role of Grammar and Word Choice in Bias Toward African American English (AAE) in Hate Speech Classification",
+        "url": "https://zenodo.org/record/8173739/files/article.pdf",
+        "report_url": "https://zenodo.org/record/8173739/files/article.pdf",
+        "doi": "10.5281/zenodo.8173739",
+        "code_url": "https://github.com/indianspeedster/mlr_2022.git"
+      },
+      "qualifier": null,
+      "label_origin": "rescience_c_v3_13nov"
+    },
+    {
+      "id": "L_rescience_c_09_02_39",
+      "package_id": "rescience_c_09_02_39",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "The second claim, which is that the proposed method preserves the higher\u2010order proximity of the graph was successfully reproduced. 2. [Extended Work] Improvement of the original code: The original code is not eas\u2010 ily runnable, so we had to refactor it and implement our own Bash and Python scripts such that the experiments can be more easily reproduced.",
+      "source": {
+        "document": "ReScience C 9 (2023) [Re] CrossWalk: Fairness-enhanced Node Representation Learning",
+        "url": "https://zenodo.org/record/8173749/files/article.pdf",
+        "report_url": "https://zenodo.org/record/8173749/files/article.pdf",
+        "doi": "10.5281/zenodo.8173749",
+        "code_url": "https://github.com/Dawlau/FACT-AI"
+      },
+      "qualifier": null,
+      "label_origin": "rescience_c_v3_13nov"
+    },
+    {
+      "id": "L_rescience_c_09_02_41",
+      "package_id": "rescience_c_09_02_41",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "Results \u2014 We were able to reproduce the main claims on the MUTAG dataset, where Sub\u2010 graphX has a better performance than GNNExplainer.",
+      "source": {
+        "document": "ReScience C 9 (2023) [Re] On Explainability of Graph Neural Networks via Subgraph Explorations",
+        "url": "https://zenodo.org/record/8173753/files/article.pdf",
+        "report_url": "https://zenodo.org/record/8173753/files/article.pdf",
+        "doi": "10.5281/zenodo.8173753",
+        "code_url": "https://github.com/ymahlau/subgraphx"
+      },
+      "qualifier": null,
+      "label_origin": "rescience_c_v3_13nov"
+    },
+    {
+      "id": "L_rescience_c_10_01_01",
+      "package_id": "rescience_c_10_01_01",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "Results \u2014 We were able to reproduce the effect described in the paper as seen in Figure 2.",
+      "source": {
+        "document": "ReScience C 10 (2025) [Re] When Does Label Smoothing Help?",
+        "url": "https://zenodo.org/records/14953654/files/article.pdf",
+        "report_url": "https://zenodo.org/records/14953654/files/article.pdf",
+        "doi": "10.5281/zenodo.14953654",
+        "code_url": "https://github.com/sdwagner/re-labelsmoothing/"
+      },
+      "qualifier": null,
+      "label_origin": "rescience_c_v3_13nov"
+    },
+    {
+      "id": "L_rescience_c_10_01_05",
+      "package_id": "rescience_c_10_01_05",
+      "verdict": "clean_reproduced",
+      "computational_reproducibility": "reproduced",
+      "error_type": null,
+      "quote": "Replication is still considered successful as we were able to reproduce most of the original paper\u2019s claims and results.",
+      "source": {
+        "document": "ReScience C 10 (2025) [Re] Model of thalamocortical slow-wave sleep oscillations and transitions to activated states",
+        "url": "https://zenodo.org/record/16529268/files/article.pdf",
+        "report_url": "https://zenodo.org/record/16529268/files/article.pdf",
+        "doi": "10.5281/zenodo.16529268",
+        "code_url": "https://github.com/Mathilde-Reynes/ReynesAussel2024.git"
+      },
+      "qualifier": null,
+      "label_origin": "rescience_c_v3_13nov"
+    }
+  ],
+  "counts": {
+    "error_present": 12,
+    "clean_reproduced": 57,
+    "official": 69
+  },
+  "by_source_official": {
+    "v2_carry": 15,
+    "brodeur_si_supplement": 9,
+    "i4r_dp": 3,
+    "i4r_dp_v3": 2,
+    "rescience_c": 40
+  },
+  "by_source_pool": {
+    "v2_carry": 20,
+    "brodeur_si_supplement": 13,
+    "i4r_dp": 8,
+    "i4r_dp_v3": 7,
+    "rescience_c": 52
+  },
+  "frozen": "2026-11-13T22:44:35"
+}

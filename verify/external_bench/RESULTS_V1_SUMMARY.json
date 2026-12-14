@@ -1,0 +1,37 @@
+{
+  "status": "complete",
+  "recorded": "2026-11-13T17:22:20+00:00",
+  "timezone": "Europe/London",
+  "manifest_sha256": "e9993a59c4466df34d58455a179c19d0fcd3aa393992b143ee0ae57218d73233",
+  "labels_sha256": "04d0608bfbe8a0d3ae120184ecf271c345a9120cccb2e519390e27baccb4c231",
+  "n_labels": 72,
+  "n_scored": 72,
+  "n_runnable": 0,
+  "n_not_runnable": 72,
+  "n_error_present": 35,
+  "n_clean_reproduced": 36,
+  "n_transcription_only": 1,
+  "detection": {
+    "hits": 0,
+    "n": 0,
+    "rate": null,
+    "ci95": null,
+    "note": "No labeled error_present package was officially runnable, so the detection rate is undefined."
+  },
+  "false_alarms": {
+    "hits": 0,
+    "n": 0,
+    "rate": null,
+    "ci95": null,
+    "note": "No labeled clean_reproduced package was officially runnable, so the false-alarm rate is undefined."
+  },
+  "not_runnable_reasons": {
+    "no_recognised_entry_point": 13,
+    "login_wall": 29,
+    "stata_main_other_no_entry": 4,
+    "stata_only": 8,
+    "zip_too_large": 1,
+    "no_url": 17
+  },
+  "note": "A package is flagged only if it is officially runnable and the code check withholds the top tier for a non-information reason. Not-runnable cases are excluded from both primary rates, per the pre-registration."
+}
