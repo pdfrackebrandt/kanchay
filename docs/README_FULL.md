@@ -1,3 +1,5 @@
+> Older overview from before the rename (Yachaywasi, now Kanchay). The current overview is the root [README.md](../README.md).
+
 # Yachaywasi: verify papers, don't just predict them
 
 This repository is the home of `verify/`, `platform/` and `web/`. The research programme (screener, grading, retro, and the automated journal) lives in `ecc/`.
